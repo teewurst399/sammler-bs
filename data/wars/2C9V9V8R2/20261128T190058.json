@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#8C8RP02U",
+   "ath": 19,
+   "d": "#89LGUCUPV",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PYG9JL8P",
+   "ath": 19,
+   "d": "#8C8RP02U",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#PYG9JL8P",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20LUGUV9",
+   "ath": 19,
+   "d": "#2UG2JQCY9",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ2RYVCLJ",
+   "ath": 19,
+   "d": "#QGV0U88YV",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQQYJ20U",
+   "ath": 19,
+   "d": "#UGLLL2GU",
+   "dth": 19,
+   "dur": 141,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UGLLL2GU",
+   "ath": 19,
+   "d": "#20LUGUV9",
+   "dth": 19,
+   "dur": 169,
+   "o": 7,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#89LGUCUPV",
+   "ath": 19,
+   "d": "#YQ2RYVCLJ",
+   "dth": 19,
+   "dur": 170,
+   "o": 8,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UG2JQCY9",
+   "ath": 19,
+   "d": "#PQQYJ20U",
+   "dth": 19,
+   "dur": 158,
+   "o": 9,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 79.8,
+  "members": [
+   {
+    "name": "Tyron",
+    "pos": 4,
+    "tag": "#8C8RP02U",
+    "th": 19
+   },
+   {
+    "name": "卡戎Charon",
+    "pos": 3,
+    "tag": "#YQ2RYVCLJ",
+    "th": 19
+   },
+   {
+    "name": "HZN RS",
+    "pos": 1,
+    "tag": "#UGLLL2GU",
+    "th": 19
+   },
+   {
+    "name": "x-lMatatabi",
+    "pos": 5,
+    "tag": "#2UG2JQCY9",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 2,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Gaming",
+  "stars": 10,
+  "tag": "#2C9V9V8R2"
+ },
+ "end": "20261128T195058.000Z",
+ "opponent": {
+  "destruction": 70.6,
+  "members": [
+   {
+    "name": "HG El Jefe",
+    "pos": 3,
+    "tag": "#89LGUCUPV",
+    "th": 19
+   },
+   {
+    "name": "HG Martín PSM",
+    "pos": 5,
+    "tag": "#20LUGUV9",
+    "th": 19
+   },
+   {
+    "name": "HG Cobas",
+    "pos": 1,
+    "tag": "#PQQYJ20U",
+    "th": 19
+   },
+   {
+    "name": "HG •eeZi•",
+    "pos": 2,
+    "tag": "#QGV0U88YV",
+    "th": 19
+   },
+   {
+    "name": "HG Fosca",
+    "pos": 4,
+    "tag": "#PYG9JL8P",
+    "th": 19
+   }
+  ],
+  "name": "Hornets Gaming",
+  "stars": 9,
+  "tag": "#2R2JU8VUV"
+ },
+ "start": "20261128T190558.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

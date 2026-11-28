@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#CJQVV20U",
+   "ath": 19,
+   "d": "#22UUU0VCR",
+   "dth": 19,
+   "dur": 148,
+   "o": 1,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88LUR8JGV",
+   "ath": 19,
+   "d": "#CJQVV20U",
+   "dth": 19,
+   "dur": 171,
+   "o": 2,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GUV8J9J",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 136,
+   "o": 3,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JU8YGJJY",
+   "ath": 19,
+   "d": "#L82LPJ8C0",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 66,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LRY200Q9R",
+   "ath": 19,
+   "d": "#88LUR8JGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#LRY200Q9R",
+   "dth": 19,
+   "dur": 145,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UR8PG2R",
+   "ath": 19,
+   "d": "#82UVUYP0J",
+   "dth": 19,
+   "dur": 163,
+   "o": 7,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#2GUV8J9J",
+   "dth": 19,
+   "dur": 167,
+   "o": 8,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L82LPJ8C0",
+   "ath": 19,
+   "d": "#8JU8YGJJY",
+   "dth": 19,
+   "dur": 144,
+   "o": 9,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 66.0,
+  "members": [
+   {
+    "name": "LUX Paul",
+    "pos": 1,
+    "tag": "#8JU8YGJJY",
+    "th": 19
+   },
+   {
+    "name": "LUX Vlad",
+    "pos": 4,
+    "tag": "#88LUR8JGV",
+    "th": 19
+   },
+   {
+    "name": "CB7 itzzzhenri",
+    "pos": 3,
+    "tag": "#Q08QVYL9",
+    "th": 19
+   },
+   {
+    "name": "LUX Elias",
+    "pos": 2,
+    "tag": "#82UVUYP0J",
+    "th": 19
+   },
+   {
+    "name": "LUX Phryski",
+    "pos": 5,
+    "tag": "#22UUU0VCR",
+    "th": 19
+   }
+  ],
+  "name": "LuxA Esports",
+  "stars": 9,
+  "tag": "#2QQ8P2QUR"
+ },
+ "end": "20261128T195121.000Z",
+ "opponent": {
+  "destruction": 68.4,
+  "members": [
+   {
+    "name": "Felix✌",
+    "pos": 5,
+    "tag": "#L82LPJ8C0",
+    "th": 19
+   },
+   {
+    "name": "UL D.M.S",
+    "pos": 2,
+    "tag": "#8UR8PG2R",
+    "th": 19
+   },
+   {
+    "name": "☠️♣️ABOOD♠️☠️",
+    "pos": 3,
+    "tag": "#CJQVV20U",
+    "th": 19
+   },
+   {
+    "name": "PWR Tezcat",
+    "pos": 4,
+    "tag": "#2GUV8J9J",
+    "th": 19
+   },
+   {
+    "name": "Zephyro",
+    "pos": 1,
+    "tag": "#LRY200Q9R",
+    "th": 19
+   }
+  ],
+  "name": "LSED",
+  "stars": 10,
+  "tag": "#2JGCCRU28"
+ },
+ "start": "20261128T190621.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
