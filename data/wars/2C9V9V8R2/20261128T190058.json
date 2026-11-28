@@ -98,6 +98,17 @@
    "p": 76,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QGV0U88YV",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 148,
+   "o": 10,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 1,
@@ -141,7 +152,7 @@
  },
  "end": "20261128T195058.000Z",
  "opponent": {
-  "destruction": 70.6,
+  "destruction": 86.8,
   "members": [
    {
     "name": "HG El Jefe",
@@ -175,11 +186,11 @@
    }
   ],
   "name": "Hornets Gaming",
-  "stars": 9,
+  "stars": 11,
   "tag": "#2R2JU8VUV"
  },
  "start": "20261128T190558.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 5,
  "type": "krieg"
 }
