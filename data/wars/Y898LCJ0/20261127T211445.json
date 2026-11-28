@@ -76,11 +76,66 @@
    "p": 76,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#9G2L9LYQR",
+   "dth": 19,
+   "dur": 125,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#9LQRRQQGQ",
+   "dth": 19,
+   "dur": 133,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLPP2LPQG",
+   "ath": 19,
+   "d": "#VLL92CJC",
+   "dth": 19,
+   "dur": 145,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPRGLUVU",
+   "ath": 19,
+   "d": "#PR8CLRPP",
+   "dth": 19,
+   "dur": 166,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPRGLUVU",
+   "ath": 19,
+   "d": "#2RCRG92UP",
+   "dth": 19,
+   "dur": 145,
+   "o": 12,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 2.2222223,
+  "destruction": 13.044444,
   "members": [
    {
     "name": "DATPotter",
@@ -354,7 +409,7 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 3,
+  "stars": 16,
   "tag": "#Y898LCJ0"
  },
  "end": "20261129T201445.000Z",
