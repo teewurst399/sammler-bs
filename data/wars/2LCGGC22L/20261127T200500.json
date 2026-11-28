@@ -351,11 +351,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GYPJPGR00",
+   "ath": 19,
+   "d": "#YPUUYVR9G",
+   "dth": 19,
+   "dur": 154,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC0LCUQVJ",
+   "ath": 19,
+   "d": "#28PLJ2RVR",
+   "dth": 19,
+   "dur": 173,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJV8UUGRJ",
+   "ath": 19,
+   "d": "#LCJQ8880",
+   "dth": 19,
+   "dur": 120,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJV8UUGRJ",
+   "ath": 19,
+   "d": "#UV00CLG2",
+   "dth": 19,
+   "dur": 144,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJL2V290P",
+   "ath": 19,
+   "d": "#JL2YC99Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 37,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2UYUVCV",
+   "ath": 19,
+   "d": "#2YL9VPCYG",
+   "dth": 19,
+   "dur": 154,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJL2V290P",
+   "ath": 19,
+   "d": "#GU09208G",
+   "dth": 19,
+   "dur": 159,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2UYUVCV",
+   "ath": 19,
+   "d": "#UV00CLG2",
+   "dth": 19,
+   "dur": 160,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0G00Q9VL",
+   "ath": 19,
+   "d": "#PP29YYRLV",
+   "dth": 19,
+   "dur": 167,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0G00Q9VL",
+   "ath": 19,
+   "d": "#GC0LCUQVJ",
+   "dth": 19,
+   "dur": 172,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9R980C2U",
+   "ath": 19,
+   "d": "#2RV80LPR",
+   "dth": 19,
+   "dur": 178,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.5,
+  "destruction": 44.55,
   "members": [
    {
     "name": "WB Teewurst",
@@ -599,12 +720,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 30,
+  "stars": 52,
   "tag": "#2LCGGC22L"
  },
  "end": "20261129T190500.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 42.5,
   "members": [
    {
     "name": ".:raket6:.",
@@ -848,7 +969,7 @@
    }
   ],
   "name": "RoyalGhosts",
-  "stars": 48,
+  "stars": 51,
   "tag": "#22YLV90LJ"
  },
  "start": "20261128T190500.000Z",

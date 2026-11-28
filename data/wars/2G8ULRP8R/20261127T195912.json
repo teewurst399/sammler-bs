@@ -54,6 +54,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PCGJ0JPCY",
+   "ath": 17,
+   "d": "#GG8JRRYV",
+   "dth": 17,
+   "dur": 159,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCGJ0JPCY",
+   "ath": 17,
+   "d": "#808LGVRV8",
+   "dth": 17,
+   "dur": 118,
+   "o": 7,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RUPJ8088",
+   "ath": 15,
+   "d": "#YPL2YPGUP",
+   "dth": 15,
+   "dur": 123,
+   "o": 8,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RUPJ8088",
+   "ath": 15,
+   "d": "#VQR2Q9L",
+   "dth": 15,
+   "dur": 102,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -187,7 +231,7 @@
  },
  "end": "20261129T185912.000Z",
  "opponent": {
-  "destruction": 9.25,
+  "destruction": 26.85,
   "members": [
    {
     "name": "MMG_HULK",
@@ -311,7 +355,7 @@
    }
   ],
   "name": "MILLENIGHT",
-  "stars": 4,
+  "stars": 13,
   "tag": "#J8Q8YP9"
  },
  "start": "20261128T185912.000Z",
