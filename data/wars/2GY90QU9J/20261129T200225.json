@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#PVYCL2JPY",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 136,
+   "o": 1,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#PVYCL2JPY",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#29CG0U0PR",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 175,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RUP2ULR",
+   "ath": 19,
+   "d": "#88QC8CL0L",
+   "dth": 19,
+   "dur": 122,
+   "o": 4,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PLRP28CCJ",
+   "ath": 19,
+   "d": "#28JPJCYUV",
+   "dth": 19,
+   "dur": 104,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#99RVPCL99",
+   "dth": 19,
+   "dur": 156,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88QC8CL0L",
+   "ath": 19,
+   "d": "#L8RUP2ULR",
+   "dth": 19,
+   "dur": 162,
+   "o": 7,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28JPJCYUV",
+   "ath": 19,
+   "d": "#PLRP28CCJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99RVPCL99",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 148,
+   "o": 9,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 72.6,
+  "members": [
+   {
+    "name": "Warlord",
+    "pos": 5,
+    "tag": "#28JPJCYUV",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 3,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "HZN N0AH",
+    "pos": 4,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 1,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   },
+   {
+    "name": "LOST★stefan",
+    "pos": 2,
+    "tag": "#L8RUP2ULR",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 8,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261129T205225.000Z",
+ "opponent": {
+  "destruction": 83.2,
+  "members": [
+   {
+    "name": "SYX.CaptAin M'",
+    "pos": 3,
+    "tag": "#88QC8CL0L",
+    "th": 19
+   },
+   {
+    "name": "DSM♦️HMATTO™",
+    "pos": 4,
+    "tag": "#99RVPCL99",
+    "th": 19
+   },
+   {
+    "name": "ATC❄️ＷＩＮＴＥＲ 〆",
+    "pos": 5,
+    "tag": "#29CG0U0PR",
+    "th": 19
+   },
+   {
+    "name": "SYD",
+    "pos": 2,
+    "tag": "#PLRP28CCJ",
+    "th": 19
+   },
+   {
+    "name": "⭐️AMMAR⭐️",
+    "pos": 1,
+    "tag": "#PVYCL2JPY",
+    "th": 19
+   }
+  ],
+  "name": "TOWER OF POWER",
+  "stars": 12,
+  "tag": "#2RQYVJ2VY"
+ },
+ "start": "20261129T200725.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
