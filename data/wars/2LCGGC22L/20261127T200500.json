@@ -945,11 +945,187 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LCJQ8880",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 180,
+   "o": 87,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9G0C2U2",
+   "ath": 19,
+   "d": "#YVUUVCVG8",
+   "dth": 19,
+   "dur": 151,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J98Y9LGY",
+   "ath": 19,
+   "d": "#YRRCCQLR8",
+   "dth": 19,
+   "dur": 146,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCL0GUJ",
+   "ath": 19,
+   "d": "#PRUPJL0Q9",
+   "dth": 19,
+   "dur": 154,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCL0GUJ",
+   "ath": 19,
+   "d": "#C2PYPQLL",
+   "dth": 19,
+   "dur": 133,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL2LQCGR",
+   "ath": 19,
+   "d": "#22G9VUQ80",
+   "dth": 19,
+   "dur": 163,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GR0P9UQL",
+   "ath": 19,
+   "d": "#QYPPR0QLV",
+   "dth": 19,
+   "dur": 180,
+   "o": 93,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22VRYR9RG",
+   "ath": 18,
+   "d": "#L02YUGQL",
+   "dth": 19,
+   "dur": 126,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL2LQCGR",
+   "ath": 19,
+   "d": "#YCL0GUJ",
+   "dth": 19,
+   "dur": 157,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR9R9Q88",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 148,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR9R9Q88",
+   "ath": 19,
+   "d": "#QVYJ9C0U9",
+   "dth": 19,
+   "dur": 158,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVYJ9C0U9",
+   "ath": 19,
+   "d": "#QYPPR0QLV",
+   "dth": 19,
+   "dur": 163,
+   "o": 98,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2UJ8RRGUP",
+   "ath": 18,
+   "d": "#8GY02RYCJ",
+   "dth": 19,
+   "dur": 132,
+   "o": 99,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2UJ8RRGUP",
+   "ath": 18,
+   "d": "#2LR092V09",
+   "dth": 19,
+   "dur": 119,
+   "o": 100,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22VRYR9RG",
+   "ath": 18,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 156,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29RPLRLJQ",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 123,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 89.15,
+  "destruction": 98.8,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1193,12 +1369,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 105,
+  "stars": 115,
   "tag": "#2LCGGC22L"
  },
  "end": "20261129T190500.000Z",
  "opponent": {
-  "destruction": 86.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": ".:raket6:.",
@@ -1442,7 +1618,7 @@
    }
   ],
   "name": "RoyalGhosts",
-  "stars": 103,
+  "stars": 120,
   "tag": "#22YLV90LJ"
  },
  "start": "20261128T190500.000Z",

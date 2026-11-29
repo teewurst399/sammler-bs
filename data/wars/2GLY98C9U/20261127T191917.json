@@ -956,11 +956,121 @@
    "p": 30,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#P0L8VL8Q2",
+   "ath": 19,
+   "d": "#LRJU9YJY9",
+   "dth": 19,
+   "dur": 104,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0L8VL8Q2",
+   "ath": 19,
+   "d": "#8VV8JYVJP",
+   "dth": 19,
+   "dur": 168,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#9RQLJVY20",
+   "dth": 17,
+   "dur": 86,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#YQ0QPGC8G",
+   "dth": 11,
+   "dur": 53,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q80JU9GPU",
+   "ath": 18,
+   "d": "#LRRCJQ8G0",
+   "dth": 18,
+   "dur": 180,
+   "o": 92,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q80JU9GPU",
+   "ath": 18,
+   "d": "#LJJJ08YGV",
+   "dth": 18,
+   "dur": 131,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JUYG2820",
+   "ath": 18,
+   "d": "#GYRLV0JCV",
+   "dth": 18,
+   "dur": 132,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JRP998L",
+   "ath": 19,
+   "d": "#G0GGJ9P",
+   "dth": 19,
+   "dur": 98,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JRP998L",
+   "ath": 19,
+   "d": "#LRRCJQ8G0",
+   "dth": 18,
+   "dur": 102,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JUYG2820",
+   "ath": 18,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 180,
+   "o": 97,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.37143,
+  "destruction": 100.0,
   "members": [
    {
     "name": "JonyNation",
@@ -1174,12 +1284,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 104,
+  "stars": 105,
   "tag": "#2GLY98C9U"
  },
  "end": "20261129T181917.000Z",
  "opponent": {
-  "destruction": 87.42857,
+  "destruction": 100.0,
   "members": [
    {
     "name": "NanoMech",
@@ -1393,7 +1503,7 @@
    }
   ],
   "name": "Mughal Empire",
-  "stars": 91,
+  "stars": 105,
   "tag": "#PLPLRRY"
  },
  "start": "20261128T181917.000Z",
