@@ -890,6 +890,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JG8LGU2J",
+   "ath": 19,
+   "d": "#92YRGJ8",
+   "dth": 19,
+   "dur": 123,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JG8LGU2J",
+   "ath": 19,
+   "d": "#P0YYCYRG8",
+   "dth": 19,
+   "dur": 130,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99GJ088",
+   "ath": 17,
+   "d": "#LCQUQQYYR",
+   "dth": 17,
+   "dur": 78,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99GJ088",
+   "ath": 17,
+   "d": "#JVJJGQJJ",
+   "dth": 18,
+   "dur": 98,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL9CP9U9C",
+   "ath": 16,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 21,
+   "o": 86,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL9CP9U9C",
+   "ath": 16,
+   "d": "#8RQUG2GU",
+   "dth": 19,
+   "dur": 32,
+   "o": 87,
+   "p": 30,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1113,7 +1179,7 @@
  },
  "end": "20261129T181917.000Z",
  "opponent": {
-  "destruction": 80.85714,
+  "destruction": 87.42857,
   "members": [
    {
     "name": "NanoMech",
@@ -1327,7 +1393,7 @@
    }
   ],
   "name": "Mughal Empire",
-  "stars": 81,
+  "stars": 91,
   "tag": "#PLPLRRY"
  },
  "start": "20261128T181917.000Z",
