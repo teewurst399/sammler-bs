@@ -1110,11 +1110,209 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RRGCLVRR",
+   "ath": 19,
+   "d": "#800RYYUYJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RCRG92UP",
+   "ath": 19,
+   "d": "#9UVPU8CUG",
+   "dth": 19,
+   "dur": 60,
+   "o": 103,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RCRG92UP",
+   "ath": 19,
+   "d": "#J2R0V9P",
+   "dth": 19,
+   "dur": 55,
+   "o": 104,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CRYV0PY",
+   "ath": 19,
+   "d": "#Y9GGUP8RJ",
+   "dth": 19,
+   "dur": 146,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CRYV0PY",
+   "ath": 19,
+   "d": "#9RR8GPVR",
+   "dth": 19,
+   "dur": 180,
+   "o": 106,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYPLRGLQ",
+   "ath": 19,
+   "d": "#RC0G89J2",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYPLRGLQ",
+   "ath": 19,
+   "d": "#9RR8GPVR",
+   "dth": 19,
+   "dur": 169,
+   "o": 108,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PRJCUJUQ9",
+   "ath": 19,
+   "d": "#2G0CJLULG",
+   "dth": 19,
+   "dur": 96,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9YG9JYPU",
+   "ath": 19,
+   "d": "#RC0G89J2",
+   "dth": 19,
+   "dur": 171,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRJCUJUQ9",
+   "ath": 19,
+   "d": "#22J88VPVU",
+   "dth": 19,
+   "dur": 111,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LGQ2UGPY",
+   "ath": 19,
+   "d": "#UJVQC29J",
+   "dth": 19,
+   "dur": 153,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PPLRGC",
+   "ath": 19,
+   "d": "#L0GQGCGV",
+   "dth": 19,
+   "dur": 163,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9YG9JYPU",
+   "ath": 19,
+   "d": "#9RR8GPVR",
+   "dth": 19,
+   "dur": 174,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LGQ2UGPY",
+   "ath": 19,
+   "d": "#9J98QJ292",
+   "dth": 19,
+   "dur": 146,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8QVV0QVY",
+   "ath": 19,
+   "d": "#9UVPU8CUG",
+   "dth": 19,
+   "dur": 180,
+   "o": 116,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PPLRGC",
+   "ath": 19,
+   "d": "#Q2VQ90LY",
+   "dth": 19,
+   "dur": 180,
+   "o": 117,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2RL08CP08",
+   "ath": 19,
+   "d": "#RRGCLVRR",
+   "dth": 19,
+   "dur": 93,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8QVV0QVY",
+   "ath": 19,
+   "d": "#J2R0V9P",
+   "dth": 19,
+   "dur": 180,
+   "o": 119,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.4,
+  "destruction": 91.55556,
   "members": [
    {
     "name": "DATPotter",
@@ -1388,12 +1586,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 100,
+  "stars": 119,
   "tag": "#Y898LCJ0"
  },
  "end": "20261129T201445.000Z",
  "opponent": {
-  "destruction": 95.31111,
+  "destruction": 97.53333,
   "members": [
    {
     "name": "⛩️Neͥxuͣsͫᴳᵒᵈ⚡️",
@@ -1667,7 +1865,7 @@
    }
   ],
   "name": "Legione Cosmica",
-  "stars": 127,
+  "stars": 130,
   "tag": "#2PUVG8QGG"
  },
  "start": "20261128T201445.000Z",
