@@ -131,11 +131,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GLQ8VU8JR",
+   "ath": 19,
+   "d": "#GQVRJRYVG",
+   "dth": 19,
+   "dur": 128,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLQ8VU8JR",
+   "ath": 19,
+   "d": "#2PLPQJQ80",
+   "dth": 19,
+   "dur": 114,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PLPQJQ80",
+   "ath": 19,
+   "d": "#QQ8U0PCGP",
+   "dth": 19,
+   "dur": 111,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYCVU98YQ",
+   "ath": 12,
+   "d": "#QP8CU9RP2",
+   "dth": 12,
+   "dur": 71,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 49.45,
+  "destruction": 54.45,
   "members": [
    {
     "name": "Mega |V",
@@ -259,12 +303,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 29,
+  "stars": 32,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261201T181925.000Z",
  "opponent": {
-  "destruction": 9.55,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Азамат",
@@ -388,7 +432,7 @@
    }
   ],
   "name": "Самарканд",
-  "stars": 5,
+  "stars": 12,
   "tag": "#2PVYPPGG9"
  },
  "start": "20261130T181925.000Z",

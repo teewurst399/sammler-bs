@@ -252,6 +252,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JVJ2QP2V",
+   "ath": 19,
+   "d": "#JVCRQ200",
+   "dth": 19,
+   "dur": 114,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JVJ2QP2V",
+   "ath": 19,
+   "d": "#8RQUG2GU",
+   "dth": 19,
+   "dur": 98,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -475,7 +497,7 @@
  },
  "end": "20261201T172848.000Z",
  "opponent": {
-  "destruction": 24.285715,
+  "destruction": 30.0,
   "members": [
    {
     "name": "GHost FReak",
@@ -689,7 +711,7 @@
    }
   ],
   "name": "Kerala",
-  "stars": 23,
+  "stars": 29,
   "tag": "#LGY080YC"
  },
  "start": "20261130T172848.000Z",
