@@ -1,0 +1,94 @@
+{
+ "attacks": [
+  {
+   "a": "#88LUR8JGV",
+   "ath": 19,
+   "d": "#PQQYJ20U",
+   "dth": 19,
+   "dur": 162,
+   "o": 1,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQQYJ20U",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#LUPRGU9Y",
+   "dth": 19,
+   "dur": 106,
+   "o": 3,
+   "p": 50,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LUPRGU9Y",
+   "ath": 19,
+   "d": "#88LUR8JGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 59.0,
+  "members": [
+   {
+    "name": "LUX Vlad",
+    "pos": 2,
+    "tag": "#88LUR8JGV",
+    "th": 19
+   },
+   {
+    "name": "CB7 itzzzhenri",
+    "pos": 1,
+    "tag": "#Q08QVYL9",
+    "th": 19
+   }
+  ],
+  "name": "•日食✰18",
+  "stars": 4,
+  "tag": "#2L0Q9UP8U"
+ },
+ "end": "20261130T215458.000Z",
+ "opponent": {
+  "destruction": 85.5,
+  "members": [
+   {
+    "name": "CLB❤️COBAS",
+    "pos": 2,
+    "tag": "#LUPRGU9Y",
+    "th": 19
+   },
+   {
+    "name": "HG Cobas",
+    "pos": 1,
+    "tag": "#PQQYJ20U",
+    "th": 19
+   }
+  ],
+  "name": "EG ESPORTS",
+  "stars": 3,
+  "tag": "#2J8G0J80P"
+ },
+ "start": "20261130T213958.000Z",
+ "state": "inWar",
+ "teamSize": 2,
+ "type": "krieg"
+}
