@@ -21,6 +21,105 @@
    "p": 93,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#90YYJGP0V",
+   "ath": 19,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 104,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#228GRQULQ",
+   "ath": 13,
+   "d": "#928RJG8JQ",
+   "dth": 12,
+   "dur": 81,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q929CG992",
+   "ath": 11,
+   "d": "#9P2RYPY9P",
+   "dth": 11,
+   "dur": 81,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVUUPQLL8",
+   "ath": 17,
+   "d": "#QLUGCV8U",
+   "dth": 12,
+   "dur": 71,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RYL0CRQL",
+   "ath": 13,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 43,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JYRYJ2UP",
+   "ath": 14,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 54,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q929CG992",
+   "ath": 11,
+   "d": "#LYL8VUP00",
+   "dth": 13,
+   "dur": 37,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q92PP9GGU",
+   "ath": 11,
+   "d": "#L8VPUQL0P",
+   "dth": 13,
+   "dur": 35,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90YYJGP0V",
+   "ath": 19,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 168,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -94,7 +193,7 @@
  },
  "end": "20261130T172818.000Z",
  "opponent": {
-  "destruction": 19.3,
+  "destruction": 100.0,
   "members": [
    {
     "name": "3SL1",
@@ -158,7 +257,7 @@
    }
   ],
   "name": "cELL SagA .HD",
-  "stars": 4,
+  "stars": 30,
   "tag": "#209GV92VP"
  },
  "start": "20261129T172818.000Z",
