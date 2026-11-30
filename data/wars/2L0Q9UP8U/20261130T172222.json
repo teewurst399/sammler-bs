@@ -1,0 +1,128 @@
+{
+ "attacks": [
+  {
+   "a": "#88LUR8JGV",
+   "ath": 19,
+   "d": "#LQ2QJQGUY",
+   "dth": 19,
+   "dur": 118,
+   "o": 1,
+   "p": 64,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L8CU829Q",
+   "ath": 19,
+   "d": "#88LUR8JGV",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JU8YGJJY",
+   "ath": 19,
+   "d": "#L8CU829Q",
+   "dth": 19,
+   "dur": 135,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ2QJQGUY",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 161,
+   "o": 4,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CGQ0QGYC",
+   "ath": 19,
+   "d": "#8JU8YGJJY",
+   "dth": 19,
+   "dur": 84,
+   "o": 5,
+   "p": 53,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0PUJRQ9",
+   "ath": 19,
+   "d": "#2CGQ0QGYC",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 78.666664,
+  "members": [
+   {
+    "name": "LUX Paul",
+    "pos": 1,
+    "tag": "#8JU8YGJJY",
+    "th": 19
+   },
+   {
+    "name": "LUX Vlad",
+    "pos": 3,
+    "tag": "#88LUR8JGV",
+    "th": 19
+   },
+   {
+    "name": "Black Fire",
+    "pos": 2,
+    "tag": "#Q0PUJRQ9",
+    "th": 19
+   }
+  ],
+  "name": "•日食✰18",
+  "stars": 6,
+  "tag": "#2L0Q9UP8U"
+ },
+ "end": "20261130T174222.000Z",
+ "opponent": {
+  "destruction": 75.0,
+  "members": [
+   {
+    "name": "MAZE RUNNER",
+    "pos": 1,
+    "tag": "#2CGQ0QGYC",
+    "th": 19
+   },
+   {
+    "name": "KANE",
+    "pos": 2,
+    "tag": "#L8CU829Q",
+    "th": 19
+   },
+   {
+    "name": "Pyro",
+    "pos": 3,
+    "tag": "#LQ2QJQGUY",
+    "th": 19
+   }
+  ],
+  "name": "KÖNIGSKLASSE",
+  "stars": 4,
+  "tag": "#2J280UUGU"
+ },
+ "start": "20261130T172722.000Z",
+ "state": "warEnded",
+ "teamSize": 3,
+ "type": "krieg"
+}

@@ -274,6 +274,138 @@
    "p": 79,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#VQ9P90VR",
+   "ath": 19,
+   "d": "#LVRUVVY0R",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VQ9P90VR",
+   "ath": 19,
+   "d": "#L09GGPQJL",
+   "dth": 19,
+   "dur": 99,
+   "o": 27,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#229PPR88U",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 104,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#229PPR88U",
+   "ath": 19,
+   "d": "#L0G2PRL8V",
+   "dth": 19,
+   "dur": 115,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0PQRL8RG",
+   "ath": 19,
+   "d": "#20P99CVLL",
+   "dth": 19,
+   "dur": 155,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0PQRL8RG",
+   "ath": 19,
+   "d": "#P0LVYYPY2",
+   "dth": 19,
+   "dur": 179,
+   "o": 31,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJGQ98C22",
+   "ath": 19,
+   "d": "#P0LVYYPY2",
+   "dth": 19,
+   "dur": 124,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJGQ98C22",
+   "ath": 19,
+   "d": "#22QPVPPVL",
+   "dth": 19,
+   "dur": 109,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVRUVVY0R",
+   "ath": 19,
+   "d": "#R8RQ8RGQ",
+   "dth": 19,
+   "dur": 94,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVRUVVY0R",
+   "ath": 19,
+   "d": "#JUUQ8CQU",
+   "dth": 19,
+   "dur": 103,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L09GGPQJL",
+   "ath": 19,
+   "d": "#20C2JVC88",
+   "dth": 19,
+   "dur": 126,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L09GGPQJL",
+   "ath": 19,
+   "d": "#9J80P0RP",
+   "dth": 19,
+   "dur": 93,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -377,7 +509,7 @@
  },
  "end": "20261130T190112.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "카리나",
@@ -471,7 +603,7 @@
    }
   ],
   "name": "aespa",
-  "stars": 0,
+  "stars": 27,
   "tag": "#2LQUG828Y"
  },
  "start": "20261129T190112.000Z",
