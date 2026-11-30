@@ -120,11 +120,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QVC9LVUPU",
+   "ath": 12,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 78,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVC9LVUPU",
+   "ath": 12,
+   "d": "#P2L20G80C",
+   "dth": 13,
+   "dur": 121,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0YPP8YG",
+   "ath": 16,
+   "d": "#90YYJGP0V",
+   "dth": 19,
+   "dur": 160,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#2JYRYJ2UP",
+   "dth": 14,
+   "dur": 59,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0YPP8YG",
+   "ath": 16,
+   "d": "#LVUUPQLL8",
+   "dth": 17,
+   "dur": 169,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#228GRQULQ",
+   "dth": 13,
+   "dur": 39,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2L20G80C",
+   "ath": 13,
+   "d": "#2RYL0CRQL",
+   "dth": 13,
+   "dur": 76,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR88LQG02",
+   "ath": 13,
+   "d": "#2PVUYYRCY",
+   "dth": 12,
+   "dur": 98,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYL8VUP00",
+   "ath": 13,
+   "d": "#QVC9LVUPU",
+   "dth": 12,
+   "dur": 70,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8VPUQL0P",
+   "ath": 13,
+   "d": "#Q92PP9GGU",
+   "dth": 11,
+   "dur": 68,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2L20G80C",
+   "ath": 13,
+   "d": "#8LRL80GPU",
+   "dth": 13,
+   "dur": 100,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8VPUQL0P",
+   "ath": 13,
+   "d": "#Q929CG992",
+   "dth": 11,
+   "dur": 57,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Alter\"RUSHER\" 1",
@@ -188,7 +320,7 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 0,
+  "stars": 30,
   "tag": "#2RGVRLQ8V"
  },
  "end": "20261130T172818.000Z",

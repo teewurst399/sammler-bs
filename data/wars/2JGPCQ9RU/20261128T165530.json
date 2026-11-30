@@ -626,6 +626,171 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#229VQLGRL",
+   "ath": 17,
+   "d": "#80L8VU0CY",
+   "dth": 19,
+   "dur": 89,
+   "o": 58,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q08PP2QUP",
+   "ath": 19,
+   "d": "#GPQ8UC8Q9",
+   "dth": 17,
+   "dur": 107,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY98UYL9R",
+   "ath": 19,
+   "d": "#99CGJUQLY",
+   "dth": 19,
+   "dur": 15,
+   "o": 60,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q08PP2QUP",
+   "ath": 19,
+   "d": "#LGGGRU8L0",
+   "dth": 17,
+   "dur": 110,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YC8C2RRPV",
+   "ath": 19,
+   "d": "#99CGJUQLY",
+   "dth": 19,
+   "dur": 17,
+   "o": 62,
+   "p": 20,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#99CGJUQLY",
+   "ath": 19,
+   "d": "#PG8J8YYJ2",
+   "dth": 18,
+   "dur": 79,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99CGJUQLY",
+   "ath": 19,
+   "d": "#Y8Q22VV0R",
+   "dth": 18,
+   "dur": 97,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80L8VU0CY",
+   "ath": 19,
+   "d": "#8P2QRU80L",
+   "dth": 17,
+   "dur": 111,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8YGCC92Y",
+   "ath": 18,
+   "d": "#80L8VU0CY",
+   "dth": 19,
+   "dur": 107,
+   "o": 66,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#80L8VU0CY",
+   "ath": 19,
+   "d": "#80URP88PY",
+   "dth": 19,
+   "dur": 106,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GUU8JLC9",
+   "ath": 18,
+   "d": "#80L8VU0CY",
+   "dth": 19,
+   "dur": 105,
+   "o": 68,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PPULYYY8J",
+   "ath": 19,
+   "d": "#Y8YGCC92Y",
+   "dth": 18,
+   "dur": 81,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GUU8JLC9",
+   "ath": 18,
+   "d": "#99CGJUQLY",
+   "dth": 19,
+   "dur": 47,
+   "o": 70,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PPULYYY8J",
+   "ath": 19,
+   "d": "#GGLR0VPJQ",
+   "dth": 18,
+   "dur": 84,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY98UYL9R",
+   "ath": 19,
+   "d": "#80L8VU0CY",
+   "dth": 19,
+   "dur": 136,
+   "o": 72,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -789,7 +954,7 @@
  },
  "end": "20261130T155530.000Z",
  "opponent": {
-  "destruction": 75.72,
+  "destruction": 99.28,
   "members": [
    {
     "name": "#19/09/2021#",
@@ -943,11 +1108,11 @@
    }
   ],
   "name": "SIANG RIDERS",
-  "stars": 54,
+  "stars": 74,
   "tag": "#RU8Q8LJ9"
  },
  "start": "20261129T155530.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
