@@ -1099,11 +1099,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#288CCV8U9",
+   "ath": 19,
+   "d": "#QYLG9PQ2",
+   "dth": 18,
+   "dur": 145,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#288CCV8U9",
+   "ath": 19,
+   "d": "#892VVVR8P",
+   "dth": 18,
+   "dur": 153,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VPPCVY9C",
+   "ath": 19,
+   "d": "#829PCYG28",
+   "dth": 19,
+   "dur": 137,
+   "o": 103,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8PYGY88J0",
+   "ath": 19,
+   "d": "#2RQYGLGU",
+   "dth": 19,
+   "dur": 171,
+   "o": 104,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8PYGY88J0",
+   "ath": 19,
+   "d": "#L829922JR",
+   "dth": 19,
+   "dur": 143,
+   "o": 105,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.05,
+  "destruction": 98.6,
   "members": [
    {
     "name": "der HULK",
@@ -1347,12 +1402,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 109,
+  "stars": 112,
   "tag": "#G2Q82UCC"
  },
  "end": "20261201T193831.000Z",
  "opponent": {
-  "destruction": 92.5,
+  "destruction": 97.5,
   "members": [
    {
     "name": "Mjo",
@@ -1596,7 +1651,7 @@
    }
   ],
   "name": "The Legends 1",
-  "stars": 111,
+  "stars": 117,
   "tag": "#2PGPL8CGR"
  },
  "start": "20261130T193831.000Z",

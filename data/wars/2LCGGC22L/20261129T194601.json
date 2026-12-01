@@ -934,11 +934,121 @@
    "p": 86,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#UUV2R80",
+   "ath": 19,
+   "d": "#208LRQ8YQ",
+   "dth": 19,
+   "dur": 174,
+   "o": 86,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UUV2R80",
+   "ath": 19,
+   "d": "#82RY9YRQQ",
+   "dth": 19,
+   "dur": 115,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P880J2P",
+   "ath": 19,
+   "d": "#208LRQ8YQ",
+   "dth": 19,
+   "dur": 164,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P880J2P",
+   "ath": 19,
+   "d": "#8RCYCL9LC",
+   "dth": 19,
+   "dur": 144,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RJPGC2JV",
+   "ath": 19,
+   "d": "#9L2200JPG",
+   "dth": 19,
+   "dur": 147,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RJPGC2JV",
+   "ath": 19,
+   "d": "#G9G99Q9JQ",
+   "dth": 19,
+   "dur": 149,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ02LJ9Y9",
+   "ath": 19,
+   "d": "#QVYJ9C0U9",
+   "dth": 19,
+   "dur": 145,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GR0P9UQL",
+   "ath": 19,
+   "d": "#YL0YP8Y8",
+   "dth": 19,
+   "dur": 101,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ02LJ9Y9",
+   "ath": 19,
+   "d": "#28CVLRLU",
+   "dth": 19,
+   "dur": 123,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GR0P9UQL",
+   "ath": 19,
+   "d": "#YQQCRQY",
+   "dth": 19,
+   "dur": 23,
+   "o": 95,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.35,
+  "destruction": 100.0,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1182,12 +1292,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 116,
+  "stars": 120,
   "tag": "#2LCGGC22L"
  },
  "end": "20261201T184601.000Z",
  "opponent": {
-  "destruction": 89.65,
+  "destruction": 94.65,
   "members": [
    {
     "name": "『xG』müller",
@@ -1431,7 +1541,7 @@
    }
   ],
   "name": "Titans2.0",
-  "stars": 107,
+  "stars": 113,
   "tag": "#2PP9UUU8Y"
  },
  "start": "20261130T184601.000Z",
