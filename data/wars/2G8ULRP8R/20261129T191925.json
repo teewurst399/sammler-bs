@@ -197,6 +197,39 @@
    "p": 95,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QRGP902Q8",
+   "ath": 15,
+   "d": "#VQR2Q9L",
+   "dth": 15,
+   "dur": 86,
+   "o": 19,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYCVU98YQ",
+   "ath": 12,
+   "d": "#Q0L2GJ8CQ",
+   "dth": 13,
+   "dur": 169,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRGP902Q8",
+   "ath": 15,
+   "d": "#Q8CCLQYG9",
+   "dth": 18,
+   "dur": 84,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -330,7 +363,7 @@
  },
  "end": "20261201T181925.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 34.4,
   "members": [
    {
     "name": "Азамат",
@@ -454,7 +487,7 @@
    }
   ],
   "name": "Самарканд",
-  "stars": 12,
+  "stars": 19,
   "tag": "#2PVYPPGG9"
  },
  "start": "20261130T181925.000Z",

@@ -648,11 +648,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9GL8G9PG",
+   "ath": 19,
+   "d": "#9PPLRGC",
+   "dth": 19,
+   "dur": 118,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CQCQU2GC",
+   "ath": 19,
+   "d": "#QLPP2LPQG",
+   "dth": 19,
+   "dur": 138,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U2QC928U",
+   "ath": 19,
+   "d": "#9GL8G9PG",
+   "dth": 19,
+   "dur": 160,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U2QC928U",
+   "ath": 19,
+   "d": "#QGYRRRPG",
+   "dth": 19,
+   "dur": 143,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 49.555557,
+  "destruction": 54.0,
   "members": [
    {
     "name": "DATPotter",
@@ -926,12 +970,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 63,
+  "stars": 69,
   "tag": "#Y898LCJ0"
  },
  "end": "20261201T200634.000Z",
  "opponent": {
-  "destruction": 60.666668,
+  "destruction": 65.111115,
   "members": [
    {
     "name": "£°ºROUEº°¥",
@@ -1205,7 +1249,7 @@
    }
   ],
   "name": "PREDATOR LIGUE",
-  "stars": 80,
+  "stars": 86,
   "tag": "#2LL9UY9LQ"
  },
  "start": "20261130T200634.000Z",
