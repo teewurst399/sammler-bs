@@ -1154,11 +1154,154 @@
    "p": 87,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#Y20LL9YR",
+   "ath": 19,
+   "d": "#2L2P9YUJQ",
+   "dth": 18,
+   "dur": 126,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y20LL9YR",
+   "ath": 19,
+   "d": "#29RRJU0G0",
+   "dth": 19,
+   "dur": 16,
+   "o": 107,
+   "p": 20,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YLUYR0VY",
+   "ath": 19,
+   "d": "#29RRJU0G0",
+   "dth": 19,
+   "dur": 8,
+   "o": 108,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YLUYR0VY",
+   "ath": 19,
+   "d": "#Q02UUU8JG",
+   "dth": 19,
+   "dur": 8,
+   "o": 109,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYRYYUCV9",
+   "ath": 19,
+   "d": "#PLQRVRP8Q",
+   "dth": 19,
+   "dur": 157,
+   "o": 110,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28J98LRCQ",
+   "ath": 19,
+   "d": "#2RQYGLGU",
+   "dth": 19,
+   "dur": 180,
+   "o": 111,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28J98LRCQ",
+   "ath": 19,
+   "d": "#RGU8UPPL",
+   "dth": 19,
+   "dur": 137,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QUYQVRVP",
+   "ath": 19,
+   "d": "#29RRJU0G0",
+   "dth": 19,
+   "dur": 180,
+   "o": 113,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#82QGCJJG",
+   "ath": 19,
+   "d": "#29RRJU0G0",
+   "dth": 19,
+   "dur": 19,
+   "o": 114,
+   "p": 20,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82QGCJJG",
+   "ath": 19,
+   "d": "#Q02UUU8JG",
+   "dth": 19,
+   "dur": 14,
+   "o": 115,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUCCVGPC",
+   "ath": 19,
+   "d": "#L829922JR",
+   "dth": 19,
+   "dur": 146,
+   "o": 116,
+   "p": 91,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2RQYGLGU",
+   "ath": 19,
+   "d": "#29RRJU0G0",
+   "dth": 19,
+   "dur": 174,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RQYGLGU",
+   "ath": 19,
+   "d": "#Q02UUU8JG",
+   "dth": 19,
+   "dur": 156,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.6,
+  "destruction": 98.85,
   "members": [
    {
     "name": "der HULK",
@@ -1402,12 +1545,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 112,
+  "stars": 115,
   "tag": "#G2Q82UCC"
  },
  "end": "20261201T193831.000Z",
  "opponent": {
-  "destruction": 97.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Mjo",
@@ -1651,7 +1794,7 @@
    }
   ],
   "name": "The Legends 1",
-  "stars": 117,
+  "stars": 120,
   "tag": "#2PGPL8CGR"
  },
  "start": "20261130T193831.000Z",
