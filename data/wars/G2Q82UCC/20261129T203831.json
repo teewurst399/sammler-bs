@@ -1297,11 +1297,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#829PCYG28",
+   "ath": 19,
+   "d": "#29RRJU0G0",
+   "dth": 19,
+   "dur": 64,
+   "o": 119,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80J9P8YQV",
+   "ath": 19,
+   "d": "#829PCYG28",
+   "dth": 19,
+   "dur": 172,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80J9P8YQV",
+   "ath": 19,
+   "d": "#288CCV8U9",
+   "dth": 19,
+   "dur": 147,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.85,
+  "destruction": 99.175,
   "members": [
    {
     "name": "der HULK",
@@ -1545,7 +1578,7 @@
    }
   ],
   "name": "Foederation",
-  "stars": 115,
+  "stars": 117,
   "tag": "#G2Q82UCC"
  },
  "end": "20261201T193831.000Z",

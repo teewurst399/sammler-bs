@@ -527,11 +527,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q9LCQJYR",
+   "ath": 18,
+   "d": "#GR2U89VG",
+   "dth": 19,
+   "dur": 158,
+   "o": 49,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVP0P2CC",
+   "ath": 19,
+   "d": "#GRR08G99P",
+   "dth": 19,
+   "dur": 83,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9VV2LV",
+   "ath": 19,
+   "d": "#V9JLRYU",
+   "dth": 19,
+   "dur": 136,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQPPR9QP9",
+   "ath": 19,
+   "d": "#PLP0RUJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 52,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G2CLLRJ2",
+   "ath": 19,
+   "d": "#Y8LLLLURG",
+   "dth": 19,
+   "dur": 140,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQPPR9QP9",
+   "ath": 19,
+   "d": "#PVPJLVLV",
+   "dth": 19,
+   "dur": 173,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G2CLLRJ2",
+   "ath": 19,
+   "d": "#RQJ2P2LV",
+   "dth": 19,
+   "dur": 160,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVP0P2CC",
+   "ath": 19,
+   "d": "#222L9V0C",
+   "dth": 19,
+   "dur": 149,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCQJR2RC",
+   "ath": 19,
+   "d": "#GR2U89VG",
+   "dth": 19,
+   "dur": 180,
+   "o": 57,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#G2LYJC8JC",
+   "dth": 19,
+   "dur": 180,
+   "o": 58,
+   "p": 98,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YPL8LC8Y2",
+   "ath": 19,
+   "d": "#GVQPV8R98",
+   "dth": 15,
+   "dur": 79,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPL8LC8Y2",
+   "ath": 19,
+   "d": "#2CQVJG8V0",
+   "dth": 18,
+   "dur": 121,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G20C208LP",
+   "ath": 19,
+   "d": "#2G2CLLRJ2",
+   "dth": 19,
+   "dur": 117,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G20C208LP",
+   "ath": 19,
+   "d": "#2UVLPL089",
+   "dth": 19,
+   "dur": 146,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 27.45,
   "members": [
    {
     "name": "Sinan |",
@@ -775,12 +929,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 24,
+  "stars": 31,
   "tag": "#282PGVRRJ"
  },
  "end": "20261202T055024.000Z",
  "opponent": {
-  "destruction": 79.825,
+  "destruction": 99.35,
   "members": [
    {
     "name": "醺文",
@@ -1024,7 +1178,7 @@
    }
   ],
   "name": "猫猫教",
-  "stars": 93,
+  "stars": 116,
   "tag": "#2QC29ULJG"
  },
  "start": "20261201T055024.000Z",
