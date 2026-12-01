@@ -1,0 +1,196 @@
+{
+ "attacks": [
+  {
+   "a": "#Y02PQCJPV",
+   "ath": 19,
+   "d": "#LGCURJJ0",
+   "dth": 19,
+   "dur": 174,
+   "o": 1,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RUP2ULR",
+   "ath": 19,
+   "d": "#8GJLG82VY",
+   "dth": 19,
+   "dur": 129,
+   "o": 2,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UGLLL2GU",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 177,
+   "o": 3,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGCURJJ0",
+   "ath": 19,
+   "d": "#98PY9JJJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98PY9JJJ",
+   "ath": 19,
+   "d": "#L8RUP2ULR",
+   "dth": 19,
+   "dur": 170,
+   "o": 5,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#YQ2RYVCLJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8GJLG82VY",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 161,
+   "o": 7,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#Y02PQCJPV",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ2RYVCLJ",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#UGLLL2GU",
+   "dth": 19,
+   "dur": 169,
+   "o": 10,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 90.4,
+  "members": [
+   {
+    "name": "LUX ZEUS",
+    "pos": 1,
+    "tag": "#LGCURJJ0",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 3,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "HZN N0AH",
+    "pos": 5,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 2,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   },
+   {
+    "name": "LOST★stefan",
+    "pos": 4,
+    "tag": "#L8RUP2ULR",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 9,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261201T212229.000Z",
+ "opponent": {
+  "destruction": 79.8,
+  "members": [
+   {
+    "name": "G⚡️E꧁☞︎ㄥ乇ㄖ几☜︎꧂",
+    "pos": 4,
+    "tag": "#Y02PQCJPV",
+    "th": 19
+   },
+   {
+    "name": "卡戎Charon",
+    "pos": 3,
+    "tag": "#YQ2RYVCLJ",
+    "th": 19
+   },
+   {
+    "name": "G!B 「KimKong」",
+    "pos": 5,
+    "tag": "#8GJLG82VY",
+    "th": 19
+   },
+   {
+    "name": "HZN RS",
+    "pos": 1,
+    "tag": "#UGLLL2GU",
+    "th": 19
+   },
+   {
+    "name": "NF❄️Luka$",
+    "pos": 2,
+    "tag": "#98PY9JJJ",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Gaming",
+  "stars": 10,
+  "tag": "#2C9V9V8R2"
+ },
+ "start": "20261201T203729.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}
