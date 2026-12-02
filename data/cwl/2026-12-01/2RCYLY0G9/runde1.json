@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8R02CRPJG",
+   "ath": 19,
+   "d": "#9VR9C0LGV",
+   "dth": 19,
+   "dur": 116,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0R20PC8",
+   "ath": 19,
+   "d": "#GLCYCGUU",
+   "dth": 19,
+   "dur": 145,
+   "o": 2,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GQLULP9R",
+   "ath": 19,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 133,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#900CV9RC2",
+   "ath": 19,
+   "d": "#LLUG8PV",
+   "dth": 19,
+   "dur": 128,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LU0PVPLU",
+   "ath": 19,
+   "d": "#20VCCPUGY",
+   "dth": 19,
+   "dur": 144,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PVP2PQ0P",
+   "ath": 19,
+   "d": "#Y0R20PC8",
+   "dth": 19,
+   "dur": 88,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99GGUGU0V",
+   "ath": 19,
+   "d": "#9CRPG20C9",
+   "dth": 19,
+   "dur": 131,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2Y8CGCV0",
+   "ath": 19,
+   "d": "#8LU0PVPLU",
+   "dth": 19,
+   "dur": 105,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G02YPJ2Q0",
+   "ath": 19,
+   "d": "#QU8JCYUQJ",
+   "dth": 19,
+   "dur": 144,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2GGC2CR",
+   "ath": 19,
+   "d": "#P2Y8CGCV0",
+   "dth": 19,
+   "dur": 153,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Telogodok",
@@ -96,12 +207,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261203T143343.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.6,
   "members": [
    {
     "name": "ĐỖ LINH ❤",
@@ -195,13 +306,13 @@
    }
   ],
   "name": "Lazy Pig",
-  "stars": 0,
+  "stars": 11,
   "tag": "#CCC20LRU"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T143343.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCQVCV90"
