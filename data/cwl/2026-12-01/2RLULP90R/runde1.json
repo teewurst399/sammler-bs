@@ -32,11 +32,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R28V2R9G",
+   "ath": 19,
+   "d": "#LU2Q29Q2P",
+   "dth": 18,
+   "dur": 88,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVQG2GCJR",
+   "ath": 19,
+   "d": "#20LQRRJ8",
+   "dth": 19,
+   "dur": 149,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PV0U0QP2P",
+   "ath": 19,
+   "d": "#U02QVYCJ",
+   "dth": 19,
+   "dur": 153,
+   "o": 6,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0QU9L9YP",
+   "ath": 19,
+   "d": "#GRYV8UUYY",
+   "dth": 19,
+   "dur": 138,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.266666666666666,
+  "destruction": 25.933333333333334,
   "members": [
    {
     "name": "Grand Champion",
@@ -130,12 +174,12 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 7,
+  "stars": 10,
   "tag": "#2RLULP90R"
  },
  "end": "20261203T111753.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.266666666666666,
   "members": [
    {
     "name": "achingtree",
@@ -229,7 +273,7 @@
    }
   ],
   "name": "Low Blood Sugar",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2GGLUVCQR"
  },
  "round": 1,

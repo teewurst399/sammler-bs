@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LPCL888Y",
+   "ath": 19,
+   "d": "#LUVJU0U9",
+   "dth": 19,
+   "dur": 133,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JUJCGRPU",
+   "ath": 19,
+   "d": "#9RPYQ0JQ",
+   "dth": 19,
+   "dur": 90,
+   "o": 2,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GVV8RRC",
+   "ath": 19,
+   "d": "#LCV8GC0LJ",
+   "dth": 19,
+   "dur": 64,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22CV9JV20",
+   "ath": 19,
+   "d": "#Q9P80L9LR",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q8R0CPP",
+   "ath": 19,
+   "d": "#YY98UYL9R",
+   "dth": 19,
+   "dur": 132,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9JLPJRCJ",
+   "ath": 19,
+   "d": "#22CV9JV20",
+   "dth": 19,
+   "dur": 110,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9C2QR0UQJ",
+   "ath": 19,
+   "d": "#LPCL888Y",
+   "dth": 19,
+   "dur": 153,
+   "o": 7,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PPPG0J2PU",
+   "ath": 19,
+   "d": "#LCCJ98RJR",
+   "dth": 19,
+   "dur": 162,
+   "o": 8,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2L20JJJGQ",
+   "ath": 19,
+   "d": "#P0UGJCUR0",
+   "dth": 19,
+   "dur": 123,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2929P92V2",
+   "ath": 19,
+   "d": "#9JUJCGRPU",
+   "dth": 19,
+   "dur": 145,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 23.4,
   "members": [
    {
     "name": "ᴊᴀɢsᴛᴀᴛɪᴄs╬",
@@ -96,12 +207,12 @@
    }
   ],
   "name": "Utopia",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2UG0UQ2GV"
  },
  "end": "20261203T103000.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 38.46666666666667,
   "members": [
    {
     "name": "T_I_G_E_R",
@@ -195,13 +306,13 @@
    }
   ],
   "name": "Bali Family COC",
-  "stars": 0,
+  "stars": 17,
   "tag": "#9GL9LV2U"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T103000.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYLL2GJV"
