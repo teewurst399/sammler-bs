@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#C822YJ08",
+   "ath": 19,
+   "d": "#2PUYCLP9",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJPL02QR",
+   "ath": 18,
+   "d": "#28LJPGUJY",
+   "dth": 19,
+   "dur": 160,
+   "o": 2,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UV9P9289",
+   "ath": 19,
+   "d": "#L0LY9YRJY",
+   "dth": 19,
+   "dur": 153,
+   "o": 3,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYLQPPJG2",
+   "ath": 19,
+   "d": "#28JQLUG0",
+   "dth": 19,
+   "dur": 172,
+   "o": 4,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VJJJ9C92",
+   "ath": 19,
+   "d": "#9JGGYJR0",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY2L2PPJ",
+   "ath": 18,
+   "d": "#9UJJQJLU8",
+   "dth": 18,
+   "dur": 180,
+   "o": 6,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U0Q2UUR",
+   "ath": 19,
+   "d": "#28LYUV2GV",
+   "dth": 19,
+   "dur": 113,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 11.933333333333334,
   "members": [
    {
     "name": "Mirage.PowerB",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "Principality[3]",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2P2YUJ0JV"
  },
  "end": "20261203T204034.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 28.733333333333334,
   "members": [
    {
     "name": "{PTT} Marko",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "wunderbar™",
-  "stars": 0,
+  "stars": 10,
   "tag": "#Q8UGP8UV"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T204034.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCJL8UYY"

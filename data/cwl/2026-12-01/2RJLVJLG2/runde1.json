@@ -10,11 +10,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2JCVRL2RU",
+   "ath": 19,
+   "d": "#20YYCG08",
+   "dth": 16,
+   "dur": 157,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC0PPYL9",
+   "ath": 19,
+   "d": "#QYVPP28GY",
+   "dth": 17,
+   "dur": 118,
+   "o": 3,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RP8GJLCY",
+   "ath": 19,
+   "d": "#QUQ0UVV9V",
+   "dth": 17,
+   "dur": 142,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200GGYCRV",
+   "ath": 16,
+   "d": "#G0QLGCQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PG9C2P0Q",
+   "ath": 16,
+   "d": "#2RP8GJLCY",
+   "dth": 19,
+   "dur": 155,
+   "o": 6,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YGVRCQYR",
+   "ath": 19,
+   "d": "#GPQJC209Y",
+   "dth": 16,
+   "dur": 84,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8U8PR0VJ",
+   "ath": 16,
+   "d": "#P990QQPL",
+   "dth": 19,
+   "dur": 127,
+   "o": 8,
+   "p": 60,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9V0G9L2Q",
+   "ath": 19,
+   "d": "#LYGYP88PL",
+   "dth": 16,
+   "dur": 111,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RG0VLGP",
+   "ath": 18,
+   "d": "#GL20RC0RR",
+   "dth": 16,
+   "dur": 119,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P990QQPL",
+   "ath": 19,
+   "d": "#Q8U8PR0VJ",
+   "dth": 16,
+   "dur": 115,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 15.2,
   "members": [
    {
     "name": "CrazySheep",
@@ -108,12 +218,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261203T191110.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 51.4,
   "members": [
    {
     "name": "Yuri the Best",
@@ -207,7 +317,7 @@
    }
   ],
   "name": "GLI INTOCCABILI",
-  "stars": 3,
+  "stars": 22,
   "tag": "#L280RQR8"
  },
  "round": 1,

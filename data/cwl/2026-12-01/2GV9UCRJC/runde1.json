@@ -54,6 +54,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YG2UVC22Q",
+   "ath": 17,
+   "d": "#GG00LJRJ9",
+   "dth": 14,
+   "dur": 66,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUU88Q98C",
+   "ath": 17,
+   "d": "#R9P9P9GJU",
+   "dth": 13,
+   "dur": 81,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L90Y9CLR",
+   "ath": 19,
+   "d": "#L2J29LLP2",
+   "dth": 19,
+   "dur": 126,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUPU028Q",
+   "ath": 19,
+   "d": "#GYJJ8C0PR",
+   "dth": 16,
+   "dur": 150,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -157,7 +201,7 @@
  },
  "end": "20261203T193213.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "Kai Proctor",
@@ -251,7 +295,7 @@
    }
   ],
   "name": "MobLand",
-  "stars": 9,
+  "stars": 21,
   "tag": "#2JVQPV0PV"
  },
  "round": 1,

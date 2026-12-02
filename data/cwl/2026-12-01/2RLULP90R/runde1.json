@@ -197,6 +197,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20LQRRJ8",
+   "ath": 19,
+   "d": "#GCRY9CJ99",
+   "dth": 19,
+   "dur": 129,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8JYPYVL",
+   "ath": 19,
+   "d": "#GVQG2GCJR",
+   "dth": 19,
+   "dur": 96,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -300,7 +322,7 @@
  },
  "end": "20261203T111753.000Z",
  "opponent": {
-  "destruction": 45.666666666666664,
+  "destruction": 59.0,
   "members": [
    {
     "name": "achingtree",
@@ -394,7 +416,7 @@
    }
   ],
   "name": "Low Blood Sugar",
-  "stars": 19,
+  "stars": 25,
   "tag": "#2GGLUVCQR"
  },
  "round": 1,

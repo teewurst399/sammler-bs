@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#Y0CUVR82J",
+   "ath": 19,
+   "d": "#22UUU0VCR",
+   "dth": 19,
+   "dur": 122,
+   "o": 1,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#Y0CUVR82J",
+   "dth": 19,
+   "dur": 167,
+   "o": 2,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PGCU2CUU",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 160,
+   "o": 3,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88LUR8JGV",
+   "ath": 19,
+   "d": "#2GCJCYQ8P",
+   "dth": 19,
+   "dur": 172,
+   "o": 4,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GCJCYQ8P",
+   "ath": 19,
+   "d": "#82UVUYP0J",
+   "dth": 19,
+   "dur": 167,
+   "o": 5,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#82UVUYP0J",
+   "ath": 19,
+   "d": "#2PGCU2CUU",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8QUCC08U2",
+   "ath": 19,
+   "d": "#88LUR8JGV",
+   "dth": 19,
+   "dur": 115,
+   "o": 7,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#8QUCC08U2",
+   "dth": 19,
+   "dur": 142,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRC0JCUL",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 149,
+   "o": 9,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 68.6,
+  "members": [
+   {
+    "name": "LUX Vlad",
+    "pos": 4,
+    "tag": "#88LUR8JGV",
+    "th": 19
+   },
+   {
+    "name": "LUX itzzzhenri",
+    "pos": 3,
+    "tag": "#Q08QVYL9",
+    "th": 19
+   },
+   {
+    "name": "Black Fire",
+    "pos": 2,
+    "tag": "#Q0PUJRQ9",
+    "th": 19
+   },
+   {
+    "name": "LUX Elias",
+    "pos": 1,
+    "tag": "#82UVUYP0J",
+    "th": 19
+   },
+   {
+    "name": "LUX Phryski",
+    "pos": 5,
+    "tag": "#22UUU0VCR",
+    "th": 19
+   }
+  ],
+  "name": "LuxA Esports",
+  "stars": 9,
+  "tag": "#2QQ8P2QUR"
+ },
+ "end": "20261202T225111.000Z",
+ "opponent": {
+  "destruction": 81.6,
+  "members": [
+   {
+    "name": "DS☠️TITAN",
+    "pos": 4,
+    "tag": "#8QUCC08U2",
+    "th": 19
+   },
+   {
+    "name": "DS☠️JOSUÉ",
+    "pos": 3,
+    "tag": "#Y0CUVR82J",
+    "th": 19
+   },
+   {
+    "name": "DS☠️DEADPOOL",
+    "pos": 1,
+    "tag": "#PRC0JCUL",
+    "th": 19
+   },
+   {
+    "name": "LUIZ. 2.0",
+    "pos": 5,
+    "tag": "#2PGCU2CUU",
+    "th": 19
+   },
+   {
+    "name": "DS☠️ Poseidon",
+    "pos": 2,
+    "tag": "#2GCJCYQ8P",
+    "th": 19
+   }
+  ],
+  "name": "Divine Soldiers",
+  "stars": 10,
+  "tag": "#2JPRJ2G08"
+ },
+ "start": "20261202T220611.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
