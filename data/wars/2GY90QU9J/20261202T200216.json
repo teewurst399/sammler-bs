@@ -1,0 +1,152 @@
+{
+ "attacks": [
+  {
+   "a": "#288PP0GUU",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 159,
+   "o": 1,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CQQJUUQY",
+   "ath": 19,
+   "d": "#L8Q2QPJVL",
+   "dth": 19,
+   "dur": 162,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28JPJCYUV",
+   "ath": 19,
+   "d": "#P0L8LC828",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8Q2QPJVL",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 153,
+   "o": 4,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGCURJJ0",
+   "ath": 19,
+   "d": "#9VUVUYJR",
+   "dth": 19,
+   "dur": 166,
+   "o": 5,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#GPLYGPVR",
+   "dth": 19,
+   "dur": 141,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 74.0,
+  "members": [
+   {
+    "name": "LUX ZEUS",
+    "pos": 1,
+    "tag": "#LGCURJJ0",
+    "th": 19
+   },
+   {
+    "name": "Warlord",
+    "pos": 5,
+    "tag": "#28JPJCYUV",
+    "th": 19
+   },
+   {
+    "name": "HZN N0AH",
+    "pos": 4,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "幸Relaxo走",
+    "pos": 3,
+    "tag": "#CQQJUUQY",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 2,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 10,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261202T205216.000Z",
+ "opponent": {
+  "destruction": 30.2,
+  "members": [
+   {
+    "name": "♛░Maze░♛",
+    "pos": 5,
+    "tag": "#288PP0GUU",
+    "th": 19
+   },
+   {
+    "name": "99% Muffin",
+    "pos": 1,
+    "tag": "#9VUVUYJR",
+    "th": 19
+   },
+   {
+    "name": "G⚡️E Leo",
+    "pos": 4,
+    "tag": "#GPLYGPVR",
+    "th": 19
+   },
+   {
+    "name": "⚡Niclas⚡",
+    "pos": 3,
+    "tag": "#P0L8LC828",
+    "th": 19
+   },
+   {
+    "name": "HZN✨Passi✨",
+    "pos": 2,
+    "tag": "#L8Q2QPJVL",
+    "th": 19
+   }
+  ],
+  "name": "Team Horizon",
+  "stars": 4,
+  "tag": "#2C88L8GRV"
+ },
+ "start": "20261202T200716.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

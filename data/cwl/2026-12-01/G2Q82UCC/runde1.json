@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#89YQCYQVV",
+   "ath": 19,
+   "d": "#Y2YYP0URJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9C29CPC",
+   "ath": 19,
+   "d": "#Y9C0U0CCL",
+   "dth": 19,
+   "dur": 152,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q02UUU8JG",
+   "ath": 19,
+   "d": "#LU0C2GCG0",
+   "dth": 19,
+   "dur": 166,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88G20VRQ",
+   "ath": 19,
+   "d": "#999QGVLGG",
+   "dth": 19,
+   "dur": 147,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GJQY0GPL",
+   "ath": 19,
+   "d": "#9CY22UL8R",
+   "dth": 19,
+   "dur": 125,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "zeldaboat",
@@ -96,7 +152,7 @@
    }
   ],
   "name": "Foederation",
-  "stars": 0,
+  "stars": 15,
   "tag": "#G2Q82UCC"
  },
  "end": "20261203T200333.000Z",
@@ -201,7 +257,7 @@
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T200333.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G8UGRYYQ"

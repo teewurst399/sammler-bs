@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9G9GQ0LQ",
+   "ath": 19,
+   "d": "#VC2VPVU",
+   "dth": 19,
+   "dur": 101,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLP0RUJ",
+   "ath": 19,
+   "d": "#82C9P0R08",
+   "dth": 19,
+   "dur": 77,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G20C208LP",
+   "ath": 19,
+   "d": "#8J0RJYCRC",
+   "dth": 19,
+   "dur": 98,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VL020LG0",
+   "ath": 19,
+   "d": "#PJRUY2LUG",
+   "dth": 19,
+   "dur": 101,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P29C8L8YG",
+   "ath": 19,
+   "d": "#2R90V2YR8",
+   "dth": 19,
+   "dur": 92,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29QR02VPR",
+   "ath": 19,
+   "d": "#R80U092C",
+   "dth": 19,
+   "dur": 163,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Sinan |",
@@ -96,7 +163,7 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261203T185900.000Z",
@@ -201,7 +268,7 @@
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T185900.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2QL9GYR"

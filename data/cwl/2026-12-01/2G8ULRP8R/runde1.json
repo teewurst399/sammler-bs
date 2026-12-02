@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P029U989",
+   "ath": 19,
+   "d": "#RQJ2P2LV",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVVGVPJ0C",
+   "ath": 17,
+   "d": "#C80CQ2UL",
+   "dth": 19,
+   "dur": 129,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8VLQC2CJ",
+   "ath": 17,
+   "d": "#92VYGPCQP",
+   "dth": 17,
+   "dur": 106,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99G998GY2",
+   "ath": 18,
+   "d": "#808LGVRV8",
+   "dth": 17,
+   "dur": 91,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQR9QV09C",
+   "ath": 17,
+   "d": "#2GCLR09LC",
+   "dth": 18,
+   "dur": 111,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRUU0YGGV",
+   "ath": 16,
+   "d": "#PVQC9222",
+   "dth": 18,
+   "dur": 89,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q90Q9U0P",
+   "ath": 19,
+   "d": "#YCUJ89C2Q",
+   "dth": 18,
+   "dur": 96,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQJ2P2LV",
+   "ath": 19,
+   "d": "#Y02YJL0VP",
+   "dth": 19,
+   "dur": 149,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92VYGPCQP",
+   "ath": 17,
+   "d": "#G8VLQC2CJ",
+   "dth": 17,
+   "dur": 142,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Moritz ;)",
@@ -96,12 +196,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261203T190820.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 32.53333333333333,
   "members": [
    {
     "name": "durkadurkadurka",
@@ -195,13 +295,13 @@
    }
   ],
   "name": "Legend",
-  "stars": 0,
+  "stars": 14,
   "tag": "#2RVC9YLQJ"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T190820.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J20LCURP"

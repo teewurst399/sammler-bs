@@ -1,8 +1,130 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8PYJPCV2",
+   "ath": 19,
+   "d": "#8VV8JYVJP",
+   "dth": 19,
+   "dur": 125,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJCRP8CY",
+   "ath": 19,
+   "d": "#LY9GPVU88",
+   "dth": 19,
+   "dur": 123,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUUJPG0",
+   "ath": 19,
+   "d": "#QGCGRPYPY",
+   "dth": 19,
+   "dur": 124,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VV2VR2V",
+   "ath": 19,
+   "d": "#9RQ9QQJJ",
+   "dth": 19,
+   "dur": 143,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22UL9RL0",
+   "ath": 19,
+   "d": "#P0QRCQQ2",
+   "dth": 19,
+   "dur": 158,
+   "o": 5,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQLQJQQ2P",
+   "ath": 19,
+   "d": "#20VV2VR2V",
+   "dth": 19,
+   "dur": 153,
+   "o": 6,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RQ9QQJJ",
+   "ath": 19,
+   "d": "#2V2U22R2",
+   "dth": 19,
+   "dur": 85,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9YG9JYPU",
+   "ath": 19,
+   "d": "#JPGUY2P",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LY9GPVU88",
+   "ath": 19,
+   "d": "#YJCRP8CY",
+   "dth": 19,
+   "dur": 159,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QRG0JPLQ",
+   "ath": 19,
+   "d": "#GJQYYUR8V",
+   "dth": 19,
+   "dur": 110,
+   "o": 10,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU8JGY28Q",
+   "ath": 19,
+   "d": "#89CCLQLLG",
+   "dth": 19,
+   "dur": 142,
+   "o": 11,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.733333333333334,
   "members": [
    {
     "name": "McTannizapf",
@@ -96,12 +218,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 0,
+  "stars": 8,
   "tag": "#28QQVC9LL"
  },
  "end": "20261203T190022.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 50.4,
   "members": [
    {
     "name": "Repsak",
@@ -195,13 +317,13 @@
    }
   ],
   "name": "Danish dynamit2",
-  "stars": 0,
+  "stars": 19,
   "tag": "#2PCVCCYVR"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T190022.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RR0V80PP"

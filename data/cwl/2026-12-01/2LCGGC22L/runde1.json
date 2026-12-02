@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YQJQ9990",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRUU9QGU",
+   "ath": 19,
+   "d": "#LJGULRCP",
+   "dth": 19,
+   "dur": 137,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJL2V290P",
+   "ath": 19,
+   "d": "#GGJVVCUC",
+   "dth": 19,
+   "dur": 134,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "WB Teewurst",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LCGGC22L"
  },
  "end": "20261203T190950.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.266666666666667,
   "members": [
    {
     "name": "Spanky Khan",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "The True Sons",
-  "stars": 0,
+  "stars": 2,
   "tag": "#88RJGP9J"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T190950.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GYGGQPY0"

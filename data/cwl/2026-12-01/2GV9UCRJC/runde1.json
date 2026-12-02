@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G0VY92YUY",
+   "ath": 17,
+   "d": "#GLVP8QU8G",
+   "dth": 16,
+   "dur": 120,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9P9P9GJU",
+   "ath": 13,
+   "d": "#GUU88Q98C",
+   "dth": 17,
+   "dur": 145,
+   "o": 2,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#809PGRJ8P",
+   "ath": 17,
+   "d": "#QCUVVJVP2",
+   "dth": 15,
+   "dur": 76,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG00LJRJ9",
+   "ath": 14,
+   "d": "#YJ2PRPU8",
+   "dth": 16,
+   "dur": 180,
+   "o": 4,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0VVLL898",
+   "ath": 18,
+   "d": "#GLQ0YCP20",
+   "dth": 15,
+   "dur": 93,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.133333333333333,
   "members": [
    {
     "name": "Mega |V",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261203T193213.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Kai Proctor",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "MobLand",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2JVQPV0PV"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T193213.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLP80C82"
