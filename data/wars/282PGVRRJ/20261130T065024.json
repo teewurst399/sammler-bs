@@ -1264,6 +1264,105 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#20VPG9UQU",
+   "ath": 19,
+   "d": "#PLP0RUJ",
+   "dth": 19,
+   "dur": 157,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VPG9UQU",
+   "ath": 19,
+   "d": "#2V2U22R2",
+   "dth": 19,
+   "dur": 156,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR2U89VG",
+   "ath": 19,
+   "d": "#2YQ0PG9Y",
+   "dth": 19,
+   "dur": 3,
+   "o": 118,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8LLLLURG",
+   "ath": 19,
+   "d": "#QRJGPYVYR",
+   "dth": 19,
+   "dur": 8,
+   "o": 119,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8LLLLURG",
+   "ath": 19,
+   "d": "#QJCQ29VYY",
+   "dth": 19,
+   "dur": 17,
+   "o": 120,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UVLPL089",
+   "ath": 19,
+   "d": "#L9JL2P8LL",
+   "dth": 19,
+   "dur": 151,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UVLPL089",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 134,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJQYYUR8V",
+   "ath": 19,
+   "d": "#QJCQ29VYY",
+   "dth": 19,
+   "dur": 4,
+   "o": 123,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GJQYYUR8V",
+   "ath": 19,
+   "d": "#2YQ0PG9Y",
+   "dth": 19,
+   "dur": 2,
+   "o": 124,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1517,7 +1616,7 @@
  },
  "end": "20261202T055024.000Z",
  "opponent": {
-  "destruction": 99.975,
+  "destruction": 100.0,
   "members": [
    {
     "name": "醺文",
@@ -1761,11 +1860,11 @@
    }
   ],
   "name": "猫猫教",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2QC29ULJG"
  },
  "start": "20261201T055024.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }
