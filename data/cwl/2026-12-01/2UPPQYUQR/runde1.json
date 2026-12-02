@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G0CQCPPRP",
+   "ath": 19,
+   "d": "#8G2GPYR9L",
+   "dth": 19,
+   "dur": 139,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPPL80L2L",
+   "ath": 18,
+   "d": "#GYY8L0YGJ",
+   "dth": 19,
+   "dur": 118,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#2L2VCGRYL",
+   "dth": 19,
+   "dur": 98,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCJPUUR2",
+   "ath": 18,
+   "d": "#YGUVJ8CG9",
+   "dth": 19,
+   "dur": 99,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2L2VCGRYL",
+   "ath": 19,
+   "d": "#8022QCQQR",
+   "dth": 19,
+   "dur": 109,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "sasuke",
@@ -56,7 +112,7 @@
     "name": "butterfly",
     "pos": 8,
     "tag": "#YYL9JPYP9",
-    "th": 18
+    "th": 19
    },
    {
     "name": "M355I-01",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261203T092910.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "NoRz",
@@ -113,61 +169,61 @@
     "name": "OSIRIS",
     "pos": 12,
     "tag": "#Q8G02J8PY",
-    "th": 18
+    "th": 19
    },
    {
     "name": "DEADPOOL",
     "pos": 11,
     "tag": "#QPCUQGUQQ",
-    "th": 18
+    "th": 19
    },
    {
     "name": "corleone",
     "pos": 7,
     "tag": "#LLJLQPYU",
-    "th": 18
+    "th": 19
    },
    {
     "name": "ANUBIS",
     "pos": 13,
     "tag": "#QUYUJVJUY",
-    "th": 18
+    "th": 19
    },
    {
     "name": "White Wolf",
     "pos": 15,
     "tag": "#GPRGPRCUL",
-    "th": 18
+    "th": 19
    },
    {
     "name": "☢VENOM☣",
     "pos": 10,
     "tag": "#Q08QUY2QL",
-    "th": 18
+    "th": 19
    },
    {
     "name": "The Destroyer",
     "pos": 5,
     "tag": "#8G2GPYR9L",
-    "th": 18
+    "th": 19
    },
    {
     "name": "Black Wolf",
     "pos": 14,
     "tag": "#GYY8L0YGJ",
-    "th": 18
+    "th": 19
    },
    {
     "name": "☢THANOS☢",
     "pos": 9,
     "tag": "#LP9VCYGUV",
-    "th": 18
+    "th": 19
    },
    {
     "name": "wolverine",
     "pos": 8,
     "tag": "#9CCLLCC0C",
-    "th": 18
+    "th": 19
    },
    {
     "name": "IN̶DI̶FR̶EN̶TE̶",
@@ -185,7 +241,7 @@
     "name": "☣KRONOS☣",
     "pos": 6,
     "tag": "#YGUVJ8CG9",
-    "th": 18
+    "th": 19
    },
    {
     "name": "Grey Wolf",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "PXO CoC",
-  "stars": 0,
+  "stars": 3,
   "tag": "#PC0LQ9CR"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T092910.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYLUJ2GG"
