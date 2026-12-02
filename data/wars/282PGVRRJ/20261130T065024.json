@@ -1220,11 +1220,55 @@
    "p": 61,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GR2U89VG",
+   "ath": 19,
+   "d": "#LR82G0PQ",
+   "dth": 19,
+   "dur": 88,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9JL2P8LL",
+   "ath": 19,
+   "d": "#R02PQLCY8",
+   "dth": 3,
+   "dur": 15,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUC2PVY0Q",
+   "ath": 19,
+   "d": "#J9LCJ8J",
+   "dth": 19,
+   "dur": 65,
+   "o": 114,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9JL2P8LL",
+   "ath": 19,
+   "d": "#QJ2YLPJC9",
+   "dth": 19,
+   "dur": 169,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.375,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Sinan |",
@@ -1468,7 +1512,7 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 116,
+  "stars": 120,
   "tag": "#282PGVRRJ"
  },
  "end": "20261202T055024.000Z",
