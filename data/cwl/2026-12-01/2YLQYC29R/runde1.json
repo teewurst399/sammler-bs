@@ -142,11 +142,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YCJGQRJVR",
+   "ath": 19,
+   "d": "#LCCPGJ00",
+   "dth": 19,
+   "dur": 147,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJU2UQ0P",
+   "ath": 19,
+   "d": "#82288CYV9",
+   "dth": 19,
+   "dur": 139,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGUL0V82G",
+   "ath": 19,
+   "d": "#PJU2UQ0P",
+   "dth": 19,
+   "dur": 169,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VGGUL990",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 150,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "sava",
@@ -240,12 +284,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 36,
+  "stars": 42,
   "tag": "#2YLQYC29R"
  },
  "end": "20261203T194732.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 20.0,
   "members": [
    {
     "name": "xLive",
@@ -339,7 +383,7 @@
    }
   ],
   "name": "JONGJONES TEAM",
-  "stars": 3,
+  "stars": 9,
   "tag": "#P2UP89JP"
  },
  "round": 1,

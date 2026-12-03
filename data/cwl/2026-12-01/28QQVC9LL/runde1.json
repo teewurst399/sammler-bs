@@ -241,11 +241,55 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PGPJUCQR8",
+   "ath": 19,
+   "d": "#80VCYRQPL",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8VV8JYVJP",
+   "ath": 19,
+   "d": "#YU8JGY28Q",
+   "dth": 19,
+   "dur": 144,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJQYYUR8V",
+   "ath": 19,
+   "d": "#22UL9RL0",
+   "dth": 19,
+   "dur": 132,
+   "o": 25,
+   "p": 91,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#80VCYRQPL",
+   "ath": 19,
+   "d": "#PGPJUCQR8",
+   "dth": 19,
+   "dur": 177,
+   "o": 26,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 65.93333333333334,
+  "destruction": 84.46666666666667,
   "members": [
    {
     "name": "McTannizapf",
@@ -339,12 +383,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 28,
+  "stars": 34,
   "tag": "#28QQVC9LL"
  },
  "end": "20261203T190022.000Z",
  "opponent": {
-  "destruction": 74.93333333333334,
+  "destruction": 80.6,
   "members": [
    {
     "name": "Repsak",
@@ -438,7 +482,7 @@
    }
   ],
   "name": "Danish dynamit2",
-  "stars": 29,
+  "stars": 31,
   "tag": "#2PCVCCYVR"
  },
  "round": 1,
