@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#20PYLY8PG",
+   "ath": 18,
+   "d": "#GG00LJRJ9",
+   "dth": 14,
+   "dur": 65,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCVQ0JJQ9",
+   "ath": 18,
+   "d": "#VQR2Q9L",
+   "dth": 15,
+   "dur": 172,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GG02URJV",
+   "ath": 19,
+   "d": "#GLVP8QU8G",
+   "dth": 16,
+   "dur": 119,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9P9P9GJU",
+   "ath": 13,
+   "d": "#QVJ9PU0CJ",
+   "dth": 17,
+   "dur": 172,
+   "o": 4,
+   "p": 89,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UG2PYRQ",
+   "ath": 19,
+   "d": "#R0CPU8UCU",
+   "dth": 14,
+   "dur": 70,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.933333333333334,
   "members": [
    {
     "name": "Mega |V",
@@ -20,7 +76,7 @@
     "name": "BS Dirk5",
     "pos": 10,
     "tag": "#GYU2UVYV8",
-    "th": 14
+    "th": 15
    },
    {
     "name": "BS Dirk2",
@@ -32,7 +88,7 @@
     "name": "BS Dirk6",
     "pos": 13,
     "tag": "#GR2GQ8PLY",
-    "th": 14
+    "th": 15
    },
    {
     "name": "till",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 0,
+  "stars": 1,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261204T194734.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Amo Saleh",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "IRAN CITY",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2QYU9PLY2"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T194734.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLYV28V9"

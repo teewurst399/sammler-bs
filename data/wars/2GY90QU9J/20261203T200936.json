@@ -1,0 +1,174 @@
+{
+ "attacks": [
+  {
+   "a": "#8VQV0QGP",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 145,
+   "o": 1,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0JQ290Q9",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 111,
+   "o": 2,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVC8CUR0C",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9CUR2G00",
+   "ath": 19,
+   "d": "#28JPJCYUV",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28JPJCYUV",
+   "ath": 19,
+   "d": "#L9CUR2G00",
+   "dth": 19,
+   "dur": 165,
+   "o": 5,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PPQPJ2QPU",
+   "ath": 19,
+   "d": "#9LJUL9J2R",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#8VQV0QGP",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#PPQPJ2QPU",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 54.8,
+  "members": [
+   {
+    "name": "Warlord",
+    "pos": 4,
+    "tag": "#28JPJCYUV",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 2,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "HZN N0AH",
+    "pos": 3,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 1,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   },
+   {
+    "name": "NF❄️Skywalker",
+    "pos": 5,
+    "tag": "#9LJUL9J2R",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 6,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261203T205936.000Z",
+ "opponent": {
+  "destruction": 78.6,
+  "members": [
+   {
+    "name": "₥ØØ₦₴₮₳Ɽ",
+    "pos": 1,
+    "tag": "#8VQV0QGP",
+    "th": 19
+   },
+   {
+    "name": "CHOCO",
+    "pos": 5,
+    "tag": "#L9CUR2G00",
+    "th": 19
+   },
+   {
+    "name": "CUB❤️InTheDark",
+    "pos": 4,
+    "tag": "#PPQPJ2QPU",
+    "th": 19
+   },
+   {
+    "name": "Schmocko",
+    "pos": 2,
+    "tag": "#Y0JQ290Q9",
+    "th": 19
+   },
+   {
+    "name": "Fallen♠️Angel",
+    "pos": 3,
+    "tag": "#QVC8CUR0C",
+    "th": 19
+   }
+  ],
+  "name": "Exodus eSports",
+  "stars": 10,
+  "tag": "#2RJGG9CPC"
+ },
+ "start": "20261203T201436.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

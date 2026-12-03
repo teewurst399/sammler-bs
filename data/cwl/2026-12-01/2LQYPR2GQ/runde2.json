@@ -1,8 +1,152 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9CRYV0PY",
+   "ath": 19,
+   "d": "#L0YL98UV",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#C9PQLUR0",
+   "ath": 19,
+   "d": "#L9GP9LC2L",
+   "dth": 19,
+   "dur": 164,
+   "o": 2,
+   "p": 57,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2GPC0UPJ",
+   "ath": 19,
+   "d": "#9CRYV0PY",
+   "dth": 19,
+   "dur": 143,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29QR02VPR",
+   "ath": 19,
+   "d": "#2092U80PR",
+   "dth": 19,
+   "dur": 129,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2092U80PR",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 96,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLP0RUJ",
+   "ath": 19,
+   "d": "#QQJYRLUL",
+   "dth": 19,
+   "dur": 178,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G20C208LP",
+   "ath": 19,
+   "d": "#LJ99C2UYY",
+   "dth": 19,
+   "dur": 153,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UP9LYC2Q",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 116,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P29C8L8YG",
+   "ath": 19,
+   "d": "#P2V0QQCJ2",
+   "dth": 19,
+   "dur": 99,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9G9GQ0LQ",
+   "ath": 19,
+   "d": "#Q2C0G8CUV",
+   "dth": 19,
+   "dur": 151,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQJYRLUL",
+   "ath": 19,
+   "d": "#LP8R9LJJY",
+   "dth": 19,
+   "dur": 138,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VUGLUGGJ",
+   "ath": 19,
+   "d": "#29QR02VPR",
+   "dth": 19,
+   "dur": 155,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ99C2UYY",
+   "ath": 19,
+   "d": "#YRV80Y0C",
+   "dth": 19,
+   "dur": 164,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 43.4,
   "members": [
    {
     "name": "Sinan |",
@@ -96,12 +240,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 0,
+  "stars": 19,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261204T191533.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "FL • ZΞЯБΞЯЦS³",
@@ -195,13 +339,13 @@
    }
   ],
   "name": "Labörchen CWL",
-  "stars": 0,
+  "stars": 18,
   "tag": "#2CRRQCLJ2"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T191533.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2R99GVR"

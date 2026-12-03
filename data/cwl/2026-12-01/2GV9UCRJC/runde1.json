@@ -296,11 +296,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GU9GUJPJG",
+   "ath": 14,
+   "d": "#YG2UVC22Q",
+   "dth": 17,
+   "dur": 180,
+   "o": 28,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 74.2,
+  "destruction": 79.93333333333334,
   "members": [
    {
     "name": "Mega |V",
@@ -394,7 +405,7 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 31,
+  "stars": 33,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261203T193213.000Z",
@@ -499,7 +510,7 @@
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T193213.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLP80C82"

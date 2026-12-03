@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QVVGVPJ0C",
+   "ath": 17,
+   "d": "#2J0VG0RRJ",
+   "dth": 17,
+   "dur": 97,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#808LGVRV8",
+   "ath": 17,
+   "d": "#2PYJ9PYYU",
+   "dth": 19,
+   "dur": 137,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8VLQC2CJ",
+   "ath": 17,
+   "d": "#GC0YCL900",
+   "dth": 19,
+   "dur": 66,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88PRY22L",
+   "ath": 18,
+   "d": "#QQR9QV09C",
+   "dth": 17,
+   "dur": 149,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCUQU0QRL",
+   "ath": 17,
+   "d": "#PVQC9222",
+   "dth": 18,
+   "dur": 97,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQR9QV09C",
+   "ath": 17,
+   "d": "#2YRYYRPPC",
+   "dth": 17,
+   "dur": 95,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Moritz ;)",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261204T190829.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Niggels",
@@ -137,7 +204,7 @@
     "name": "SuperEinfach",
     "pos": 13,
     "tag": "#2PYJ9PYYU",
-    "th": 18
+    "th": 19
    },
    {
     "name": "PrinzBrian",
@@ -164,16 +231,16 @@
     "th": 17
    },
    {
+    "name": "BioGenesis",
+    "pos": 3,
+    "tag": "#LV20CRVQJ",
+    "th": 19
+   },
+   {
     "name": "Masta J.",
     "pos": 20,
     "tag": "#2J0VG0RRJ",
     "th": 17
-   },
-   {
-    "name": "Eliah1402",
-    "pos": 21,
-    "tag": "#LR20VQCY9",
-    "th": 19
    },
    {
     "name": "Nanami",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "Zoiglstubn",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2QY9VQLYY"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T190829.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2899UUJ"

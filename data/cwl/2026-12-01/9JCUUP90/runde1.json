@@ -296,11 +296,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GVV89RLC",
+   "ath": 19,
+   "d": "#9VQ0JPQ8U",
+   "dth": 18,
+   "dur": 98,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VQ0JPQ8U",
+   "ath": 18,
+   "d": "#29LCQPJCV",
+   "dth": 18,
+   "dur": 150,
+   "o": 29,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVJJGQJJ",
+   "ath": 18,
+   "d": "#2UGGPVYG",
+   "dth": 18,
+   "dur": 156,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 84.66666666666667,
+  "destruction": 98.0,
   "members": [
    {
     "name": "Lordina Emma",
@@ -394,12 +427,12 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 38,
+  "stars": 44,
   "tag": "#9JCUUP90"
  },
  "end": "20261203T202702.000Z",
  "opponent": {
-  "destruction": 77.33333333333333,
+  "destruction": 81.53333333333333,
   "members": [
    {
     "name": "robbe",
@@ -493,13 +526,13 @@
    }
   ],
   "name": "FIRESNIPERZ 3",
-  "stars": 32,
+  "stars": 34,
   "tag": "#2GU88Q0G9"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T202702.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJRG9PGV"

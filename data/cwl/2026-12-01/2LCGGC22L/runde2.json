@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#99JCY2VUQ",
+   "ath": 19,
+   "d": "#G0L9Q8P0P",
+   "dth": 19,
+   "dur": 134,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9R980C2U",
+   "ath": 19,
+   "d": "#P0P2RPGUV",
+   "dth": 19,
+   "dur": 154,
+   "o": 2,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QRUU9QGU",
+   "ath": 19,
+   "d": "#YRUVRYYQU",
+   "dth": 19,
+   "dur": 163,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJL2V290P",
+   "ath": 19,
+   "d": "#YY8R2JLJL",
+   "dth": 19,
+   "dur": 178,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGR90YRVQ",
+   "ath": 19,
+   "d": "#YQQVUQJ8R",
+   "dth": 19,
+   "dur": 152,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2UYUVCV",
+   "ath": 19,
+   "d": "#8YRGP80V0",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 31.4,
   "members": [
    {
     "name": "WB Teewurst",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2LCGGC22L"
  },
  "end": "20261204T191002.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "~WAG~⚠️JAKAZzz™",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "We Ain't Good",
-  "stars": 0,
+  "stars": 3,
   "tag": "#22CVPJ29U"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T191002.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GYJY08Y0"

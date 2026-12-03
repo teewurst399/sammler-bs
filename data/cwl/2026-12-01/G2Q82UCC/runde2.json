@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2PJJYY09G",
+   "ath": 19,
+   "d": "#28J98LRCQ",
+   "dth": 19,
+   "dur": 168,
+   "o": 1,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GJQY0GPL",
+   "ath": 19,
+   "d": "#88Q8QYPGV",
+   "dth": 19,
+   "dur": 139,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88G20VRQ",
+   "ath": 19,
+   "d": "#LQQV0R9VU",
+   "dth": 19,
+   "dur": 113,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29RRJU0G0",
+   "ath": 19,
+   "d": "#9Y9VLGGY8",
+   "dth": 19,
+   "dur": 129,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "zeldaboat",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 0,
+  "stars": 9,
   "tag": "#G2Q82UCC"
  },
  "end": "20261204T200339.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.933333333333334,
   "members": [
    {
     "name": "IggI",
@@ -122,9 +167,9 @@
     "th": 19
    },
    {
-    "name": "TorteMuffin",
-    "pos": 6,
-    "tag": "#Q8G80CY",
+    "name": "Fabbian9988",
+    "pos": 11,
+    "tag": "#Y0PLCPUV",
     "th": 19
    },
    {
@@ -158,6 +203,12 @@
     "th": 19
    },
    {
+    "name": "BB •Tiefsee•",
+    "pos": 15,
+    "tag": "#9Y9VLGGY8",
+    "th": 19
+   },
+   {
     "name": "BB •ʟᴇᴄᴋᴇʀ⍭ʟᴇᴇ•",
     "pos": 13,
     "tag": "#YQ992P0LG",
@@ -167,12 +218,6 @@
     "name": "edu we",
     "pos": 1,
     "tag": "#8YJVUL9R",
-    "th": 19
-   },
-   {
-    "name": "BB •DIMAschine•",
-    "pos": 16,
-    "tag": "#YCPYRVGLR",
     "th": 19
    },
    {
@@ -195,13 +240,13 @@
    }
   ],
   "name": "BB-DivisionOne",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2C2RLLY08"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T200339.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G90YLCYQ"
