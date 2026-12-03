@@ -65,11 +65,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QPRYPP2CV",
+   "ath": 17,
+   "d": "#Q8CUG9YGU",
+   "dth": 18,
+   "dur": 116,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90URV29QU",
+   "ath": 16,
+   "d": "#QVPCCPL29",
+   "dth": 17,
+   "dur": 155,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C2YC2URG",
+   "ath": 18,
+   "d": "#LYCGRRR0Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 84,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QVPCCPL29",
+   "ath": 17,
+   "d": "#90URV29QU",
+   "dth": 16,
+   "dur": 129,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9JYCQJY",
+   "ath": 19,
+   "d": "#909UQ0YU0",
+   "dth": 19,
+   "dur": 153,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 10.733333333333333,
+  "destruction": 23.0,
   "members": [
    {
     "name": "☆p♤ker☆",
@@ -163,12 +218,12 @@
    }
   ],
   "name": "taj tehran",
-  "stars": 4,
+  "stars": 8,
   "tag": "#Y0QU28R8"
  },
  "end": "20261204T022044.000Z",
  "opponent": {
-  "destruction": 25.8,
+  "destruction": 45.8,
   "members": [
    {
     "name": "Matchu",
@@ -262,7 +317,7 @@
    }
   ],
   "name": "FreedomtoGrow-2",
-  "stars": 11,
+  "stars": 20,
   "tag": "#2J9J2VYYP"
  },
  "round": 1,

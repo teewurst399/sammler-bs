@@ -120,11 +120,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GLVP8QU8G",
+   "ath": 16,
+   "d": "#PUPU028Q",
+   "dth": 19,
+   "dur": 126,
+   "o": 12,
+   "p": 60,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GYJJ8C0PR",
+   "ath": 16,
+   "d": "#GQLJYRQYL",
+   "dth": 18,
+   "dur": 151,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLQ0YCP20",
+   "ath": 15,
+   "d": "#GY8QP2Y88",
+   "dth": 18,
+   "dur": 122,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLGUQG0YV",
+   "ath": 15,
+   "d": "#GGR9JY8QU",
+   "dth": 7,
+   "dur": 44,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUUUVRRJL",
+   "ath": 15,
+   "d": "#YCCQYPQY8",
+   "dth": 18,
+   "dur": 180,
+   "o": 16,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 12.133333333333333,
+  "destruction": 34.46666666666667,
   "members": [
    {
     "name": "Mega |V",
@@ -218,12 +273,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 4,
+  "stars": 14,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261203T193213.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 66.66666666666667,
   "members": [
    {
     "name": "Kai Proctor",
@@ -317,7 +372,7 @@
    }
   ],
   "name": "MobLand",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2JVQPV0PV"
  },
  "round": 1,
