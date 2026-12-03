@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G9JLPJRCJ",
+   "ath": 19,
+   "d": "#9PLYPR98V",
+   "dth": 19,
+   "dur": 141,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYVQC0C0L",
+   "ath": 19,
+   "d": "#9V9QJLL9L",
+   "dth": 19,
+   "dur": 108,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9P80L9LR",
+   "ath": 19,
+   "d": "#PLQVCGC8C",
+   "dth": 19,
+   "dur": 123,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "ᴊᴀɢsᴛᴀᴛɪᴄs╬",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "Utopia",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2UG0UQ2GV"
  },
  "end": "20261204T103559.000Z",

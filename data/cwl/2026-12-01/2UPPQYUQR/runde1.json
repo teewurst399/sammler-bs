@@ -296,11 +296,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PU8UYUCCV",
+   "ath": 19,
+   "d": "#9YCLYPQ89",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVYU299J8",
+   "ath": 19,
+   "d": "#282VLG0J0",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 9,
+   "s": 0,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 91.73333333333333,
+  "destruction": 92.33333333333333,
   "members": [
    {
     "name": "sasuke",
@@ -399,7 +421,7 @@
  },
  "end": "20261203T092910.000Z",
  "opponent": {
-  "destruction": 85.66666666666667,
+  "destruction": 91.86666666666666,
   "members": [
    {
     "name": "NoRz",
@@ -493,13 +515,13 @@
    }
   ],
   "name": "PXO CoC",
-  "stars": 38,
+  "stars": 40,
   "tag": "#PC0LQ9CR"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T092910.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYLUJ2GG"

@@ -263,11 +263,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L8G0JPL9",
+   "ath": 19,
+   "d": "#Q90Q9U0P",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8J982QVR8",
+   "ath": 19,
+   "d": "#P0LRJ088",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GCLR09LC",
+   "ath": 18,
+   "d": "#LCQUQQYYR",
+   "dth": 17,
+   "dur": 180,
+   "o": 27,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 69.6,
+  "destruction": 81.33333333333333,
   "members": [
    {
     "name": "Moritz ;)",
@@ -361,12 +394,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 27,
+  "stars": 31,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261203T190820.000Z",
  "opponent": {
-  "destruction": 81.53333333333333,
+  "destruction": 87.6,
   "members": [
    {
     "name": "durkadurkadurka",
@@ -460,7 +493,7 @@
    }
   ],
   "name": "Legend",
-  "stars": 33,
+  "stars": 35,
   "tag": "#2RVC9YLQJ"
  },
  "round": 1,

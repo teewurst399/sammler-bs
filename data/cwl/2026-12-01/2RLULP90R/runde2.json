@@ -1,14 +1,136 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GCRY9CJ99",
+   "ath": 19,
+   "d": "#QRQGQYV8Y",
+   "dth": 19,
+   "dur": 107,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU2Q29Q2P",
+   "ath": 19,
+   "d": "#GG2YJCJGP",
+   "dth": 19,
+   "dur": 118,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q82UJJUGG",
+   "ath": 19,
+   "d": "#L92YVQQC",
+   "dth": 19,
+   "dur": 176,
+   "o": 3,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LR8UGJLRQ",
+   "ath": 19,
+   "d": "#28L9J0LUQ",
+   "dth": 19,
+   "dur": 97,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRYV8UUYY",
+   "ath": 19,
+   "d": "#9QGYJC02",
+   "dth": 19,
+   "dur": 152,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#V98RVJG2",
+   "ath": 19,
+   "d": "#U02QVYCJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QGYJC02",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 157,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28QCQ2G2",
+   "ath": 19,
+   "d": "#LR9UJV0LL",
+   "dth": 19,
+   "dur": 135,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28L9J0LUQ",
+   "ath": 19,
+   "d": "#LR8UGJLRQ",
+   "dth": 19,
+   "dur": 109,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U02QVYCJ",
+   "ath": 19,
+   "d": "#LYCRYPUCG",
+   "dth": 19,
+   "dur": 97,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GG2YJCJGP",
+   "ath": 19,
+   "d": "#LU2Q29Q2P",
+   "dth": 19,
+   "dur": 79,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 39.666666666666664,
   "members": [
    {
     "name": "Grand Champion",
     "pos": 17,
     "tag": "#LU2Q29Q2P",
-    "th": 18
+    "th": 19
    },
    {
     "name": "JWST",
@@ -74,7 +196,7 @@
     "name": "Ice Golem",
     "pos": 13,
     "tag": "#Q82UJJUGG",
-    "th": 18
+    "th": 19
    },
    {
     "name": "BOSS",
@@ -96,12 +218,12 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 0,
+  "stars": 17,
   "tag": "#2RLULP90R"
  },
  "end": "20261204T111800.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "喜蝶魯",
@@ -195,13 +317,13 @@
    }
   ],
   "name": "HS聯賽02",
-  "stars": 0,
+  "stars": 15,
   "tag": "#28C2QJ9J9"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T111800.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYGLPVP2"
