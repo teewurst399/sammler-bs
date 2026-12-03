@@ -21,11 +21,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y8LLLLURG",
+   "ath": 19,
+   "d": "#Y9Y2QLQRJ",
+   "dth": 19,
+   "dur": 159,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9JL2P8LL",
+   "ath": 19,
+   "d": "#GYLJYYRU0",
+   "dth": 19,
+   "dur": 158,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "sava",
@@ -119,7 +141,7 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2YLQYC29R"
  },
  "end": "20261204T194738.000Z",

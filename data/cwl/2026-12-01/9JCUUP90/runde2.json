@@ -1,8 +1,174 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YVV8Y8UP",
+   "ath": 19,
+   "d": "#Y9YVGLC",
+   "dth": 18,
+   "dur": 180,
+   "o": 1,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UVPU8CUG",
+   "ath": 19,
+   "d": "#LLUURGUL",
+   "dth": 18,
+   "dur": 127,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJPUY0PP8",
+   "ath": 18,
+   "d": "#GC0L2VP20",
+   "dth": 19,
+   "dur": 173,
+   "o": 3,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0L2VP20",
+   "ath": 19,
+   "d": "#L20QY0RG9",
+   "dth": 18,
+   "dur": 117,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#8L9Q0L29P",
+   "dth": 18,
+   "dur": 180,
+   "o": 5,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9YVGLC",
+   "ath": 18,
+   "d": "#GVV89RLC",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRP20LRJP",
+   "ath": 18,
+   "d": "#Y8CQUYUQ",
+   "dth": 19,
+   "dur": 164,
+   "o": 7,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRQCY8C2C",
+   "ath": 18,
+   "d": "#9UVPU8CUG",
+   "dth": 19,
+   "dur": 179,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU2QQ0JVC",
+   "ath": 18,
+   "d": "#Y22QYU90P",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRL22VPV0",
+   "ath": 18,
+   "d": "#29JC90YRP",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGGU8J2U9",
+   "ath": 19,
+   "d": "#28UGQ09LG",
+   "dth": 19,
+   "dur": 169,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVJJGQJJ",
+   "ath": 18,
+   "d": "#QGGU8J2U9",
+   "dth": 19,
+   "dur": 151,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPR88JV0L",
+   "ath": 18,
+   "d": "#LCG8UUQC",
+   "dth": 19,
+   "dur": 168,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU2GY9PG9",
+   "ath": 18,
+   "d": "#2CQVJG8V0",
+   "dth": 18,
+   "dur": 168,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLUURGUL",
+   "ath": 18,
+   "d": "#QVJYPCVUC",
+   "dth": 18,
+   "dur": 145,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 32.666666666666664,
   "members": [
    {
     "name": "Lordina Emma",
@@ -96,12 +262,12 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 0,
+  "stars": 13,
   "tag": "#9JCUUP90"
  },
  "end": "20261204T202710.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 63.46666666666667,
   "members": [
    {
     "name": "kathi",
@@ -195,7 +361,7 @@
    }
   ],
   "name": "THE DARKSIDE",
-  "stars": 0,
+  "stars": 25,
   "tag": "#2G9VPJJ88"
  },
  "round": 2,

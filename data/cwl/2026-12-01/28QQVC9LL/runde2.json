@@ -10,11 +10,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2VJPYGUR",
+   "ath": 19,
+   "d": "#2CQQ20JV",
+   "dth": 19,
+   "dur": 148,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CQQ20JV",
+   "ath": 19,
+   "d": "#2VJPYGUR",
+   "dth": 19,
+   "dur": 171,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "McTannizapf",
@@ -108,12 +130,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 3,
+  "stars": 6,
   "tag": "#28QQVC9LL"
  },
  "end": "20261204T190031.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "SULTAN AHMED",
@@ -207,7 +229,7 @@
    }
   ],
   "name": "✌أصدقاء للأبد✌",
-  "stars": 0,
+  "stars": 3,
   "tag": "#289JLY22P"
  },
  "round": 2,
