@@ -87,11 +87,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LGR90YRVQ",
+   "ath": 19,
+   "d": "#YPGLPQ2",
+   "dth": 19,
+   "dur": 135,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GV2UU0UJ",
+   "ath": 19,
+   "d": "#G20RYP820",
+   "dth": 19,
+   "dur": 162,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98GV90GCV",
+   "ath": 19,
+   "d": "#8R8P9RVL",
+   "dth": 19,
+   "dur": 146,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9V00PRGU",
+   "ath": 19,
+   "d": "#8GV2UU0UJ",
+   "dth": 19,
+   "dur": 140,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2R0R0Q899",
+   "ath": 19,
+   "d": "#G9R980C2U",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPVYYYGV",
+   "ath": 19,
+   "d": "#LL2UYUVCV",
+   "dth": 19,
+   "dur": 110,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.666666666666668,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "WB Teewurst",
@@ -185,12 +251,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 12,
+  "stars": 21,
   "tag": "#2LCGGC22L"
  },
  "end": "20261203T190950.000Z",
  "opponent": {
-  "destruction": 25.466666666666665,
+  "destruction": 45.4,
   "members": [
    {
     "name": "Spanky Khan",
@@ -284,7 +350,7 @@
    }
   ],
   "name": "The True Sons",
-  "stars": 10,
+  "stars": 18,
   "tag": "#88RJGP9J"
  },
  "round": 1,
