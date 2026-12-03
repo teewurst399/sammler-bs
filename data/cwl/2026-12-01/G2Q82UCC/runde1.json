@@ -285,11 +285,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9CY22UL8R",
+   "ath": 19,
+   "d": "#88G20VRQ",
+   "dth": 19,
+   "dur": 145,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCJY822P",
+   "ath": 19,
+   "d": "#YV8CU22LY",
+   "dth": 19,
+   "dur": 160,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 86.66666666666667,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "zeldaboat",
@@ -383,12 +405,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 39,
+  "stars": 42,
   "tag": "#G2Q82UCC"
  },
  "end": "20261203T200333.000Z",
  "opponent": {
-  "destruction": 80.93333333333334,
+  "destruction": 87.6,
   "members": [
    {
     "name": "TITANIC LORD™",
@@ -482,7 +504,7 @@
    }
   ],
   "name": "TOP.SECRET",
-  "stars": 32,
+  "stars": 35,
   "tag": "#UUQCVLPG"
  },
  "round": 1,

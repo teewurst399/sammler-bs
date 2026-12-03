@@ -153,11 +153,44 @@
    "p": 70,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PRPR0LVJL",
+   "ath": 18,
+   "d": "#QVJYPCVUC",
+   "dth": 18,
+   "dur": 125,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29JC90YRP",
+   "ath": 19,
+   "d": "#GL8U9V2VG",
+   "dth": 18,
+   "dur": 121,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8CQUYUQ",
+   "ath": 19,
+   "d": "#PRPR0LVJL",
+   "dth": 18,
+   "dur": 124,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 51.333333333333336,
+  "destruction": 64.66666666666667,
   "members": [
    {
     "name": "Lordina Emma",
@@ -251,12 +284,12 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 23,
+  "stars": 29,
   "tag": "#9JCUUP90"
  },
  "end": "20261203T202702.000Z",
  "opponent": {
-  "destruction": 31.866666666666667,
+  "destruction": 38.53333333333333,
   "members": [
    {
     "name": "robbe",
@@ -350,7 +383,7 @@
    }
   ],
   "name": "FIRESNIPERZ 3",
-  "stars": 13,
+  "stars": 16,
   "tag": "#2GU88Q0G9"
  },
  "round": 1,

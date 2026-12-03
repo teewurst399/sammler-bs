@@ -285,6 +285,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#C8J0Y9Q0",
+   "ath": 19,
+   "d": "#PJJQ20C2U",
+   "dth": 19,
+   "dur": 115,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPRGRJ08Y",
+   "ath": 19,
+   "d": "#QYVQC0C0L",
+   "dth": 19,
+   "dur": 102,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCCJ98RJR",
+   "ath": 19,
+   "d": "#PPPG0J2PU",
+   "dth": 19,
+   "dur": 108,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVYVGVJLV",
+   "ath": 19,
+   "d": "#P8GQ88YU9",
+   "dth": 19,
+   "dur": 92,
+   "o": 30,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -388,7 +432,7 @@
  },
  "end": "20261203T103000.000Z",
  "opponent": {
-  "destruction": 71.8,
+  "destruction": 97.0,
   "members": [
    {
     "name": "T_I_G_E_R",
@@ -482,13 +526,13 @@
    }
   ],
   "name": "Bali Family COC",
-  "stars": 32,
+  "stars": 43,
   "tag": "#9GL9LV2U"
  },
  "round": 1,
  "season": "2026-12-01",
  "start": "20261202T103000.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYLL2GJV"
