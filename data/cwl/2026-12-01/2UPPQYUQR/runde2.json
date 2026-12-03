@@ -230,11 +230,33 @@
    "p": 85,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#PPPL80L2L",
+   "ath": 18,
+   "d": "#22R2C2V9Y",
+   "dth": 17,
+   "dur": 75,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98VGYGQL9",
+   "ath": 18,
+   "d": "#GPQURJU22",
+   "dth": 18,
+   "dur": 102,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 66.66666666666667,
+  "destruction": 73.33333333333333,
   "members": [
    {
     "name": "sasuke",
@@ -328,12 +350,12 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 30,
+  "stars": 33,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261204T092921.000Z",
  "opponent": {
-  "destruction": 65.26666666666667,
+  "destruction": 71.93333333333334,
   "members": [
    {
     "name": "VJ RULES",
@@ -427,7 +449,7 @@
    }
   ],
   "name": "3rdrailclanS",
-  "stars": 25,
+  "stars": 28,
   "tag": "#Y09GQGQU"
  },
  "round": 2,
