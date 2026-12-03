@@ -120,6 +120,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YJR8V8Y22",
+   "ath": 19,
+   "d": "#YUCY2QGU",
+   "dth": 19,
+   "dur": 174,
+   "o": 12,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J0RJYCRC",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 111,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RUJP9RP",
+   "ath": 19,
+   "d": "#YRV80Y0C",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R80U092C",
+   "ath": 19,
+   "d": "#UPPLV9GV",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -223,7 +267,7 @@
  },
  "end": "20261203T185900.000Z",
  "opponent": {
-  "destruction": 5.266666666666667,
+  "destruction": 30.0,
   "members": [
    {
     "name": "Francis",
@@ -317,7 +361,7 @@
    }
   ],
   "name": "AKcwl - Dec",
-  "stars": 2,
+  "stars": 10,
   "tag": "#2U0J2U0VV"
  },
  "round": 1,

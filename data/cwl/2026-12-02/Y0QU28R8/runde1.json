@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#299JQVVYL",
+   "ath": 18,
+   "d": "#YCL98GUC9",
+   "dth": 19,
+   "dur": 161,
+   "o": 1,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQVRUC9JY",
+   "ath": 19,
+   "d": "#88J9LJ0RP",
+   "dth": 17,
+   "dur": 146,
+   "o": 2,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RR9UUUP8",
+   "ath": 19,
+   "d": "#209GGY8UL",
+   "dth": 19,
+   "dur": 113,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.066666666666666,
   "members": [
    {
     "name": "☆p♤ker☆",
@@ -14,7 +48,7 @@
     "name": "M@RY@M",
     "pos": 11,
     "tag": "#209GGY8UL",
-    "th": 18
+    "th": 19
    },
    {
     "name": "SPIDER MAN",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "taj tehran",
-  "stars": 0,
+  "stars": 2,
   "tag": "#Y0QU28R8"
  },
  "end": "20261204T022044.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.466666666666667,
   "members": [
    {
     "name": "Matchu",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "FreedomtoGrow-2",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2J9J2VYYP"
  },
  "round": 1,
  "season": "2026-12-02",
  "start": "20261203T022044.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G8UCLJGP"
