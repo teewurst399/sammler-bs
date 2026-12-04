@@ -87,6 +87,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9J8VQCV0V",
+   "ath": 19,
+   "d": "#YPL2YPGUP",
+   "dth": 15,
+   "dur": 123,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -190,7 +201,7 @@
  },
  "end": "20261205T191226.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 40.0,
   "members": [
    {
     "name": "ACE",
@@ -284,7 +295,7 @@
    }
   ],
   "name": "Headhunters",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2RL9P2UYR"
  },
  "round": 3,

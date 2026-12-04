@@ -65,6 +65,50 @@
    "p": 68,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#LPYVUPLLU",
+   "ath": 19,
+   "d": "#LPJ2VC9C9",
+   "dth": 14,
+   "dur": 69,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRGJRJ8VG",
+   "ath": 17,
+   "d": "#GG00LJRJ9",
+   "dth": 14,
+   "dur": 54,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QYJ9JJ0",
+   "ath": 19,
+   "d": "#GLVP8QU8G",
+   "dth": 16,
+   "dur": 80,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUQQ2GPGQ",
+   "ath": 16,
+   "d": "#R0CPU8UCU",
+   "dth": 14,
+   "dur": 80,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -168,7 +212,7 @@
  },
  "end": "20261205T195120.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Wuchtsau",
@@ -262,7 +306,7 @@
    }
   ],
   "name": "Kämpferherz",
-  "stars": 6,
+  "stars": 18,
   "tag": "#2LQYR0UGR"
  },
  "round": 3,

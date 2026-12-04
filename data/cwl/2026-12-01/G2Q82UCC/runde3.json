@@ -65,11 +65,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L9C29CPC",
+   "ath": 19,
+   "d": "#8QU98PCRG",
+   "dth": 19,
+   "dur": 138,
+   "o": 7,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GUVJ2JV0V",
+   "ath": 19,
+   "d": "#8RJ9JUJUV",
+   "dth": 19,
+   "dur": 179,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.333333333333336,
+  "destruction": 38.8,
   "members": [
    {
     "name": "zeldaboat",
@@ -163,12 +185,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 15,
+  "stars": 17,
   "tag": "#G2Q82UCC"
  },
  "end": "20261205T200348.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Fabi",
@@ -262,7 +284,7 @@
    }
   ],
   "name": "Farmzone",
-  "stars": 3,
+  "stars": 6,
   "tag": "#YUV98J88"
  },
  "round": 3,
