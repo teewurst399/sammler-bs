@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#2VUVY0JY0",
+   "dth": 19,
+   "dur": 114,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRQUP0JJQ",
+   "ath": 18,
+   "d": "#92VRVR8JJ",
+   "dth": 19,
+   "dur": 118,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92VRVR8JJ",
+   "ath": 19,
+   "d": "#9YCLYPQ89",
+   "dth": 19,
+   "dur": 104,
+   "o": 3,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "sasuke",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261205T093046.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.0,
   "members": [
    {
     "name": "altrin venu",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "Villan Gang",
-  "stars": 0,
+  "stars": 1,
   "tag": "#G0RR22L8"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T093046.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYJYQJUP"

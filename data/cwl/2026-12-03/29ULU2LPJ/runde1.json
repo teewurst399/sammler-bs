@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G9Y9G29Q",
+   "ath": 19,
+   "d": "#J2UC0QYJ",
+   "dth": 19,
+   "dur": 159,
+   "o": 1,
+   "p": 93,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.2,
   "members": [
    {
     "name": "Nils36",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Bergdrachen",
-  "stars": 0,
+  "stars": 1,
   "tag": "#29ULU2LPJ"
  },
  "end": "20261205T080104.000Z",

@@ -263,6 +263,61 @@
    "p": 97,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#P2YGR2V2Y",
+   "ath": 19,
+   "d": "#LCV8GC0LJ",
+   "dth": 19,
+   "dur": 80,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V9QJLL9L",
+   "ath": 19,
+   "d": "#Q9P80L9LR",
+   "dth": 19,
+   "dur": 109,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLQVCGC8C",
+   "ath": 19,
+   "d": "#P0UGJCUR0",
+   "dth": 19,
+   "dur": 88,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L2982JVP",
+   "ath": 19,
+   "d": "#YC8C2RRPV",
+   "dth": 19,
+   "dur": 127,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YCULJY0V",
+   "ath": 19,
+   "d": "#P8QL0YGR8",
+   "dth": 19,
+   "dur": 123,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -366,7 +421,7 @@
  },
  "end": "20261204T103559.000Z",
  "opponent": {
-  "destruction": 66.66666666666667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "RED DRAGON",
@@ -460,7 +515,7 @@
    }
   ],
   "name": "★STAR.WAR★",
-  "stars": 30,
+  "stars": 45,
   "tag": "#U9GCYP02"
  },
  "round": 2,

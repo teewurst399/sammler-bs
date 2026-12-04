@@ -10,11 +10,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#LUP8JQVCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 66,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QR8VJPRPR",
+   "ath": 19,
+   "d": "#PPYR8VC2R",
+   "dth": 19,
+   "dur": 149,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 11.066666666666666,
   "members": [
    {
     "name": "Wolfsflow",
@@ -108,12 +130,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 3,
+  "stars": 4,
   "tag": "#2J922VYQ0"
  },
  "end": "20261205T080104.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "柒✨Sky",
@@ -207,7 +229,7 @@
    }
   ],
   "name": "묵향",
-  "stars": 0,
+  "stars": 3,
   "tag": "#20GJGLPV2"
  },
  "round": 1,
