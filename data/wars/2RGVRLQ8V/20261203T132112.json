@@ -10,6 +10,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R2PY9LCYL",
+   "ath": 12,
+   "d": "#L8VPUQL0P",
+   "dth": 13,
+   "dur": 40,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2PY9LCYL",
+   "ath": 12,
+   "d": "#LYL8VUP00",
+   "dth": 13,
+   "dur": 39,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -83,7 +105,7 @@
  },
  "end": "20261205T122112.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 30.0,
   "members": [
    {
     "name": "boss roni",
@@ -147,7 +169,7 @@
    }
   ],
   "name": "TITAN PH⚡",
-  "stars": 3,
+  "stars": 9,
   "tag": "#2CQCGYCU8"
  },
  "start": "20261204T122112.000Z",

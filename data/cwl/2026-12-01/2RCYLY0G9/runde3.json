@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2UVPCR2UQ",
+   "ath": 19,
+   "d": "#QL0R89VP9",
+   "dth": 18,
+   "dur": 147,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PVP2PQ0P",
+   "ath": 19,
+   "d": "#PVGRGPU99",
+   "dth": 19,
+   "dur": 115,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LUP20UC9",
+   "ath": 19,
+   "d": "#PUJ98LCYL",
+   "dth": 19,
+   "dur": 140,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2GGC2CR",
+   "ath": 19,
+   "d": "#G0LLRVVRP",
+   "dth": 19,
+   "dur": 143,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G02YPJ2Q0",
+   "ath": 19,
+   "d": "#QQYQQ898Y",
+   "dth": 19,
+   "dur": 152,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C9L9QGYL",
+   "ath": 19,
+   "d": "#92Y2GVL8Y",
+   "dth": 19,
+   "dur": 123,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Telogodok",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261205T143521.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "pratham",
@@ -167,7 +234,7 @@
     "name": "⚡️⚡️ Raj ⚡️⚡️",
     "pos": 16,
     "tag": "#PLRG8C9UL",
-    "th": 18
+    "th": 19
    },
    {
     "name": "⚡⚡THUNDER⚡⚡",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "रुद्राक्ष",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2LV9PQJ9L"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T143521.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCCC29CG"
