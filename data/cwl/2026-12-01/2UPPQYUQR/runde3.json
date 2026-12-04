@@ -98,11 +98,77 @@
    "p": 75,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PPPL80L2L",
+   "ath": 18,
+   "d": "#9QU0Y2QPG",
+   "dth": 18,
+   "dur": 75,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LR2UPPP9",
+   "ath": 18,
+   "d": "#8J9G2J08Y",
+   "dth": 19,
+   "dur": 128,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QVCR20GC",
+   "ath": 18,
+   "d": "#8G02R82LG",
+   "dth": 18,
+   "dur": 129,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYL9JPYP9",
+   "ath": 19,
+   "d": "#8RP88PV2U",
+   "dth": 19,
+   "dur": 143,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8G92CVJ0",
+   "ath": 18,
+   "d": "#9VP8UQU0V",
+   "dth": 18,
+   "dur": 102,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YL8JQJYJY",
+   "ath": 19,
+   "d": "#LYC2CCPQC",
+   "dth": 19,
+   "dur": 152,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 46.666666666666664,
+  "destruction": 86.66666666666667,
   "members": [
    {
     "name": "sasuke",
@@ -196,7 +262,7 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 21,
+  "stars": 39,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261205T093046.000Z",
