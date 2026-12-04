@@ -197,6 +197,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9VP8UQU0V",
+   "ath": 18,
+   "d": "#GGCYVRJ0V",
+   "dth": 19,
+   "dur": 97,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -300,7 +311,7 @@
  },
  "end": "20261205T093046.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 36.666666666666664,
   "members": [
    {
     "name": "altrin venu",
@@ -394,7 +405,7 @@
    }
   ],
   "name": "Villan Gang",
-  "stars": 12,
+  "stars": 15,
   "tag": "#G0RR22L8"
  },
  "round": 3,
