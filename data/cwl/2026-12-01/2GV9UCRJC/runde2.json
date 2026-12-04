@@ -87,11 +87,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LR0GG002C",
+   "ath": 18,
+   "d": "#GYU2UVYV8",
+   "dth": 15,
+   "dur": 104,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2R8Y2RV9",
+   "ath": 18,
+   "d": "#GUUUVRRJL",
+   "dth": 15,
+   "dur": 130,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG00LJRJ9",
+   "ath": 14,
+   "d": "#P8RP0RYPP",
+   "dth": 19,
+   "dur": 125,
+   "o": 11,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QVJ9PU0CJ",
+   "ath": 17,
+   "d": "#GGR9JY8QU",
+   "dth": 7,
+   "dur": 37,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0CPU8UCU",
+   "ath": 14,
+   "d": "#QGCQQQLY2",
+   "dth": 16,
+   "dur": 180,
+   "o": 13,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GR2GQ8PLY",
+   "ath": 15,
+   "d": "#20PYLY8PG",
+   "dth": 18,
+   "dur": 111,
+   "o": 14,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 5.933333333333334,
+  "destruction": 19.4,
   "members": [
    {
     "name": "Mega |V",
@@ -185,12 +251,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 1,
+  "stars": 6,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261204T194734.000Z",
  "opponent": {
-  "destruction": 46.666666666666664,
+  "destruction": 66.66666666666667,
   "members": [
    {
     "name": "Amo Saleh",
@@ -284,7 +350,7 @@
    }
   ],
   "name": "IRAN CITY",
-  "stars": 21,
+  "stars": 30,
   "tag": "#2QYU9PLY2"
  },
  "round": 2,
