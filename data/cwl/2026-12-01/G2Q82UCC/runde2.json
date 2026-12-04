@@ -208,6 +208,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#909GYLPU",
+   "ath": 19,
+   "d": "#8RJ9JUJUV",
+   "dth": 19,
+   "dur": 130,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +322,7 @@
  },
  "end": "20261204T200339.000Z",
  "opponent": {
-  "destruction": 45.93333333333333,
+  "destruction": 52.6,
   "members": [
    {
     "name": "IggI",
@@ -405,7 +416,7 @@
    }
   ],
   "name": "BB-DivisionOne",
-  "stars": 20,
+  "stars": 23,
   "tag": "#2C2RLLY08"
  },
  "round": 2,

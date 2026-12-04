@@ -131,11 +131,44 @@
    "p": 95,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PY9YQ8YQ",
+   "ath": 19,
+   "d": "#J9LCJ8J",
+   "dth": 19,
+   "dur": 126,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLPP2LPQG",
+   "ath": 19,
+   "d": "#LPRGJ2PRP",
+   "dth": 19,
+   "dur": 143,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#9QCGYLPQ0",
+   "dth": 19,
+   "dur": 162,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.333333333333332,
+  "destruction": 39.666666666666664,
   "members": [
    {
     "name": "sava",
@@ -229,12 +262,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 11,
+  "stars": 17,
   "tag": "#2YLQYC29R"
  },
  "end": "20261204T194738.000Z",
  "opponent": {
-  "destruction": 53.333333333333336,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Deepak",
@@ -328,7 +361,7 @@
    }
   ],
   "name": "Loyal",
-  "stars": 24,
+  "stars": 27,
   "tag": "#8G9Y0LGV"
  },
  "round": 2,

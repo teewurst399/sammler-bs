@@ -21,11 +21,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G898GCJC0",
+   "ath": 19,
+   "d": "#8CU09899",
+   "dth": 19,
+   "dur": 143,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PR8G9RRC",
+   "ath": 19,
+   "d": "#LU2Q29Q2P",
+   "dth": 19,
+   "dur": 113,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R8Q8VC8G",
+   "ath": 19,
+   "d": "#2G98229JQ",
+   "dth": 19,
+   "dur": 108,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Grand Champion",
@@ -119,12 +152,12 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RLULP90R"
  },
  "end": "20261205T111808.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "봐주세요",
@@ -218,7 +251,7 @@
    }
   ],
   "name": "사낙원",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2YUL8QGP2"
  },
  "round": 3,
