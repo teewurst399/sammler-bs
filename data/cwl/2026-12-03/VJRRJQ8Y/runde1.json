@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LP9U82QUR",
+   "ath": 19,
+   "d": "#PU2022U0Y",
+   "dth": 19,
+   "dur": 146,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y029J2J99",
+   "ath": 19,
+   "d": "#29LPV2JQG",
+   "dth": 19,
+   "dur": 128,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYPJQJPLV",
+   "ath": 19,
+   "d": "#2LR2JYCG8",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "JL✨alex1007",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "\"janda lovers\"",
-  "stars": 0,
+  "stars": 6,
   "tag": "#VJRRJQ8Y"
  },
  "end": "20261205T080101.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "King Adhi",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "Royel Rising",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RGGJ8Q2C"
  },
  "round": 1,
  "season": "2026-12-03",
  "start": "20261204T080101.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYCJPU2V"
