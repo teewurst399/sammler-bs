@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#92YVYJPLV",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 112,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V2U2LYUC",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 90,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QUP2PU0P",
+   "ath": 19,
+   "d": "#VL020LG0",
+   "dth": 19,
+   "dur": 111,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQCG2PQGR",
+   "ath": 19,
+   "d": "#YUCY2QGU",
+   "dth": 19,
+   "dur": 139,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28L9JQVL2",
+   "ath": 19,
+   "d": "#PLUUYLU0Q",
+   "dth": 19,
+   "dur": 125,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P29C8L8YG",
+   "ath": 19,
+   "d": "#LQ0C9202U",
+   "dth": 19,
+   "dur": 108,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUCY2QGU",
+   "ath": 19,
+   "d": "#8V2U2LYUC",
+   "dth": 19,
+   "dur": 118,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Sinan |",
@@ -96,12 +174,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261205T191540.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "я Русский(макс)",
@@ -195,13 +273,13 @@
    }
   ],
   "name": "ZΞUS",
-  "stars": 0,
+  "stars": 15,
   "tag": "#29VG998JP"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T191540.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2CQ99JQ"

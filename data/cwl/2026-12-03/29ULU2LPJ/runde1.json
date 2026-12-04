@@ -76,11 +76,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QYYPQCQ2V",
+   "ath": 19,
+   "d": "#9J9VQUGP",
+   "dth": 19,
+   "dur": 123,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9U90JCYL",
+   "ath": 19,
+   "d": "#99GC9P2PR",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JQ2GVR",
+   "ath": 19,
+   "d": "#QYYPQCQ2V",
+   "dth": 19,
+   "dur": 151,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC2C2080",
+   "ath": 19,
+   "d": "#U829C9QQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R2P9UL",
+   "ath": 19,
+   "d": "#8Q2GYYRJP",
+   "dth": 19,
+   "dur": 173,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J2UC0QYJ",
+   "ath": 19,
+   "d": "#LPYPYGLU2",
+   "dth": 19,
+   "dur": 145,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G8UV8CQU",
+   "ath": 19,
+   "d": "#282VRL88U",
+   "dth": 19,
+   "dur": 142,
+   "o": 14,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PJG89VPUP",
+   "ath": 19,
+   "d": "#CPQQ2RQ2",
+   "dth": 19,
+   "dur": 159,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8C9UV",
+   "ath": 19,
+   "d": "#2JQ2GVR",
+   "dth": 19,
+   "dur": 160,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9J8JJC0Q",
+   "ath": 19,
+   "d": "#209QRRRYY",
+   "dth": 19,
+   "dur": 137,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRYQUC0R",
+   "ath": 19,
+   "d": "#VL2Y2U08",
+   "dth": 19,
+   "dur": 156,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#282VRL88U",
+   "ath": 19,
+   "d": "#G9Y9G29Q",
+   "dth": 19,
+   "dur": 154,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J9VQUGP",
+   "ath": 19,
+   "d": "#8RL08QJY2",
+   "dth": 19,
+   "dur": 149,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89QL8JV",
+   "ath": 19,
+   "d": "#LGPP0C8PU",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL2Y2U08",
+   "ath": 19,
+   "d": "#GRYQUC0R",
+   "dth": 19,
+   "dur": 103,
+   "o": 22,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.533333333333335,
+  "destruction": 44.0,
   "members": [
    {
     "name": "Nils36",
@@ -174,12 +339,12 @@
    }
   ],
   "name": "Bergdrachen",
-  "stars": 7,
+  "stars": 16,
   "tag": "#29ULU2LPJ"
  },
  "end": "20261205T080104.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 97.4,
   "members": [
    {
     "name": "ime7ress",
@@ -273,7 +438,7 @@
    }
   ],
   "name": "An-Land",
-  "stars": 12,
+  "stars": 42,
   "tag": "#QCUUP8PQ"
  },
  "round": 1,

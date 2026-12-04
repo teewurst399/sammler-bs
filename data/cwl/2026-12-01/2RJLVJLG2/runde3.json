@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#C9YGGLVL",
+   "ath": 19,
+   "d": "#G9LU9G9G8",
+   "dth": 18,
+   "dur": 128,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYGYP88PL",
+   "ath": 16,
+   "d": "#G2GQCPV09",
+   "dth": 18,
+   "dur": 108,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPQGCJC92",
+   "ath": 17,
+   "d": "#GL20RC0RR",
+   "dth": 16,
+   "dur": 86,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "CrazySheep",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261205T191226.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "ACE",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "Headhunters",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2RL9P2UYR"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T191226.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYJUJVG0"

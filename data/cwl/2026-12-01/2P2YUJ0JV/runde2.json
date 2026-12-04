@@ -285,11 +285,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9V2C2R2RP",
+   "ath": 19,
+   "d": "#2PUYCLP9",
+   "dth": 19,
+   "dur": 144,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9UGR8VC",
+   "ath": 19,
+   "d": "#L0LY9YRJY",
+   "dth": 19,
+   "dur": 144,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JUUQ8CQU",
+   "ath": 19,
+   "d": "#C98J0UQ9",
+   "dth": 19,
+   "dur": 90,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 74.6,
+  "destruction": 81.26666666666667,
   "members": [
    {
     "name": "Mirage.PowerB",
@@ -383,12 +416,12 @@
    }
   ],
   "name": "Principality[3]",
-  "stars": 32,
+  "stars": 35,
   "tag": "#2P2YUJ0JV"
  },
  "end": "20261204T204041.000Z",
  "opponent": {
-  "destruction": 82.66666666666667,
+  "destruction": 96.0,
   "members": [
    {
     "name": "King18031983",
@@ -482,7 +515,7 @@
    }
   ],
   "name": "Ultimates",
-  "stars": 35,
+  "stars": 41,
   "tag": "#8U208GVY"
  },
  "round": 2,

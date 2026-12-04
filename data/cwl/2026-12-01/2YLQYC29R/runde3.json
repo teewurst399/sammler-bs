@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L9JL2P8LL",
+   "ath": 19,
+   "d": "#9GULPR0YY",
+   "dth": 19,
+   "dur": 173,
+   "o": 1,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.466666666666667,
   "members": [
    {
     "name": "sava",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2YLQYC29R"
  },
  "end": "20261205T194747.000Z",
@@ -128,6 +140,12 @@
     "th": 19
    },
    {
+    "name": "حر",
+    "pos": 20,
+    "tag": "#8UYQVU0PJ",
+    "th": 19
+   },
+   {
     "name": "الكوبرا$$$",
     "pos": 14,
     "tag": "#8UPLVYPLQ",
@@ -149,12 +167,6 @@
     "name": "X5〡CR7حسين عاشق",
     "pos": 8,
     "tag": "#2RCUR9J0Y",
-    "th": 19
-   },
-   {
-    "name": "AboMalik",
-    "pos": 9,
-    "tag": "#8CJLRP0GY",
     "th": 19
    },
    {
@@ -201,7 +213,7 @@
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T194747.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8YVGJ9YCC"

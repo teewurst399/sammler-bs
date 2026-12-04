@@ -296,11 +296,33 @@
    "p": 64,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#GU9GUJPJG",
+   "ath": 14,
+   "d": "#G8P80UCJ9",
+   "dth": 18,
+   "dur": 165,
+   "o": 28,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YCR800L9L",
+   "ath": 19,
+   "d": "#L2J29LLP2",
+   "dth": 19,
+   "dur": 169,
+   "o": 29,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 68.46666666666667,
+  "destruction": 73.46666666666667,
   "members": [
    {
     "name": "Mega |V",
@@ -394,12 +416,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 24,
+  "stars": 26,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261204T194734.000Z",
  "opponent": {
-  "destruction": 93.33333333333333,
+  "destruction": 98.46666666666667,
   "members": [
    {
     "name": "Amo Saleh",
@@ -493,13 +515,13 @@
    }
   ],
   "name": "IRAN CITY",
-  "stars": 42,
+  "stars": 44,
   "tag": "#2QYU9PLY2"
  },
  "round": 2,
  "season": "2026-12-01",
  "start": "20261203T194734.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLYV28V9"

@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8RUJQ2PUG",
+   "ath": 19,
+   "d": "#9J0R9UPYG",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQGLVPGVU",
+   "ath": 19,
+   "d": "#908C0R9PV",
+   "dth": 18,
+   "dur": 96,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGYGU0P28",
+   "ath": 18,
+   "d": "#LL08V2YV",
+   "dth": 19,
+   "dur": 103,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VR8J20LQ",
+   "ath": 19,
+   "d": "#YR0RJ2PPL",
+   "dth": 19,
+   "dur": 155,
+   "o": 4,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR0RJ2PPL",
+   "ath": 19,
+   "d": "#2QYL9CY2C",
+   "dth": 19,
+   "dur": 118,
+   "o": 5,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.666666666666666,
   "members": [
    {
     "name": "JonyNation",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2GLY98C9U"
  },
  "end": "20261205T191657.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.2,
   "members": [
    {
     "name": "⛩️Hay【ツ】Aksi⛩️",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "Freedom Warrior",
-  "stars": 0,
+  "stars": 7,
   "tag": "#QU2P02P"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T191657.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JRJ9PRL8"
