@@ -43,6 +43,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9QCGYLPQ0",
+   "ath": 19,
+   "d": "#GRR08G99P",
+   "dth": 19,
+   "dur": 129,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -146,7 +157,7 @@
  },
  "end": "20261204T194738.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Deepak",
@@ -240,7 +251,7 @@
    }
   ],
   "name": "Loyal",
-  "stars": 6,
+  "stars": 9,
   "tag": "#8G9Y0LGV"
  },
  "round": 2,

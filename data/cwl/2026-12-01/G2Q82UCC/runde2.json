@@ -131,11 +131,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G2VQRPVU",
+   "ath": 19,
+   "d": "#Y0PLCPUV",
+   "dth": 19,
+   "dur": 95,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8C82J80R",
+   "ath": 19,
+   "d": "#88G20VRQ",
+   "dth": 19,
+   "dur": 124,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ992P0LG",
+   "ath": 19,
+   "d": "#Q02UUU8JG",
+   "dth": 19,
+   "dur": 145,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 65.66666666666667,
+  "destruction": 72.33333333333333,
   "members": [
    {
     "name": "zeldaboat",
@@ -229,12 +262,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 29,
+  "stars": 32,
   "tag": "#G2Q82UCC"
  },
  "end": "20261204T200339.000Z",
  "opponent": {
-  "destruction": 12.6,
+  "destruction": 25.933333333333334,
   "members": [
    {
     "name": "IggI",
@@ -328,7 +361,7 @@
    }
   ],
   "name": "BB-DivisionOne",
-  "stars": 5,
+  "stars": 11,
   "tag": "#2C2RLLY08"
  },
  "round": 2,
