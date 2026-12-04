@@ -197,6 +197,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2YRYYRPPC",
+   "ath": 17,
+   "d": "#LCQUQQYYR",
+   "dth": 17,
+   "dur": 104,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQVGLCCVL",
+   "ath": 19,
+   "d": "#L8G0JPL9",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -300,7 +322,7 @@
  },
  "end": "20261204T190829.000Z",
  "opponent": {
-  "destruction": 58.13333333333333,
+  "destruction": 71.0,
   "members": [
    {
     "name": "Niggels",
@@ -394,7 +416,7 @@
    }
   ],
   "name": "Zoiglstubn",
-  "stars": 24,
+  "stars": 29,
   "tag": "#2QY9VQLYY"
  },
  "round": 2,
