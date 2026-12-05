@@ -1,0 +1,196 @@
+{
+ "attacks": [
+  {
+   "a": "#Y9Q2JUL9",
+   "ath": 19,
+   "d": "#L9PPVQVLG",
+   "dth": 19,
+   "dur": 137,
+   "o": 1,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QC2J8Y28P",
+   "ath": 19,
+   "d": "#Y9Q2JUL9",
+   "dth": 19,
+   "dur": 163,
+   "o": 2,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY90Y2L8G",
+   "ath": 19,
+   "d": "#QC2J8Y28P",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8CULP29PP",
+   "ath": 19,
+   "d": "#9JQ2PQV9G",
+   "dth": 19,
+   "dur": 120,
+   "o": 4,
+   "p": 46,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGYJ0CVGG",
+   "ath": 19,
+   "d": "#2QYQY990",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JQ2PQV9G",
+   "ath": 19,
+   "d": "#8CULP29PP",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 83,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2QYQY990",
+   "ath": 19,
+   "d": "#QGYJ0CVGG",
+   "dth": 19,
+   "dur": 152,
+   "o": 7,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJVPCJL2G",
+   "ath": 19,
+   "d": "#YY90Y2L8G",
+   "dth": 19,
+   "dur": 169,
+   "o": 8,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9PPVQVLG",
+   "ath": 19,
+   "d": "#2R9QQLJLU",
+   "dth": 19,
+   "dur": 167,
+   "o": 9,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R9QQLJLU",
+   "ath": 19,
+   "d": "#QJVPCJL2G",
+   "dth": 19,
+   "dur": 126,
+   "o": 10,
+   "p": 58,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 80.6,
+  "members": [
+   {
+    "name": "Paul",
+    "pos": 4,
+    "tag": "#YY90Y2L8G",
+    "th": 19
+   },
+   {
+    "name": "ARTHUR",
+    "pos": 2,
+    "tag": "#9JQ2PQV9G",
+    "th": 19
+   },
+   {
+    "name": "SRG⭐️Gary",
+    "pos": 3,
+    "tag": "#2QYQY990",
+    "th": 19
+   },
+   {
+    "name": "BoaJunge",
+    "pos": 1,
+    "tag": "#Y9Q2JUL9",
+    "th": 19
+   },
+   {
+    "name": "EweVFX",
+    "pos": 5,
+    "tag": "#2R9QQLJLU",
+    "th": 19
+   }
+  ],
+  "name": "EiS❄️eSports",
+  "stars": 9,
+  "tag": "#2J9PGP0QQ"
+ },
+ "end": "20261205T195321.000Z",
+ "opponent": {
+  "destruction": 67.6,
+  "members": [
+   {
+    "name": "Foxii❤️GØG™",
+    "pos": 1,
+    "tag": "#QC2J8Y28P",
+    "th": 19
+   },
+   {
+    "name": "Sieglinde",
+    "pos": 4,
+    "tag": "#L9PPVQVLG",
+    "th": 19
+   },
+   {
+    "name": "GØG⚡️Pasiiiiert",
+    "pos": 3,
+    "tag": "#8CULP29PP",
+    "th": 19
+   },
+   {
+    "name": "callas99",
+    "pos": 2,
+    "tag": "#QJVPCJL2G",
+    "th": 19
+   },
+   {
+    "name": "TTV⚔️KeyXard⚔️",
+    "pos": 5,
+    "tag": "#QGYJ0CVGG",
+    "th": 19
+   }
+  ],
+  "name": "Golem Academy",
+  "stars": 8,
+  "tag": "#2ULUCJJCQ"
+ },
+ "start": "20261205T190821.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
