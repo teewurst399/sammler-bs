@@ -1,0 +1,117 @@
+{
+ "attacks": [
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#98CQGPPVY",
+   "dth": 19,
+   "dur": 103,
+   "o": 1,
+   "p": 58,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#880Y0GJQ2",
+   "dth": 19,
+   "dur": 178,
+   "o": 2,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98CQGPPVY",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 163,
+   "o": 3,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGVVUCCP",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 153,
+   "o": 4,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#880Y0GJQ2",
+   "ath": 19,
+   "d": "#22UUU0VCR",
+   "dth": 19,
+   "dur": 166,
+   "o": 5,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 47.0,
+  "members": [
+   {
+    "name": "LUX itzzzhenri",
+    "pos": 1,
+    "tag": "#Q08QVYL9",
+    "th": 19
+   },
+   {
+    "name": "Black Fire",
+    "pos": 2,
+    "tag": "#Q0PUJRQ9",
+    "th": 19
+   },
+   {
+    "name": "LUX Phryski",
+    "pos": 3,
+    "tag": "#22UUU0VCR",
+    "th": 19
+   }
+  ],
+  "name": "PulseAcceptance",
+  "stars": 4,
+  "tag": "#R9PVV088"
+ },
+ "end": "20261205T231324.000Z",
+ "opponent": {
+  "destruction": 83.666664,
+  "members": [
+   {
+    "name": "Lv.96 Alex",
+    "pos": 2,
+    "tag": "#98CQGPPVY",
+    "th": 19
+   },
+   {
+    "name": "SG Alex",
+    "pos": 1,
+    "tag": "#880Y0GJQ2",
+    "th": 19
+   },
+   {
+    "name": "Lv.77 Alex",
+    "pos": 3,
+    "tag": "#QGVVUCCP",
+    "th": 19
+   }
+  ],
+  "name": "Axia Power",
+  "stars": 6,
+  "tag": "#P22PJYVR"
+ },
+ "start": "20261205T225824.000Z",
+ "state": "inWar",
+ "teamSize": 3,
+ "type": "krieg"
+}
