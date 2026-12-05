@@ -296,11 +296,33 @@
    "p": 97,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#PQCYQVCP8",
+   "dth": 19,
+   "dur": 93,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P00RLV9Q",
+   "ath": 19,
+   "d": "#PQ2G98L2",
+   "dth": 19,
+   "dur": 135,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 72.93333333333334,
+  "destruction": 86.26666666666667,
   "members": [
    {
     "name": "s3m",
@@ -394,7 +416,7 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 29,
+  "stars": 35,
   "tag": "#Y898LCJ0"
  },
  "end": "20261205T080101.000Z",

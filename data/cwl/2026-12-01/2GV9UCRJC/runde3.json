@@ -131,6 +131,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LJC99Q9G9",
+   "ath": 19,
+   "d": "#VQR2Q9L",
+   "dth": 15,
+   "dur": 132,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -234,7 +245,7 @@
  },
  "end": "20261205T195120.000Z",
  "opponent": {
-  "destruction": 53.333333333333336,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Wuchtsau",
@@ -328,7 +339,7 @@
    }
   ],
   "name": "Kämpferherz",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2LQYR0UGR"
  },
  "round": 3,
