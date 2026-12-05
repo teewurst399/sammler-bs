@@ -87,11 +87,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#88G20VRQ",
+   "ath": 19,
+   "d": "#9C9QY8Y2V",
+   "dth": 19,
+   "dur": 117,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VCRU2YCU",
+   "ath": 19,
+   "d": "#89YQCYQVV",
+   "dth": 19,
+   "dur": 139,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YULUJ0QY",
+   "ath": 19,
+   "d": "#80J9P8YQV",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.533333333333335,
+  "destruction": 33.2,
   "members": [
    {
     "name": "zeldaboat",
@@ -185,12 +218,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 10,
+  "stars": 13,
   "tag": "#G2Q82UCC"
  },
  "end": "20261206T200619.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 39.86666666666667,
   "members": [
    {
     "name": "Mr.Hoid",
@@ -284,7 +317,7 @@
    }
   ],
   "name": "Best of HUNGARY",
-  "stars": 12,
+  "stars": 17,
   "tag": "#9V8JRVGQ"
  },
  "round": 4,

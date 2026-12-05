@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#JUUQ8CQU",
+   "ath": 19,
+   "d": "#8U0PPQCL",
+   "dth": 19,
+   "dur": 85,
+   "o": 1,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 4.733333333333333,
   "members": [
    {
     "name": "Mirage.PowerB",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Principality[3]",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2P2YUJ0JV"
  },
  "end": "20261206T212842.000Z",
@@ -201,7 +213,7 @@
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T212842.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU8C0YRR"
