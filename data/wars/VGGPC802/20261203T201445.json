@@ -505,11 +505,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2V2U22R2",
+   "ath": 19,
+   "d": "#LCULRP8GY",
+   "dth": 19,
+   "dur": 147,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V2U22R2",
+   "ath": 19,
+   "d": "#Q88QL8YVV",
+   "dth": 19,
+   "dur": 180,
+   "o": 48,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 31.625,
+  "destruction": 32.0,
   "members": [
    {
     "name": "Sinan |",
@@ -753,7 +775,7 @@
    }
   ],
   "name": "RAINBOW",
-  "stars": 35,
+  "stars": 36,
   "tag": "#VGGPC802"
  },
  "end": "20261205T191445.000Z",

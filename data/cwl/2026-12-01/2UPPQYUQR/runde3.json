@@ -263,11 +263,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8RP88PV2U",
+   "ath": 19,
+   "d": "#YYL9JPYP9",
+   "dth": 19,
+   "dur": 138,
+   "o": 25,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPRQ88RP8",
+   "ath": 19,
+   "d": "#2RJ9P0GP2",
+   "dth": 19,
+   "dur": 100,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JRP2JU09",
+   "ath": 19,
+   "d": "#PVYU299J8",
+   "dth": 19,
+   "dur": 167,
+   "o": 27,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 93.33333333333333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "sasuke",
@@ -361,12 +394,12 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 42,
+  "stars": 45,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261205T093046.000Z",
  "opponent": {
-  "destruction": 63.333333333333336,
+  "destruction": 74.26666666666667,
   "members": [
    {
     "name": "altrin venu",
@@ -460,7 +493,7 @@
    }
   ],
   "name": "Villan Gang",
-  "stars": 27,
+  "stars": 31,
   "tag": "#G0RR22L8"
  },
  "round": 3,
