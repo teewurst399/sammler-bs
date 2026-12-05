@@ -274,11 +274,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RYP0989G",
+   "ath": 18,
+   "d": "#GPQJC209Y",
+   "dth": 16,
+   "dur": 120,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL20RC0RR",
+   "ath": 16,
+   "d": "#9J8VQCV0V",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 73.66666666666667,
+  "destruction": 80.06666666666666,
   "members": [
    {
     "name": "CrazySheep",
@@ -372,12 +394,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 30,
+  "stars": 32,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261205T191226.000Z",
  "opponent": {
-  "destruction": 86.66666666666667,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "ACE",
@@ -471,7 +493,7 @@
    }
   ],
   "name": "Headhunters",
-  "stars": 39,
+  "stars": 42,
   "tag": "#2RL9P2UYR"
  },
  "round": 3,

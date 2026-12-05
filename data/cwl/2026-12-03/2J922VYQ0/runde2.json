@@ -142,11 +142,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y8UUY2QY",
+   "ath": 19,
+   "d": "#28QVY9GLP",
+   "dth": 19,
+   "dur": 131,
+   "o": 14,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RCUJR0PJ",
+   "ath": 19,
+   "d": "#VGQCY8C9",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R9UY0V8Q",
+   "ath": 19,
+   "d": "#92PR0RYG8",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 45.2,
+  "destruction": 57.266666666666666,
   "members": [
    {
     "name": "Wolfsflow",
@@ -240,12 +273,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 19,
+  "stars": 23,
   "tag": "#2J922VYQ0"
  },
  "end": "20261206T080111.000Z",
  "opponent": {
-  "destruction": 39.86666666666667,
+  "destruction": 45.8,
   "members": [
    {
     "name": "៚L.4.P៚ Leap",
@@ -339,7 +372,7 @@
    }
   ],
   "name": "War Zone",
-  "stars": 17,
+  "stars": 19,
   "tag": "#2YCG0RRC9"
  },
  "round": 2,

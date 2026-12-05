@@ -153,11 +153,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8UUYJR9V",
+   "ath": 19,
+   "d": "#QPL29G0",
+   "dth": 19,
+   "dur": 144,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y02C8L0L",
+   "ath": 19,
+   "d": "#P028JUR9P",
+   "dth": 19,
+   "dur": 108,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 66.33333333333333,
+  "destruction": 79.66666666666667,
   "members": [
    {
     "name": "MM88",
@@ -251,7 +273,7 @@
    }
   ],
   "name": "Mighty Knights",
-  "stars": 28,
+  "stars": 34,
   "tag": "#2JY8GJGLC"
  },
  "end": "20261206T091427.000Z",
