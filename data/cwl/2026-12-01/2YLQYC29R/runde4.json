@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#RGQGL888",
+   "ath": 19,
+   "d": "#GRR08G99P",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8PCY8PC",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 114,
+   "o": 2,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#RGQGL888",
+   "dth": 19,
+   "dur": 149,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "sava",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2YLQYC29R"
  },
  "end": "20261206T194819.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.2,
   "members": [
    {
     "name": "Burak",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "KARAOĞLAN",
-  "stars": 0,
+  "stars": 4,
   "tag": "#YGVGUY9L"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T194819.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8YVJV00UR"

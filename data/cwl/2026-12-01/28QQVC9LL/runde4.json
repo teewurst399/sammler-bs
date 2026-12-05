@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LG98LG9LP",
+   "ath": 19,
+   "d": "#QGCGRPYPY",
+   "dth": 19,
+   "dur": 148,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGCGRPYPY",
+   "ath": 19,
+   "d": "#9J802R09V",
+   "dth": 19,
+   "dur": 160,
+   "o": 2,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9RVU9P9RR",
+   "ath": 19,
+   "d": "#YQPL9PJRJ",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VRJCULV9",
+   "ath": 19,
+   "d": "#RGU82RQG",
+   "dth": 19,
+   "dur": 140,
+   "o": 4,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUGLQYGC2",
+   "ath": 19,
+   "d": "#P0QRCQQ2",
+   "dth": 19,
+   "dur": 122,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.2,
   "members": [
    {
     "name": "McTannizapf",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 0,
+  "stars": 2,
   "tag": "#28QQVC9LL"
  },
  "end": "20261206T190909.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.0,
   "members": [
    {
     "name": "¥=¥=¥=¥=¥=¥=¥=¥",
@@ -195,7 +251,7 @@
    }
   ],
   "name": "IMPERIO JL",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2QL08YQPC"
  },
  "round": 4,

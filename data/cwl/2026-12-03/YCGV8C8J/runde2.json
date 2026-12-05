@@ -197,11 +197,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20LCLC28Y",
+   "ath": 19,
+   "d": "#9JRLVU0P0",
+   "dth": 19,
+   "dur": 134,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C98V0YJL",
+   "ath": 19,
+   "d": "#LGV90U20L",
+   "dth": 19,
+   "dur": 97,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYJYLYPP",
+   "ath": 19,
+   "d": "#LUJQP02RV",
+   "dth": 19,
+   "dur": 96,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 47.93333333333333,
+  "destruction": 67.93333333333334,
   "members": [
    {
     "name": "DIMITRIS",
@@ -295,7 +328,7 @@
    }
   ],
   "name": "Sky Moon",
-  "stars": 20,
+  "stars": 29,
   "tag": "#YCGV8C8J"
  },
  "end": "20261206T080109.000Z",

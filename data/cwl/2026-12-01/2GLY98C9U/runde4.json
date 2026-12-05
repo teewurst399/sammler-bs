@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G9VURYQLL",
+   "ath": 19,
+   "d": "#LYPLRGLQ",
+   "dth": 19,
+   "dur": 95,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPQYVVY2R",
+   "ath": 19,
+   "d": "#9J0R9UPYG",
+   "dth": 19,
+   "dur": 126,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8UPU0028",
+   "ath": 19,
+   "d": "#GY28YLCVP",
+   "dth": 19,
+   "dur": 103,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +135,7 @@
  },
  "end": "20261206T191703.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "phongtran",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "Sen",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2LRV0UP0Q"
  },
  "round": 4,

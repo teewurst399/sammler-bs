@@ -307,6 +307,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#V0Y8QG29",
+   "ath": 16,
+   "d": "#R9P9P9GJU",
+   "dth": 13,
+   "dur": 62,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -410,7 +421,7 @@
  },
  "end": "20261205T195120.000Z",
  "opponent": {
-  "destruction": 89.86666666666666,
+  "destruction": 96.53333333333333,
   "members": [
    {
     "name": "Wuchtsau",
@@ -504,13 +515,13 @@
    }
   ],
   "name": "Kämpferherz",
-  "stars": 39,
+  "stars": 42,
   "tag": "#2LQYR0UGR"
  },
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T195120.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLG9L0U2"
