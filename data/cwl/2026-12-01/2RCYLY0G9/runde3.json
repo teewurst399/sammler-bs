@@ -307,11 +307,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8LU0PVPLU",
+   "ath": 19,
+   "d": "#PCQY0QYCG",
+   "dth": 19,
+   "dur": 153,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9G8YU28R",
+   "ath": 19,
+   "d": "#YL0UL009Q",
+   "dth": 19,
+   "dur": 96,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 86.66666666666667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Telogodok",
@@ -405,7 +427,7 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 39,
+  "stars": 45,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261205T143521.000Z",
