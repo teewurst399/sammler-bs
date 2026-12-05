@@ -43,11 +43,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#80CRJ0LQ0",
+   "ath": 18,
+   "d": "#2PLPGCQYL",
+   "dth": 19,
+   "dur": 152,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Mirage.PowerB",
@@ -141,7 +152,7 @@
    }
   ],
   "name": "Principality[3]",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2P2YUJ0JV"
  },
  "end": "20261205T212731.000Z",
