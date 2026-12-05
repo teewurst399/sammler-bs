@@ -241,6 +241,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9PLU9GQQ",
+   "ath": 19,
+   "d": "#80J9P8YQV",
+   "dth": 19,
+   "dur": 103,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPYL9P80V",
+   "ath": 19,
+   "d": "#89YQCYQVV",
+   "dth": 19,
+   "dur": 144,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -344,7 +366,7 @@
  },
  "end": "20261205T200348.000Z",
  "opponent": {
-  "destruction": 46.666666666666664,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Fabi",
@@ -438,7 +460,7 @@
    }
   ],
   "name": "Farmzone",
-  "stars": 21,
+  "stars": 27,
   "tag": "#YUV98J88"
  },
  "round": 3,

@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QGY9Y80GY",
+   "ath": 19,
+   "d": "#QL0R89VP9",
+   "dth": 18,
+   "dur": 177,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9G8YU28R",
+   "ath": 19,
+   "d": "#Q2RLLPLYL",
+   "dth": 19,
+   "dur": 117,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGCYRL8G",
+   "ath": 19,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 123,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Telogodok",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261206T143532.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "⚡️Outis⚡️",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "USE CODE:Mills",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2RJPJVL98"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T143532.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU00JQ90"
