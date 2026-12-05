@@ -21,6 +21,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LUGPV9PRR",
+   "ath": 19,
+   "d": "#PPYR8VC2R",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYL8RGR0V",
+   "ath": 19,
+   "d": "#LLQ8CU2V0",
+   "dth": 19,
+   "dur": 143,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y2R2GL9Q",
+   "ath": 19,
+   "d": "#GGR0RL8C",
+   "dth": 19,
+   "dur": 124,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -124,7 +157,7 @@
  },
  "end": "20261206T080111.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.866666666666667,
   "members": [
    {
     "name": "៚L.4.P៚ Leap",
@@ -218,7 +251,7 @@
    }
   ],
   "name": "War Zone",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2YCG0RRC9"
  },
  "round": 2,

@@ -32,11 +32,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U02QVYCJ",
+   "ath": 19,
+   "d": "#8JYCGQJPP",
+   "dth": 19,
+   "dur": 123,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0RP02CYV",
+   "ath": 19,
+   "d": "#LVQYJCCUU",
+   "dth": 19,
+   "dur": 136,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q82UJJUGG",
+   "ath": 19,
+   "d": "#8QR9PQVV0",
+   "dth": 19,
+   "dur": 100,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9C2JLYC9V",
+   "ath": 18,
+   "d": "#LU2Q29Q2P",
+   "dth": 19,
+   "dur": 103,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G98229JQ",
+   "ath": 19,
+   "d": "#8V228PGYY",
+   "dth": 19,
+   "dur": 147,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVQYJCCUU",
+   "ath": 19,
+   "d": "#QLGLPLYGQ",
+   "dth": 19,
+   "dur": 153,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#V2890JVR",
+   "ath": 19,
+   "d": "#J9JQ2U92",
+   "dth": 18,
+   "dur": 180,
+   "o": 10,
+   "p": 89,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#89YRLCU0",
+   "ath": 18,
+   "d": "#GCRY9CJ99",
+   "dth": 19,
+   "dur": 106,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR8UGJLRQ",
+   "ath": 19,
+   "d": "#GRCRCY20",
+   "dth": 19,
+   "dur": 177,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 39.266666666666666,
   "members": [
    {
     "name": "Grand Champion",
@@ -130,12 +229,12 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 0,
+  "stars": 16,
   "tag": "#2RLULP90R"
  },
  "end": "20261206T111851.000Z",
  "opponent": {
-  "destruction": 18.666666666666668,
+  "destruction": 38.666666666666664,
   "members": [
    {
     "name": "MATTE",
@@ -229,7 +328,7 @@
    }
   ],
   "name": "Stardew",
-  "stars": 8,
+  "stars": 17,
   "tag": "#2JJC00JLP"
  },
  "round": 4,
