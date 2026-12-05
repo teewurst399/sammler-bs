@@ -43,11 +43,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PCYLUQJQ",
+   "ath": 19,
+   "d": "#RUJCPV2",
+   "dth": 19,
+   "dur": 151,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9L9LYL2P",
+   "ath": 19,
+   "d": "#GJQYYUR8V",
+   "dth": 19,
+   "dur": 113,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "McTannizapf",
@@ -141,12 +163,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 0,
+  "stars": 3,
   "tag": "#28QQVC9LL"
  },
  "end": "20261205T190859.000Z",
  "opponent": {
-  "destruction": 23.133333333333333,
+  "destruction": 29.8,
   "members": [
    {
     "name": "MasterMudbutt",
@@ -240,7 +262,7 @@
    }
   ],
   "name": "Black and White",
-  "stars": 9,
+  "stars": 12,
   "tag": "#2GYCLYJRV"
  },
  "round": 3,
