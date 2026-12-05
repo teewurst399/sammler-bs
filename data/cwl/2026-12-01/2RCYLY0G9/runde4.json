@@ -131,11 +131,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#900CV9RC2",
+   "ath": 19,
+   "d": "#2JRQ208PG",
+   "dth": 19,
+   "dur": 138,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JU92VR2L",
+   "ath": 19,
+   "d": "#Q9G8YU28R",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLCYCGUU",
+   "ath": 19,
+   "d": "#QGY9Y80GY",
+   "dth": 19,
+   "dur": 139,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 45.333333333333336,
+  "destruction": 58.666666666666664,
   "members": [
    {
     "name": "Telogodok",
@@ -229,12 +262,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 19,
+  "stars": 25,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261206T143532.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 39.0,
   "members": [
    {
     "name": "⚡️Outis⚡️",
@@ -328,7 +361,7 @@
    }
   ],
   "name": "USE CODE:Mills",
-  "stars": 15,
+  "stars": 17,
   "tag": "#2RJPJVL98"
  },
  "round": 4,

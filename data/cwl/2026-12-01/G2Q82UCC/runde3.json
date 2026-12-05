@@ -263,6 +263,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8QU98PCRG",
+   "ath": 19,
+   "d": "#8LRJ8UQ2Y",
+   "dth": 19,
+   "dur": 89,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -366,7 +377,7 @@
  },
  "end": "20261205T200348.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 66.66666666666667,
   "members": [
    {
     "name": "Fabi",
@@ -460,7 +471,7 @@
    }
   ],
   "name": "Farmzone",
-  "stars": 27,
+  "stars": 30,
   "tag": "#YUV98J88"
  },
  "round": 3,

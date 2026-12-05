@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YQ8GQJUGU",
+   "ath": 12,
+   "d": "#9LU92C9LP",
+   "dth": 14,
+   "dur": 51,
+   "o": 1,
+   "p": 19,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#QQGPYJQQP",
+   "ath": 18,
+   "d": "#G8YG2JQ99",
+   "dth": 16,
+   "dur": 151,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RQ2JCVJG",
+   "ath": 19,
+   "d": "#Q8GRL2QVJ",
+   "dth": 17,
+   "dur": 86,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 1.2666666666666666,
   "members": [
    {
     "name": "Tyy ıv",
@@ -101,7 +135,7 @@
  },
  "end": "20261206T161408.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Mikel @",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "God of war",
-  "stars": 0,
+  "stars": 6,
   "tag": "#GQPUQYPJ"
  },
  "round": 3,

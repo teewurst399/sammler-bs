@@ -10,11 +10,110 @@
    "p": 54,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#G8G00PG9Q",
+   "dth": 19,
+   "dur": 153,
+   "o": 2,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#88LUR8JGV",
+   "ath": 19,
+   "d": "#22VLVRYR",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9CUY2LR8J",
+   "ath": 19,
+   "d": "#82UVUYP0J",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 58,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0PUJRQ9",
+   "ath": 19,
+   "d": "#2R8UQJQRL",
+   "dth": 19,
+   "dur": 176,
+   "o": 5,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22VLVRYR",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 128,
+   "o": 6,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#82UVUYP0J",
+   "ath": 19,
+   "d": "#9R0GCVPC8",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9R0GCVPC8",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#9CUY2LR8J",
+   "dth": 19,
+   "dur": 134,
+   "o": 9,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G8G00PG9Q",
+   "ath": 19,
+   "d": "#88LUR8JGV",
+   "dth": 19,
+   "dur": 178,
+   "o": 10,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 82.2,
   "members": [
    {
     "name": "LUX Vlad",
@@ -48,12 +147,12 @@
    }
   ],
   "name": "LuxA Esports",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2QQ8P2QUR"
  },
  "end": "20261205T165059.000Z",
  "opponent": {
-  "destruction": 10.8,
+  "destruction": 65.4,
   "members": [
    {
     "name": "JOKER99",
@@ -87,11 +186,11 @@
    }
   ],
   "name": "LSAD",
-  "stars": 2,
+  "stars": 10,
   "tag": "#2CQ80YL0C"
  },
  "start": "20261205T160559.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 5,
  "type": "krieg"
 }
