@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YVV8Y8UP",
+   "ath": 19,
+   "d": "#9Q8YC20P",
+   "dth": 19,
+   "dur": 164,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYCQU9YG",
+   "ath": 18,
+   "d": "#GC0L2VP20",
+   "dth": 19,
+   "dur": 129,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Lordina Emma",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 0,
+  "stars": 3,
   "tag": "#9JCUUP90"
  },
  "end": "20261206T202824.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "⭐️Léca⭐️",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "French War 2",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QYVRCQPG"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T202824.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QC2UPJUY"

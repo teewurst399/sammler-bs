@@ -65,11 +65,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9P880J2P",
+   "ath": 19,
+   "d": "#9PYJ2JL0",
+   "dth": 19,
+   "dur": 144,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYPJPGR00",
+   "ath": 19,
+   "d": "#PQ0U2292P",
+   "dth": 19,
+   "dur": 140,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPPRUGPR",
+   "ath": 19,
+   "d": "#98GV90GCV",
+   "dth": 19,
+   "dur": 175,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "WB Teewurst",
@@ -163,12 +196,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2LCGGC22L"
  },
  "end": "20261206T191513.000Z",
  "opponent": {
-  "destruction": 25.8,
+  "destruction": 32.46666666666667,
   "members": [
    {
     "name": "Fusion:)",
@@ -262,7 +295,7 @@
    }
   ],
   "name": "SILENT ARMY",
-  "stars": 10,
+  "stars": 13,
   "tag": "#Q9PYCCY"
  },
  "round": 4,
