@@ -65,11 +65,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PUPC0J2G8",
+   "ath": 19,
+   "d": "#LU8PJGQCL",
+   "dth": 19,
+   "dur": 142,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CLPP9VQ",
+   "ath": 19,
+   "d": "#899JYQ9V0",
+   "dth": 19,
+   "dur": 142,
+   "o": 8,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LY8002JP",
+   "ath": 19,
+   "d": "#8CLPP9VQ",
+   "dth": 19,
+   "dur": 150,
+   "o": 9,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QCUQ8VU0",
+   "ath": 19,
+   "d": "#2QULVPC0",
+   "dth": 19,
+   "dur": 144,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QULVPC0",
+   "ath": 19,
+   "d": "#2PCCPUL9Q",
+   "dth": 19,
+   "dur": 129,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LJ0QJUJ",
+   "ath": 19,
+   "d": "#9QCUQ8VU0",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 32.93333333333333,
   "members": [
    {
     "name": "•Paddyson•",
@@ -163,12 +229,12 @@
    }
   ],
   "name": "Konvergenz",
-  "stars": 6,
+  "stars": 13,
   "tag": "#2Q8G2QR2V"
  },
  "end": "20261206T080110.000Z",
  "opponent": {
-  "destruction": 26.666666666666668,
+  "destruction": 46.266666666666666,
   "members": [
    {
     "name": "BambleBee⚡️",
@@ -262,7 +328,7 @@
    }
   ],
   "name": "KG FOREVER",
-  "stars": 12,
+  "stars": 20,
   "tag": "#P9LCQPYV"
  },
  "round": 2,

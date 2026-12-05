@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Q9P2RQRR",
+   "ath": 19,
+   "d": "#PGVLCGYG",
+   "dth": 19,
+   "dur": 126,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8VQPJU",
+   "ath": 19,
+   "d": "#9CRRV8YJG",
+   "dth": 19,
+   "dur": 127,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLCUUC9",
+   "ath": 19,
+   "d": "#2RVPV8QP2",
+   "dth": 19,
+   "dur": 145,
+   "o": 3,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "DIMITRIS",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Sky Moon",
-  "stars": 0,
+  "stars": 3,
   "tag": "#YCGV8C8J"
  },
  "end": "20261206T080109.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.333333333333334,
   "members": [
    {
     "name": "♡イキイキしたこたん♡",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "ひとりはみんなのために。",
-  "stars": 0,
+  "stars": 5,
   "tag": "#8Y88C0PU"
  },
  "round": 2,

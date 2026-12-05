@@ -1,0 +1,295 @@
+{
+ "attacks": [
+  {
+   "a": "#PVYU299J8",
+   "ath": 19,
+   "d": "#99V8G9G2Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0CQCPPRP",
+   "ath": 19,
+   "d": "#99V8G9G2Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 36,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#PVYU299J8",
+   "ath": 19,
+   "d": "#YU8UJ8YY9",
+   "dth": 19,
+   "dur": 131,
+   "o": 3,
+   "p": 63,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#99V8G9G2Y",
+   "dth": 19,
+   "dur": 91,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#YU8UJ8YY9",
+   "dth": 19,
+   "dur": 117,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LR2UPPP9",
+   "ath": 18,
+   "d": "#YVL29LQQJ",
+   "dth": 18,
+   "dur": 153,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU8UJ8YY9",
+   "ath": 19,
+   "d": "#PVYU299J8",
+   "dth": 19,
+   "dur": 102,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU8UJ8YY9",
+   "ath": 19,
+   "d": "#9YCLYPQ89",
+   "dth": 19,
+   "dur": 121,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8P80L9UR",
+   "ath": 18,
+   "d": "#8LR2UPPP9",
+   "dth": 18,
+   "dur": 164,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8P80L9UR",
+   "ath": 18,
+   "d": "#G0CQCPPRP",
+   "dth": 19,
+   "dur": 161,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVL29LQQJ",
+   "ath": 18,
+   "d": "#9YCLYPQ89",
+   "dth": 19,
+   "dur": 128,
+   "o": 11,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVL29LQQJ",
+   "ath": 18,
+   "d": "#9UCJPUUR2",
+   "dth": 18,
+   "dur": 112,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LR2UPPP9",
+   "ath": 18,
+   "d": "#Q8P80L9UR",
+   "dth": 18,
+   "dur": 139,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0CQCPPRP",
+   "ath": 19,
+   "d": "#9J228R0J8",
+   "dth": 19,
+   "dur": 116,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99V8G9G2Y",
+   "ath": 19,
+   "d": "#9YCLYPQ89",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UCJPUUR2",
+   "ath": 18,
+   "d": "#YU8UJ8YY9",
+   "dth": 19,
+   "dur": 95,
+   "o": 16,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCJPUUR2",
+   "ath": 18,
+   "d": "#99V8G9G2Y",
+   "dth": 19,
+   "dur": 81,
+   "o": 17,
+   "p": 53,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9J228R0J8",
+   "ath": 19,
+   "d": "#9YCLYPQ89",
+   "dth": 19,
+   "dur": 38,
+   "o": 18,
+   "p": 24,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J228R0J8",
+   "ath": 19,
+   "d": "#PVYU299J8",
+   "dth": 19,
+   "dur": 30,
+   "o": 19,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "sasuke",
+    "pos": 3,
+    "tag": "#G0CQCPPRP",
+    "th": 19
+   },
+   {
+    "name": "pearce epic 2",
+    "pos": 4,
+    "tag": "#8LR2UPPP9",
+    "th": 18
+   },
+   {
+    "name": "LIU KANG",
+    "pos": 5,
+    "tag": "#9UCJPUUR2",
+    "th": 18
+   },
+   {
+    "name": "**PREDATOR**",
+    "pos": 1,
+    "tag": "#9YCLYPQ89",
+    "th": 19
+   },
+   {
+    "name": "Clasher",
+    "pos": 2,
+    "tag": "#PVYU299J8",
+    "th": 19
+   }
+  ],
+  "name": "side war",
+  "stars": 15,
+  "tag": "#2RV2L9VPG"
+ },
+ "end": "20261205T093728.000Z",
+ "opponent": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "Jack",
+    "pos": 5,
+    "tag": "#Q8P80L9UR",
+    "th": 18
+   },
+   {
+    "name": "TWOB AdiNova",
+    "pos": 4,
+    "tag": "#YVL29LQQJ",
+    "th": 18
+   },
+   {
+    "name": "arun",
+    "pos": 1,
+    "tag": "#YU8UJ8YY9",
+    "th": 19
+   },
+   {
+    "name": "guardian",
+    "pos": 3,
+    "tag": "#9J228R0J8",
+    "th": 19
+   },
+   {
+    "name": "RAYYY ✨",
+    "pos": 2,
+    "tag": "#99V8G9G2Y",
+    "th": 19
+   }
+  ],
+  "name": "THINKERS",
+  "stars": 15,
+  "tag": "#2GRR2VVRG"
+ },
+ "start": "20261204T093728.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}
