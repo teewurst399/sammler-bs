@@ -32,11 +32,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G02YPJ2Q0",
+   "ath": 19,
+   "d": "#22LL2QJ8V",
+   "dth": 19,
+   "dur": 145,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99GGUGU0V",
+   "ath": 19,
+   "d": "#992092UQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8YJP9CGJR",
+   "ath": 19,
+   "d": "#980QPUR8P",
+   "dth": 19,
+   "dur": 97,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LUP20UC9",
+   "ath": 19,
+   "d": "#8YJP9CGJR",
+   "dth": 19,
+   "dur": 156,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#980QPUR8P",
+   "ath": 19,
+   "d": "#R8GU00J",
+   "dth": 19,
+   "dur": 159,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2GGC2CR",
+   "ath": 19,
+   "d": "#VCG888UC",
+   "dth": 19,
+   "dur": 138,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YCVP0LCY",
+   "ath": 19,
+   "d": "#8PVP2PQ0P",
+   "dth": 19,
+   "dur": 143,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PVP2PQ0P",
+   "ath": 19,
+   "d": "#8JQU8GP0P",
+   "dth": 19,
+   "dur": 110,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22LL2QJ8V",
+   "ath": 19,
+   "d": "#G02YPJ2Q0",
+   "dth": 19,
+   "dur": 118,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 45.333333333333336,
   "members": [
    {
     "name": "Telogodok",
@@ -130,12 +229,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 3,
+  "stars": 19,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261206T143532.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "⚡️Outis⚡️",
@@ -229,7 +328,7 @@
    }
   ],
   "name": "USE CODE:Mills",
-  "stars": 6,
+  "stars": 15,
   "tag": "#2RJPJVL98"
  },
  "round": 4,

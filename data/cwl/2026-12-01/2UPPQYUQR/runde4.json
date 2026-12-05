@@ -1,8 +1,185 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#PC9CGCY2Y",
+   "dth": 19,
+   "dur": 86,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCJPUUR2",
+   "ath": 18,
+   "d": "#YJ9RGLJPG",
+   "dth": 19,
+   "dur": 114,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQ2CCQR8G",
+   "ath": 19,
+   "d": "#9YCLYPQ89",
+   "dth": 19,
+   "dur": 74,
+   "o": 3,
+   "p": 60,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJ9RGLJPG",
+   "ath": 19,
+   "d": "#8022QCQQR",
+   "dth": 19,
+   "dur": 78,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC9CGCY2Y",
+   "ath": 19,
+   "d": "#YL8JQJYJY",
+   "dth": 19,
+   "dur": 126,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9JU8VRPG",
+   "ath": 19,
+   "d": "#PVYU299J8",
+   "dth": 19,
+   "dur": 108,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J22V9CCQ",
+   "ath": 19,
+   "d": "#LRQUP0JJQ",
+   "dth": 18,
+   "dur": 87,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VL80GLC",
+   "ath": 19,
+   "d": "#9QVCR20GC",
+   "dth": 18,
+   "dur": 133,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRPRGG0CQ",
+   "ath": 18,
+   "d": "#GPQURJU22",
+   "dth": 18,
+   "dur": 144,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0CQCPPRP",
+   "ath": 19,
+   "d": "#G9G9LY9VV",
+   "dth": 19,
+   "dur": 109,
+   "o": 10,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGCYVRJ0V",
+   "ath": 19,
+   "d": "#Q2R0CY8V9",
+   "dth": 19,
+   "dur": 106,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYYG0L2PC",
+   "ath": 19,
+   "d": "#GGCYVRJ0V",
+   "dth": 19,
+   "dur": 75,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UC99GQLQ",
+   "ath": 19,
+   "d": "#9UCJPUUR2",
+   "dth": 18,
+   "dur": 127,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9G9LY9VV",
+   "ath": 19,
+   "d": "#G0CQCPPRP",
+   "dth": 19,
+   "dur": 86,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPPL80L2L",
+   "ath": 18,
+   "d": "#YRPRGG0CQ",
+   "dth": 18,
+   "dur": 173,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LR2UPPP9",
+   "ath": 18,
+   "d": "#RYURJRPG",
+   "dth": 19,
+   "dur": 151,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 38.13333333333333,
   "members": [
    {
     "name": "sasuke",
@@ -96,13 +273,19 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 0,
+  "stars": 17,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261206T093625.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 64.0,
   "members": [
+   {
+    "name": "군필여고생쟝",
+    "pos": 9,
+    "tag": "#J0VUQGVP",
+    "th": 19
+   },
    {
     "name": "Man서비",
     "pos": 13,
@@ -113,12 +296,6 @@
     "name": "타올라라 검",
     "pos": 18,
     "tag": "#UC99GQLQ",
-    "th": 19
-   },
-   {
-    "name": "오즈",
-    "pos": 8,
-    "tag": "#VQYY292Q",
     "th": 19
    },
    {
@@ -137,6 +314,12 @@
     "name": "❤️.❤️v",
     "pos": 16,
     "tag": "#8VL80GLC",
+    "th": 19
+   },
+   {
+    "name": "제5군수지원사령부 701호",
+    "pos": 6,
+    "tag": "#QQ2CCQR8G",
     "th": 19
    },
    {
@@ -176,12 +359,6 @@
     "th": 18
    },
    {
-    "name": "아놔",
-    "pos": 3,
-    "tag": "#2PRJ88URL",
-    "th": 19
-   },
-   {
     "name": "andy",
     "pos": 23,
     "tag": "#Q2R0CY8V9",
@@ -195,13 +372,13 @@
    }
   ],
   "name": "파밍",
-  "stars": 0,
+  "stars": 28,
   "tag": "#2L009UP8J"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T093625.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYUJUQYJ"
