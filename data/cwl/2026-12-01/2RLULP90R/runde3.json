@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#JGGU92GP",
+   "ath": 19,
+   "d": "#LLG2LCJL2",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 90.66666666666667,
+  "destruction": 97.2,
   "members": [
    {
     "name": "Grand Champion",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 40,
+  "stars": 42,
   "tag": "#2RLULP90R"
  },
  "end": "20261205T111808.000Z",
@@ -521,7 +532,7 @@
  "round": 3,
  "season": "2026-12-01",
  "start": "20261204T111808.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYJG0LJR"

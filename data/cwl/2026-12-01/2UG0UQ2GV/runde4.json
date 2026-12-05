@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8JLJJYCGY",
+   "ath": 19,
+   "d": "#8RUQRQ0Q",
+   "dth": 19,
+   "dur": 143,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L8LJL2JV",
+   "ath": 19,
+   "d": "#YY98UYL9R",
+   "dth": 19,
+   "dur": 158,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYVQC0C0L",
+   "ath": 19,
+   "d": "#9J908R0UJ",
+   "dth": 19,
+   "dur": 111,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9P80L9LR",
+   "ath": 19,
+   "d": "#Q8280CPPP",
+   "dth": 19,
+   "dur": 112,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "ᴊᴀɢsᴛᴀᴛɪᴄs╬",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Utopia",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2UG0UQ2GV"
  },
  "end": "20261206T105627.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "GS♥️MAK2605",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "GANG-STARS",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2JR88U0LC"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T105627.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JYUPJG02"

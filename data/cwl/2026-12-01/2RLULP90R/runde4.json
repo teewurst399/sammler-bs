@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#UL928RV9",
+   "ath": 19,
+   "d": "#JGGU92GP",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JYCGQJPP",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 141,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLGLPLYGQ",
+   "ath": 19,
+   "d": "#2G98229JQ",
+   "dth": 19,
+   "dur": 178,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +135,7 @@
  },
  "end": "20261206T111851.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.666666666666668,
   "members": [
    {
     "name": "MATTE",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "Stardew",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2JJC00JLP"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T111851.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RYUULJ9C"
