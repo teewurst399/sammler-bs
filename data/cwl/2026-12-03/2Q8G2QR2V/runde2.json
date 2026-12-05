@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QQU02802",
+   "ath": 19,
+   "d": "#28JYGYYQ0",
+   "dth": 19,
+   "dur": 129,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GL0QJL",
+   "ath": 19,
+   "d": "#VLUR8J88",
+   "dth": 19,
+   "dur": 125,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GRUYJJ8P",
+   "ath": 19,
+   "d": "#9LJ0QJUJ",
+   "dth": 19,
+   "dur": 179,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJPJPUUP2",
+   "ath": 19,
+   "d": "#29P9RUQQ",
+   "dth": 19,
+   "dur": 146,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VU9PU09",
+   "ath": 19,
+   "d": "#9RQQPU00G",
+   "dth": 19,
+   "dur": 163,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYVR2UJ2Y",
+   "ath": 19,
+   "d": "#RP09GUQ2",
+   "dth": 19,
+   "dur": 124,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "•Paddyson•",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Konvergenz",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2Q8G2QR2V"
  },
  "end": "20261206T080110.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "BambleBee⚡️",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "KG FOREVER",
-  "stars": 0,
+  "stars": 12,
   "tag": "#P9LCQPYV"
  },
  "round": 2,
  "season": "2026-12-03",
  "start": "20261205T080110.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQQYL8CV"

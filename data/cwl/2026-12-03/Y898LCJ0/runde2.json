@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#8YY9CU802",
+   "dth": 19,
+   "dur": 157,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PJGYJJCL",
+   "ath": 19,
+   "d": "#2VPR20CGP",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "s3m",
@@ -96,12 +119,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 0,
+  "stars": 3,
   "tag": "#Y898LCJ0"
  },
  "end": "20261206T080110.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "⚔️DYAF♦️SAMIR⚔️",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "DYAF club",
-  "stars": 0,
+  "stars": 3,
   "tag": "#LUUCU0PC"
  },
  "round": 2,
  "season": "2026-12-03",
  "start": "20261205T080110.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G99LU0V9"

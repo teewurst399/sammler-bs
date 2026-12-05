@@ -54,11 +54,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PUL0UGYLQ",
+   "ath": 19,
+   "d": "#QLLRJ2822",
+   "dth": 18,
+   "dur": 126,
+   "o": 6,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8QR0RPLY2",
+   "ath": 19,
+   "d": "#L0LY9YRJY",
+   "dth": 19,
+   "dur": 99,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VVUV92PQ",
+   "ath": 19,
+   "d": "#2PUYCLP9",
+   "dth": 19,
+   "dur": 104,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 25.666666666666668,
   "members": [
    {
     "name": "Mirage.PowerB",
@@ -152,12 +185,12 @@
    }
   ],
   "name": "Principality[3]",
-  "stars": 9,
+  "stars": 11,
   "tag": "#2P2YUJ0JV"
  },
  "end": "20261205T212731.000Z",
  "opponent": {
-  "destruction": 11.466666666666667,
+  "destruction": 24.8,
   "members": [
    {
     "name": "Elha",
@@ -251,7 +284,7 @@
    }
   ],
   "name": "Bahoi Maniak",
-  "stars": 5,
+  "stars": 11,
   "tag": "#RRY9UGC"
  },
  "round": 3,

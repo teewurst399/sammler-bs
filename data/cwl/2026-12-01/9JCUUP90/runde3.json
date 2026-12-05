@@ -87,11 +87,55 @@
    "p": 92,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#20CCC889G",
+   "ath": 19,
+   "d": "#GC0L2VP20",
+   "dth": 19,
+   "dur": 146,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y22QYU90P",
+   "ath": 19,
+   "d": "#9RYRRQ20U",
+   "dth": 19,
+   "dur": 96,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90UYJGRGQ",
+   "ath": 19,
+   "d": "#GVV89RLC",
+   "dth": 19,
+   "dur": 125,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRRCJQ8G0",
+   "ath": 18,
+   "d": "#2V9G0Y0P0",
+   "dth": 19,
+   "dur": 105,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 24.066666666666666,
+  "destruction": 37.4,
   "members": [
    {
     "name": "Lordina Emma",
@@ -185,12 +229,12 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 10,
+  "stars": 16,
   "tag": "#9JCUUP90"
  },
  "end": "20261205T202734.000Z",
  "opponent": {
-  "destruction": 24.8,
+  "destruction": 38.13333333333333,
   "members": [
    {
     "name": "Finan",
@@ -284,7 +328,7 @@
    }
   ],
   "name": "Golden Clan",
-  "stars": 8,
+  "stars": 14,
   "tag": "#CG9J02RV"
  },
  "round": 3,
