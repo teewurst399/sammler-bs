@@ -120,11 +120,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YPYY0J98",
+   "ath": 19,
+   "d": "#G0L9Q8P0P",
+   "dth": 19,
+   "dur": 114,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL2UYUVCV",
+   "ath": 19,
+   "d": "#PPPRUGPR",
+   "dth": 19,
+   "dur": 165,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGR90YRVQ",
+   "ath": 19,
+   "d": "#U9YQVLC8",
+   "dth": 19,
+   "dur": 150,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q922R0UUJ",
+   "ath": 19,
+   "d": "#GYPJPGR00",
+   "dth": 19,
+   "dur": 123,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ0U2292P",
+   "ath": 19,
+   "d": "#G20RYP820",
+   "dth": 19,
+   "dur": 142,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 26.666666666666668,
+  "destruction": 40.0,
   "members": [
    {
     "name": "WB Teewurst",
@@ -218,12 +273,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 12,
+  "stars": 18,
   "tag": "#2LCGGC22L"
  },
  "end": "20261206T191513.000Z",
  "opponent": {
-  "destruction": 45.8,
+  "destruction": 65.8,
   "members": [
    {
     "name": "Fusion:)",
@@ -317,7 +372,7 @@
    }
   ],
   "name": "SILENT ARMY",
-  "stars": 19,
+  "stars": 28,
   "tag": "#Q9PYCCY"
  },
  "round": 4,
