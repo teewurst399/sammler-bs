@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G898GCJC0",
+   "ath": 19,
+   "d": "#9QQJQC8GP",
+   "dth": 19,
+   "dur": 124,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Grand Champion",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RLULP90R"
  },
  "end": "20261207T111935.000Z",
@@ -146,12 +158,6 @@
     "th": 18
    },
    {
-    "name": "Hoàng sơn",
-    "pos": 1,
-    "tag": "#YVUUUUCG9",
-    "th": 19
-   },
-   {
     "name": "Vũ Công Tử ^•^!",
     "pos": 12,
     "tag": "#L9PQ9RCJL",
@@ -161,6 +167,12 @@
     "name": "࿐ℒ¡ทɦ｡❍ทℯ｡₷Շαℛ✰",
     "pos": 6,
     "tag": "#88PRVJ2U0",
+    "th": 19
+   },
+   {
+    "name": "진우-Jinwoo",
+    "pos": 16,
+    "tag": "#82RY0U80L",
     "th": 19
    },
    {
@@ -201,7 +213,7 @@
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T111935.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RL220JJR"

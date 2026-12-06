@@ -21,11 +21,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G0CQCPPRP",
+   "ath": 19,
+   "d": "#YYL2RL988",
+   "dth": 19,
+   "dur": 109,
+   "o": 3,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PYQLLLLQL",
+   "ath": 19,
+   "d": "#8LR2UPPP9",
+   "dth": 18,
+   "dur": 87,
+   "o": 4,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPPL80L2L",
+   "ath": 18,
+   "d": "#LUJU289RG",
+   "dth": 17,
+   "dur": 67,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJRQ8LJU0",
+   "ath": 18,
+   "d": "#GGCYVRJ0V",
+   "dth": 19,
+   "dur": 132,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#8CYQQC08",
+   "dth": 19,
+   "dur": 153,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCJPUUR2",
+   "ath": 18,
+   "d": "#28YQUQQRP",
+   "dth": 19,
+   "dur": 85,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8V8G0P0YC",
+   "ath": 19,
+   "d": "#9QVCR20GC",
+   "dth": 18,
+   "dur": 112,
+   "o": 9,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.4,
   "members": [
    {
     "name": "sasuke",
@@ -119,12 +196,12 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261207T094322.000Z",
  "opponent": {
-  "destruction": 12.866666666666667,
+  "destruction": 29.8,
   "members": [
    {
     "name": "pridymka",
@@ -218,7 +295,7 @@
    }
   ],
   "name": "Нижний Новгород",
-  "stars": 5,
+  "stars": 12,
   "tag": "#VQU02PR"
  },
  "round": 5,

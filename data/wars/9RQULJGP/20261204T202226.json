@@ -1,0 +1,163 @@
+{
+ "attacks": [
+  {
+   "a": "#QL8PLL0CY",
+   "ath": 18,
+   "d": "#809Y2U98P",
+   "dth": 19,
+   "dur": 106,
+   "o": 1,
+   "p": 53,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL8PLL0CY",
+   "ath": 18,
+   "d": "#Q82G2QCRQ",
+   "dth": 16,
+   "dur": 118,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#809Y2U98P",
+   "ath": 19,
+   "d": "#QL8PLL0CY",
+   "dth": 18,
+   "dur": 96,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#809Y2U98P",
+   "ath": 19,
+   "d": "#G0Q9208Q2",
+   "dth": 17,
+   "dur": 81,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q82G2QCRQ",
+   "ath": 16,
+   "d": "#YCYR2Q0RR",
+   "dth": 14,
+   "dur": 97,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q82G2QCRQ",
+   "ath": 16,
+   "d": "#G2LQ2JUJQ",
+   "dth": 12,
+   "dur": 88,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20YLYRYP9",
+   "ath": 13,
+   "d": "#9GJ29JG9V",
+   "dth": 11,
+   "dur": 46,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "dalinbubu",
+    "pos": 4,
+    "tag": "#GU0RUJU28",
+    "th": 11
+   },
+   {
+    "name": "Izumi Miyamura",
+    "pos": 5,
+    "tag": "#R0GG92RYY",
+    "th": 9
+   },
+   {
+    "name": "ıLydx",
+    "pos": 1,
+    "tag": "#809Y2U98P",
+    "th": 19
+   },
+   {
+    "name": "☆Quͥeͣeͫn☆",
+    "pos": 2,
+    "tag": "#Q82G2QCRQ",
+    "th": 16
+   },
+   {
+    "name": "Sugar",
+    "pos": 3,
+    "tag": "#20YLYRYP9",
+    "th": 13
+   }
+  ],
+  "name": "Sống còn",
+  "stars": 15,
+  "tag": "#9RQULJGP"
+ },
+ "end": "20261206T192226.000Z",
+ "opponent": {
+  "destruction": 30.6,
+  "members": [
+   {
+    "name": "moein",
+    "pos": 5,
+    "tag": "#9GJ29JG9V",
+    "th": 11
+   },
+   {
+    "name": "حسن",
+    "pos": 4,
+    "tag": "#G2LQ2JUJQ",
+    "th": 12
+   },
+   {
+    "name": "☣P_E_K_K_A☣",
+    "pos": 3,
+    "tag": "#YCYR2Q0RR",
+    "th": 14
+   },
+   {
+    "name": "محسن",
+    "pos": 1,
+    "tag": "#QL8PLL0CY",
+    "th": 18
+   },
+   {
+    "name": "mostafaaaa",
+    "pos": 2,
+    "tag": "#G0Q9208Q2",
+    "th": 17
+   }
+  ],
+  "name": "رفقای بامرام",
+  "stars": 5,
+  "tag": "#2GP0RU02P"
+ },
+ "start": "20261205T192226.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
