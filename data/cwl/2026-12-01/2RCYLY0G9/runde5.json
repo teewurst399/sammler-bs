@@ -21,11 +21,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PJ2GGC2CR",
+   "ath": 19,
+   "d": "#G08L0YLG",
+   "dth": 19,
+   "dur": 133,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G02YPJ2Q0",
+   "ath": 19,
+   "d": "#299880R0Y",
+   "dth": 19,
+   "dur": 152,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LUP20UC9",
+   "ath": 19,
+   "d": "#2CR22CQY8",
+   "dth": 19,
+   "dur": 141,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C9L9QGYL",
+   "ath": 19,
+   "d": "#LYV82Q98",
+   "dth": 19,
+   "dur": 141,
+   "o": 6,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2LC9JPY0",
+   "ath": 18,
+   "d": "#QL0R89VP9",
+   "dth": 18,
+   "dur": 155,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LU0PVPLU",
+   "ath": 19,
+   "d": "#U2CRGY8G",
+   "dth": 19,
+   "dur": 138,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 39.266666666666666,
   "members": [
    {
     "name": "Telogodok",
@@ -119,12 +185,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 3,
+  "stars": 17,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261207T143630.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "ＨＡＭＤＩ",
@@ -218,7 +284,7 @@
    }
   ],
   "name": "Feast or Feed",
-  "stars": 3,
+  "stars": 6,
   "tag": "#88YRLRLG"
  },
  "round": 5,

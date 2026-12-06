@@ -87,6 +87,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q9088CCRY",
+   "ath": 18,
+   "d": "#GCRY9CJ99",
+   "dth": 19,
+   "dur": 128,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -190,7 +201,7 @@
  },
  "end": "20261207T111935.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 40.0,
   "members": [
    {
     "name": "T Duy",
@@ -284,7 +295,7 @@
    }
   ],
   "name": "Clan_VN_Untied3",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2JGJQR2CC"
  },
  "round": 5,

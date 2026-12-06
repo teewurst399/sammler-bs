@@ -230,11 +230,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J0VPGRVU",
+   "ath": 19,
+   "d": "#L2J29LLP2",
+   "dth": 19,
+   "dur": 122,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYJJ8C0PR",
+   "ath": 16,
+   "d": "#R09VVPGLL",
+   "dth": 17,
+   "dur": 131,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLQ0YCP20",
+   "ath": 15,
+   "d": "#QRLVYVRYL",
+   "dth": 17,
+   "dur": 120,
+   "o": 24,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GUUUVRRJL",
+   "ath": 15,
+   "d": "#9JPUCUU9",
+   "dth": 17,
+   "dur": 162,
+   "o": 25,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 36.8,
+  "destruction": 53.8,
   "members": [
    {
     "name": "Mega |V",
@@ -328,12 +372,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 13,
+  "stars": 20,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261206T195655.000Z",
  "opponent": {
-  "destruction": 93.33333333333333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "tkseah",
@@ -427,7 +471,7 @@
    }
   ],
   "name": "Cobra Kai",
-  "stars": 42,
+  "stars": 45,
   "tag": "#2GQ8YRLGP"
  },
  "round": 4,
