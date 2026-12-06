@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YVVQQ8Q8P",
+   "ath": 19,
+   "d": "#Q8PL880LC",
+   "dth": 19,
+   "dur": 117,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#922GP8Y0Y",
+   "ath": 19,
+   "d": "#8RL9R89LR",
+   "dth": 19,
+   "dur": 150,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJCG2PYUR",
+   "ath": 19,
+   "d": "#8ULRJ8CQU",
+   "dth": 18,
+   "dur": 108,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYP9QPUGC",
+   "ath": 19,
+   "d": "#YQ8J9PLUP",
+   "dth": 19,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "fury",
@@ -96,7 +141,7 @@
    }
   ],
   "name": "Legends",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2P2L9YPVQ"
  },
  "end": "20261207T155843.000Z",
@@ -201,7 +246,7 @@
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T155843.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J82GQC09"
