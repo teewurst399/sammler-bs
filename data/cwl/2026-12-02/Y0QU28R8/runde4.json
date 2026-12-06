@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P0GPQUJ0",
+   "ath": 18,
+   "d": "#2JUV8RCV0",
+   "dth": 18,
+   "dur": 132,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261207T025317.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "destroyer",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "Total Nerd",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QGP8GYRP"
  },
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T025317.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9YP2LQJ"
