@@ -1,8 +1,196 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YCQCGVQ98",
+   "ath": 19,
+   "d": "#PJLPY2YPG",
+   "dth": 19,
+   "dur": 145,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R8CLL2VPP",
+   "ath": 19,
+   "d": "#R0U9QPPPG",
+   "dth": 17,
+   "dur": 88,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9Y829GQV",
+   "ath": 17,
+   "d": "#GQ2JRJJ8Q",
+   "dth": 18,
+   "dur": 139,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ2JRJJ8Q",
+   "ath": 18,
+   "d": "#GJQUR2QG9",
+   "dth": 17,
+   "dur": 97,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9V8YGLLLC",
+   "ath": 19,
+   "d": "#LJQCUGLCL",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUJY9RUJY",
+   "ath": 19,
+   "d": "#9V8YGLLLC",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YR0V9GLUG",
+   "ath": 18,
+   "d": "#P9Y829GQV",
+   "dth": 17,
+   "dur": 106,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GG2ULCYLP",
+   "ath": 18,
+   "d": "#Y8URGYV8C",
+   "dth": 16,
+   "dur": 92,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJQCUGLCL",
+   "ath": 19,
+   "d": "#PJULJR29J",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 94,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8JGGUQ0Y",
+   "ath": 19,
+   "d": "#GPUL9G9U2",
+   "dth": 19,
+   "dur": 132,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLY2G0Q9V",
+   "ath": 19,
+   "d": "#LCQ998QL0",
+   "dth": 19,
+   "dur": 153,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCRGQ80LV",
+   "ath": 19,
+   "d": "#L2CR8YYQC",
+   "dth": 19,
+   "dur": 139,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQJRV90LR",
+   "ath": 19,
+   "d": "#PCCP28JQP",
+   "dth": 19,
+   "dur": 139,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJLPY2YPG",
+   "ath": 19,
+   "d": "#Y02C8L0L",
+   "dth": 19,
+   "dur": 125,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y02C8L0L",
+   "ath": 19,
+   "d": "#2LL98CUUG",
+   "dth": 19,
+   "dur": 137,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y092LG80V",
+   "ath": 19,
+   "d": "#LJ90JUV82",
+   "dth": 19,
+   "dur": 96,
+   "o": 16,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9CVRGVPG",
+   "ath": 19,
+   "d": "#Y092LG80V",
+   "dth": 19,
+   "dur": 149,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 85.86666666666666,
   "members": [
    {
     "name": "MM88",
@@ -96,12 +284,12 @@
    }
   ],
   "name": "Mighty Knights",
-  "stars": 0,
+  "stars": 36,
   "tag": "#2JY8GJGLC"
  },
  "end": "20261207T091434.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 23.8,
   "members": [
    {
     "name": "aaru 1",
@@ -164,12 +352,6 @@
     "th": 17
    },
    {
-    "name": "khawshik anbu",
-    "pos": 5,
-    "tag": "#9LPY2UVPR",
-    "th": 19
-   },
-   {
     "name": "Liberty ✨",
     "pos": 32,
     "tag": "#P9Y829GQV",
@@ -192,16 +374,22 @@
     "pos": 10,
     "tag": "#Y092LG80V",
     "th": 19
+   },
+   {
+    "name": "RAVEN-2",
+    "pos": 39,
+    "tag": "#GJQUR2QG9",
+    "th": 17
    }
   ],
   "name": "Devil’s Arena",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2JVR9982Q"
  },
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T091434.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QVQL2RP9"

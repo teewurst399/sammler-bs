@@ -186,11 +186,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#GPRR90R0G",
+   "dth": 19,
+   "dur": 124,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPRR90R0G",
+   "ath": 19,
+   "d": "#2V00CYVQP",
+   "dth": 19,
+   "dur": 146,
+   "o": 19,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 32.6,
+  "destruction": 39.266666666666666,
   "members": [
    {
     "name": "s3m",
@@ -284,12 +306,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 13,
+  "stars": 16,
   "tag": "#Y898LCJ0"
  },
  "end": "20261207T080300.000Z",
  "opponent": {
-  "destruction": 78.26666666666667,
+  "destruction": 84.46666666666667,
   "members": [
    {
     "name": "南帝",
@@ -383,7 +405,7 @@
    }
   ],
   "name": "最强部落",
-  "stars": 31,
+  "stars": 33,
   "tag": "#22RR0PPUL"
  },
  "round": 3,

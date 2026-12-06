@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#V8R2Y2",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 173,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#80CR8VY9R",
+   "dth": 19,
+   "dur": 119,
+   "o": 2,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9QVPPYY2U",
+   "ath": 19,
+   "d": "#U28Y2RG0",
+   "dth": 19,
+   "dur": 164,
+   "o": 3,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0PUJRQ9",
+   "ath": 19,
+   "d": "#V8R2Y2",
+   "dth": 19,
+   "dur": 125,
+   "o": 4,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#80CR8VY9R",
+   "ath": 19,
+   "d": "#22UUU0VCR",
+   "dth": 19,
+   "dur": 136,
+   "o": 5,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82UVUYP0J",
+   "ath": 19,
+   "d": "#9QVPPYY2U",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQ00RQP2Y",
+   "ath": 19,
+   "d": "#82UVUYP0J",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#U28Y2RG0",
+   "ath": 19,
+   "d": "#PQ0RPQ98L",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQ0RPQ98L",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 69.0,
+  "members": [
+   {
+    "name": "LUX itzzzhenri",
+    "pos": 1,
+    "tag": "#Q08QVYL9",
+    "th": 19
+   },
+   {
+    "name": "Black Fire",
+    "pos": 3,
+    "tag": "#Q0PUJRQ9",
+    "th": 19
+   },
+   {
+    "name": "LUX Elias",
+    "pos": 2,
+    "tag": "#82UVUYP0J",
+    "th": 19
+   },
+   {
+    "name": "LUX Phryski",
+    "pos": 4,
+    "tag": "#22UUU0VCR",
+    "th": 19
+   },
+   {
+    "name": "LUX Lellone",
+    "pos": 5,
+    "tag": "#U28Y2RG0",
+    "th": 19
+   }
+  ],
+  "name": "LuxA Esports",
+  "stars": 7,
+  "tag": "#2QQ8P2QUR"
+ },
+ "end": "20261206T185511.000Z",
+ "opponent": {
+  "destruction": 85.4,
+  "members": [
+   {
+    "name": "3M NATE DOG",
+    "pos": 4,
+    "tag": "#V8R2Y2",
+    "th": 19
+   },
+   {
+    "name": "Polariser",
+    "pos": 5,
+    "tag": "#9QVPPYY2U",
+    "th": 19
+   },
+   {
+    "name": "VIRAT",
+    "pos": 2,
+    "tag": "#PQ0RPQ98L",
+    "th": 19
+   },
+   {
+    "name": "ＣｏＲ⚡Focus",
+    "pos": 1,
+    "tag": "#80CR8VY9R",
+    "th": 19
+   },
+   {
+    "name": "DRAGON KING",
+    "pos": 3,
+    "tag": "#PQ00RQP2Y",
+    "th": 19
+   }
+  ],
+  "name": "3M esports",
+  "stars": 10,
+  "tag": "#JUJY8UQY"
+ },
+ "start": "20261206T181011.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
