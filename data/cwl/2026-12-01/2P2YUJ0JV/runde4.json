@@ -263,11 +263,44 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#80CRJ0LQ0",
+   "ath": 18,
+   "d": "#PYLCYUYVP",
+   "dth": 18,
+   "dur": 130,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RJ88LLJ",
+   "ath": 19,
+   "d": "#JUUQ8CQU",
+   "dth": 19,
+   "dur": 104,
+   "o": 26,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80LRG9LJL",
+   "ath": 19,
+   "d": "#2PUYCLP9",
+   "dth": 19,
+   "dur": 122,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 80.66666666666667,
+  "destruction": 87.33333333333333,
   "members": [
    {
     "name": "Mirage.PowerB",
@@ -361,12 +394,12 @@
    }
   ],
   "name": "Principality[3]",
-  "stars": 30,
+  "stars": 33,
   "tag": "#2P2YUJ0JV"
  },
  "end": "20261206T212842.000Z",
  "opponent": {
-  "destruction": 70.0,
+  "destruction": 81.93333333333334,
   "members": [
    {
     "name": "Johnny",
@@ -460,7 +493,7 @@
    }
   ],
   "name": "Outlaws",
-  "stars": 30,
+  "stars": 35,
   "tag": "#2QGCCYGCC"
  },
  "round": 4,

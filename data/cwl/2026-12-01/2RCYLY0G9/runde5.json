@@ -164,6 +164,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#82L9VY8GP",
+   "ath": 19,
+   "d": "#99GGUGU0V",
+   "dth": 19,
+   "dur": 142,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -267,7 +278,7 @@
  },
  "end": "20261207T143630.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "ＨＡＭＤＩ",
@@ -361,7 +372,7 @@
    }
   ],
   "name": "Feast or Feed",
-  "stars": 18,
+  "stars": 21,
   "tag": "#88YRLRLG"
  },
  "round": 5,
