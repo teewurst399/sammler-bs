@@ -208,11 +208,22 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G2VQRPVU",
+   "ath": 19,
+   "d": "#QV8UVYU",
+   "dth": 19,
+   "dur": 144,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 46.333333333333336,
+  "destruction": 53.0,
   "members": [
    {
     "name": "zeldaboat",
@@ -306,7 +317,7 @@
    }
   ],
   "name": "Foederation",
-  "stars": 18,
+  "stars": 21,
   "tag": "#G2Q82UCC"
  },
  "end": "20261206T200619.000Z",
