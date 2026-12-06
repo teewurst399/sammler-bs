@@ -208,11 +208,55 @@
    "p": 96,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#P0YYCYRG8",
+   "ath": 19,
+   "d": "#LGUQVGVU2",
+   "dth": 19,
+   "dur": 125,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#820RPY28L",
+   "ath": 19,
+   "d": "#YR0RJ2PPL",
+   "dth": 19,
+   "dur": 163,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV2GVVG29",
+   "ath": 19,
+   "d": "#P0YYCYRG8",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8QQV8R8Y",
+   "ath": 19,
+   "d": "#LGYGU0P28",
+   "dth": 18,
+   "dur": 153,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 68.66666666666667,
+  "destruction": 75.33333333333333,
   "members": [
    {
     "name": "JonyNation",
@@ -306,12 +350,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 30,
+  "stars": 33,
   "tag": "#2GLY98C9U"
  },
  "end": "20261206T191703.000Z",
  "opponent": {
-  "destruction": 51.666666666666664,
+  "destruction": 71.6,
   "members": [
    {
     "name": "phongtran",
@@ -405,7 +449,7 @@
    }
   ],
   "name": "Sen",
-  "stars": 20,
+  "stars": 28,
   "tag": "#2LRV0UP0Q"
  },
  "round": 4,

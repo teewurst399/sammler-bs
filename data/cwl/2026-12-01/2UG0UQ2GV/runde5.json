@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QYVQC0C0L",
+   "ath": 19,
+   "d": "#9R90LQC8Y",
+   "dth": 19,
+   "dur": 179,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9P80L9LR",
+   "ath": 19,
+   "d": "#R9P0VYPJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "ᴊᴀɢsᴛᴀᴛɪᴄs╬",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "Utopia",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2UG0UQ2GV"
  },
  "end": "20261207T105826.000Z",
@@ -140,6 +163,12 @@
     "th": 19
    },
    {
+    "name": "-RITESH-",
+    "pos": 21,
+    "tag": "#P98U8J90G",
+    "th": 19
+   },
+   {
     "name": "SHAIKH’S 2.0",
     "pos": 6,
     "tag": "#9RLPYC2U9",
@@ -170,12 +199,6 @@
     "th": 19
    },
    {
-    "name": "HEROIC ATTACKER",
-    "pos": 12,
-    "tag": "#8899UUYUR",
-    "th": 19
-   },
-   {
     "name": "trojan◥►.◄◤",
     "pos": 14,
     "tag": "#2288JY0LU",
@@ -201,7 +224,7 @@
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T105826.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL0Q2L29"

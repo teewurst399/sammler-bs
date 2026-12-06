@@ -318,6 +318,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y02G0RGPL",
+   "ath": 19,
+   "d": "#LR9UJV0LL",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261206T111851.000Z",
  "opponent": {
-  "destruction": 92.0,
+  "destruction": 98.13333333333334,
   "members": [
    {
     "name": "MATTE",
@@ -515,7 +526,7 @@
    }
   ],
   "name": "Stardew",
-  "stars": 41,
+  "stars": 42,
   "tag": "#2JJC00JLP"
  },
  "round": 4,
