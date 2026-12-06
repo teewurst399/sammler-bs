@@ -131,6 +131,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G9RQJPJ82",
+   "ath": 17,
+   "d": "#9VR2GL82U",
+   "dth": 15,
+   "dur": 96,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRRG20VLV",
+   "ath": 18,
+   "d": "#LY2J99UYQ",
+   "dth": 19,
+   "dur": 100,
+   "o": 14,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -234,7 +256,7 @@
  },
  "end": "20261206T212842.000Z",
  "opponent": {
-  "destruction": 19.466666666666665,
+  "destruction": 30.133333333333333,
   "members": [
    {
     "name": "Johnny",
@@ -328,7 +350,7 @@
    }
   ],
   "name": "Outlaws",
-  "stars": 8,
+  "stars": 13,
   "tag": "#2QGCCYGCC"
  },
  "round": 4,

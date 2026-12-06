@@ -32,11 +32,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YYQLLGYV",
+   "ath": 19,
+   "d": "#909UQ0YU0",
+   "dth": 19,
+   "dur": 154,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YP8VUJC08",
+   "ath": 18,
+   "d": "#Q8CUG9YGU",
+   "dth": 18,
+   "dur": 95,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#299JQVVYL",
+   "ath": 18,
+   "d": "#J99Y2C9V",
+   "dth": 19,
+   "dur": 176,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "☆p♤ker☆",
@@ -130,12 +163,12 @@
    }
   ],
   "name": "taj tehran",
-  "stars": 0,
+  "stars": 3,
   "tag": "#Y0QU28R8"
  },
  "end": "20261207T025317.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "destroyer",
@@ -229,7 +262,7 @@
    }
   ],
   "name": "Total Nerd",
-  "stars": 9,
+  "stars": 15,
   "tag": "#2QGP8GYRP"
  },
  "round": 4,
