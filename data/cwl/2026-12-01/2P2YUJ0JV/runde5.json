@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2GL8UPG2P",
+   "ath": 18,
+   "d": "#8U0Q2UUR",
+   "dth": 19,
+   "dur": 127,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261207T213020.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "tomatenhero",
@@ -195,7 +207,7 @@
    }
   ],
   "name": "⚡ DONNERBLITZ ⚡",
-  "stars": 0,
+  "stars": 3,
   "tag": "#280C28028"
  },
  "round": 5,

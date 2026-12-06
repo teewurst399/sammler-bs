@@ -54,6 +54,17 @@
    "p": 74,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2LLC80CQ",
+   "ath": 18,
+   "d": "#GPQJC209Y",
+   "dth": 16,
+   "dur": 121,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -157,7 +168,7 @@
  },
  "end": "20261207T191856.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "wr",
@@ -251,7 +262,7 @@
    }
   ],
   "name": "lesdegueulasses",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2CVGLYVL"
  },
  "round": 5,

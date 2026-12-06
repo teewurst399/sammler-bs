@@ -109,11 +109,99 @@
    "p": 86,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2YRLR200R",
+   "ath": 18,
+   "d": "#20VV2VR2V",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YRLR200R",
+   "ath": 18,
+   "d": "#9G9GQ0LQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8C0PP09J",
+   "ath": 19,
+   "d": "#82JV0VPL",
+   "dth": 19,
+   "dur": 15,
+   "o": 13,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8C0PP09J",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 15,
+   "o": 14,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQL02RGC8",
+   "ath": 19,
+   "d": "#PLJV8CLRQ",
+   "dth": 19,
+   "dur": 162,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQL02RGC8",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 159,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQJ2P2LV",
+   "ath": 19,
+   "d": "#2G8RVJ9R2",
+   "dth": 19,
+   "dur": 140,
+   "o": 17,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RQJ2P2LV",
+   "ath": 19,
+   "d": "#QGVQGV09",
+   "dth": 19,
+   "dur": 105,
+   "o": 18,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 11.342857,
+  "destruction": 15.485714,
   "members": [
    {
     "name": "Sinan |",
@@ -327,12 +415,12 @@
    }
   ],
   "name": "RAINBOW",
-  "stars": 11,
+  "stars": 14,
   "tag": "#VGGPC802"
  },
  "end": "20261207T200904.000Z",
  "opponent": {
-  "destruction": 12.3714285,
+  "destruction": 24.657143,
   "members": [
    {
     "name": "Phobos",
@@ -546,7 +634,7 @@
    }
   ],
   "name": "Omegazone",
-  "stars": 12,
+  "stars": 21,
   "tag": "#2RQCGJL9Y"
  },
  "start": "20261206T200904.000Z",
