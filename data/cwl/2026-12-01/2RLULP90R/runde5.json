@@ -10,11 +10,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#88PRVJ2U0",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 140,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U02QVYCJ",
+   "ath": 19,
+   "d": "#G2YP0C00Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2YP0C00Y",
+   "ath": 19,
+   "d": "#LR9UJV0LL",
+   "dth": 19,
+   "dur": 105,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLCVYUG89",
+   "ath": 19,
+   "d": "#U02QVYCJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.066666666666666,
   "members": [
    {
     "name": "Grand Champion",
@@ -108,12 +152,12 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 3,
+  "stars": 5,
   "tag": "#2RLULP90R"
  },
  "end": "20261207T111935.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "T Duy",
@@ -207,7 +251,7 @@
    }
   ],
   "name": "Clan_VN_Untied3",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2JGJQR2CC"
  },
  "round": 5,
