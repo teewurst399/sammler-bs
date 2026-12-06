@@ -1,5 +1,61 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#898PLUVC",
+   "ath": 19,
+   "d": "#GUUUVRRJL",
+   "dth": 15,
+   "dur": 72,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUJYYV9G9",
+   "ath": 19,
+   "d": "#GLVP8QU8G",
+   "dth": 16,
+   "dur": 71,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0GPPPQ2G",
+   "ath": 18,
+   "d": "#GGR9JY8QU",
+   "dth": 7,
+   "dur": 19,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRJYUJY8Y",
+   "ath": 19,
+   "d": "#GYU2UVYV8",
+   "dth": 15,
+   "dur": 68,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80YUJGR8R",
+   "ath": 19,
+   "d": "#LPJ2VC9C9",
+   "dth": 14,
+   "dur": 49,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +157,7 @@
  },
  "end": "20261207T195712.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "Claudus",
@@ -195,7 +251,7 @@
    }
   ],
   "name": "Der ClanBund ⚡️",
-  "stars": 0,
+  "stars": 15,
   "tag": "#RYUC9JG"
  },
  "round": 5,

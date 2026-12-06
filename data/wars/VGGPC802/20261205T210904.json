@@ -43,6 +43,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y2RQL9GR",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 101,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2RQL9GR",
+   "ath": 19,
+   "d": "#2V2U22R2",
+   "dth": 19,
+   "dur": 108,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RLCQCLCQ",
+   "ath": 19,
+   "d": "#YCU9JJ0Y2",
+   "dth": 19,
+   "dur": 142,
+   "o": 7,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RLCQCLCQ",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRCLGPPG",
+   "ath": 19,
+   "d": "#YCU9JJ0Y2",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRCLGPPG",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 157,
+   "o": 10,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -266,7 +332,7 @@
  },
  "end": "20261207T200904.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.3714285,
   "members": [
    {
     "name": "Phobos",
@@ -480,7 +546,7 @@
    }
   ],
   "name": "Omegazone",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2RQCGJL9Y"
  },
  "start": "20261206T200904.000Z",

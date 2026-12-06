@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LU8VVQU8Y",
+   "ath": 19,
+   "d": "#9V9LP2U8",
+   "dth": 19,
+   "dur": 128,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P0UQCLC",
+   "ath": 19,
+   "d": "#Y20J999L8",
+   "dth": 17,
+   "dur": 139,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "icetea3720",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261207T204153.000Z",

@@ -131,11 +131,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YR90QJ2R8",
+   "ath": 19,
+   "d": "#LQ2CLJVP",
+   "dth": 19,
+   "dur": 140,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY8QQV9R",
+   "ath": 19,
+   "d": "#8JU8YGJJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2PY2CLJ",
+   "ath": 19,
+   "d": "#8JGUCVQ8C",
+   "dth": 19,
+   "dur": 148,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVYCL2JPY",
+   "ath": 19,
+   "d": "#8UPR8L009",
+   "dth": 19,
+   "dur": 99,
+   "o": 16,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8UUY2QY",
+   "ath": 19,
+   "d": "#YR90QJ2R8",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLQ8CU2V0",
+   "ath": 19,
+   "d": "#8R9PVRY9R",
+   "dth": 19,
+   "dur": 155,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 68.26666666666667,
+  "destruction": 81.53333333333333,
   "members": [
    {
     "name": "Wolfsflow",
@@ -229,12 +295,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 26,
+  "stars": 31,
   "tag": "#2J922VYQ0"
  },
  "end": "20261207T080122.000Z",
  "opponent": {
-  "destruction": 5.4,
+  "destruction": 30.666666666666668,
   "members": [
    {
     "name": "ATC ⚡ X-FIFTY",
@@ -328,7 +394,7 @@
    }
   ],
   "name": "ABO_FAHAD COC",
-  "stars": 2,
+  "stars": 12,
   "tag": "#2GRC08RJ"
  },
  "round": 3,

@@ -10,11 +10,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PJYYVGR9",
+   "ath": 19,
+   "d": "#222L9V0C",
+   "dth": 19,
+   "dur": 158,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLPP2LPQG",
+   "ath": 19,
+   "d": "#GVPCV9Y8",
+   "dth": 19,
+   "dur": 133,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJU2UQ0P",
+   "ath": 19,
+   "d": "#PJYYVGR9",
+   "dth": 19,
+   "dur": 146,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "sava",
@@ -108,12 +141,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2YLQYC29R"
  },
  "end": "20261207T194909.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Xecutioner",
@@ -207,7 +240,7 @@
    }
   ],
   "name": "EFSANE",
-  "stars": 3,
+  "stars": 6,
   "tag": "#2LGQYQJ2R"
  },
  "round": 5,

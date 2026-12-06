@@ -21,11 +21,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2LP9VU0PY",
+   "ath": 19,
+   "d": "#LCG8UUQC",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GUGV0LCL",
+   "ath": 18,
+   "d": "#29LCQPJCV",
+   "dth": 18,
+   "dur": 108,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CR00RCJG",
+   "ath": 19,
+   "d": "#Y22QYU90P",
+   "dth": 19,
+   "dur": 100,
+   "o": 5,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVJJGQJJ",
+   "ath": 18,
+   "d": "#G2LJJ2CVR",
+   "dth": 19,
+   "dur": 168,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQVJG8V0",
+   "ath": 18,
+   "d": "#QYY08PU9L",
+   "dth": 19,
+   "dur": 162,
+   "o": 7,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UVPU8CUG",
+   "ath": 19,
+   "d": "#QCPY8908J",
+   "dth": 19,
+   "dur": 112,
+   "o": 8,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QVJYPCVUC",
+   "ath": 18,
+   "d": "#RQRCGVC0",
+   "dth": 19,
+   "dur": 90,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 24.533333333333335,
   "members": [
    {
     "name": "Lordina Emma",
@@ -119,12 +196,12 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 0,
+  "stars": 10,
   "tag": "#9JCUUP90"
  },
  "end": "20261207T203601.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 31.666666666666668,
   "members": [
    {
     "name": "Emre",
@@ -218,7 +295,7 @@
    }
   ],
   "name": "TÜRK",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2LQQLLVVC"
  },
  "round": 5,
