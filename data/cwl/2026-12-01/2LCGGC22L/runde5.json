@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#22PYJPV08",
+   "ath": 19,
+   "d": "#G20RYP820",
+   "dth": 19,
+   "dur": 141,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261207T191520.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Farodyn",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "........",
-  "stars": 0,
+  "stars": 3,
   "tag": "#298QPUCCC"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T191520.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GL92GRYP"

@@ -186,11 +186,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y8URGYV8C",
+   "ath": 16,
+   "d": "#GG2ULCYLP",
+   "dth": 18,
+   "dur": 107,
+   "o": 18,
+   "p": 60,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJQUR2QG9",
+   "ath": 17,
+   "d": "#8JGGUQ0Y",
+   "dth": 19,
+   "dur": 162,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCCP28JQP",
+   "ath": 19,
+   "d": "#YCRGQ80LV",
+   "dth": 19,
+   "dur": 116,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UUYJR9V",
+   "ath": 19,
+   "d": "#GUGUJ8829",
+   "dth": 18,
+   "dur": 95,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPUL9G9U2",
+   "ath": 19,
+   "d": "#QQJRV90LR",
+   "dth": 19,
+   "dur": 151,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 85.86666666666666,
+  "destruction": 92.53333333333333,
   "members": [
    {
     "name": "MM88",
@@ -284,12 +339,12 @@
    }
   ],
   "name": "Mighty Knights",
-  "stars": 36,
+  "stars": 39,
   "tag": "#2JY8GJGLC"
  },
  "end": "20261207T091434.000Z",
  "opponent": {
-  "destruction": 23.8,
+  "destruction": 47.8,
   "members": [
    {
     "name": "aaru 1",
@@ -383,7 +438,7 @@
    }
   ],
   "name": "Devil’s Arena",
-  "stars": 9,
+  "stars": 19,
   "tag": "#2JVR9982Q"
  },
  "round": 4,

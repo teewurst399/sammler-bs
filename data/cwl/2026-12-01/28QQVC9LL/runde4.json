@@ -307,11 +307,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PCYLUQJQ",
+   "ath": 19,
+   "d": "#PV8V20L88",
+   "dth": 19,
+   "dur": 171,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VV8JYVJP",
+   "ath": 19,
+   "d": "#VRJCULV9",
+   "dth": 19,
+   "dur": 174,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 81.0,
+  "destruction": 94.33333333333333,
   "members": [
    {
     "name": "McTannizapf",
@@ -405,7 +427,7 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 30,
+  "stars": 36,
   "tag": "#28QQVC9LL"
  },
  "end": "20261206T190909.000Z",
@@ -510,7 +532,7 @@
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T190909.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RRQ8R200"

@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9UULY0PGQ",
+   "ath": 19,
+   "d": "#L8GJUCQJV",
+   "dth": 19,
+   "dur": 152,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJLV9UU9",
+   "ath": 19,
+   "d": "#29QYVLR",
+   "dth": 19,
+   "dur": 155,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#299029QYC",
+   "ath": 18,
+   "d": "#QQR9QV09C",
+   "dth": 17,
+   "dur": 115,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JY9VGUR9",
+   "ath": 18,
+   "d": "#Q222JG28",
+   "dth": 17,
+   "dur": 100,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Moritz ;)",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261207T191523.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "گاد",
@@ -131,7 +176,7 @@
     "name": "sotehdel",
     "pos": 35,
     "tag": "#2JY9VGUR9",
-    "th": 17
+    "th": 18
    },
    {
     "name": "aidin",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "MaliSTR",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2Q8YQPGL9"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T191523.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2R00YY0"

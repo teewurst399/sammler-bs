@@ -1,19 +1,47 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#UPY9YY80",
+   "ath": 18,
+   "d": "#GJRL8Y89",
+   "dth": 18,
+   "dur": 125,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9L209JRC",
+   "ath": 19,
+   "d": "#PUPUPR288",
+   "dth": 18,
+   "dur": 142,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRPVGLVG2",
+   "ath": 18,
+   "d": "#QJ9R9098L",
+   "dth": 17,
+   "dur": 139,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "mowbray",
     "pos": 12,
     "tag": "#9VLG9V0GU",
-    "th": 19
-   },
-   {
-    "name": "CoZY ItzaPrank",
-    "pos": 9,
-    "tag": "#PQ0982P0P",
     "th": 19
    },
    {
@@ -51,6 +79,12 @@
     "pos": 4,
     "tag": "#998QUYPCV",
     "th": 19
+   },
+   {
+    "name": "mlssl",
+    "pos": 21,
+    "tag": "#GG9JJVPCV",
+    "th": 18
    },
    {
     "name": "zaphod",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 0,
+  "stars": 9,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261207T192413.000Z",
@@ -201,7 +235,7 @@
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T192413.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJUY8UCL"

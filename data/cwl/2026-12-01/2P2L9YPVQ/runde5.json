@@ -142,11 +142,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LRR8Y8LG2",
+   "ath": 19,
+   "d": "#QVPU89GVG",
+   "dth": 19,
+   "dur": 127,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGCLVR9C8",
+   "ath": 19,
+   "d": "#QR29PPVUR",
+   "dth": 19,
+   "dur": 146,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2QPU9YJP",
+   "ath": 19,
+   "d": "#2CV8JR88G",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G09CGJ0PL",
+   "ath": 19,
+   "d": "#UY20URCP",
+   "dth": 19,
+   "dur": 149,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVPU89GVG",
+   "ath": 19,
+   "d": "#QYQYJY8CL",
+   "dth": 19,
+   "dur": 167,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ8J9PLUP",
+   "ath": 19,
+   "d": "#9VLUP082P",
+   "dth": 19,
+   "dur": 112,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UY20URCP",
+   "ath": 19,
+   "d": "#YJCG2PYUR",
+   "dth": 19,
+   "dur": 110,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8PL880LC",
+   "ath": 19,
+   "d": "#YVVQQ8Q8P",
+   "dth": 19,
+   "dur": 169,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 53.333333333333336,
+  "destruction": 79.53333333333333,
   "members": [
    {
     "name": "fury",
@@ -240,12 +328,12 @@
    }
   ],
   "name": "Legends",
-  "stars": 24,
+  "stars": 35,
   "tag": "#2P2L9YPVQ"
  },
  "end": "20261207T155843.000Z",
  "opponent": {
-  "destruction": 31.866666666666667,
+  "destruction": 58.53333333333333,
   "members": [
    {
     "name": "NADO.Zac",
@@ -339,7 +427,7 @@
    }
   ],
   "name": "Active war",
-  "stars": 13,
+  "stars": 25,
   "tag": "#PRUGUJCJ"
  },
  "round": 5,

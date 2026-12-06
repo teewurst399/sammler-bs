@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9G9GQ0LQ",
+   "ath": 19,
+   "d": "#LL9UPJVUQ",
+   "dth": 18,
+   "dur": 134,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Sinan |",
@@ -65,12 +77,6 @@
     "th": 19
    },
    {
-    "name": "kevin",
-    "pos": 13,
-    "tag": "#LP8R9LJJY",
-    "th": 19
-   },
-   {
     "name": "Grogu",
     "pos": 4,
     "tag": "#YRV80Y0C",
@@ -80,6 +86,12 @@
     "name": "VanSȼheep",
     "pos": 16,
     "tag": "#P29C8L8YG",
+    "th": 19
+   },
+   {
+    "name": "ꜱᴀᴠᴀɢᴇ",
+    "pos": 6,
+    "tag": "#8LGQ2UGPY",
     "th": 19
    },
    {
@@ -96,7 +108,7 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261207T191633.000Z",
@@ -201,7 +213,7 @@
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T191633.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J82VGRRY"

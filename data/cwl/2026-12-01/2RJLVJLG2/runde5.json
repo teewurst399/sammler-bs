@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Q8U8PR0VJ",
+   "ath": 16,
+   "d": "#JU9LUVR9",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GL20RC0RR",
+   "ath": 16,
+   "d": "#Q02L8LPC",
+   "dth": 18,
+   "dur": 163,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 11.0,
   "members": [
    {
     "name": "CrazySheep",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261207T191856.000Z",
@@ -201,7 +224,7 @@
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T191856.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL2Y9GLG"
