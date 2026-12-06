@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8LU0PVPLU",
+   "ath": 19,
+   "d": "#PGCYRL8G",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 92.0,
+  "destruction": 98.2,
   "members": [
    {
     "name": "Telogodok",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 40,
+  "stars": 42,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261206T143532.000Z",
@@ -521,7 +532,7 @@
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T143532.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU00JQ90"
