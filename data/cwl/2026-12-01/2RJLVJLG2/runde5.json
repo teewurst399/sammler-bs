@@ -65,11 +65,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YPL2YPGUP",
+   "ath": 15,
+   "d": "#JG2YCUVC",
+   "dth": 18,
+   "dur": 165,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JG2YCUVC",
+   "ath": 18,
+   "d": "#GL20RC0RR",
+   "dth": 16,
+   "dur": 124,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RQG298YU",
+   "ath": 15,
+   "d": "#2LLC80CQ",
+   "dth": 18,
+   "dur": 127,
+   "o": 9,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 28.066666666666666,
+  "destruction": 39.4,
   "members": [
    {
     "name": "CrazySheep",
@@ -163,12 +196,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 10,
+  "stars": 14,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261207T191856.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "wr",
@@ -262,7 +295,7 @@
    }
   ],
   "name": "lesdegueulasses",
-  "stars": 3,
+  "stars": 6,
   "tag": "#2CVGLYVL"
  },
  "round": 5,
