@@ -1,0 +1,179 @@
+{
+ "attacks": [
+  {
+   "a": "#LRQYY2GYQ",
+   "ath": 16,
+   "d": "#PCRJ8L0YC",
+   "dth": 18,
+   "dur": 60,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVC8CQ9PL",
+   "ath": 15,
+   "d": "#GLG2CU8YV",
+   "dth": 15,
+   "dur": 33,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVC8CQ9PL",
+   "ath": 15,
+   "d": "#2P20CL20Y",
+   "dth": 19,
+   "dur": 83,
+   "o": 3,
+   "p": 41,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "Verwalter Rush",
+    "pos": 3,
+    "tag": "#PJ2YU9QQ",
+    "th": 15
+   },
+   {
+    "name": "66wunder4",
+    "pos": 5,
+    "tag": "#9QQRUGU9V",
+    "th": 12
+   },
+   {
+    "name": "aNOOB™Verwalter",
+    "pos": 1,
+    "tag": "#2P20CL20Y",
+    "th": 19
+   },
+   {
+    "name": "v.engineered1",
+    "pos": 4,
+    "tag": "#GLG2CU8YV",
+    "th": 15
+   },
+   {
+    "name": "Verwalter Cwl",
+    "pos": 6,
+    "tag": "#8RQL8V8JU",
+    "th": 12
+   },
+   {
+    "name": "v.engineered2",
+    "pos": 8,
+    "tag": "#GLPVRQV9U",
+    "th": 13
+   },
+   {
+    "name": "cw Verw./ ck128",
+    "pos": 10,
+    "tag": "#P22UVRUQU",
+    "th": 11
+   },
+   {
+    "name": "Alter\"RUSHER\" 4",
+    "pos": 2,
+    "tag": "#PCRJ8L0YC",
+    "th": 18
+   },
+   {
+    "name": "Verwalter low13",
+    "pos": 7,
+    "tag": "#9UCP089YR",
+    "th": 13
+   },
+   {
+    "name": "v.engineered6",
+    "pos": 9,
+    "tag": "#GRYQRR0QY",
+    "th": 13
+   }
+  ],
+  "name": "Alter Verwalter",
+  "stars": 0,
+  "tag": "#2UPGPL80Q"
+ },
+ "end": "20261207T195832.000Z",
+ "opponent": {
+  "destruction": 24.1,
+  "members": [
+   {
+    "name": "wafflesgonebad",
+    "pos": 3,
+    "tag": "#PG0UUPJG",
+    "th": 15
+   },
+   {
+    "name": "whoisyourd",
+    "pos": 10,
+    "tag": "#G80RYLRCQ",
+    "th": 11
+   },
+   {
+    "name": "Calzone",
+    "pos": 2,
+    "tag": "#LRQYY2GYQ",
+    "th": 16
+   },
+   {
+    "name": "mycoc is best",
+    "pos": 8,
+    "tag": "#GJ09JGCUC",
+    "th": 12
+   },
+   {
+    "name": "dawg22",
+    "pos": 5,
+    "tag": "#RP28P9PVC",
+    "th": 13
+   },
+   {
+    "name": "ilove mycoc",
+    "pos": 7,
+    "tag": "#GU9R88V2G",
+    "th": 12
+   },
+   {
+    "name": "gramps",
+    "pos": 4,
+    "tag": "#GVC8CQ9PL",
+    "th": 15
+   },
+   {
+    "name": "Jes",
+    "pos": 1,
+    "tag": "#GQG8R00RQ",
+    "th": 17
+   },
+   {
+    "name": "omyomyomy",
+    "pos": 9,
+    "tag": "#GYQCVP20L",
+    "th": 11
+   },
+   {
+    "name": "scratch n sniff",
+    "pos": 6,
+    "tag": "#GLRYG8QQU",
+    "th": 13
+   }
+  ],
+  "name": "Kings Vengeance",
+  "stars": 7,
+  "tag": "#2G8RPUV88"
+ },
+ "start": "20261206T195832.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

@@ -296,11 +296,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LQYPYP80",
+   "ath": 19,
+   "d": "#LCG8UUQC",
+   "dth": 19,
+   "dur": 148,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG82JCU",
+   "ath": 19,
+   "d": "#LRRCJQ8G0",
+   "dth": 18,
+   "dur": 145,
+   "o": 29,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVJJGQJJ",
+   "ath": 18,
+   "d": "#GJCPJYCP",
+   "dth": 19,
+   "dur": 120,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 90.33333333333333,
+  "destruction": 97.0,
   "members": [
    {
     "name": "Lordina Emma",
@@ -394,12 +427,12 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 39,
+  "stars": 42,
   "tag": "#9JCUUP90"
  },
  "end": "20261206T202824.000Z",
  "opponent": {
-  "destruction": 85.46666666666667,
+  "destruction": 97.8,
   "members": [
    {
     "name": "⭐️Léca⭐️",
@@ -493,13 +526,13 @@
    }
   ],
   "name": "French War 2",
-  "stars": 36,
+  "stars": 40,
   "tag": "#2QYVRCQPG"
  },
  "round": 4,
  "season": "2026-12-01",
  "start": "20261205T202824.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QC2UPJUY"

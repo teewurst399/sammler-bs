@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8LY9QL980",
+   "ath": 19,
+   "d": "#PUCCVGPC",
+   "dth": 19,
+   "dur": 147,
+   "o": 1,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9C29CPC",
+   "ath": 19,
+   "d": "#29VPLQ0JC",
+   "dth": 19,
+   "dur": 125,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q88LJQ29P",
+   "ath": 19,
+   "d": "#89YQCYQVV",
+   "dth": 19,
+   "dur": 153,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJRQUJ22",
+   "ath": 19,
+   "d": "#Q02UUU8JG",
+   "dth": 19,
+   "dur": 165,
+   "o": 4,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q02UUU8JG",
+   "ath": 19,
+   "d": "#QP90LL202",
+   "dth": 19,
+   "dur": 137,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9C0U298RP",
+   "ath": 19,
+   "d": "#80J9P8YQV",
+   "dth": 19,
+   "dur": 164,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "zeldaboat",
@@ -14,6 +81,12 @@
     "name": "那位99%那位",
     "pos": 17,
     "tag": "#88G20VRQ",
+    "th": 19
+   },
+   {
+    "name": "FDN_Wolli",
+    "pos": 10,
+    "tag": "#PUCCVGPC",
     "th": 19
    },
    {
@@ -32,12 +105,6 @@
     "name": "PM⚜️Control™",
     "pos": 5,
     "tag": "#28J98LRCQ",
-    "th": 19
-   },
-   {
-    "name": "Dennis",
-    "pos": 18,
-    "tag": "#GCJY822P",
     "th": 19
    },
    {
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 0,
+  "stars": 6,
   "tag": "#G2Q82UCC"
  },
  "end": "20261207T201003.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 25.333333333333332,
   "members": [
    {
     "name": "Harley",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "Dark Angel III",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2C0VPRQ8Y"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T201003.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9Q822C9"
