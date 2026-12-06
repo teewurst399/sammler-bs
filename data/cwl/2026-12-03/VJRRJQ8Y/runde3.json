@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#UPY0VVLR",
+   "ath": 19,
+   "d": "#Y029J2J99",
+   "dth": 19,
+   "dur": 160,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LJ9Y2VPG",
+   "ath": 19,
+   "d": "#JU2Q8C0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261207T080437.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.133333333333333,
   "members": [
    {
     "name": "Bų Sųłtąn",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "ipipoo",
-  "stars": 0,
+  "stars": 5,
   "tag": "#GCPVY2VP"
  },
  "round": 3,
  "season": "2026-12-03",
  "start": "20261206T080437.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RL89VUUC"

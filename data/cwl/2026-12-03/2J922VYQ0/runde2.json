@@ -307,11 +307,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28QVY9GLP",
+   "ath": 19,
+   "d": "#2QP8PV2CG",
+   "dth": 19,
+   "dur": 109,
+   "o": 29,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGR0RL8C",
+   "ath": 19,
+   "d": "#2Y2R2GL9Q",
+   "dth": 19,
+   "dur": 120,
+   "o": 30,
+   "p": 60,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 90.6,
+  "destruction": 94.6,
   "members": [
    {
     "name": "Wolfsflow",
@@ -405,12 +427,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 38,
+  "stars": 39,
   "tag": "#2J922VYQ0"
  },
  "end": "20261206T080111.000Z",
  "opponent": {
-  "destruction": 91.13333333333334,
+  "destruction": 96.86666666666666,
   "members": [
    {
     "name": "៚L.4.P៚ Leap",
@@ -504,13 +526,13 @@
    }
   ],
   "name": "War Zone",
-  "stars": 38,
+  "stars": 40,
   "tag": "#2YCG0RRC9"
  },
  "round": 2,
  "season": "2026-12-03",
  "start": "20261205T080111.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RCV8JU2R"

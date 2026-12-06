@@ -1,13 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#92PR0RYG8",
+   "ath": 19,
+   "d": "#8C9UPPGLL",
+   "dth": 19,
+   "dur": 91,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Wolfsflow",
     "pos": 14,
     "tag": "#JQRU0C9C",
+    "th": 19
+   },
+   {
+    "name": "G!B ApostlX",
+    "pos": 2,
+    "tag": "#LQ2CLJVP",
     "th": 19
    },
    {
@@ -32,12 +50,6 @@
     "name": "「ĦƟƊƟƦ☃」",
     "pos": 11,
     "tag": "#8JGUCVQ8C",
-    "th": 19
-   },
-   {
-    "name": "G!B KingLeon_I",
-    "pos": 18,
-    "tag": "#GGR0RL8C",
     "th": 19
    },
    {
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2J922VYQ0"
  },
  "end": "20261207T080122.000Z",
@@ -201,7 +213,7 @@
  "round": 3,
  "season": "2026-12-03",
  "start": "20261206T080122.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU2PV0PQ"

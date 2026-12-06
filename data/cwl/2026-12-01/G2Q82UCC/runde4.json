@@ -186,6 +186,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2GC0899C",
+   "ath": 19,
+   "d": "#9GJQY0GPL",
+   "dth": 19,
+   "dur": 106,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P29GUJQU",
+   "ath": 19,
+   "d": "#PYVQJ0VCP",
+   "dth": 19,
+   "dur": 146,
+   "o": 19,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -289,7 +311,7 @@
  },
  "end": "20261206T200619.000Z",
  "opponent": {
-  "destruction": 61.266666666666666,
+  "destruction": 74.53333333333333,
   "members": [
    {
     "name": "Mr.Hoid",
@@ -383,7 +405,7 @@
    }
   ],
   "name": "Best of HUNGARY",
-  "stars": 26,
+  "stars": 31,
   "tag": "#9V8JRVGQ"
  },
  "round": 4,

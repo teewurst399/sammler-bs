@@ -120,11 +120,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y22QYU90P",
+   "ath": 19,
+   "d": "#2VVQU8Q0",
+   "dth": 19,
+   "dur": 117,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C9PVL2QP",
+   "ath": 19,
+   "d": "#Y22QYU90P",
+   "dth": 19,
+   "dur": 174,
+   "o": 13,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 45.53333333333333,
+  "destruction": 52.2,
   "members": [
    {
     "name": "Lordina Emma",
@@ -218,12 +240,12 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 20,
+  "stars": 23,
   "tag": "#9JCUUP90"
  },
  "end": "20261206T202824.000Z",
  "opponent": {
-  "destruction": 26.0,
+  "destruction": 32.53333333333333,
   "members": [
    {
     "name": "⭐️Léca⭐️",
@@ -317,7 +339,7 @@
    }
   ],
   "name": "French War 2",
-  "stars": 11,
+  "stars": 13,
   "tag": "#2QYVRCQPG"
  },
  "round": 4,
