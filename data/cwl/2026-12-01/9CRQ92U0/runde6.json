@@ -1,0 +1,418 @@
+{
+ "attacks": [
+  {
+   "a": "#YRGG8JJCY",
+   "ath": 18,
+   "d": "#P2J2GPYPG",
+   "dth": 18,
+   "dur": 80,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8V9YVL08",
+   "ath": 18,
+   "d": "#QUJ8LV2G2",
+   "dth": 19,
+   "dur": 90,
+   "o": 2,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GJYJ8JRQ",
+   "ath": 18,
+   "d": "#GQGJGPL8L",
+   "dth": 18,
+   "dur": 140,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98J0PR9R8",
+   "ath": 19,
+   "d": "#9Q9QUVPC8",
+   "dth": 19,
+   "dur": 107,
+   "o": 4,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GY88CV82",
+   "ath": 19,
+   "d": "#L0LUJ8G0L",
+   "dth": 19,
+   "dur": 159,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCG2P2VL",
+   "ath": 18,
+   "d": "#2CG8Q9PY2",
+   "dth": 19,
+   "dur": 83,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98Q8JY0YQ",
+   "ath": 18,
+   "d": "#20YUQUU8J",
+   "dth": 18,
+   "dur": 142,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y8JLYU9Q",
+   "ath": 18,
+   "d": "#8UUC0G8",
+   "dth": 18,
+   "dur": 119,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q9QUVPC8",
+   "ath": 19,
+   "d": "#98J0PR9R8",
+   "dth": 19,
+   "dur": 137,
+   "o": 9,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CJGVRJLC",
+   "ath": 19,
+   "d": "#2PGL0G0LG",
+   "dth": 19,
+   "dur": 155,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC9GPJ2C8",
+   "ath": 17,
+   "d": "#VGQC8LV9",
+   "dth": 18,
+   "dur": 103,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUJ8LV2G2",
+   "ath": 19,
+   "d": "#8V9YVL08",
+   "dth": 18,
+   "dur": 72,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UUC0G8",
+   "ath": 18,
+   "d": "#2Y8JLYU9Q",
+   "dth": 18,
+   "dur": 129,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJ2YULQ9J",
+   "ath": 17,
+   "d": "#28V98YPJ",
+   "dth": 18,
+   "dur": 180,
+   "o": 14,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88U8RG02Y",
+   "ath": 18,
+   "d": "#22YC2P9R2",
+   "dth": 18,
+   "dur": 129,
+   "o": 15,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GC8P8QJP",
+   "ath": 19,
+   "d": "#UV28L99Y",
+   "dth": 19,
+   "dur": 137,
+   "o": 16,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PGL0G0LG",
+   "ath": 19,
+   "d": "#2CJGVRJLC",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJ2QQPGRU",
+   "ath": 15,
+   "d": "#2299V0VJU",
+   "dth": 17,
+   "dur": 85,
+   "o": 18,
+   "p": 55,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#22YC2P9R2",
+   "ath": 18,
+   "d": "#88U8RG02Y",
+   "dth": 18,
+   "dur": 86,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": null,
+ "clan": {
+  "destruction": 44.06666666666667,
+  "members": [
+   {
+    "name": "Mertens",
+    "pos": 3,
+    "tag": "#UV28L99Y",
+    "th": 19
+   },
+   {
+    "name": "xandy",
+    "pos": 17,
+    "tag": "#VGQC8LV9",
+    "th": 18
+   },
+   {
+    "name": "lolig-2000",
+    "pos": 13,
+    "tag": "#28V98YPJ",
+    "th": 18
+   },
+   {
+    "name": "Waldläufer",
+    "pos": 11,
+    "tag": "#YRGG8JJCY",
+    "th": 18
+   },
+   {
+    "name": "Döner",
+    "pos": 8,
+    "tag": "#8UUC0G8",
+    "th": 18
+   },
+   {
+    "name": "TonySunshine",
+    "pos": 10,
+    "tag": "#GJYJ8JRQ",
+    "th": 18
+   },
+   {
+    "name": "Captain Chaos",
+    "pos": 19,
+    "tag": "#8V9YVL08",
+    "th": 18
+   },
+   {
+    "name": "Babyface",
+    "pos": 9,
+    "tag": "#88U8RG02Y",
+    "th": 18
+   },
+   {
+    "name": "FiNaL",
+    "pos": 2,
+    "tag": "#9Q9QUVPC8",
+    "th": 19
+   },
+   {
+    "name": "justin",
+    "pos": 12,
+    "tag": "#20YUQUU8J",
+    "th": 18
+   },
+   {
+    "name": "nico f2p",
+    "pos": 6,
+    "tag": "#2CG8Q9PY2",
+    "th": 19
+   },
+   {
+    "name": "NeRo Jr.",
+    "pos": 1,
+    "tag": "#L0LUJ8G0L",
+    "th": 19
+   },
+   {
+    "name": "Drizz",
+    "pos": 30,
+    "tag": "#2299V0VJU",
+    "th": 17
+   },
+   {
+    "name": "Requio",
+    "pos": 14,
+    "tag": "#P2V9QVYPG",
+    "th": 19
+   },
+   {
+    "name": "Rambo",
+    "pos": 4,
+    "tag": "#2CJGVRJLC",
+    "th": 19
+   }
+  ],
+  "name": "Barbaria",
+  "stars": 18,
+  "tag": "#9CRQ92U0"
+ },
+ "end": "20261208T101351.000Z",
+ "opponent": {
+  "destruction": 71.53333333333333,
+  "members": [
+   {
+    "name": "Abó Yòunis ♾️",
+    "pos": 2,
+    "tag": "#98J0PR9R8",
+    "th": 19
+   },
+   {
+    "name": "Mahmoud",
+    "pos": 12,
+    "tag": "#98Q8JY0YQ",
+    "th": 18
+   },
+   {
+    "name": "ElShenawy",
+    "pos": 15,
+    "tag": "#GC9GPJ2C8",
+    "th": 17
+   },
+   {
+    "name": "Eragon",
+    "pos": 8,
+    "tag": "#2Y8JLYU9Q",
+    "th": 18
+   },
+   {
+    "name": "Muhammad",
+    "pos": 1,
+    "tag": "#8GY88CV82",
+    "th": 19
+   },
+   {
+    "name": "Mohamed El-Mdah",
+    "pos": 9,
+    "tag": "#22YC2P9R2",
+    "th": 18
+   },
+   {
+    "name": "Destroyer",
+    "pos": 3,
+    "tag": "#2GC8P8QJP",
+    "th": 19
+   },
+   {
+    "name": "ttu",
+    "pos": 16,
+    "tag": "#QUJ8LV2G2",
+    "th": 19
+   },
+   {
+    "name": "mnba",
+    "pos": 6,
+    "tag": "#LCG2P2VL",
+    "th": 18
+   },
+   {
+    "name": "jan",
+    "pos": 13,
+    "tag": "#GJ2YULQ9J",
+    "th": 17
+   },
+   {
+    "name": "Mezovich",
+    "pos": 14,
+    "tag": "#CPUJ8G8Y",
+    "th": 18
+   },
+   {
+    "name": "Hopaa",
+    "pos": 11,
+    "tag": "#P2J2GPYPG",
+    "th": 18
+   },
+   {
+    "name": "اسامة",
+    "pos": 10,
+    "tag": "#GQGJGPL8L",
+    "th": 18
+   },
+   {
+    "name": "Mini¤Destroyer",
+    "pos": 20,
+    "tag": "#GJ2QQPGRU",
+    "th": 15
+   },
+   {
+    "name": "K A Y S A R ❤",
+    "pos": 4,
+    "tag": "#2PGL0G0LG",
+    "th": 19
+   }
+  ],
+  "name": "EgyWarriors☠️",
+  "stars": 30,
+  "tag": "#2JVRV2PGP"
+ },
+ "round": 6,
+ "season": "2026-12-01",
+ "start": "20261207T101351.000Z",
+ "state": "inWar",
+ "teamSize": 15,
+ "type": "cwl",
+ "warTag": "#8RQ080J82"
+}
