@@ -1,8 +1,251 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#80G8JLGQ9",
+   "ath": 19,
+   "d": "#LUG200JRV",
+   "dth": 19,
+   "dur": 149,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V20LG2LV",
+   "ath": 19,
+   "d": "#Q222PGPLG",
+   "dth": 19,
+   "dur": 177,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RLC8YV02",
+   "ath": 19,
+   "d": "#2L092GGJ8",
+   "dth": 19,
+   "dur": 143,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YYCYRQVC",
+   "ath": 19,
+   "d": "#8JY0GRRY",
+   "dth": 19,
+   "dur": 169,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8P2C808Q",
+   "ath": 19,
+   "d": "#CVGCYV98",
+   "dth": 19,
+   "dur": 130,
+   "o": 5,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2L092GGJ8",
+   "ath": 19,
+   "d": "#RLC8YV02",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YCJ9LUUQC",
+   "ath": 19,
+   "d": "#LR029L0P",
+   "dth": 19,
+   "dur": 166,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL9VVUCLU",
+   "ath": 19,
+   "d": "#GR2U9R89",
+   "dth": 19,
+   "dur": 162,
+   "o": 8,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CQ29CV0G",
+   "ath": 19,
+   "d": "#QL9VVUCLU",
+   "dth": 19,
+   "dur": 111,
+   "o": 9,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8R89LRVG",
+   "ath": 19,
+   "d": "#80G8JLGQ9",
+   "dth": 19,
+   "dur": 152,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JY0GRRY",
+   "ath": 19,
+   "d": "#Y8GY8CQQY",
+   "dth": 19,
+   "dur": 82,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CRJG99UP",
+   "ath": 19,
+   "d": "#LR2YUPPQP",
+   "dth": 19,
+   "dur": 150,
+   "o": 12,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q9UPLJPC",
+   "ath": 19,
+   "d": "#QCQRGUCQL",
+   "dth": 19,
+   "dur": 178,
+   "o": 13,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9PJPG9JG",
+   "ath": 19,
+   "d": "#9V800JQCV",
+   "dth": 19,
+   "dur": 100,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CVGCYV98",
+   "ath": 19,
+   "d": "#28GV02YPV",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8GY8CQQY",
+   "ath": 19,
+   "d": "#YGQQ08RR",
+   "dth": 19,
+   "dur": 121,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LR029L0P",
+   "ath": 19,
+   "d": "#YCJ9LUUQC",
+   "dth": 19,
+   "dur": 136,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q222PGPLG",
+   "ath": 19,
+   "d": "#P8R89LRVG",
+   "dth": 19,
+   "dur": 146,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28GV02YPV",
+   "ath": 19,
+   "d": "#LRVVVPYR",
+   "dth": 19,
+   "dur": 174,
+   "o": 19,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QLQ9809",
+   "ath": 19,
+   "d": "#8P2C808Q",
+   "dth": 19,
+   "dur": 142,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUG200JRV",
+   "ath": 19,
+   "d": "#299CUJ0QY",
+   "dth": 19,
+   "dur": 129,
+   "o": 21,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LR2YUPPQP",
+   "ath": 19,
+   "d": "#QLQ9809",
+   "dth": 19,
+   "dur": 139,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 76.06666666666666,
   "members": [
    {
     "name": "BOMBadamkiller",
@@ -29,15 +272,15 @@
     "th": 19
    },
    {
-    "name": "Admiral XyLiGaN",
-    "pos": 19,
-    "tag": "#82CVLV8C",
-    "th": 19
-   },
-   {
     "name": "L8R",
     "pos": 17,
     "tag": "#2L092GGJ8",
+    "th": 19
+   },
+   {
+    "name": "ADITKHERIA",
+    "pos": 6,
+    "tag": "#L9PJPG9JG",
     "th": 19
    },
    {
@@ -96,12 +339,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 0,
+  "stars": 31,
   "tag": "#2LV0V8J99"
  },
  "end": "20261207T081152.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 62.86666666666667,
   "members": [
    {
     "name": "tebokkel",
@@ -134,15 +377,15 @@
     "th": 19
    },
    {
-    "name": "The Hatchet",
-    "pos": 11,
-    "tag": "#QLQ9809",
+    "name": "~ Mayhem Max ~",
+    "pos": 17,
+    "tag": "#9CRJG99UP",
     "th": 19
    },
    {
-    "name": "arron",
-    "pos": 12,
-    "tag": "#PCYCP9VQL",
+    "name": "The Hatchet",
+    "pos": 11,
+    "tag": "#QLQ9809",
     "th": 19
    },
    {
@@ -195,13 +438,13 @@
    }
   ],
   "name": "Killer Squid",
-  "stars": 0,
+  "stars": 26,
   "tag": "#2GCPL2CY"
  },
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T081152.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLRVQ8LR"
