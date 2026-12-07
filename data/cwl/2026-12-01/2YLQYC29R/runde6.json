@@ -65,6 +65,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P0G99PC8Q",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 143,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ02YGCY8",
+   "ath": 19,
+   "d": "#QLPP2LPQG",
+   "dth": 19,
+   "dur": 132,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80QL0C89",
+   "ath": 19,
+   "d": "#Y8LLLLURG",
+   "dth": 19,
+   "dur": 122,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -168,7 +201,7 @@
  },
  "end": "20261208T194918.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "8obzilla",
@@ -262,7 +295,7 @@
    }
   ],
   "name": "Nyte Garden Dug",
-  "stars": 6,
+  "stars": 15,
   "tag": "#2LPCG2GPG"
  },
  "round": 6,

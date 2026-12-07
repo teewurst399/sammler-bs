@@ -307,6 +307,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LGY9V9G2Y",
+   "ath": 18,
+   "d": "#G9LUYCVRQ",
+   "dth": 17,
+   "dur": 180,
+   "o": 29,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYPJCU820",
+   "ath": 19,
+   "d": "#2GJ8PLVJR",
+   "dth": 19,
+   "dur": 102,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -410,7 +432,7 @@
  },
  "end": "20261207T213020.000Z",
  "opponent": {
-  "destruction": 82.4,
+  "destruction": 95.46666666666667,
   "members": [
    {
     "name": "tomatenhero",
@@ -504,13 +526,13 @@
    }
   ],
   "name": "⚡ DONNERBLITZ ⚡",
-  "stars": 35,
+  "stars": 40,
   "tag": "#280C28028"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T213020.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUY0JG2V"

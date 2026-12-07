@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9G2QUQUVP",
+   "ath": 19,
+   "d": "#LGY209Y92",
+   "dth": 14,
+   "dur": 92,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y00Y8992C",
+   "ath": 17,
+   "d": "#GVJ8J22R0",
+   "dth": 10,
+   "dur": 55,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261208T205530.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "beimac",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "redsword59",
-  "stars": 0,
+  "stars": 6,
   "tag": "#Y0UQ0PUV"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T205530.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QUCL0820"
