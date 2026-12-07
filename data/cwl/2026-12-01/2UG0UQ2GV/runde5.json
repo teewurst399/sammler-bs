@@ -318,11 +318,22 @@
    "p": 88,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#PJJQ20C2U",
+   "ath": 19,
+   "d": "#YQLQUPJUJ",
+   "dth": 19,
+   "dur": 158,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 81.4,
+  "destruction": 88.06666666666666,
   "members": [
    {
     "name": "ᴊᴀɢsᴛᴀᴛɪᴄs╬",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Utopia",
-  "stars": 32,
+  "stars": 35,
   "tag": "#2UG0UQ2GV"
  },
  "end": "20261207T105826.000Z",
@@ -521,7 +532,7 @@
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T105826.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL0Q2L29"
