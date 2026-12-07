@@ -109,6 +109,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2JVY2PPC2",
+   "ath": 19,
+   "d": "#QLPP2LPQG",
+   "dth": 19,
+   "dur": 153,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -212,7 +223,7 @@
  },
  "end": "20261207T194909.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Xecutioner",
@@ -306,7 +317,7 @@
    }
   ],
   "name": "EFSANE",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2LGQYQJ2R"
  },
  "round": 5,
