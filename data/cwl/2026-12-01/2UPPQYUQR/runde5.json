@@ -307,6 +307,28 @@
    "p": 72,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LUJU289RG",
+   "ath": 17,
+   "d": "#G8G92CVJ0",
+   "dth": 18,
+   "dur": 140,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LGJCVRJG",
+   "ath": 19,
+   "d": "#LRQUP0JJQ",
+   "dth": 18,
+   "dur": 130,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -410,7 +432,7 @@
  },
  "end": "20261207T094322.000Z",
  "opponent": {
-  "destruction": 74.4,
+  "destruction": 87.73333333333333,
   "members": [
    {
     "name": "pridymka",
@@ -504,13 +526,13 @@
    }
   ],
   "name": "Нижний Новгород",
-  "stars": 27,
+  "stars": 33,
   "tag": "#VQU02PR"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T094322.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RL0VYUJG"

@@ -32,11 +32,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QL9VVUCLU",
+   "ath": 19,
+   "d": "#2200V0UU0",
+   "dth": 19,
+   "dur": 171,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8R89LRVG",
+   "ath": 19,
+   "d": "#YV0VUUV8",
+   "dth": 19,
+   "dur": 160,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV0LL9Q9",
+   "ath": 19,
+   "d": "#R28P00QU",
+   "dth": 19,
+   "dur": 93,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RRQC9L2",
+   "ath": 19,
+   "d": "#LR2YUPPQP",
+   "dth": 19,
+   "dur": 130,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCQRGUCQL",
+   "ath": 19,
+   "d": "#LJPQLLUU",
+   "dth": 19,
+   "dur": 111,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYC2LQL",
+   "ath": 19,
+   "d": "#2L092GGJ8",
+   "dth": 19,
+   "dur": 107,
+   "o": 9,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV0VUUV8",
+   "ath": 19,
+   "d": "#8800RY8RC",
+   "dth": 18,
+   "dur": 102,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ2UJQYPV",
+   "ath": 19,
+   "d": "#LJ0YJ2PJ",
+   "dth": 19,
+   "dur": 89,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.6,
+  "destruction": 33.266666666666666,
   "members": [
    {
     "name": "Blockstar 01",
@@ -130,12 +218,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 2,
+  "stars": 14,
   "tag": "#2LV0V8J99"
  },
  "end": "20261208T081746.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 39.333333333333336,
   "members": [
    {
     "name": "ploooze",
@@ -229,7 +317,7 @@
    }
   ],
   "name": "SouthernCross2",
-  "stars": 6,
+  "stars": 17,
   "tag": "#2PU22CLCL"
  },
  "round": 5,

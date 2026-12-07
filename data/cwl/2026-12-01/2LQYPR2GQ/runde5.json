@@ -164,11 +164,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#VL020LG0",
+   "ath": 19,
+   "d": "#8V0VC0QLP",
+   "dth": 19,
+   "dur": 107,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJQULLJUR",
+   "ath": 19,
+   "d": "#9CRYV0PY",
+   "dth": 19,
+   "dur": 174,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRGP8QPU",
+   "ath": 19,
+   "d": "#8LGQ2UGPY",
+   "dth": 19,
+   "dur": 132,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 58.333333333333336,
+  "destruction": 65.0,
   "members": [
    {
     "name": "Sinan |",
@@ -262,12 +295,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 25,
+  "stars": 28,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261207T191633.000Z",
  "opponent": {
-  "destruction": 39.93333333333333,
+  "destruction": 53.266666666666666,
   "members": [
    {
     "name": "Andre5741",
@@ -361,7 +394,7 @@
    }
   ],
   "name": "ГОБЛИНОГРАД",
-  "stars": 17,
+  "stars": 23,
   "tag": "#2Q8Q9R2RY"
  },
  "round": 5,

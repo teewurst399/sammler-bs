@@ -164,11 +164,44 @@
    "p": 49,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#LQ0J0L0J",
+   "ath": 19,
+   "d": "#VQR2Q9L",
+   "dth": 15,
+   "dur": 81,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLVP8QU8G",
+   "ath": 16,
+   "d": "#YLQURCYP",
+   "dth": 19,
+   "dur": 131,
+   "o": 17,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GYJJ8C0PR",
+   "ath": 16,
+   "d": "#80YUJGR8R",
+   "dth": 19,
+   "dur": 141,
+   "o": 18,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 35.0,
+  "destruction": 44.46666666666667,
   "members": [
    {
     "name": "Mega |V",
@@ -262,12 +295,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 15,
+  "stars": 19,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261207T195712.000Z",
  "opponent": {
-  "destruction": 46.666666666666664,
+  "destruction": 53.333333333333336,
   "members": [
    {
     "name": "Claudus",
@@ -361,7 +394,7 @@
    }
   ],
   "name": "Der ClanBund ⚡️",
-  "stars": 21,
+  "stars": 24,
   "tag": "#RYUC9JG"
  },
  "round": 5,

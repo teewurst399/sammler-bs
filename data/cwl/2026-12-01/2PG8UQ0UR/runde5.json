@@ -153,11 +153,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P9GJYGUU9",
+   "ath": 19,
+   "d": "#PP89UVJJ",
+   "dth": 19,
+   "dur": 142,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP89UVJJ",
+   "ath": 19,
+   "d": "#P9GJYGUU9",
+   "dth": 19,
+   "dur": 141,
+   "o": 16,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 32.6,
+  "destruction": 37.53333333333333,
   "members": [
    {
     "name": "icetea3720",
@@ -251,12 +273,12 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 14,
+  "stars": 16,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261207T204153.000Z",
  "opponent": {
-  "destruction": 47.8,
+  "destruction": 54.46666666666667,
   "members": [
    {
     "name": "Kid Dishes",
@@ -350,7 +372,7 @@
    }
   ],
   "name": "funclan",
-  "stars": 20,
+  "stars": 23,
   "tag": "#L2C9YU9G"
  },
  "round": 5,

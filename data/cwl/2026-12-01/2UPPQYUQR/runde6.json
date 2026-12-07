@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9V90JG9LQ",
+   "ath": 19,
+   "d": "#GJJUY80YU",
+   "dth": 19,
+   "dur": 101,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYL9JPYP9",
+   "ath": 19,
+   "d": "#LUPG92RPY",
+   "dth": 19,
+   "dur": 150,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QVCR20GC",
+   "ath": 18,
+   "d": "#GC0PP0UV0",
+   "dth": 19,
+   "dur": 128,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "sasuke",
@@ -20,7 +54,7 @@
     "name": "Abhinandan ™ ✅",
     "pos": 8,
     "tag": "#PPPL80L2L",
-    "th": 18
+    "th": 19
    },
    {
     "name": "TC Spartan",
@@ -32,12 +66,6 @@
     "name": "LIU KANG",
     "pos": 11,
     "tag": "#9UCJPUUR2",
-    "th": 18
-   },
-   {
-    "name": "ranunculus :)",
-    "pos": 17,
-    "tag": "#G8G92CVJ0",
     "th": 18
    },
    {
@@ -89,6 +117,12 @@
     "th": 19
    },
    {
+    "name": "Cheif",
+    "pos": 13,
+    "tag": "#9V90JG9LQ",
+    "th": 19
+   },
+   {
     "name": "Clasher",
     "pos": 4,
     "tag": "#PVYU299J8",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261208T094556.000Z",
@@ -201,7 +235,7 @@
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T094556.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RL99JG0U"
