@@ -219,6 +219,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RVYL29JP",
+   "ath": 19,
+   "d": "#GU9GUJPJG",
+   "dth": 14,
+   "dur": 103,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -322,7 +333,7 @@
  },
  "end": "20261207T195712.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 66.66666666666667,
   "members": [
    {
     "name": "Claudus",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Der ClanBund ⚡️",
-  "stars": 27,
+  "stars": 30,
   "tag": "#RYUC9JG"
  },
  "round": 5,

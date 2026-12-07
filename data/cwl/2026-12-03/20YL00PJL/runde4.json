@@ -120,6 +120,28 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2PL9QGJ90",
+   "ath": 19,
+   "d": "#9RUQVYLR",
+   "dth": 19,
+   "dur": 171,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J2JGRLCL",
+   "ath": 19,
+   "d": "#UPRRU00L",
+   "dth": 19,
+   "dur": 170,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -223,7 +245,7 @@
  },
  "end": "20261208T081752.000Z",
  "opponent": {
-  "destruction": 38.266666666666666,
+  "destruction": 51.6,
   "members": [
    {
     "name": "Naji",
@@ -317,7 +339,7 @@
    }
   ],
   "name": "جنگ ستارگان",
-  "stars": 16,
+  "stars": 22,
   "tag": "#PQRGV20L"
  },
  "round": 4,

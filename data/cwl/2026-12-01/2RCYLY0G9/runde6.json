@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Q9G8YU28R",
+   "ath": 19,
+   "d": "#Y898PRRY",
+   "dth": 19,
+   "dur": 149,
+   "o": 1,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#900CV9RC2",
+   "ath": 19,
+   "d": "#88UL8VC8Q",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#980QPUR8P",
+   "ath": 19,
+   "d": "#RGP9CV0U",
+   "dth": 19,
+   "dur": 145,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PVP2PQ0P",
+   "ath": 19,
+   "d": "#JPVUQV0Y",
+   "dth": 19,
+   "dur": 84,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y898PRRY",
+   "ath": 19,
+   "d": "#GLCYCGUU",
+   "dth": 19,
+   "dur": 102,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.333333333333332,
   "members": [
    {
     "name": "Telogodok",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261208T144352.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "☆☆《AHMAD》☆☆",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "ابطال سوريا",
-  "stars": 0,
+  "stars": 3,
   "tag": "#PVYY900R"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T144352.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUPQL990"
