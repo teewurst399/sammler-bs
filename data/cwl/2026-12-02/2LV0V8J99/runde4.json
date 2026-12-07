@@ -241,11 +241,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#299CUJ0QY",
+   "ath": 19,
+   "d": "#JGL0LRJV",
+   "dth": 18,
+   "dur": 104,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCQRGUCQL",
+   "ath": 19,
+   "d": "#2Q9UPLJPC",
+   "dth": 19,
+   "dur": 172,
+   "o": 24,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PGGGUVP02",
+   "ath": 19,
+   "d": "#9CRJG99UP",
+   "dth": 19,
+   "dur": 138,
+   "o": 25,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 76.06666666666666,
+  "destruction": 87.4,
   "members": [
    {
     "name": "BOMBadamkiller",
@@ -339,12 +372,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 31,
+  "stars": 35,
   "tag": "#2LV0V8J99"
  },
  "end": "20261207T081152.000Z",
  "opponent": {
-  "destruction": 62.86666666666667,
+  "destruction": 69.53333333333333,
   "members": [
    {
     "name": "tebokkel",
@@ -438,7 +471,7 @@
    }
   ],
   "name": "Killer Squid",
-  "stars": 26,
+  "stars": 29,
   "tag": "#2GCPL2CY"
  },
  "round": 4,
