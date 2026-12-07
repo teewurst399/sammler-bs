@@ -131,6 +131,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#URJJLYPY",
+   "ath": 19,
+   "d": "#QY9C0VJL2",
+   "dth": 19,
+   "dur": 131,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20UGLUR9G",
+   "ath": 19,
+   "d": "#PJ2GGC2CR",
+   "dth": 19,
+   "dur": 107,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGP9CV0U",
+   "ath": 19,
+   "d": "#99GGUGU0V",
+   "dth": 19,
+   "dur": 104,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LL8J8PV",
+   "ath": 19,
+   "d": "#2U8YU0VCP",
+   "dth": 19,
+   "dur": 161,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88UL8VC8Q",
+   "ath": 19,
+   "d": "#9VR9C0LGV",
+   "dth": 19,
+   "dur": 105,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P008VGUU",
+   "ath": 19,
+   "d": "#900CV9RC2",
+   "dth": 19,
+   "dur": 100,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R8QRYCLP",
+   "ath": 19,
+   "d": "#8LUP20UC9",
+   "dth": 19,
+   "dur": 177,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY029PL0Y",
+   "ath": 19,
+   "d": "#Q9G8YU28R",
+   "dth": 19,
+   "dur": 97,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9Q20PU28",
+   "ath": 19,
+   "d": "#G02YPJ2Q0",
+   "dth": 19,
+   "dur": 95,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L20PYJQC",
+   "ath": 19,
+   "d": "#QL0R89VP9",
+   "dth": 18,
+   "dur": 78,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -234,7 +344,7 @@
  },
  "end": "20261208T144352.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 100.0,
   "members": [
    {
     "name": "☆☆《AHMAD》☆☆",
@@ -328,7 +438,7 @@
    }
   ],
   "name": "ابطال سوريا",
-  "stars": 15,
+  "stars": 45,
   "tag": "#PVYY900R"
  },
  "round": 6,
