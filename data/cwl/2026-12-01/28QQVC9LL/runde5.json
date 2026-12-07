@@ -43,11 +43,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2VJV2U2QR",
+   "ath": 19,
+   "d": "#LY9GPVU88",
+   "dth": 19,
+   "dur": 176,
+   "o": 5,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YVUVP8RC",
+   "ath": 19,
+   "d": "#20VV2VR2V",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20VV2VR2V",
+   "ath": 19,
+   "d": "#2VJV2U2QR",
+   "dth": 19,
+   "dur": 124,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "McTannizapf",
@@ -141,12 +174,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 3,
+  "stars": 6,
   "tag": "#28QQVC9LL"
  },
  "end": "20261207T190932.000Z",
  "opponent": {
-  "destruction": 19.733333333333334,
+  "destruction": 32.0,
   "members": [
    {
     "name": "[KK]JASJUS",
@@ -240,7 +273,7 @@
    }
   ],
   "name": "HAPPY FAMILY",
-  "stars": 8,
+  "stars": 12,
   "tag": "#2RQJJ0J09"
  },
  "round": 5,
