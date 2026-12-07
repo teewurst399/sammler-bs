@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LVQRVC2RJ",
+   "ath": 19,
+   "d": "#RLGJJRYQ",
+   "dth": 19,
+   "dur": 142,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ902QV9",
+   "ath": 19,
+   "d": "#292R9J8GG",
+   "dth": 19,
+   "dur": 157,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QURJU2L",
+   "ath": 19,
+   "d": "#28Q0UGUCC",
+   "dth": 19,
+   "dur": 134,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RUQVYLR",
+   "ath": 19,
+   "d": "#LV9C9UC8J",
+   "dth": 19,
+   "dur": 152,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Pasi",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "SuspiciousSpicy",
-  "stars": 0,
+  "stars": 3,
   "tag": "#20YL00PJL"
  },
  "end": "20261208T081752.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Naji",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "جنگ ستارگان",
-  "stars": 0,
+  "stars": 9,
   "tag": "#PQRGV20L"
  },
  "round": 4,
  "season": "2026-12-03",
  "start": "20261207T081752.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJ99QJLQ"

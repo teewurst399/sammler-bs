@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LYYVGCGV",
+   "ath": 19,
+   "d": "#2V00CYVQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261208T080309.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.6,
   "members": [
    {
     "name": "Çağlar",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "LEKESİZLER 2",
-  "stars": 0,
+  "stars": 2,
   "tag": "#29JRVQ2UY"
  },
  "round": 4,
  "season": "2026-12-03",
  "start": "20261207T080309.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9QV9U29"

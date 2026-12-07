@@ -109,11 +109,33 @@
    "p": 80,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#92YQ9UPJJ",
+   "ath": 19,
+   "d": "#9G80LUUG0",
+   "dth": 18,
+   "dur": 99,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82CQV0R2",
+   "ath": 19,
+   "d": "#P00YRRCPQ",
+   "dth": 18,
+   "dur": 100,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 38.6,
+  "destruction": 51.93333333333333,
   "members": [
    {
     "name": "mowbray",
@@ -207,7 +229,7 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 16,
+  "stars": 22,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261207T192413.000Z",

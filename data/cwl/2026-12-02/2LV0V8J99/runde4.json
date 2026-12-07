@@ -307,6 +307,28 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9V800JQCV",
+   "ath": 19,
+   "d": "#L9PJPG9JG",
+   "dth": 19,
+   "dur": 155,
+   "o": 29,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR2U9R89",
+   "ath": 19,
+   "d": "#V20LG2LV",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -410,7 +432,7 @@
  },
  "end": "20261207T081152.000Z",
  "opponent": {
-  "destruction": 82.13333333333334,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "tebokkel",
@@ -504,13 +526,13 @@
    }
   ],
   "name": "Killer Squid",
-  "stars": 34,
+  "stars": 38,
   "tag": "#2GCPL2CY"
  },
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T081152.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLRVQ8LR"

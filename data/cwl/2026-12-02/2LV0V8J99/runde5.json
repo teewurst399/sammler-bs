@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GQ8200P88",
+   "ath": 19,
+   "d": "#LUG200JRV",
+   "dth": 19,
+   "dur": 155,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YYCYRQVC",
+   "ath": 19,
+   "d": "#8VQGPG8L",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PRV8QCU",
+   "ath": 19,
+   "d": "#LQ2UJQYPV",
+   "dth": 19,
+   "dur": 152,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.6,
   "members": [
    {
     "name": "Blockstar 01",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2LV0V8J99"
  },
  "end": "20261208T081746.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "ploooze",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "SouthernCross2",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2PU22CLCL"
  },
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T081746.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLUP0QR9"
