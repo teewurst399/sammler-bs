@@ -21,11 +21,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PLUUYLU0Q",
+   "ath": 19,
+   "d": "#QCC80L28G",
+   "dth": 19,
+   "dur": 139,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJU98RQJC",
+   "ath": 19,
+   "d": "#YRV80Y0C",
+   "dth": 19,
+   "dur": 163,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Sinan |",
@@ -119,12 +141,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261208T191645.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "KacinKurbaasi",
@@ -218,7 +240,7 @@
    }
   ],
   "name": "KIZIL ORDU",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2RVJ0VVG8"
  },
  "round": 6,

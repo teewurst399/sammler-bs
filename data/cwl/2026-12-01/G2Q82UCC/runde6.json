@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QLJULUPQ",
+   "ath": 19,
+   "d": "#88G20VRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#89YQCYQVV",
+   "ath": 19,
+   "d": "#29YCVPYC",
+   "dth": 19,
+   "dur": 126,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q02UUU8JG",
+   "ath": 19,
+   "d": "#2UGQV9V2L",
+   "dth": 19,
+   "dur": 137,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU0C8UCQQ",
+   "ath": 19,
+   "d": "#Q02UUU8JG",
+   "dth": 19,
+   "dur": 176,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CUJLPPV9",
+   "ath": 19,
+   "d": "#8RJ9JUJUV",
+   "dth": 19,
+   "dur": 117,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8GPLPYUY",
+   "ath": 19,
+   "d": "#Y0RRYULL",
+   "dth": 19,
+   "dur": 127,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "zeldaboat",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 0,
+  "stars": 6,
   "tag": "#G2Q82UCC"
  },
  "end": "20261208T201009.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.2,
   "members": [
    {
     "name": "MasstrrCandyLad",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "Fever Pitch",
-  "stars": 0,
+  "stars": 11,
   "tag": "#28Q0V2PV0"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T201009.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9RY92PY"

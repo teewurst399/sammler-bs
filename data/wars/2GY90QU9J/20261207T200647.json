@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#28JPJCYUV",
+   "ath": 19,
+   "d": "#8JRRJLV0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8JRRJLV0U",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#LR9RLGCL2",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#928C0VP9P",
+   "ath": 19,
+   "d": "#28JPJCYUV",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#YP8PCU0UV",
+   "dth": 19,
+   "dur": 153,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQUR2VPG",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 121,
+   "o": 6,
+   "p": 60,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RUP2ULR",
+   "ath": 19,
+   "d": "#928C0VP9P",
+   "dth": 19,
+   "dur": 111,
+   "o": 7,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LR9RLGCL2",
+   "ath": 19,
+   "d": "#L8RUP2ULR",
+   "dth": 19,
+   "dur": 128,
+   "o": 8,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#RQUR2VPG",
+   "dth": 19,
+   "dur": 139,
+   "o": 9,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 86.8,
+  "members": [
+   {
+    "name": "Warlord",
+    "pos": 5,
+    "tag": "#28JPJCYUV",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 2,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "HZN N0AH",
+    "pos": 4,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 1,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   },
+   {
+    "name": "LOST★stefan",
+    "pos": 3,
+    "tag": "#L8RUP2ULR",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 11,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261207T205647.000Z",
+ "opponent": {
+  "destruction": 62.0,
+  "members": [
+   {
+    "name": "Sternchen",
+    "pos": 1,
+    "tag": "#LR9RLGCL2",
+    "th": 19
+   },
+   {
+    "name": "Spitfire",
+    "pos": 3,
+    "tag": "#YP8PCU0UV",
+    "th": 19
+   },
+   {
+    "name": "⚝卂丫尺ㄖ⚝",
+    "pos": 5,
+    "tag": "#8JRRJLV0U",
+    "th": 19
+   },
+   {
+    "name": "Hailou",
+    "pos": 4,
+    "tag": "#928C0VP9P",
+    "th": 19
+   },
+   {
+    "name": "Cold Blood",
+    "pos": 2,
+    "tag": "#RQUR2VPG",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Academy",
+  "stars": 7,
+  "tag": "#2JPYGLCV2"
+ },
+ "start": "20261207T201147.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

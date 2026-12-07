@@ -274,11 +274,33 @@
    "p": 80,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QCUVVJVP2",
+   "ath": 15,
+   "d": "#2VUJYV0Y2",
+   "dth": 19,
+   "dur": 180,
+   "o": 26,
+   "p": 51,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2VUJYV0Y2",
+   "ath": 19,
+   "d": "#GYJJ8C0PR",
+   "dth": 16,
+   "dur": 101,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 57.86666666666667,
+  "destruction": 61.266666666666666,
   "members": [
    {
     "name": "Mega |V",
@@ -372,12 +394,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 25,
+  "stars": 27,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261207T195712.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 86.66666666666667,
   "members": [
    {
     "name": "Claudus",
@@ -471,13 +493,13 @@
    }
   ],
   "name": "Der ClanBund ⚡️",
-  "stars": 36,
+  "stars": 39,
   "tag": "#RYUC9JG"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T195712.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLURUPQQ"

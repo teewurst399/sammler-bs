@@ -54,11 +54,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P8JP9GU8U",
+   "ath": 19,
+   "d": "#2PG9C2P0Q",
+   "dth": 16,
+   "dur": 89,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200GGYCRV",
+   "ath": 16,
+   "d": "#2YU8YJPQ2",
+   "dth": 18,
+   "dur": 180,
+   "o": 7,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ0CGQ2PQ",
+   "ath": 19,
+   "d": "#Q8U8PR0VJ",
+   "dth": 16,
+   "dur": 106,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC2P2LLU",
+   "ath": 17,
+   "d": "#YPL2YPGUP",
+   "dth": 15,
+   "dur": 110,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PG9C2P0Q",
+   "ath": 16,
+   "d": "#P8JP9GU8U",
+   "dth": 19,
+   "dur": 162,
+   "o": 10,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9RQG298YU",
+   "ath": 15,
+   "d": "#QC2P2LLU",
+   "dth": 17,
+   "dur": 180,
+   "o": 11,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 16.6,
   "members": [
    {
     "name": "CrazySheep",
@@ -152,12 +218,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261208T191903.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 53.333333333333336,
   "members": [
    {
     "name": "akira-kun",
@@ -251,7 +317,7 @@
    }
   ],
   "name": "RGF ISLAND",
-  "stars": 15,
+  "stars": 24,
   "tag": "#2JJP89UU8"
  },
  "round": 6,

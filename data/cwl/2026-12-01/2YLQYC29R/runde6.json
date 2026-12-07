@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GCYCCQR8P",
+   "ath": 19,
+   "d": "#P0G99PC8Q",
+   "dth": 19,
+   "dur": 168,
+   "o": 1,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#GJGJ8C88",
+   "dth": 19,
+   "dur": 141,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVGCGQ0R",
+   "ath": 19,
+   "d": "#PRJCUJUQ9",
+   "dth": 19,
+   "dur": 148,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VPQ0GC",
+   "ath": 19,
+   "d": "#PY89UPY92",
+   "dth": 19,
+   "dur": 136,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9LCJ8J",
+   "ath": 19,
+   "d": "#VPQ0GC",
+   "dth": 19,
+   "dur": 159,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLPP2LPQG",
+   "ath": 19,
+   "d": "#PQ02YGCY8",
+   "dth": 19,
+   "dur": 177,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.933333333333334,
   "members": [
    {
     "name": "sava",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2YLQYC29R"
  },
  "end": "20261208T194918.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "8obzilla",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "Nyte Garden Dug",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LPCG2GPG"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T194918.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L02YR2JR"

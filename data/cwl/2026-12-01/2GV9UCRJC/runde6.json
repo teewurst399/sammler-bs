@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LV2U9P28",
+   "ath": 16,
+   "d": "#GYU2UVYV8",
+   "dth": 15,
+   "dur": 70,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L8JPL2UC",
+   "ath": 16,
+   "d": "#GR2GQ8PLY",
+   "dth": 15,
+   "dur": 118,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +124,7 @@
  },
  "end": "20261208T195845.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "tomtiger",
@@ -195,13 +218,13 @@
    }
   ],
   "name": "ALCATRAZ ARMY",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2JU80UQG9"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T195845.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQ0V0P0R"
