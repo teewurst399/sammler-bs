@@ -274,6 +274,50 @@
    "p": 71,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#88CUCJV2U",
+   "ath": 19,
+   "d": "#YVV8Y8UP",
+   "dth": 19,
+   "dur": 114,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCV9CP0PV",
+   "ath": 19,
+   "d": "#LRRCJQ8G0",
+   "dth": 18,
+   "dur": 135,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PC08C2R9",
+   "ath": 19,
+   "d": "#GC0L2VP20",
+   "dth": 19,
+   "dur": 142,
+   "o": 28,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCPY8908J",
+   "ath": 19,
+   "d": "#9UVPU8CUG",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -377,7 +421,7 @@
  },
  "end": "20261207T203601.000Z",
  "opponent": {
-  "destruction": 69.2,
+  "destruction": 94.53333333333333,
   "members": [
    {
     "name": "Emre",
@@ -471,7 +515,7 @@
    }
   ],
   "name": "TÜRK",
-  "stars": 28,
+  "stars": 38,
   "tag": "#2LQQLLVVC"
  },
  "round": 5,

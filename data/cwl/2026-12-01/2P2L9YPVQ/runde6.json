@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2LPV9R0PJ",
+   "ath": 19,
+   "d": "#L2QPU9YJP",
+   "dth": 19,
+   "dur": 150,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20PLVLGV0",
+   "ath": 19,
+   "d": "#QYQYJY8CL",
+   "dth": 19,
+   "dur": 133,
+   "o": 2,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVVQQ8Q8P",
+   "ath": 19,
+   "d": "#P9JGPYQ9",
+   "dth": 19,
+   "dur": 114,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJCG2PYUR",
+   "ath": 19,
+   "d": "#2LPV9R0PJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "fury",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "Legends",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2P2L9YPVQ"
  },
  "end": "20261208T155853.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.733333333333333,
   "members": [
    {
     "name": "★☆SaturN☆★",
@@ -146,6 +191,12 @@
     "th": 19
    },
    {
+    "name": "Clan Omega",
+    "pos": 20,
+    "tag": "#P9JGPYQ9",
+    "th": 19
+   },
+   {
     "name": "Roy",
     "pos": 13,
     "tag": "#LJPCGL2P",
@@ -170,12 +221,6 @@
     "th": 19
    },
    {
-    "name": "Aquaman",
-    "pos": 18,
-    "tag": "#RPGVG08C",
-    "th": 19
-   },
-   {
     "name": "Nick",
     "pos": 15,
     "tag": "#J2LY2J0J",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "Great Canadians",
-  "stars": 0,
+  "stars": 4,
   "tag": "#PYP20902"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T155853.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J89U9U89"

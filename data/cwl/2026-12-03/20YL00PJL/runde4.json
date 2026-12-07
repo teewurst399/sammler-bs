@@ -142,11 +142,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GC0QPLQG",
+   "ath": 19,
+   "d": "#PQ2GJJPRQ",
+   "dth": 19,
+   "dur": 153,
+   "o": 14,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UGGGG9Y",
+   "ath": 19,
+   "d": "#2PL9QGJ90",
+   "dth": 19,
+   "dur": 141,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RJ220P2J",
+   "ath": 19,
+   "d": "#P9G89G0P",
+   "dth": 19,
+   "dur": 134,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.2,
+  "destruction": 39.86666666666667,
   "members": [
    {
     "name": "Pasi",
@@ -240,12 +273,12 @@
    }
   ],
   "name": "SuspiciousSpicy",
-  "stars": 13,
+  "stars": 16,
   "tag": "#20YL00PJL"
  },
  "end": "20261208T081752.000Z",
  "opponent": {
-  "destruction": 51.6,
+  "destruction": 64.53333333333333,
   "members": [
    {
     "name": "Naji",
@@ -339,7 +372,7 @@
    }
   ],
   "name": "جنگ ستارگان",
-  "stars": 22,
+  "stars": 27,
   "tag": "#PQRGV20L"
  },
  "round": 4,
