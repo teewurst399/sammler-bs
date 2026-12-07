@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PUPVU2G9Y",
+   "ath": 19,
+   "d": "#2V00CYVQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYR92RYP",
+   "ath": 19,
+   "d": "#P0QRCQQ2",
+   "dth": 19,
+   "dur": 126,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -71,7 +94,7 @@
  },
  "end": "20261207T191022.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.8,
   "members": [
    {
     "name": "CVU☠Tᕼủ Lĩᑎᕼ︵✰",
@@ -135,7 +158,7 @@
    }
   ],
   "name": "iran clan",
-  "stars": 0,
+  "stars": 5,
   "tag": "#Y9GRPQ0C"
  },
  "start": "20261206T191022.000Z",
