@@ -32,6 +32,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2QLRY0J9C",
+   "ath": 17,
+   "d": "#GL9UVL9Q9",
+   "dth": 10,
+   "dur": 47,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2PRY9VPU",
+   "ath": 13,
+   "d": "#R808UYYQY",
+   "dth": 9,
+   "dur": 53,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -135,7 +157,7 @@
  },
  "end": "20261208T205530.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "beimac",
@@ -229,7 +251,7 @@
    }
   ],
   "name": "redsword59",
-  "stars": 9,
+  "stars": 15,
   "tag": "#Y0UQ0PUV"
  },
  "round": 6,
