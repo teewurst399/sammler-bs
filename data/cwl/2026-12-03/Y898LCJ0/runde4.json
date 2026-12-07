@@ -32,11 +32,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0ULLQGGV",
+   "ath": 19,
+   "d": "#YCU9JJ0Y2",
+   "dth": 19,
+   "dur": 149,
+   "o": 4,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PPYL9YPU",
+   "ath": 19,
+   "d": "#90Y98UQ2R",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.8,
   "members": [
    {
     "name": "s3m",
@@ -130,12 +152,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 0,
+  "stars": 2,
   "tag": "#Y898LCJ0"
  },
  "end": "20261208T080309.000Z",
  "opponent": {
-  "destruction": 19.466666666666665,
+  "destruction": 25.8,
   "members": [
    {
     "name": "Çağlar",
@@ -229,7 +251,7 @@
    }
   ],
   "name": "LEKESİZLER 2",
-  "stars": 7,
+  "stars": 9,
   "tag": "#29JRVQ2UY"
  },
  "round": 4,

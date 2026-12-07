@@ -153,11 +153,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#92YRGJ8",
+   "ath": 19,
+   "d": "#2GYYJC2PP",
+   "dth": 19,
+   "dur": 114,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#PUPVU2G9Y",
+   "dth": 19,
+   "dur": 104,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0QRCQQ2",
+   "ath": 19,
+   "d": "#VGPPPLY8",
+   "dth": 19,
+   "dur": 126,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2Q98YVP",
+   "ath": 19,
+   "d": "#908U22C29",
+   "dth": 19,
+   "dur": 90,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VGJY082R",
+   "ath": 19,
+   "d": "#PYR92RYP",
+   "dth": 19,
+   "dur": 112,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VGJY082R",
+   "ath": 19,
+   "d": "#2LCRGL88G",
+   "dth": 19,
+   "dur": 95,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCG8UUQC",
+   "ath": 19,
+   "d": "#QJCPVLCRJ",
+   "dth": 19,
+   "dur": 129,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0QRCQQ2",
+   "ath": 19,
+   "d": "#290LYRGJ2",
+   "dth": 19,
+   "dur": 132,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "[HaFa] ✨matt✨",
@@ -221,7 +309,7 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 0,
+  "stars": 24,
   "tag": "#282PGVRRJ"
  },
  "end": "20261207T191022.000Z",

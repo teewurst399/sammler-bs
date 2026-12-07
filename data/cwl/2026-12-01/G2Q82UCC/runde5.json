@@ -252,11 +252,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y0RRYULL",
+   "ath": 19,
+   "d": "#GLU2RYQUQ",
+   "dth": 19,
+   "dur": 166,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LRJ8UQ2Y",
+   "ath": 19,
+   "d": "#Q88LJQ29P",
+   "dth": 19,
+   "dur": 173,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RURCVL90",
+   "ath": 19,
+   "d": "#8LQQ9QQC",
+   "dth": 19,
+   "dur": 157,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 66.53333333333333,
+  "destruction": 79.86666666666666,
   "members": [
    {
     "name": "zeldaboat",
@@ -350,12 +383,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 29,
+  "stars": 35,
   "tag": "#G2Q82UCC"
  },
  "end": "20261207T201003.000Z",
  "opponent": {
-  "destruction": 81.13333333333334,
+  "destruction": 87.8,
   "members": [
    {
     "name": "Harley",
@@ -449,7 +482,7 @@
    }
   ],
   "name": "Dark Angel III",
-  "stars": 32,
+  "stars": 35,
   "tag": "#2C0VPRQ8Y"
  },
  "round": 5,

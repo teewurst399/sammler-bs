@@ -274,11 +274,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#82L920RRG",
+   "ath": 19,
+   "d": "#G02YPJ2Q0",
+   "dth": 19,
+   "dur": 101,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2VJUL0R",
+   "ath": 19,
+   "d": "#Q9G8YU28R",
+   "dth": 19,
+   "dur": 92,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8YPR",
+   "ath": 19,
+   "d": "#2U8YU0VCP",
+   "dth": 19,
+   "dur": 147,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9G8YU28R",
+   "ath": 19,
+   "d": "#PY9LLG88R",
+   "dth": 19,
+   "dur": 119,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U2CRGY8G",
+   "ath": 19,
+   "d": "#900CV9RC2",
+   "dth": 19,
+   "dur": 111,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 92.6,
+  "destruction": 99.26666666666667,
   "members": [
    {
     "name": "Telogodok",
@@ -372,12 +427,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 41,
+  "stars": 44,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261207T143630.000Z",
  "opponent": {
-  "destruction": 73.33333333333333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ＨＡＭＤＩ",
@@ -471,13 +526,13 @@
    }
   ],
   "name": "Feast or Feed",
-  "stars": 33,
+  "stars": 45,
   "tag": "#88YRLRLG"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T143630.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RU89RYGJ"

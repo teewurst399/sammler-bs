@@ -98,6 +98,50 @@
    "p": 77,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#LR2J2QYQ",
+   "ath": 19,
+   "d": "#29P9RUQQ",
+   "dth": 19,
+   "dur": 148,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#292VRLU80",
+   "ath": 19,
+   "d": "#9LJ0QJUJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#80VP0YY82",
+   "ath": 19,
+   "d": "#8CLPP9VQ",
+   "dth": 19,
+   "dur": 158,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YY8Y0JVJ2",
+   "ath": 19,
+   "d": "#LLJ2JVCPU",
+   "dth": 19,
+   "dur": 144,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -201,7 +245,7 @@
  },
  "end": "20261208T080817.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 46.06666666666667,
   "members": [
    {
     "name": "قوي",
@@ -295,7 +339,7 @@
    }
   ],
   "name": "100%",
-  "stars": 9,
+  "stars": 20,
   "tag": "#2RQQQQ090"
  },
  "round": 4,

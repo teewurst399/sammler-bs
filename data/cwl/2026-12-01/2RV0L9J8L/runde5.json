@@ -241,6 +241,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LRRPC92L0",
+   "ath": 17,
+   "d": "#Y0RLP2LPY",
+   "dth": 19,
+   "dur": 87,
+   "o": 23,
+   "p": 44,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9JC08P0P",
+   "ath": 17,
+   "d": "#Y0RLP2LPY",
+   "dth": 19,
+   "dur": 96,
+   "o": 24,
+   "p": 47,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U9GPC0Q9",
+   "ath": 17,
+   "d": "#Y0RLP2LPY",
+   "dth": 19,
+   "dur": 115,
+   "o": 25,
+   "p": 58,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YYCQCVCJ",
+   "ath": 18,
+   "d": "#QGGLVQJLC",
+   "dth": 19,
+   "dur": 117,
+   "o": 26,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8G9YPY0PQ",
+   "ath": 19,
+   "d": "#GG8J9U8CG",
+   "dth": 19,
+   "dur": 171,
+   "o": 27,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -344,7 +399,7 @@
  },
  "end": "20261207T185627.000Z",
  "opponent": {
-  "destruction": 42.733333333333334,
+  "destruction": 56.0,
   "members": [
    {
     "name": "Inuyashiki",
@@ -438,7 +493,7 @@
    }
   ],
   "name": "Pecheurs Q.J.A.",
-  "stars": 17,
+  "stars": 23,
   "tag": "#LRV2PRVR"
  },
  "round": 5,
