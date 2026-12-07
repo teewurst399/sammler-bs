@@ -296,6 +296,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2CQ8J0VCR",
+   "ath": 19,
+   "d": "#GRQ02PR",
+   "dth": 18,
+   "dur": 145,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJ2U8RYC",
+   "ath": 19,
+   "d": "#VGJY082R",
+   "dth": 19,
+   "dur": 147,
+   "o": 29,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VU29RG0V",
+   "ath": 19,
+   "d": "#YR0RJ2PPL",
+   "dth": 19,
+   "dur": 161,
+   "o": 30,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -399,7 +432,7 @@
  },
  "end": "20261207T192030.000Z",
  "opponent": {
-  "destruction": 76.66666666666667,
+  "destruction": 95.4,
   "members": [
    {
     "name": "IQ ❗️علي هاتف",
@@ -493,13 +526,13 @@
    }
   ],
   "name": "الخوه العراقيه",
-  "stars": 32,
+  "stars": 38,
   "tag": "#LUGL99LL"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T192030.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJ0JYQ9U"

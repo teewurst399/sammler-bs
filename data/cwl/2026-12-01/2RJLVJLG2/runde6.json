@@ -1,5 +1,61 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GYYP0U9J",
+   "ath": 19,
+   "d": "#GP890LPUJ",
+   "dth": 19,
+   "dur": 149,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2L8LGJUR",
+   "ath": 19,
+   "d": "#G0RQRVQUU",
+   "dth": 17,
+   "dur": 80,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LVJGRQG",
+   "ath": 19,
+   "d": "#G9LU9G9G8",
+   "dth": 18,
+   "dur": 126,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LRLUCJPJ",
+   "ath": 17,
+   "d": "#GL20RC0RR",
+   "dth": 16,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U99QG880",
+   "ath": 18,
+   "d": "#LYGYP88PL",
+   "dth": 16,
+   "dur": 83,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +157,7 @@
  },
  "end": "20261208T191903.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "akira-kun",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "RGF ISLAND",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2JJP89UU8"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T191903.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL9G9ULG"

@@ -1,0 +1,128 @@
+{
+ "attacks": [
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#YQ2VL0VJ9",
+   "dth": 19,
+   "dur": 171,
+   "o": 1,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ2RYVCLJ",
+   "ath": 19,
+   "d": "#98LG28G8C",
+   "dth": 19,
+   "dur": 154,
+   "o": 2,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CQQJUUQY",
+   "ath": 19,
+   "d": "#YV2JUYYJL",
+   "dth": 19,
+   "dur": 105,
+   "o": 3,
+   "p": 63,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YV2JUYYJL",
+   "ath": 19,
+   "d": "#YQ2RYVCLJ",
+   "dth": 19,
+   "dur": 117,
+   "o": 4,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ2VL0VJ9",
+   "ath": 19,
+   "d": "#CQQJUUQY",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98LG28G8C",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 178,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 73.666664,
+  "members": [
+   {
+    "name": "卡戎Charon",
+    "pos": 2,
+    "tag": "#YQ2RYVCLJ",
+    "th": 19
+   },
+   {
+    "name": "HZN N0AH",
+    "pos": 3,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "幸Relaxo走",
+    "pos": 1,
+    "tag": "#CQQJUUQY",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 6,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261206T212214.000Z",
+ "opponent": {
+  "destruction": 80.666664,
+  "members": [
+   {
+    "name": "Ben",
+    "pos": 1,
+    "tag": "#YQ2VL0VJ9",
+    "th": 19
+   },
+   {
+    "name": "jg",
+    "pos": 2,
+    "tag": "#YV2JUYYJL",
+    "th": 19
+   },
+   {
+    "name": "Xandi",
+    "pos": 3,
+    "tag": "#98LG28G8C",
+    "th": 19
+   }
+  ],
+  "name": "BandofBrothers",
+  "stars": 6,
+  "tag": "#LVP9JCRQ"
+ },
+ "start": "20261206T210714.000Z",
+ "state": "warEnded",
+ "teamSize": 3,
+ "type": "krieg"
+}

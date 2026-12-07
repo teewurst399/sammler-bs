@@ -318,6 +318,17 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LLGQPG290",
+   "ath": 19,
+   "d": "#20YYCG08",
+   "dth": 16,
+   "dur": 92,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261207T191856.000Z",
  "opponent": {
-  "destruction": 88.93333333333334,
+  "destruction": 95.6,
   "members": [
    {
     "name": "wr",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "lesdegueulasses",
-  "stars": 38,
+  "stars": 41,
   "tag": "#2CVGLYVL"
  },
  "round": 5,
  "season": "2026-12-01",
  "start": "20261206T191856.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JL2Y9GLG"

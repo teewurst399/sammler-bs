@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QGGLVQJLC",
+   "ath": 19,
+   "d": "#G9GQPC98C",
+   "dth": 19,
+   "dur": 92,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LC2YQCV2",
+   "ath": 15,
+   "d": "#LJJJQGLYJ",
+   "dth": 18,
+   "dur": 171,
+   "o": 2,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92PGLQLJG",
+   "ath": 15,
+   "d": "#YYCL2LUY2",
+   "dth": 13,
+   "dur": 109,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJJJQGLYJ",
+   "ath": 18,
+   "d": "#2LC2YQCV2",
+   "dth": 15,
+   "dur": 79,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22QR2C2GG",
+   "ath": 16,
+   "d": "#QY8L0GJLJ",
+   "dth": 15,
+   "dur": 107,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y00YQY0CQ",
+   "ath": 15,
+   "d": "#GCJY22R28",
+   "dth": 15,
+   "dur": 85,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "alligadigerboss",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "The Chiefs",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2RV0L9J8L"
  },
  "end": "20261208T190338.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.933333333333334,
   "members": [
    {
     "name": "СахарныйЧеловек",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "КРЕПОСТЬ ОСОВЕЦ",
-  "stars": 0,
+  "stars": 2,
   "tag": "#L88RQPQC"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T190338.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2C8C90L"

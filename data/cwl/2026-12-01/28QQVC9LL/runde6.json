@@ -1,9 +1,38 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QGCGRPYPY",
+   "ath": 19,
+   "d": "#8CV8CCLGY",
+   "dth": 19,
+   "dur": 138,
+   "o": 1,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JULC2C9V",
+   "ath": 19,
+   "d": "#2CQQ20JV",
+   "dth": 19,
+   "dur": 169,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.866666666666666,
   "members": [
+   {
+    "name": "McTannizapf",
+    "pos": 6,
+    "tag": "#YQPL9PJRJ",
+    "th": 19
+   },
    {
     "name": "DerDani",
     "pos": 13,
@@ -29,6 +58,12 @@
     "th": 19
    },
    {
+    "name": "Exitus",
+    "pos": 8,
+    "tag": "#GJQYYUR8V",
+    "th": 19
+   },
+   {
     "name": "Pantaleimos",
     "pos": 10,
     "tag": "#2CQQ20JV",
@@ -47,21 +82,9 @@
     "th": 19
    },
    {
-    "name": "IamPaul",
-    "pos": 12,
-    "tag": "#LY9GPVU88",
-    "th": 19
-   },
-   {
     "name": "TIAGO 2006",
     "pos": 9,
     "tag": "#Y9YG9JYPU",
-    "th": 19
-   },
-   {
-    "name": "Jannic",
-    "pos": 11,
-    "tag": "#89CCLQLLG",
     "th": 19
    },
    {
@@ -96,12 +119,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 0,
+  "stars": 1,
   "tag": "#28QQVC9LL"
  },
  "end": "20261208T191021.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "REBEL",
@@ -195,13 +218,13 @@
    }
   ],
   "name": ".\"PAK HEROES\".",
-  "stars": 0,
+  "stars": 3,
   "tag": "#VRRLR9LL"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T191021.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RRCRQRLU"

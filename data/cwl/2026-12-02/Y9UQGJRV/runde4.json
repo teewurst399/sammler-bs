@@ -296,11 +296,44 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9LGLUC2QP",
+   "ath": 19,
+   "d": "#QVU8P82GY",
+   "dth": 18,
+   "dur": 108,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CJUYPVQ",
+   "ath": 19,
+   "d": "#P8RUVQUY0",
+   "dth": 18,
+   "dur": 163,
+   "o": 29,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QVU8P82GY",
+   "ath": 18,
+   "d": "#9LGLUC2QP",
+   "dth": 19,
+   "dur": 160,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 85.0,
+  "destruction": 97.73333333333333,
   "members": [
    {
     "name": "mowbray",
@@ -394,12 +427,12 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 36,
+  "stars": 41,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261207T192413.000Z",
  "opponent": {
-  "destruction": 80.2,
+  "destruction": 86.86666666666666,
   "members": [
    {
     "name": "Black panther",
@@ -493,13 +526,13 @@
    }
   ],
   "name": "DARK DRAGON",
-  "stars": 26,
+  "stars": 29,
   "tag": "#V9G2Q9GU"
  },
  "round": 4,
  "season": "2026-12-02",
  "start": "20261206T192413.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QJUY8UCL"

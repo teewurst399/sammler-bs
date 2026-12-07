@@ -1,5 +1,39 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9JQG0GRU0",
+   "ath": 19,
+   "d": "#98GV90GCV",
+   "dth": 19,
+   "dur": 135,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL2U02V8",
+   "ath": 19,
+   "d": "#PJL2V290P",
+   "dth": 19,
+   "dur": 118,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9RLC9G2G",
+   "ath": 19,
+   "d": "#G2RUYUGC",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -20,6 +54,12 @@
     "name": "Cartman9001",
     "pos": 7,
     "tag": "#G9R980C2U",
+    "th": 19
+   },
+   {
+    "name": "WB Freddy",
+    "pos": 9,
+    "tag": "#PVPJ0VUC",
     "th": 19
    },
    {
@@ -44,12 +84,6 @@
     "name": "Dragoran",
     "pos": 20,
     "tag": "#LGR90YRVQ",
-    "th": 19
-   },
-   {
-    "name": "〤Ğeronimoooジ",
-    "pos": 1,
-    "tag": "#9P880J2P",
     "th": 19
    },
    {
@@ -101,7 +135,7 @@
  },
  "end": "20261208T191730.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 19.733333333333334,
   "members": [
    {
     "name": "Макс",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "* АВАНСТОП *",
-  "stars": 0,
+  "stars": 8,
   "tag": "#PCGY9LL2"
  },
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T191730.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLYPUPYG"
