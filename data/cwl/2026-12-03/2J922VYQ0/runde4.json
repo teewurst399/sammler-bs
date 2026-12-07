@@ -76,6 +76,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JU0RJQL",
+   "ath": 19,
+   "d": "#92PR0RYG8",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -179,7 +190,7 @@
  },
  "end": "20261208T080125.000Z",
  "opponent": {
-  "destruction": 16.133333333333333,
+  "destruction": 21.733333333333334,
   "members": [
    {
     "name": "TheSkillerGAB",
@@ -273,7 +284,7 @@
    }
   ],
   "name": "Red Phoenix",
-  "stars": 6,
+  "stars": 8,
   "tag": "#CGUVC90R"
  },
  "round": 4,
