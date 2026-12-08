@@ -1,13 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#UPY9YY80",
+   "ath": 18,
+   "d": "#82VV0URQ",
+   "dth": 18,
+   "dur": 150,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9L209JRC",
+   "ath": 19,
+   "d": "#Y9URP8G9",
+   "dth": 19,
+   "dur": 140,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRPVGLVG2",
+   "ath": 18,
+   "d": "#L0Y9PJLLL",
+   "dth": 18,
+   "dur": 124,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "mowbray",
     "pos": 12,
     "tag": "#9VLG9V0GU",
+    "th": 19
+   },
+   {
+    "name": "CoZY ItzaPrank",
+    "pos": 10,
+    "tag": "#PQ0982P0P",
     "th": 19
    },
    {
@@ -53,12 +93,6 @@
     "th": 19
    },
    {
-    "name": "strickliesel",
-    "pos": 5,
-    "tag": "#QJ22VPU9U",
-    "th": 19
-   },
-   {
     "name": "Manu",
     "pos": 4,
     "tag": "#2C2JQVGC",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 0,
+  "stars": 9,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261209T200534.000Z",
@@ -201,7 +235,7 @@
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T200534.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QC8U908U"

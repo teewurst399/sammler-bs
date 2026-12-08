@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GC9G2RGQY",
+   "ath": 19,
+   "d": "#G2RUYUGC",
+   "dth": 19,
+   "dur": 108,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P009Q09",
+   "ath": 19,
+   "d": "#98GV90GCV",
+   "dth": 19,
+   "dur": 165,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89RPYQG2",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRUU9QGU",
+   "ath": 19,
+   "d": "#9P009Q09",
+   "dth": 19,
+   "dur": 149,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ28VP9P2",
+   "ath": 19,
+   "d": "#PVPJ0VUC",
+   "dth": 19,
+   "dur": 145,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJL2V290P",
+   "ath": 19,
+   "d": "#80YR8VGQY",
+   "dth": 19,
+   "dur": 154,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL2UYUVCV",
+   "ath": 19,
+   "d": "#2PL2PGP2",
+   "dth": 19,
+   "dur": 170,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGR90YRVQ",
+   "ath": 19,
+   "d": "#L022GPY9",
+   "dth": 19,
+   "dur": 155,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UR8RL09",
+   "ath": 19,
+   "d": "#QJ28VP9P2",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.266666666666666,
   "members": [
    {
     "name": "WB Teewurst",
@@ -96,19 +196,13 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 0,
+  "stars": 14,
   "tag": "#2LCGGC22L"
  },
  "end": "20261209T195024.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.266666666666666,
   "members": [
-   {
-    "name": "TW ItsThiby",
-    "pos": 14,
-    "tag": "#P8GYYRUU",
-    "th": 19
-   },
    {
     "name": "TW Vyse",
     "pos": 19,
@@ -182,6 +276,12 @@
     "th": 19
    },
    {
+    "name": "TW DcA",
+    "pos": 16,
+    "tag": "#GC9G2RGQY",
+    "th": 19
+   },
+   {
     "name": "JustHielke.",
     "pos": 18,
     "tag": "#2PRGCPC2L",
@@ -195,13 +295,13 @@
    }
   ],
   "name": "TW Kenneth",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2CPG2Y9VJ"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T195024.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLQG922P"

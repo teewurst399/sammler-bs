@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LYGYP88PL",
+   "ath": 16,
+   "d": "#29U2QPRUV",
+   "dth": 17,
+   "dur": 67,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR0P2JY8",
+   "ath": 19,
+   "d": "#2PG9C2P0Q",
+   "dth": 16,
+   "dur": 130,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8U8PR0VJ",
+   "ath": 16,
+   "d": "#GLJ89JL2L",
+   "dth": 17,
+   "dur": 151,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJL88PUCR",
+   "ath": 17,
+   "d": "#20YYCG08",
+   "dth": 16,
+   "dur": 152,
+   "o": 4,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPQJC209Y",
+   "ath": 16,
+   "d": "#G9CVQ89LQ",
+   "dth": 16,
+   "dur": 161,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "CrazySheep",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "#BS# League",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2RJLVJLG2"
  },
  "end": "20261209T201212.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 11.8,
   "members": [
    {
     "name": "khattab",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "Brave knights",
-  "stars": 0,
+  "stars": 5,
   "tag": "#P20GQ8VC"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T201212.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JLYU00UU"

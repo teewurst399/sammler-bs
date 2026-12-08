@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#L8GJUCQJV",
+   "ath": 19,
+   "d": "#LVJR2L9RG",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.533333333333333,
   "members": [
    {
     "name": "Moritz ;)",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261209T195215.000Z",
@@ -201,7 +213,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T195215.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2VLL8Q0"

@@ -98,11 +98,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#88YJYGLC2",
+   "ath": 19,
+   "d": "#G9J0LPQQJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCG8V9GVU",
+   "ath": 19,
+   "d": "#9GGLJGPGU",
+   "dth": 19,
+   "dur": 120,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88QRQ2Q9R",
+   "ath": 19,
+   "d": "#92LJYJLY2",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 76,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 38.86666666666667,
+  "destruction": 45.53333333333333,
   "members": [
    {
     "name": "ulquiorra",
@@ -196,12 +229,12 @@
    }
   ],
   "name": "WORLD's KING",
-  "stars": 16,
+  "stars": 19,
   "tag": "#LUY2RVP8"
  },
  "end": "20261209T162022.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 31.733333333333334,
   "members": [
    {
     "name": "TAWHID",
@@ -295,7 +328,7 @@
    }
   ],
   "name": "Naogaon Warlord",
-  "stars": 9,
+  "stars": 13,
   "tag": "#2J0LCG9Y2"
  },
  "round": 6,

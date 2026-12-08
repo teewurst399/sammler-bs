@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#CPCLJLVP",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJJ29VCQ",
+   "ath": 19,
+   "d": "#PLP0RUJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0RY2VYYR",
+   "ath": 19,
+   "d": "#YUCY2QGU",
+   "dth": 19,
+   "dur": 83,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RLRJPGCV",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 149,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPVQLVYQ8",
+   "ath": 19,
+   "d": "#YRV80Y0C",
+   "dth": 19,
+   "dur": 116,
+   "o": 5,
+   "p": 98,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2VJRUGQ0",
+   "ath": 19,
+   "d": "#8LGQ2UGPY",
+   "dth": 19,
+   "dur": 158,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUCY2QGU",
+   "ath": 19,
+   "d": "#YGV8U0QQ",
+   "dth": 19,
+   "dur": 132,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJQ0J80Q2",
+   "ath": 19,
+   "d": "#P29C8L8YG",
+   "dth": 19,
+   "dur": 172,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99QR900P",
+   "ath": 19,
+   "d": "#VL020LG0",
+   "dth": 19,
+   "dur": 148,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGV8U0QQ",
+   "ath": 19,
+   "d": "#C9PQLUR0",
+   "dth": 19,
+   "dur": 113,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Sinan |",
@@ -96,12 +207,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261209T194821.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 59.733333333333334,
   "members": [
    {
     "name": "_(Erdem)_",
@@ -195,13 +306,13 @@
    }
   ],
   "name": "Kardeşler Acd",
-  "stars": 0,
+  "stars": 24,
   "tag": "#2JVC8GU2J"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T194821.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J8LYCJV2"
