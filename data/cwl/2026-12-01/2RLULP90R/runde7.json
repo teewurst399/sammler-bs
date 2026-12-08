@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G898GCJC0",
+   "ath": 19,
+   "d": "#JY9VQRRJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Grand Champion",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RLULP90R"
  },
  "end": "20261209T115437.000Z",
@@ -119,12 +131,6 @@
     "name": "怠惰因循",
     "pos": 3,
     "tag": "#G22RGUPPP",
-    "th": 19
-   },
-   {
-    "name": "魔鬼之村",
-    "pos": 15,
-    "tag": "#8Y2JVY08C",
     "th": 19
    },
    {
@@ -161,6 +167,12 @@
     "name": "Cruel",
     "pos": 10,
     "tag": "#GLLLJLGL8",
+    "th": 19
+   },
+   {
+    "name": "打我是小狗",
+    "pos": 5,
+    "tag": "#QQPQYJ022",
     "th": 19
    },
    {
@@ -201,7 +213,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T115437.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLYQQRG2"
