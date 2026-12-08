@@ -76,11 +76,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QYQYJY8CL",
+   "ath": 19,
+   "d": "#PP2QLQ2U0",
+   "dth": 19,
+   "dur": 110,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8J8RUGGLP",
+   "ath": 19,
+   "d": "#9JUQ9Y02U",
+   "dth": 19,
+   "dur": 152,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 33.333333333333336,
   "members": [
    {
     "name": "fury",
@@ -174,7 +196,7 @@
    }
   ],
   "name": "Legends",
-  "stars": 9,
+  "stars": 15,
   "tag": "#2P2L9YPVQ"
  },
  "end": "20261209T163148.000Z",

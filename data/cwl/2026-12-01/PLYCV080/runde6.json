@@ -186,11 +186,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8Y80JCG8",
+   "ath": 19,
+   "d": "#9LPR20U2G",
+   "dth": 17,
+   "dur": 77,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R808UYYQY",
+   "ath": 9,
+   "d": "#22GUGY2U",
+   "dth": 17,
+   "dur": 87,
+   "o": 19,
+   "p": 37,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GVJ8J22R0",
+   "ath": 10,
+   "d": "#Q2PRY9VPU",
+   "dth": 13,
+   "dur": 66,
+   "o": 20,
+   "p": 61,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GL9UVL9Q9",
+   "ath": 10,
+   "d": "#PQ0U0YYV8",
+   "dth": 16,
+   "dur": 63,
+   "o": 21,
+   "p": 34,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#RPGLUGYUV",
+   "ath": 11,
+   "d": "#PQ0U0YYV8",
+   "dth": 16,
+   "dur": 66,
+   "o": 22,
+   "p": 35,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#GLC08LV0R",
+   "ath": 13,
+   "d": "#PQ0U0YYV8",
+   "dth": 16,
+   "dur": 82,
+   "o": 23,
+   "p": 39,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R9PCR9929",
+   "ath": 13,
+   "d": "#2QLRY0J9C",
+   "dth": 17,
+   "dur": 140,
+   "o": 24,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GLCJU2RLJ",
+   "ath": 15,
+   "d": "#YQ20UYR98",
+   "dth": 18,
+   "dur": 134,
+   "o": 25,
+   "p": 71,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 7.133333333333334,
+  "destruction": 22.266666666666666,
   "members": [
    {
     "name": "spartan",
@@ -284,12 +372,12 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 1,
+  "stars": 7,
   "tag": "#PLYCV080"
  },
  "end": "20261208T212723.000Z",
  "opponent": {
-  "destruction": 86.66666666666667,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "beimac",
@@ -383,7 +471,7 @@
    }
   ],
   "name": "redsword59",
-  "stars": 39,
+  "stars": 42,
   "tag": "#Y0UQ0PUV"
  },
  "round": 6,

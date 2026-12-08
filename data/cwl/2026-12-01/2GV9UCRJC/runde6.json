@@ -263,11 +263,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GLVP8QU8G",
+   "ath": 16,
+   "d": "#L8V8UQP9U",
+   "dth": 17,
+   "dur": 122,
+   "o": 25,
+   "p": 82,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GYJJ8C0PR",
+   "ath": 16,
+   "d": "#LLYV0JYR0",
+   "dth": 17,
+   "dur": 180,
+   "o": 26,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLYV0JYR0",
+   "ath": 17,
+   "d": "#VQR2Q9L",
+   "dth": 15,
+   "dur": 80,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLQ0YCP20",
+   "ath": 15,
+   "d": "#LV2U9P28",
+   "dth": 16,
+   "dur": 170,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 53.53333333333333,
+  "destruction": 71.53333333333333,
   "members": [
    {
     "name": "Mega |V",
@@ -361,12 +405,12 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 19,
+  "stars": 25,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261208T203118.000Z",
  "opponent": {
-  "destruction": 92.93333333333334,
+  "destruction": 99.6,
   "members": [
    {
     "name": "tomtiger",
@@ -460,7 +504,7 @@
    }
   ],
   "name": "ALCATRAZ ARMY",
-  "stars": 40,
+  "stars": 43,
   "tag": "#2JU80UQG9"
  },
  "round": 6,
