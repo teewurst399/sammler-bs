@@ -76,6 +76,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2QQUCR2L",
+   "ath": 16,
+   "d": "#GU9GUJPJG",
+   "dth": 14,
+   "dur": 84,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -179,7 +190,7 @@
  },
  "end": "20261208T195845.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 46.666666666666664,
   "members": [
    {
     "name": "tomtiger",
@@ -273,7 +284,7 @@
    }
   ],
   "name": "ALCATRAZ ARMY",
-  "stars": 18,
+  "stars": 21,
   "tag": "#2JU80UQG9"
  },
  "round": 6,
