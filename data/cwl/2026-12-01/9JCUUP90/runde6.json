@@ -21,11 +21,33 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GC0L2VP20",
+   "ath": 19,
+   "d": "#92RV2JY0C",
+   "dth": 19,
+   "dur": 126,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#892LGV0LU",
+   "dth": 19,
+   "dur": 127,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Lordina Emma",
@@ -119,10 +141,10 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 3,
+  "stars": 9,
   "tag": "#9JCUUP90"
  },
- "end": "20261208T203609.000Z",
+ "end": "20261208T210802.000Z",
  "opponent": {
   "destruction": 6.6,
   "members": [

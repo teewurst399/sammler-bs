@@ -274,11 +274,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P2V9QVYPG",
+   "ath": 19,
+   "d": "#CPUJ8G8Y",
+   "dth": 18,
+   "dur": 134,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 62.0,
+  "destruction": 68.66666666666667,
   "members": [
    {
     "name": "Mertens",
@@ -372,10 +383,10 @@
    }
   ],
   "name": "Barbaria",
-  "stars": 26,
+  "stars": 29,
   "tag": "#9CRQ92U0"
  },
- "end": "20261208T101351.000Z",
+ "end": "20261208T104624.000Z",
  "opponent": {
   "destruction": 89.0,
   "members": [

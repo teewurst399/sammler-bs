@@ -153,11 +153,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2U2QC928U",
+   "ath": 19,
+   "d": "#29P0UGV82",
+   "dth": 19,
+   "dur": 137,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#902UJYG0Y",
+   "ath": 19,
+   "d": "#PCYLUQJQ",
+   "dth": 19,
+   "dur": 170,
+   "o": 16,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 19.2,
+  "destruction": 25.866666666666667,
   "members": [
    {
     "name": "McTannizapf",
@@ -251,12 +273,12 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 7,
+  "stars": 10,
   "tag": "#28QQVC9LL"
  },
- "end": "20261208T191021.000Z",
+ "end": "20261208T194321.000Z",
  "opponent": {
-  "destruction": 70.2,
+  "destruction": 75.93333333333334,
   "members": [
    {
     "name": "REBEL",
@@ -350,7 +372,7 @@
    }
   ],
   "name": ".\"PAK HEROES\".",
-  "stars": 27,
+  "stars": 29,
   "tag": "#VRRLR9LL"
  },
  "round": 6,
