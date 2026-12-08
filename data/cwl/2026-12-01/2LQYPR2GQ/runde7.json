@@ -109,11 +109,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YRV80Y0C",
+   "ath": 19,
+   "d": "#99QR900P",
+   "dth": 19,
+   "dur": 126,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QG0RQV99C",
+   "ath": 19,
+   "d": "#UPPLV9GV",
+   "dth": 19,
+   "dur": 158,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLUUYLU0Q",
+   "ath": 19,
+   "d": "#Y0L2QU8L9",
+   "dth": 19,
+   "dur": 164,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.666666666666667,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Sinan |",
@@ -207,12 +240,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 3,
+  "stars": 9,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261209T194821.000Z",
  "opponent": {
-  "destruction": 59.733333333333334,
+  "destruction": 66.4,
   "members": [
    {
     "name": "_(Erdem)_",
@@ -306,7 +339,7 @@
    }
   ],
   "name": "Kardeşler Acd",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2JVC8GU2J"
  },
  "round": 7,

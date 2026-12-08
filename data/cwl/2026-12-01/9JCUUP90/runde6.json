@@ -318,11 +318,22 @@
    "p": 98,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#JVJJGQJJ",
+   "ath": 18,
+   "d": "#28290LRY9",
+   "dth": 19,
+   "dur": 161,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 93.2,
+  "destruction": 99.86666666666666,
   "members": [
    {
     "name": "Lordina Emma",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Germantitans2.1",
-  "stars": 41,
+  "stars": 44,
   "tag": "#9JCUUP90"
  },
  "end": "20261208T210802.000Z",
@@ -521,7 +532,7 @@
  "round": 6,
  "season": "2026-12-01",
  "start": "20261207T203609.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QCLYPGPV"

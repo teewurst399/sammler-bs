@@ -208,11 +208,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#292R9J8GG",
+   "ath": 19,
+   "d": "#R0RLYPU8",
+   "dth": 19,
+   "dur": 115,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UP2JCRC",
+   "ath": 19,
+   "d": "#UPRRU00L",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ2GJJPRQ",
+   "ath": 19,
+   "d": "#G89Q0VR2J",
+   "dth": 19,
+   "dur": 167,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9G89G0P",
+   "ath": 19,
+   "d": "#PUP8V080",
+   "dth": 19,
+   "dur": 140,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YYGC090",
+   "ath": 19,
+   "d": "#2LPL9JRCR",
+   "dth": 19,
+   "dur": 161,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 53.333333333333336,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Pasi",
@@ -306,12 +361,12 @@
    }
   ],
   "name": "SuspiciousSpicy",
-  "stars": 24,
+  "stars": 36,
   "tag": "#20YL00PJL"
  },
  "end": "20261209T085232.000Z",
  "opponent": {
-  "destruction": 73.26666666666667,
+  "destruction": 79.86666666666666,
   "members": [
    {
     "name": "Rumpel",
@@ -405,7 +460,7 @@
    }
   ],
   "name": "TICOS COC",
-  "stars": 32,
+  "stars": 34,
   "tag": "#2LC0VQPC9"
  },
  "round": 5,

@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y8PG0LRG",
+   "ath": 19,
+   "d": "#28J0QCU09",
+   "dth": 18,
+   "dur": 141,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PCP8J2UV",
+   "ath": 19,
+   "d": "#9YGRQCG8U",
+   "dth": 19,
+   "dur": 103,
+   "o": 2,
+   "p": 50,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "icetea3720",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261209T213647.000Z",
@@ -201,7 +224,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T213647.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L90Q8PL0"

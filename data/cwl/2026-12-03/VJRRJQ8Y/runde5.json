@@ -208,6 +208,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P89QU20V",
+   "ath": 19,
+   "d": "#QGCUP0YC",
+   "dth": 19,
+   "dur": 131,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9PYJJCL",
+   "ath": 19,
+   "d": "#PG9U0Y0PP",
+   "dth": 19,
+   "dur": 114,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +333,7 @@
  },
  "end": "20261209T083618.000Z",
  "opponent": {
-  "destruction": 70.66666666666667,
+  "destruction": 84.0,
   "members": [
    {
     "name": "nick",
@@ -405,7 +427,7 @@
    }
   ],
   "name": "Italian Gods",
-  "stars": 27,
+  "stars": 33,
   "tag": "#8Q0P98GY"
  },
  "round": 5,

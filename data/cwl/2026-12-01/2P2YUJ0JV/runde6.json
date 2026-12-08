@@ -285,11 +285,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QQP0RJJYP",
+   "ath": 18,
+   "d": "#9UJJQJLU8",
+   "dth": 18,
+   "dur": 149,
+   "o": 27,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJJQJLU8",
+   "ath": 18,
+   "d": "#LQ098JY0R",
+   "dth": 17,
+   "dur": 101,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80CRJ0LQ0",
+   "ath": 18,
+   "d": "#YLQVYVPQ9",
+   "dth": 16,
+   "dur": 143,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20CVCRGUP",
+   "ath": 19,
+   "d": "#JUUQ8CQU",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 79.2,
+  "destruction": 92.53333333333333,
   "members": [
    {
     "name": "Mirage.PowerB",
@@ -383,12 +427,12 @@
    }
   ],
   "name": "Principality[3]",
-  "stars": 27,
+  "stars": 33,
   "tag": "#2P2YUJ0JV"
  },
  "end": "20261208T222006.000Z",
  "opponent": {
-  "destruction": 84.66666666666667,
+  "destruction": 96.46666666666667,
   "members": [
    {
     "name": "Dootle",
@@ -482,7 +526,7 @@
    }
   ],
   "name": "GREEN WORLD",
-  "stars": 37,
+  "stars": 41,
   "tag": "#VQVC982G"
  },
  "round": 6,

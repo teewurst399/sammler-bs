@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#R99VQPG2L",
+   "ath": 9,
+   "d": "#GJGGYYLJ0",
+   "dth": 11,
+   "dur": 110,
+   "o": 1,
+   "p": 63,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 4.2,
   "members": [
    {
     "name": "spartan",
@@ -39,6 +51,12 @@
     "pos": 22,
     "tag": "#R99VQPG2L",
     "th": 9
+   },
+   {
+    "name": "Mannish",
+    "pos": 19,
+    "tag": "#RPP0PPPP",
+    "th": 10
    },
    {
     "name": "Flo#Sechs",
@@ -87,16 +105,10 @@
     "pos": 23,
     "tag": "#R808UYYQY",
     "th": 9
-   },
-   {
-    "name": "fchtg [04]",
-    "pos": 16,
-    "tag": "#GVJ8J22R0",
-    "th": 10
    }
   ],
   "name": "/frontline RISE",
-  "stars": 0,
+  "stars": 2,
   "tag": "#PLYCV080"
  },
  "end": "20261209T212711.000Z",
@@ -201,7 +213,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T212711.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QUVRJ2UJ"

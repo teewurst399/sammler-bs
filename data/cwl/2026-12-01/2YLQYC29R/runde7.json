@@ -10,11 +10,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QLPP2LPQG",
+   "ath": 19,
+   "d": "#PV0G8V8V8",
+   "dth": 19,
+   "dur": 164,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRJCUJUQ9",
+   "ath": 19,
+   "d": "#GCY9RR200",
+   "dth": 19,
+   "dur": 85,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJUJ9V28Q",
+   "ath": 19,
+   "d": "#Q2URCC8JJ",
+   "dth": 19,
+   "dur": 133,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPUQVRL8",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 165,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#GCJV282QL",
+   "dth": 19,
+   "dur": 155,
+   "o": 6,
+   "p": 77,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#J9LCJ8J",
+   "ath": 19,
+   "d": "#YGJLQCR8U",
+   "dth": 19,
+   "dur": 143,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCY9RR200",
+   "ath": 19,
+   "d": "#222L9V0C",
+   "dth": 19,
+   "dur": 160,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.133333333333333,
   "members": [
    {
     "name": "sava",
@@ -108,12 +185,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2YLQYC29R"
  },
  "end": "20261209T202202.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Brofessor",
@@ -207,7 +284,7 @@
    }
   ],
   "name": "MUDGERIAN ARMY",
-  "stars": 3,
+  "stars": 12,
   "tag": "#298UYCY9"
  },
  "round": 7,
