@@ -21,6 +21,17 @@
    "p": 98,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#P9JVJJLR2",
+   "ath": 19,
+   "d": "#8U0Q2UUR",
+   "dth": 19,
+   "dur": 166,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -124,7 +135,7 @@
  },
  "end": "20261208T214706.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Dootle",
@@ -218,7 +229,7 @@
    }
   ],
   "name": "GREEN WORLD",
-  "stars": 0,
+  "stars": 3,
   "tag": "#VQVC982G"
  },
  "round": 6,

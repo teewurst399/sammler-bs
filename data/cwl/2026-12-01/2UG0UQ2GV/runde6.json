@@ -219,6 +219,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QV2PU8YP",
+   "ath": 19,
+   "d": "#PPPG0J2PU",
+   "dth": 19,
+   "dur": 79,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P29QRRL2",
+   "ath": 19,
+   "d": "#G9JLPJRCJ",
+   "dth": 19,
+   "dur": 97,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89L0YP2PV",
+   "ath": 19,
+   "d": "#YY98UYL9R",
+   "dth": 19,
+   "dur": 102,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8YJUCL",
+   "ath": 19,
+   "d": "#Q9P80L9LR",
+   "dth": 19,
+   "dur": 68,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -322,7 +366,7 @@
  },
  "end": "20261208T105834.000Z",
  "opponent": {
-  "destruction": 73.33333333333333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "嘻棒棒",
@@ -416,7 +460,7 @@
    }
   ],
   "name": "HS聯賽01",
-  "stars": 33,
+  "stars": 45,
   "tag": "#28QVUGYVY"
  },
  "round": 6,
