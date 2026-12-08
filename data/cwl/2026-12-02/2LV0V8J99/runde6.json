@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8YYCYRQVC",
+   "ath": 19,
+   "d": "#PRJ8G0Y80",
+   "dth": 19,
+   "dur": 107,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PRVQ8PC0",
+   "ath": 19,
+   "d": "#28GV02YPV",
+   "dth": 19,
+   "dur": 104,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YP0UQ9YYQ",
+   "ath": 19,
+   "d": "#LG8L8Q0G0",
+   "dth": 19,
+   "dur": 149,
+   "o": 3,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#V20LG2LV",
+   "ath": 19,
+   "d": "#8PRVQ8PC0",
+   "dth": 19,
+   "dur": 163,
+   "o": 4,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.8,
   "members": [
    {
     "name": "BOMBadamkiller",
@@ -96,12 +141,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2LV0V8J99"
  },
  "end": "20261209T085001.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.333333333333334,
   "members": [
    {
     "name": "kaddu",
@@ -195,7 +240,7 @@
    }
   ],
   "name": "Trinity CWL 98",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2CCPVJ99G"
  },
  "round": 6,

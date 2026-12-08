@@ -197,6 +197,39 @@
    "p": 96,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#8LGV9YJRP",
+   "ath": 18,
+   "d": "#PY9JRPQLJ",
+   "dth": 19,
+   "dur": 161,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL2GJ8P2",
+   "ath": 18,
+   "d": "#2R9JPJQPG",
+   "dth": 19,
+   "dur": 113,
+   "o": 20,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYCL2LUY2",
+   "ath": 13,
+   "d": "#92PGLQLJG",
+   "dth": 15,
+   "dur": 90,
+   "o": 21,
+   "p": 47,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -300,7 +333,7 @@
  },
  "end": "20261208T193625.000Z",
  "opponent": {
-  "destruction": 18.4,
+  "destruction": 33.0,
   "members": [
    {
     "name": "СахарныйЧеловек",
@@ -394,7 +427,7 @@
    }
   ],
   "name": "КРЕПОСТЬ ОСОВЕЦ",
-  "stars": 7,
+  "stars": 13,
   "tag": "#L88RQPQC"
  },
  "round": 6,

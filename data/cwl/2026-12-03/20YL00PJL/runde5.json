@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2GUQRLCU",
+   "ath": 19,
+   "d": "#29QQ8VPP0",
+   "dth": 19,
+   "dur": 114,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UGGGG9Y",
+   "ath": 19,
+   "d": "#YCQYUUVC",
+   "dth": 19,
+   "dur": 114,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28Q0UGUCC",
+   "ath": 19,
+   "d": "#JJCQYQCP",
+   "dth": 19,
+   "dur": 145,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Pasi",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "SuspiciousSpicy",
-  "stars": 0,
+  "stars": 9,
   "tag": "#20YL00PJL"
  },
  "end": "20261209T085232.000Z",
@@ -201,7 +235,7 @@
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T085232.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJYL0YY2"
