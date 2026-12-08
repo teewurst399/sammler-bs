@@ -153,11 +153,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#980QPUR8P",
+   "ath": 19,
+   "d": "#2RL9YPR2",
+   "dth": 19,
+   "dur": 141,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUVPR9VV8",
+   "ath": 19,
+   "d": "#980QPUR8P",
+   "dth": 19,
+   "dur": 112,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0RVCGYGG",
+   "ath": 19,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 148,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#220JR0RQ8",
+   "ath": 19,
+   "d": "#Q9G8YU28R",
+   "dth": 19,
+   "dur": 148,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 59.2,
+  "destruction": 65.86666666666666,
   "members": [
    {
     "name": "Telogodok",
@@ -251,12 +295,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 25,
+  "stars": 28,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261209T151659.000Z",
  "opponent": {
-  "destruction": 32.8,
+  "destruction": 52.8,
   "members": [
    {
     "name": "~ЕРАСЫЛ~",
@@ -350,7 +394,7 @@
    }
   ],
   "name": "Кызылагаш Алга",
-  "stars": 12,
+  "stars": 21,
   "tag": "#8J90U80Y"
  },
  "round": 7,
