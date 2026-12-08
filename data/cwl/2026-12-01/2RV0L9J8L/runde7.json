@@ -98,6 +98,17 @@
    "p": 64,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#8Y2G09G8Q",
+   "ath": 19,
+   "d": "#GG8J9U8CG",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -201,7 +212,7 @@
  },
  "end": "20261209T195807.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.533333333333333,
   "members": [
    {
     "name": "Ujjal_4",
@@ -295,7 +306,7 @@
    }
   ],
   "name": "Gold Fish",
-  "stars": 0,
+  "stars": 2,
   "tag": "#V200RLP"
  },
  "round": 7,

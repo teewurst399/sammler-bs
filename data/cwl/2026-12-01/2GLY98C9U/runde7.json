@@ -76,11 +76,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#899GGU299",
+   "ath": 19,
+   "d": "#P0YYCYRG8",
+   "dth": 19,
+   "dur": 132,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGYGU0P28",
+   "ath": 18,
+   "d": "#8UVLUCQL",
+   "dth": 19,
+   "dur": 147,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRQ02PR",
+   "ath": 18,
+   "d": "#9RR2JL8P8",
+   "dth": 19,
+   "dur": 152,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "JonyNation",
@@ -174,12 +207,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2GLY98C9U"
  },
  "end": "20261209T200158.000Z",
  "opponent": {
-  "destruction": 33.333333333333336,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Selçuklu⚡️Börü",
@@ -273,7 +306,7 @@
    }
   ],
   "name": "Vikings",
-  "stars": 15,
+  "stars": 18,
   "tag": "#9RR8QLUC"
  },
  "round": 7,

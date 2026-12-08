@@ -98,11 +98,33 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#L022GPY9",
+   "ath": 19,
+   "d": "#9V00PRGU",
+   "dth": 19,
+   "dur": 117,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9R980C2U",
+   "ath": 19,
+   "d": "#JGL20CYP",
+   "dth": 19,
+   "dur": 114,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 33.266666666666666,
+  "destruction": 39.93333333333333,
   "members": [
    {
     "name": "WB Teewurst",
@@ -196,12 +218,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 14,
+  "stars": 17,
   "tag": "#2LCGGC22L"
  },
  "end": "20261209T195024.000Z",
  "opponent": {
-  "destruction": 26.266666666666666,
+  "destruction": 32.93333333333333,
   "members": [
    {
     "name": "TW Vyse",
@@ -295,7 +317,7 @@
    }
   ],
   "name": "TW Kenneth",
-  "stars": 11,
+  "stars": 14,
   "tag": "#2CPG2Y9VJ"
  },
  "round": 7,
