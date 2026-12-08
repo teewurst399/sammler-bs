@@ -98,11 +98,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8CJ0RGV2Y",
+   "ath": 19,
+   "d": "#L0LUJ8G0L",
+   "dth": 19,
+   "dur": 132,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88U8RG02Y",
+   "ath": 18,
+   "d": "#9P89QLLRJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CJGVRJLC",
+   "ath": 19,
+   "d": "#Y09Y2Q2LG",
+   "dth": 19,
+   "dur": 141,
+   "o": 12,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YRGG8JJCY",
+   "ath": 18,
+   "d": "#9208PPGJG",
+   "dth": 19,
+   "dur": 92,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 39.333333333333336,
   "members": [
    {
     "name": "Mertens",
@@ -196,12 +240,12 @@
    }
   ],
   "name": "Barbaria",
-  "stars": 9,
+  "stars": 16,
   "tag": "#9CRQ92U0"
  },
  "end": "20261209T105458.000Z",
  "opponent": {
-  "destruction": 39.6,
+  "destruction": 46.266666666666666,
   "members": [
    {
     "name": "Nayeem",
@@ -295,7 +339,7 @@
    }
   ],
   "name": "CYBER 71",
-  "stars": 17,
+  "stars": 20,
   "tag": "#2JURUQC8Q"
  },
  "round": 7,

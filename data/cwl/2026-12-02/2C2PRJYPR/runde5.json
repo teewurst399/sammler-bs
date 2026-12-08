@@ -1,0 +1,429 @@
+{
+ "attacks": [
+  {
+   "a": "#YC29Q0PLU",
+   "ath": 19,
+   "d": "#YCCJ0LQCC",
+   "dth": 19,
+   "dur": 137,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCQUG8RRG",
+   "ath": 19,
+   "d": "#2JG90RY9R",
+   "dth": 19,
+   "dur": 144,
+   "o": 2,
+   "p": 85,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GRQ2L9VJ9",
+   "ath": 19,
+   "d": "#92LP0UJL",
+   "dth": 19,
+   "dur": 107,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YL2J980UU",
+   "ath": 19,
+   "d": "#GYLV8G8G",
+   "dth": 19,
+   "dur": 132,
+   "o": 4,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2U89YYVPU",
+   "ath": 19,
+   "d": "#G2VVG8YC",
+   "dth": 19,
+   "dur": 118,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G8QYJ2P",
+   "ath": 19,
+   "d": "#JUVQV290",
+   "dth": 19,
+   "dur": 175,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20URUC0VR",
+   "ath": 19,
+   "d": "#2V28QLCQ",
+   "dth": 19,
+   "dur": 151,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU90PL8QJ",
+   "ath": 19,
+   "d": "#2Q9YVGUVC",
+   "dth": 18,
+   "dur": 90,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQQ8L9L2R",
+   "ath": 19,
+   "d": "#YC29Q0PLU",
+   "dth": 19,
+   "dur": 136,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JUVQV290",
+   "ath": 19,
+   "d": "#2G8QYJ2P",
+   "dth": 19,
+   "dur": 153,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PLRYPQP0",
+   "ath": 19,
+   "d": "#LVLQGUJ2J",
+   "dth": 19,
+   "dur": 167,
+   "o": 11,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#92LP0UJL",
+   "ath": 19,
+   "d": "#802YG9Y0L",
+   "dth": 19,
+   "dur": 178,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQY0PYG0",
+   "ath": 19,
+   "d": "#L9CYR8L2V",
+   "dth": 19,
+   "dur": 112,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9LLQ098U",
+   "ath": 19,
+   "d": "#PUPLG0LU",
+   "dth": 19,
+   "dur": 142,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V28QLCQ",
+   "ath": 19,
+   "d": "#Y9LLQ098U",
+   "dth": 19,
+   "dur": 179,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRP0VRJR",
+   "ath": 19,
+   "d": "#LUQU9YR0",
+   "dth": 19,
+   "dur": 172,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCCJ0LQCC",
+   "ath": 19,
+   "d": "#YRP0VRJR",
+   "dth": 19,
+   "dur": 143,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#802YG9Y0L",
+   "ath": 19,
+   "d": "#2C90009R",
+   "dth": 19,
+   "dur": 147,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUQU9YR0",
+   "ath": 19,
+   "d": "#PQQ2GU8P",
+   "dth": 19,
+   "dur": 122,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C90009R",
+   "ath": 19,
+   "d": "#9PLRYPQP0",
+   "dth": 19,
+   "dur": 171,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": null,
+ "clan": {
+  "destruction": 90.46666666666667,
+  "members": [
+   {
+    "name": "Bakry ♛ ᴹᵃˣ",
+    "pos": 2,
+    "tag": "#JUVQV290",
+    "th": 19
+   },
+   {
+    "name": "ÖZiL ♛ ᴹᵃˣ",
+    "pos": 14,
+    "tag": "#YCQUG8RRG",
+    "th": 19
+   },
+   {
+    "name": "A7MED ♛ ᴹᵃˣ",
+    "pos": 6,
+    "tag": "#802YG9Y0L",
+    "th": 19
+   },
+   {
+    "name": "WARRIOR ♛ ᴹᵃˣ",
+    "pos": 3,
+    "tag": "#9PLRYPQP0",
+    "th": 19
+   },
+   {
+    "name": "Ace ♛ ᴹᵃˣ",
+    "pos": 10,
+    "tag": "#Y9LLQ098U",
+    "th": 19
+   },
+   {
+    "name": "Hmam ♛ ᴹᵃˣ",
+    "pos": 7,
+    "tag": "#GRQ2L9VJ9",
+    "th": 19
+   },
+   {
+    "name": "Uzomaki ♛ ᴹᵃˣ",
+    "pos": 13,
+    "tag": "#YQQ8L9L2R",
+    "th": 19
+   },
+   {
+    "name": "ＡＷＡＢ ♛ ᴹᵃˣ",
+    "pos": 16,
+    "tag": "#2U89YYVPU",
+    "th": 19
+   },
+   {
+    "name": "Alprince ♛ ᴹᵃˣ",
+    "pos": 11,
+    "tag": "#LQY0PYG0",
+    "th": 19
+   },
+   {
+    "name": "malikHD",
+    "pos": 12,
+    "tag": "#PU90PL8QJ",
+    "th": 19
+   },
+   {
+    "name": "༺FaTher༻ ♛ ᴹᵃˣ",
+    "pos": 1,
+    "tag": "#20URUC0VR",
+    "th": 19
+   },
+   {
+    "name": "Eng Ziad ♛ ᴹᵃˣ",
+    "pos": 4,
+    "tag": "#YCCJ0LQCC",
+    "th": 19
+   },
+   {
+    "name": "SAMER ♛ ᴹᵃˣ",
+    "pos": 17,
+    "tag": "#YL2J980UU",
+    "th": 19
+   },
+   {
+    "name": "SUB-ZERO ♛ ᴹᵃˣ",
+    "pos": 18,
+    "tag": "#2LPQVQVQQ",
+    "th": 19
+   },
+   {
+    "name": "COBRA ♛ ᴹᵃˣ",
+    "pos": 15,
+    "tag": "#LUQU9YR0",
+    "th": 19
+   }
+  ],
+  "name": "Max",
+  "stars": 38,
+  "tag": "#2C2PRJYPR"
+ },
+ "end": "20261208T221221.000Z",
+ "opponent": {
+  "destruction": 40.0,
+  "members": [
+   {
+    "name": "joel__b",
+    "pos": 13,
+    "tag": "#PQQ2GU8P",
+    "th": 19
+   },
+   {
+    "name": "Quinn_RJC",
+    "pos": 10,
+    "tag": "#PUPLG0LU",
+    "th": 19
+   },
+   {
+    "name": "guido",
+    "pos": 5,
+    "tag": "#LVLQGUJ2J",
+    "th": 19
+   },
+   {
+    "name": "Giorgino",
+    "pos": 1,
+    "tag": "#2V28QLCQ",
+    "th": 19
+   },
+   {
+    "name": "xabbu",
+    "pos": 6,
+    "tag": "#2G8QYJ2P",
+    "th": 19
+   },
+   {
+    "name": "OfficialTom",
+    "pos": 2,
+    "tag": "#92LP0UJL",
+    "th": 19
+   },
+   {
+    "name": "Lord Snuffel",
+    "pos": 9,
+    "tag": "#GYLV8G8G",
+    "th": 19
+   },
+   {
+    "name": ".:DUNNE-BAS:.",
+    "pos": 3,
+    "tag": "#G2VVG8YC",
+    "th": 19
+   },
+   {
+    "name": "BUTUWSKI",
+    "pos": 12,
+    "tag": "#YRP0VRJR",
+    "th": 19
+   },
+   {
+    "name": "thunder bird",
+    "pos": 7,
+    "tag": "#2C90009R",
+    "th": 19
+   },
+   {
+    "name": "CREATANDER",
+    "pos": 11,
+    "tag": "#2JG90RY9R",
+    "th": 19
+   },
+   {
+    "name": "Legend",
+    "pos": 15,
+    "tag": "#2Q9YVGUVC",
+    "th": 18
+   },
+   {
+    "name": "spelhax",
+    "pos": 4,
+    "tag": "#YC29Q0PLU",
+    "th": 19
+   },
+   {
+    "name": "Rooibos",
+    "pos": 8,
+    "tag": "#L9CYR8L2V",
+    "th": 19
+   },
+   {
+    "name": "QuinTen",
+    "pos": 14,
+    "tag": "#2JPJRVUR2",
+    "th": 18
+   }
+  ],
+  "name": "TEAM ONYX 2",
+  "stars": 18,
+  "tag": "#2JYUPL9CJ"
+ },
+ "round": 5,
+ "season": "2026-12-02",
+ "start": "20261207T214001.000Z",
+ "state": "inWar",
+ "teamSize": 15,
+ "type": "cwl",
+ "warTag": "#8RLPQ2GQ9"
+}

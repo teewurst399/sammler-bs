@@ -1,0 +1,539 @@
+{
+ "attacks": [
+  {
+   "a": "#Y8GRCRUV",
+   "ath": 19,
+   "d": "#YCQUG8RRG",
+   "dth": 19,
+   "dur": 139,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8G8VGQRJ",
+   "ath": 19,
+   "d": "#20URUC0VR",
+   "dth": 19,
+   "dur": 141,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VLJC8G9U",
+   "ath": 19,
+   "d": "#LQY0PYG0",
+   "dth": 19,
+   "dur": 123,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U89YYVPU",
+   "ath": 19,
+   "d": "#QUR2Q8CUU",
+   "dth": 19,
+   "dur": 122,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQY0PYG0",
+   "ath": 19,
+   "d": "#9VJ8VP82C",
+   "dth": 19,
+   "dur": 120,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC29VU2G2",
+   "ath": 19,
+   "d": "#9VGUPQR8Y",
+   "dth": 19,
+   "dur": 119,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VJ8VP82C",
+   "ath": 19,
+   "d": "#YCCJ0LQCC",
+   "dth": 19,
+   "dur": 142,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CP088092",
+   "ath": 19,
+   "d": "#LCYRCC9U2",
+   "dth": 19,
+   "dur": 114,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RCGGCYRJ",
+   "ath": 19,
+   "d": "#802YG9Y0L",
+   "dth": 19,
+   "dur": 171,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G098UCCJR",
+   "ath": 19,
+   "d": "#LUQU9YR0",
+   "dth": 19,
+   "dur": 91,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUR2Q8CUU",
+   "ath": 19,
+   "d": "#2U89YYVPU",
+   "dth": 19,
+   "dur": 94,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V88UP889",
+   "ath": 19,
+   "d": "#PU90PL8QJ",
+   "dth": 19,
+   "dur": 122,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU90PL8QJ",
+   "ath": 19,
+   "d": "#PLLQQQ8GL",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9LLQ098U",
+   "ath": 19,
+   "d": "#Q8G8VGQRJ",
+   "dth": 19,
+   "dur": 165,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCYRCC9U2",
+   "ath": 19,
+   "d": "#2CP088092",
+   "dth": 19,
+   "dur": 155,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRQ2L9VJ9",
+   "ath": 19,
+   "d": "#Q2CY82PJQ",
+   "dth": 19,
+   "dur": 129,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YL2J980UU",
+   "ath": 19,
+   "d": "#2VLJC8G9U",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YQQ8L9L2R",
+   "ath": 19,
+   "d": "#2RCGGCYRJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#802YG9Y0L",
+   "ath": 19,
+   "d": "#2CVU00R00",
+   "dth": 19,
+   "dur": 137,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2CY82PJQ",
+   "ath": 19,
+   "d": "#Y9LLQ098U",
+   "dth": 19,
+   "dur": 122,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VGUPQR8Y",
+   "ath": 19,
+   "d": "#QL88GQ80L",
+   "dth": 19,
+   "dur": 134,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUQU9YR0",
+   "ath": 19,
+   "d": "#YC8R9Q8C0",
+   "dth": 19,
+   "dur": 129,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCCJ0LQCC",
+   "ath": 19,
+   "d": "#Y8GRCRUV",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YC8R9Q8C0",
+   "ath": 19,
+   "d": "#YL2J980UU",
+   "dth": 19,
+   "dur": 121,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCQUG8RRG",
+   "ath": 19,
+   "d": "#V88UP889",
+   "dth": 19,
+   "dur": 125,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YGG8PVL9C",
+   "ath": 19,
+   "d": "#G098UCCJR",
+   "dth": 19,
+   "dur": 138,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL88GQ80L",
+   "ath": 19,
+   "d": "#YQQ8L9L2R",
+   "dth": 19,
+   "dur": 144,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLLQQQ8GL",
+   "ath": 19,
+   "d": "#GRQ2L9VJ9",
+   "dth": 19,
+   "dur": 134,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20URUC0VR",
+   "ath": 19,
+   "d": "#LC29VU2G2",
+   "dth": 19,
+   "dur": 158,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CVU00R00",
+   "ath": 19,
+   "d": "#YGG8PVL9C",
+   "dth": 19,
+   "dur": 141,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": null,
+ "clan": {
+  "destruction": 99.2,
+  "members": [
+   {
+    "name": "ÖZiL ♛ ᴹᵃˣ",
+    "pos": 14,
+    "tag": "#YCQUG8RRG",
+    "th": 19
+   },
+   {
+    "name": "A7MED ♛ ᴹᵃˣ",
+    "pos": 9,
+    "tag": "#802YG9Y0L",
+    "th": 19
+   },
+   {
+    "name": "Ace ♛ ᴹᵃˣ",
+    "pos": 10,
+    "tag": "#Y9LLQ098U",
+    "th": 19
+   },
+   {
+    "name": "★彡KHALED彡★♛ ᴹᵃˣ",
+    "pos": 19,
+    "tag": "#YGG8PVL9C",
+    "th": 19
+   },
+   {
+    "name": "Hmam ♛ ᴹᵃˣ",
+    "pos": 6,
+    "tag": "#GRQ2L9VJ9",
+    "th": 19
+   },
+   {
+    "name": "Lastfiddler♛ᴹᵃˣ",
+    "pos": 8,
+    "tag": "#LCYRCC9U2",
+    "th": 19
+   },
+   {
+    "name": "Uzomaki ♛ ᴹᵃˣ",
+    "pos": 13,
+    "tag": "#YQQ8L9L2R",
+    "th": 19
+   },
+   {
+    "name": "ＡＷＡＢ ♛ ᴹᵃˣ",
+    "pos": 16,
+    "tag": "#2U89YYVPU",
+    "th": 19
+   },
+   {
+    "name": "Alprince ♛ ᴹᵃˣ",
+    "pos": 11,
+    "tag": "#LQY0PYG0",
+    "th": 19
+   },
+   {
+    "name": "malikHD",
+    "pos": 12,
+    "tag": "#PU90PL8QJ",
+    "th": 19
+   },
+   {
+    "name": "༺FaTher༻ ♛ ᴹᵃˣ",
+    "pos": 1,
+    "tag": "#20URUC0VR",
+    "th": 19
+   },
+   {
+    "name": "JO ♛ ᴹᵃˣ",
+    "pos": 5,
+    "tag": "#9VGUPQR8Y",
+    "th": 19
+   },
+   {
+    "name": "Eng Ziad ♛ ᴹᵃˣ",
+    "pos": 4,
+    "tag": "#YCCJ0LQCC",
+    "th": 19
+   },
+   {
+    "name": "SAMER ♛ ᴹᵃˣ",
+    "pos": 17,
+    "tag": "#YL2J980UU",
+    "th": 19
+   },
+   {
+    "name": "COBRA ♛ ᴹᵃˣ",
+    "pos": 15,
+    "tag": "#LUQU9YR0",
+    "th": 19
+   }
+  ],
+  "name": "Max",
+  "stars": 41,
+  "tag": "#2C2PRJYPR"
+ },
+ "end": "20261204T213321.000Z",
+ "opponent": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "GreenVeggie",
+    "pos": 7,
+    "tag": "#2RCGGCYRJ",
+    "th": 19
+   },
+   {
+    "name": "Reynard",
+    "pos": 16,
+    "tag": "#LC29VU2G2",
+    "th": 19
+   },
+   {
+    "name": "grib",
+    "pos": 12,
+    "tag": "#V88UP889",
+    "th": 19
+   },
+   {
+    "name": "dima",
+    "pos": 13,
+    "tag": "#Y8GRCRUV",
+    "th": 19
+   },
+   {
+    "name": "liquidator™",
+    "pos": 9,
+    "tag": "#9VJ8VP82C",
+    "th": 19
+   },
+   {
+    "name": "✨Lera_Drg_GG✨",
+    "pos": 1,
+    "tag": "#PLLQQQ8GL",
+    "th": 19
+   },
+   {
+    "name": "❄️Nordan❄️",
+    "pos": 3,
+    "tag": "#Q2CY82PJQ",
+    "th": 19
+   },
+   {
+    "name": "Ti_hi_y",
+    "pos": 4,
+    "tag": "#QUR2Q8CUU",
+    "th": 19
+   },
+   {
+    "name": "winter",
+    "pos": 6,
+    "tag": "#2CVU00R00",
+    "th": 19
+   },
+   {
+    "name": "Имба",
+    "pos": 15,
+    "tag": "#G098UCCJR",
+    "th": 19
+   },
+   {
+    "name": "timokek",
+    "pos": 10,
+    "tag": "#Q8G8VGQRJ",
+    "th": 19
+   },
+   {
+    "name": "√√√LeV√√√",
+    "pos": 8,
+    "tag": "#2VLJC8G9U",
+    "th": 19
+   },
+   {
+    "name": "GROM",
+    "pos": 14,
+    "tag": "#YC8R9Q8C0",
+    "th": 19
+   },
+   {
+    "name": "archie",
+    "pos": 2,
+    "tag": "#2CP088092",
+    "th": 19
+   },
+   {
+    "name": "Marakar 最強者",
+    "pos": 11,
+    "tag": "#QL88GQ80L",
+    "th": 19
+   }
+  ],
+  "name": "Dragon GG",
+  "stars": 45,
+  "tag": "#20PQRYY80"
+ },
+ "round": 1,
+ "season": "2026-12-02",
+ "start": "20261203T213321.000Z",
+ "state": "warEnded",
+ "teamSize": 15,
+ "type": "cwl",
+ "warTag": "#8RYRQYYUR"
+}
