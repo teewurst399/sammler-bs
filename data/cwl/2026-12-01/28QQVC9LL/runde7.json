@@ -153,11 +153,22 @@
    "p": 95,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#8VV8JYVJP",
+   "ath": 19,
+   "d": "#9URQUQG8",
+   "dth": 19,
+   "dur": 132,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "McTannizapf",
@@ -251,7 +262,7 @@
    }
   ],
   "name": "Götterdämmerung",
-  "stars": 6,
+  "stars": 9,
   "tag": "#28QQVC9LL"
  },
  "end": "20261209T194220.000Z",
