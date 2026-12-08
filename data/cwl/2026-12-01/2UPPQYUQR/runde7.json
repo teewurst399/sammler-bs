@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#PCRYJQYUP",
+   "ath": 18,
+   "d": "#GGCYVRJ0V",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#2VQ9LVJ0Q",
+   "dth": 19,
+   "dur": 83,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRQUP0JJQ",
+   "ath": 18,
+   "d": "#QLJCV888L",
+   "dth": 19,
+   "dur": 128,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82080QY22",
+   "ath": 19,
+   "d": "#YYL9JPYP9",
+   "dth": 19,
+   "dur": 109,
+   "o": 4,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UCJPUUR2",
+   "ath": 18,
+   "d": "#Y09R29U28",
+   "dth": 19,
+   "dur": 109,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88VVJ209G",
+   "ath": 19,
+   "d": "#PVYU299J8",
+   "dth": 19,
+   "dur": 175,
+   "o": 6,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "sasuke",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Unbroken",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2UPPQYUQR"
  },
  "end": "20261209T102804.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.066666666666666,
   "members": [
    {
     "name": "darcho’s",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "KRAL",
-  "stars": 0,
+  "stars": 6,
   "tag": "#L8JQ8YQ0"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T102804.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLYLRY8P"

@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9P89QLLRJ",
+   "ath": 19,
+   "d": "#88U8RG02Y",
+   "dth": 18,
+   "dur": 134,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q9QUVPC8",
+   "ath": 19,
+   "d": "#9R20JGCGQ",
+   "dth": 19,
+   "dur": 112,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGP2G8LVC",
+   "ath": 18,
+   "d": "#VGQC8LV9",
+   "dth": 18,
+   "dur": 115,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "Mertens",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Barbaria",
-  "stars": 0,
+  "stars": 3,
   "tag": "#9CRQ92U0"
  },
  "end": "20261209T105458.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Nayeem",
@@ -195,13 +229,13 @@
    }
   ],
   "name": "CYBER 71",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2JURUQC8Q"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T105458.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQ8PQJ9C"

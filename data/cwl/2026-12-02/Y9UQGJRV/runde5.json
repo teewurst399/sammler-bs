@@ -153,6 +153,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U22LJVCP",
+   "ath": 19,
+   "d": "#92YQ9UPJJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J0GQYU0",
+   "ath": 19,
+   "d": "#2C2JQVGC",
+   "dth": 19,
+   "dur": 168,
+   "o": 16,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -256,7 +278,7 @@
  },
  "end": "20261208T195801.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 51.6,
   "members": [
    {
     "name": ".[Chief-K].",
@@ -350,7 +372,7 @@
    }
   ],
   "name": ".[Champ].",
-  "stars": 15,
+  "stars": 19,
   "tag": "#Q2GPYPJ"
  },
  "round": 5,

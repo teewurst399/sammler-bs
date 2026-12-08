@@ -120,6 +120,28 @@
    "p": 30,
    "s": 0,
    "side": "clan"
+  },
+  {
+   "a": "#2V8UQR22Q",
+   "ath": 19,
+   "d": "#22VQCR2PY",
+   "dth": 10,
+   "dur": 82,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20R0U2PG",
+   "ath": 19,
+   "d": "#2G9LVGPJ",
+   "dth": 16,
+   "dur": 97,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -223,7 +245,7 @@
  },
  "end": "20261208T212723.000Z",
  "opponent": {
-  "destruction": 46.666666666666664,
+  "destruction": 60.0,
   "members": [
    {
     "name": "beimac",
@@ -317,7 +339,7 @@
    }
   ],
   "name": "redsword59",
-  "stars": 21,
+  "stars": 27,
   "tag": "#Y0UQ0PUV"
  },
  "round": 6,

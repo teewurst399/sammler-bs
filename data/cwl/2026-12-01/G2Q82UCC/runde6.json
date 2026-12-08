@@ -197,11 +197,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#UYGVJPVC",
+   "ath": 19,
+   "d": "#828VRU8PL",
+   "dth": 19,
+   "dur": 139,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0RRYULL",
+   "ath": 19,
+   "d": "#LU0C8UCQQ",
+   "dth": 19,
+   "dur": 172,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2VQRPVU",
+   "ath": 19,
+   "d": "#Q90V2YC2Q",
+   "dth": 19,
+   "dur": 106,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LRJ8UQ2Y",
+   "ath": 19,
+   "d": "#298QJJ2QG",
+   "dth": 19,
+   "dur": 150,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 52.06666666666667,
+  "destruction": 72.06666666666666,
   "members": [
    {
     "name": "zeldaboat",
@@ -295,12 +339,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 23,
+  "stars": 32,
   "tag": "#G2Q82UCC"
  },
  "end": "20261208T204256.000Z",
  "opponent": {
-  "destruction": 65.46666666666667,
+  "destruction": 72.13333333333334,
   "members": [
    {
     "name": "MasstrrCandyLad",
@@ -394,7 +438,7 @@
    }
   ],
   "name": "Fever Pitch",
-  "stars": 28,
+  "stars": 31,
   "tag": "#28Q0V2PV0"
  },
  "round": 6,
