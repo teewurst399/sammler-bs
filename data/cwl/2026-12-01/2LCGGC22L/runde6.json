@@ -142,6 +142,28 @@
    "p": 94,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#YYY82VLVU",
+   "ath": 19,
+   "d": "#G0L9Q8P0P",
+   "dth": 19,
+   "dur": 149,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8QVLQ9Q8",
+   "ath": 19,
+   "d": "#G20RYP820",
+   "dth": 19,
+   "dur": 140,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -245,7 +267,7 @@
  },
  "end": "20261208T191730.000Z",
  "opponent": {
-  "destruction": 46.4,
+  "destruction": 59.733333333333334,
   "members": [
    {
     "name": "Макс",
@@ -339,7 +361,7 @@
    }
   ],
   "name": "* АВАНСТОП *",
-  "stars": 20,
+  "stars": 26,
   "tag": "#PCGY9LL2"
  },
  "round": 6,
