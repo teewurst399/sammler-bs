@@ -10,11 +10,33 @@
    "p": 90,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#G8GPLQJGG",
+   "ath": 19,
+   "d": "#Y8GJVQPUL",
+   "dth": 19,
+   "dur": 116,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCQG0JUJU",
+   "ath": 19,
+   "d": "#P2LR89JR9",
+   "dth": 19,
+   "dur": 102,
+   "o": 3,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 6.0,
+  "destruction": 10.133333333333333,
   "members": [
    {
     "name": "☆p♤ker☆",
@@ -108,12 +130,12 @@
    }
   ],
   "name": "taj tehran",
-  "stars": 2,
+  "stars": 4,
   "tag": "#Y0QU28R8"
  },
  "end": "20261209T031301.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "J.G.S - RAHIM",
@@ -207,7 +229,7 @@
    }
   ],
   "name": "J.G.S.King",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2L2UQ8PGV"
  },
  "round": 6,

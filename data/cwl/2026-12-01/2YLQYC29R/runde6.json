@@ -197,6 +197,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PY89UJUQL",
+   "ath": 19,
+   "d": "#PLJV8CLRQ",
+   "dth": 19,
+   "dur": 131,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -300,7 +311,7 @@
  },
  "end": "20261208T194918.000Z",
  "opponent": {
-  "destruction": 73.33333333333333,
+  "destruction": 80.0,
   "members": [
    {
     "name": "8obzilla",
@@ -394,7 +405,7 @@
    }
   ],
   "name": "Nyte Garden Dug",
-  "stars": 33,
+  "stars": 36,
   "tag": "#2LPCG2GPG"
  },
  "round": 6,
