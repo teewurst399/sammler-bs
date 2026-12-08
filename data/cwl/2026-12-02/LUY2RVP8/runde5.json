@@ -197,6 +197,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LCJC0PUCG",
+   "ath": 19,
+   "d": "#88YJYGLC2",
+   "dth": 19,
+   "dur": 152,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYQPVQ9PQ",
+   "ath": 19,
+   "d": "#9GGLJGPGU",
+   "dth": 19,
+   "dur": 119,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -300,7 +322,7 @@
  },
  "end": "20261208T161352.000Z",
  "opponent": {
-  "destruction": 21.666666666666668,
+  "destruction": 35.0,
   "members": [
    {
     "name": "Tuấn Anh",
@@ -394,7 +416,7 @@
    }
   ],
   "name": "VNTheOne",
-  "stars": 7,
+  "stars": 13,
   "tag": "#2PCPPLP8V"
  },
  "round": 5,

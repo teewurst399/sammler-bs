@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LU8PJGQCL",
+   "ath": 19,
+   "d": "#LYU29U2LJ",
+   "dth": 19,
+   "dur": 110,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "•Paddyson•",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "Konvergenz",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2Q8G2QR2V"
  },
  "end": "20261209T084128.000Z",
@@ -201,7 +213,7 @@
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T084128.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG00R2G9"

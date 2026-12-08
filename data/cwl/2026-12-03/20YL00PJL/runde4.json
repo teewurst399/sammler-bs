@@ -318,6 +318,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#80VU2U28J",
+   "ath": 19,
+   "d": "#2UGGGG9Y",
+   "dth": 19,
+   "dur": 149,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261208T085025.000Z",
  "opponent": {
-  "destruction": 91.2,
+  "destruction": 97.86666666666666,
   "members": [
    {
     "name": "Naji",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "جنگ ستارگان",
-  "stars": 39,
+  "stars": 42,
   "tag": "#PQRGV20L"
  },
  "round": 4,
  "season": "2026-12-03",
  "start": "20261207T081752.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8JJ99QJLQ"

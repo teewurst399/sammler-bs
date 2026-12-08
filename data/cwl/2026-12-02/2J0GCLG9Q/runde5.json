@@ -175,11 +175,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YV00JLGUR",
+   "ath": 19,
+   "d": "#8U89UCYCU",
+   "dth": 19,
+   "dur": 168,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQRJJRRG",
+   "ath": 19,
+   "d": "#Y0GYPGC9J",
+   "dth": 19,
+   "dur": 131,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 53.333333333333336,
   "members": [
    {
     "name": "⭐MOHD⭐[ HeRo ]⭐",
@@ -273,7 +295,7 @@
    }
   ],
   "name": "Max",
-  "stars": 18,
+  "stars": 24,
   "tag": "#2J0GCLG9Q"
  },
  "end": "20261208T213907.000Z",

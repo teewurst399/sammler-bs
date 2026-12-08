@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2PPYL9YPU",
+   "ath": 19,
+   "d": "#J0GULYG8",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.6,
   "members": [
    {
     "name": "s3m",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 0,
+  "stars": 2,
   "tag": "#Y898LCJ0"
  },
  "end": "20261209T083446.000Z",
@@ -201,7 +213,7 @@
  "round": 5,
  "season": "2026-12-03",
  "start": "20261208T083446.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9J2CC9C"
