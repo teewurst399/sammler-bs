@@ -274,11 +274,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#89JLCV8RR",
+   "ath": 19,
+   "d": "#2UYQGCLCL",
+   "dth": 19,
+   "dur": 131,
+   "o": 26,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YCJGQRJVR",
+   "ath": 19,
+   "d": "#80QL0C89",
+   "dth": 19,
+   "dur": 130,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPU2C2Y0",
+   "ath": 19,
+   "d": "#YCJGQRJVR",
+   "dth": 19,
+   "dur": 116,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 75.2,
+  "destruction": 87.86666666666666,
   "members": [
    {
     "name": "sava",
@@ -372,12 +405,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 29,
+  "stars": 33,
   "tag": "#2YLQYC29R"
  },
  "end": "20261208T202047.000Z",
  "opponent": {
-  "destruction": 86.66666666666667,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "8obzilla",
@@ -471,7 +504,7 @@
    }
   ],
   "name": "Nyte Garden Dug",
-  "stars": 39,
+  "stars": 42,
   "tag": "#2LPCG2GPG"
  },
  "round": 6,

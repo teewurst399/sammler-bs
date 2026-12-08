@@ -1,5 +1,50 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#98QLY9VU",
+   "ath": 19,
+   "d": "#9VLUP082P",
+   "dth": 19,
+   "dur": 126,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UJQPCYGC",
+   "ath": 19,
+   "d": "#L2QPU9YJP",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2G9R2UC9",
+   "ath": 18,
+   "d": "#G09CGJ0PL",
+   "dth": 19,
+   "dur": 159,
+   "o": 3,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLP2LRYUY",
+   "ath": 19,
+   "d": "#QG0YQC2JL",
+   "dth": 19,
+   "dur": 164,
+   "o": 4,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +146,7 @@
  },
  "end": "20261209T163148.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 24.866666666666667,
   "members": [
    {
     "name": "prîtäm",
@@ -195,13 +240,13 @@
    }
   ],
   "name": "INDIAN knight'$",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2PYY0L2GC"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T163148.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J8L2PVUC"

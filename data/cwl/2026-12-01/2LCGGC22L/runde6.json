@@ -263,11 +263,55 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GPCQPUQ0Q",
+   "ath": 19,
+   "d": "#999Q0GV2",
+   "dth": 19,
+   "dur": 119,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98GV90GCV",
+   "ath": 19,
+   "d": "#PCJRC8Y9U",
+   "dth": 19,
+   "dur": 151,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9V00PRGU",
+   "ath": 19,
+   "d": "#PJ2C8VUUG",
+   "dth": 19,
+   "dur": 141,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QCLU2RC",
+   "ath": 19,
+   "d": "#9V00PRGU",
+   "dth": 19,
+   "dur": 135,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 72.0,
+  "destruction": 92.0,
   "members": [
    {
     "name": "WB Teewurst",
@@ -361,12 +405,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 29,
+  "stars": 38,
   "tag": "#2LCGGC22L"
  },
  "end": "20261208T194938.000Z",
  "opponent": {
-  "destruction": 85.46666666666667,
+  "destruction": 92.13333333333334,
   "members": [
    {
     "name": "Макс",
@@ -460,7 +504,7 @@
    }
   ],
   "name": "* АВАНСТОП *",
-  "stars": 36,
+  "stars": 39,
   "tag": "#PCGY9LL2"
  },
  "round": 6,
