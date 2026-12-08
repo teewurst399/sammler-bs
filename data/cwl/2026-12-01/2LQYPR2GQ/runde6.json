@@ -186,6 +186,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QCC80L28G",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0ULRY0P",
+   "ath": 19,
+   "d": "#8LGQ2UGPY",
+   "dth": 19,
+   "dur": 163,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -289,7 +311,7 @@
  },
  "end": "20261208T194802.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 73.2,
   "members": [
    {
     "name": "KacinKurbaasi",
@@ -383,7 +405,7 @@
    }
   ],
   "name": "KIZIL ORDU",
-  "stars": 27,
+  "stars": 32,
   "tag": "#2RVJ0VVG8"
  },
  "round": 6,

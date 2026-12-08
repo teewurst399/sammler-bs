@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#JR29R0G0",
+   "ath": 19,
+   "d": "#PJ2GGC2CR",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#900CV9RC2",
+   "ath": 19,
+   "d": "#9P8PUVV0L",
+   "dth": 19,
+   "dur": 144,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PVP2PQ0P",
+   "ath": 19,
+   "d": "#8JUG9GLG",
+   "dth": 19,
+   "dur": 137,
+   "o": 3,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8JUG9GLG",
+   "ath": 19,
+   "d": "#GLCYCGUU",
+   "dth": 19,
+   "dur": 104,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ2GGC2CR",
+   "ath": 19,
+   "d": "#L0RVCGYGG",
+   "dth": 19,
+   "dur": 147,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LU0PVPLU",
+   "ath": 19,
+   "d": "#PUVPR9VV8",
+   "dth": 19,
+   "dur": 164,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 26.133333333333333,
   "members": [
    {
     "name": "Telogodok",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261209T151659.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.133333333333333,
   "members": [
    {
     "name": "~ЕРАСЫЛ~",
@@ -195,13 +262,13 @@
    }
   ],
   "name": "Кызылагаш Алга",
-  "stars": 0,
+  "stars": 5,
   "tag": "#8J90U80Y"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T151659.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RULJ8YJL"
