@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJ90YU9YP",
+   "ath": 19,
+   "d": "#L82GVV9JJ",
+   "dth": 19,
+   "dur": 102,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 91.6,
+  "destruction": 98.26666666666667,
   "members": [
    {
     "name": "CowTippingDwarf",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 37,
+  "stars": 40,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261209T040233.000Z",
@@ -521,7 +532,7 @@
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T033056.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J2CQGV9C"

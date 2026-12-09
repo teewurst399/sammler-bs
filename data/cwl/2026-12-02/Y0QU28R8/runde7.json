@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#299JQVVYL",
+   "ath": 18,
+   "d": "#GQGJU0G2L",
+   "dth": 18,
+   "dur": 163,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.666666666666667,
   "members": [
    {
     "name": "☆p♤ker☆",
@@ -96,7 +108,7 @@
    }
   ],
   "name": "taj tehran",
-  "stars": 0,
+  "stars": 3,
   "tag": "#Y0QU28R8"
  },
  "end": "20261210T034540.000Z",
@@ -201,7 +213,7 @@
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T034540.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9U0RVG0"

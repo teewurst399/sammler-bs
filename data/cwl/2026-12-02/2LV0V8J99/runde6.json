@@ -208,6 +208,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PVRPC20L",
+   "ath": 19,
+   "d": "#8YYCYRQVC",
+   "dth": 19,
+   "dur": 151,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL0VCGYLG",
+   "ath": 19,
+   "d": "#8P2C808Q",
+   "dth": 19,
+   "dur": 147,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +333,7 @@
  },
  "end": "20261209T085001.000Z",
  "opponent": {
-  "destruction": 24.266666666666666,
+  "destruction": 37.6,
   "members": [
    {
     "name": "kaddu",
@@ -405,7 +427,7 @@
    }
   ],
   "name": "Trinity CWL 98",
-  "stars": 10,
+  "stars": 16,
   "tag": "#2CCPVJ99G"
  },
  "round": 6,
