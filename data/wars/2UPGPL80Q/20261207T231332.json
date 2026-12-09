@@ -120,11 +120,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#20JQ8L2G9",
+   "dth": 17,
+   "dur": 55,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#Q0UCVCQGC",
+   "dth": 13,
+   "dur": 96,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#R220J8LV2",
+   "dth": 12,
+   "dur": 77,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#L88G8Q9YR",
+   "dth": 12,
+   "dur": 61,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P20CL20Y",
+   "ath": 19,
+   "d": "#LG9JRPP9V",
+   "dth": 16,
+   "dur": 43,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#Q0CCQ0JVJ",
+   "dth": 12,
+   "dur": 66,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#GCR9VJQY8",
+   "dth": 8,
+   "dur": 54,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#JYR8C02P",
+   "dth": 14,
+   "dur": 61,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#G2Q2L0GC0",
+   "dth": 13,
+   "dur": 80,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Verwalter Rush",
@@ -188,7 +287,7 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 3,
+  "stars": 30,
   "tag": "#2UPGPL80Q"
  },
  "end": "20261209T224501.000Z",
@@ -261,7 +360,7 @@
   "tag": "#2J8RR092V"
  },
  "start": "20261208T224501.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

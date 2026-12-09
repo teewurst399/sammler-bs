@@ -318,6 +318,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#U99YPQL9",
+   "ath": 18,
+   "d": "#9JGGYJR0",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261209T221854.000Z",
  "opponent": {
-  "destruction": 90.46666666666667,
+  "destruction": 96.0,
   "members": [
    {
     "name": "Peace For SYRIA",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "الراية السوداء",
-  "stars": 37,
+  "stars": 39,
   "tag": "#8JQ8QJVV"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T221854.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RURQ0GLQ"

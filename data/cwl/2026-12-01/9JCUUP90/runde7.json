@@ -318,6 +318,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2Q8L8Y90C",
+   "ath": 19,
+   "d": "#JVJJGQJJ",
+   "dth": 18,
+   "dur": 112,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -421,7 +432,7 @@
  },
  "end": "20261209T211727.000Z",
  "opponent": {
-  "destruction": 89.6,
+  "destruction": 96.26666666666667,
   "members": [
    {
     "name": "The Reaper",
@@ -515,13 +526,13 @@
    }
   ],
   "name": "YILMAZ GÜNEY",
-  "stars": 35,
+  "stars": 38,
   "tag": "#2CP0LUGQ9"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T211727.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QCGGU899"

@@ -252,11 +252,55 @@
    "p": 77,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#RC0PQ0RL",
+   "ath": 19,
+   "d": "#YLJ8UPRV",
+   "dth": 19,
+   "dur": 96,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28LUV2828",
+   "ath": 19,
+   "d": "#2JGJGQUCQ",
+   "dth": 19,
+   "dur": 102,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUJRJV89",
+   "ath": 19,
+   "d": "#22QJJ28QY",
+   "dth": 19,
+   "dur": 129,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV8PYVJQY",
+   "ath": 19,
+   "d": "#GRQGQ0YJU",
+   "dth": 19,
+   "dur": 142,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 70.33333333333333,
+  "destruction": 77.0,
   "members": [
    {
     "name": "CowTippingDwarf",
@@ -350,12 +394,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 31,
+  "stars": 34,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261210T040430.000Z",
  "opponent": {
-  "destruction": 75.93333333333334,
+  "destruction": 95.93333333333334,
   "members": [
    {
     "name": "Dylan",
@@ -449,7 +493,7 @@
    }
   ],
   "name": "Cave Man Clan",
-  "stars": 32,
+  "stars": 41,
   "tag": "#9RGPV0U"
  },
  "round": 7,

@@ -1,9 +1,82 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8CG2JRLYP",
+   "ath": 19,
+   "d": "#82C2YQQYG",
+   "dth": 19,
+   "dur": 152,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2QY2VQV8",
+   "ath": 18,
+   "d": "#2PG8ULPPG",
+   "dth": 19,
+   "dur": 121,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VUYYL8YG",
+   "ath": 19,
+   "d": "#YVGLPQ90Y",
+   "dth": 19,
+   "dur": 129,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80UU9V8GV",
+   "ath": 19,
+   "d": "#8VUYYL8YG",
+   "dth": 19,
+   "dur": 85,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YV00JLGUR",
+   "ath": 19,
+   "d": "#9JG0UVG8",
+   "dth": 19,
+   "dur": 156,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LJC9CCRP",
+   "ath": 19,
+   "d": "#YV00JLGUR",
+   "dth": 19,
+   "dur": 144,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
+   {
+    "name": "L♪7♫N ♛ ᴹᵃˣ",
+    "pos": 20,
+    "tag": "#92C9QGLLQ",
+    "th": 19
+   },
    {
     "name": "⭐MOHD⭐[ HeRo ]⭐",
     "pos": 19,
@@ -11,15 +84,27 @@
     "th": 19
    },
    {
-    "name": "Captain ♛ ᴹᵃˣ",
-    "pos": 11,
-    "tag": "#90UU8R8QU",
+    "name": "ÖZiL ² ♛ ᴹᵃˣ",
+    "pos": 8,
+    "tag": "#80UU9V8GV",
     "th": 19
    },
    {
-    "name": "SIDDIG ⚡️♛ ᴹᵃˣ",
-    "pos": 18,
-    "tag": "#PVPL0Q2RV",
+    "name": "zeko ♛ ᴹᵃˣ",
+    "pos": 9,
+    "tag": "#LJ8VGLRRY",
+    "th": 19
+   },
+   {
+    "name": "BOSS",
+    "pos": 6,
+    "tag": "#8RUCC0LUU",
+    "th": 19
+   },
+   {
+    "name": "Qasim ♛ ᴹᵃˣ",
+    "pos": 21,
+    "tag": "#2PG8ULPPG",
     "th": 19
    },
    {
@@ -35,12 +120,6 @@
     "th": 19
    },
    {
-    "name": "TeleleleT ♛ ᴹᵃˣ",
-    "pos": 2,
-    "tag": "#2UC8J9GVV",
-    "th": 19
-   },
-   {
     "name": "MARCO ♛ ᴹᵃˣ",
     "pos": 7,
     "tag": "#P9J0GCUJQ",
@@ -53,27 +132,21 @@
     "th": 19
    },
    {
-    "name": "♛『Wd Elbadri』♛",
-    "pos": 17,
-    "tag": "#LQRJR2PLC",
-    "th": 19
-   },
-   {
     "name": "Mohanad ♛ ᴹᵃˣ",
     "pos": 10,
     "tag": "#9G882G8CQ",
     "th": 19
    },
    {
-    "name": "Ghazall",
-    "pos": 12,
-    "tag": "#89YYYL99L",
+    "name": "Abo ga~d",
+    "pos": 4,
+    "tag": "#29V2902CU",
     "th": 19
    },
    {
-    "name": "Silva ♛ ᴹᵃˣ",
-    "pos": 15,
-    "tag": "#90U2Q9PV9",
+    "name": "Ghazall",
+    "pos": 12,
+    "tag": "#89YYYL99L",
     "th": 19
    },
    {
@@ -87,21 +160,15 @@
     "pos": 3,
     "tag": "#YVGLPQ90Y",
     "th": 19
-   },
-   {
-    "name": "German ♛ ᴹᵃˣ",
-    "pos": 13,
-    "tag": "#RQRJJRRG",
-    "th": 19
    }
   ],
   "name": "Max",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2J0GCLG9Q"
  },
  "end": "20261210T214157.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "-!-FerLM-!-",
@@ -128,6 +195,12 @@
     "th": 18
    },
    {
+    "name": "RGC",
+    "pos": 13,
+    "tag": "#9LJC9CCRP",
+    "th": 19
+   },
+   {
     "name": "Legend 亗",
     "pos": 7,
     "tag": "#YVC0YLLUC",
@@ -149,12 +222,6 @@
     "name": "WILBERT",
     "pos": 10,
     "tag": "#2UQLCCGRY",
-    "th": 19
-   },
-   {
-    "name": "▪《☆Sam☆》▪",
-    "pos": 11,
-    "tag": "#28C2GQG0",
     "th": 19
    },
    {
@@ -195,13 +262,13 @@
    }
   ],
   "name": "FURIA ELITE",
-  "stars": 0,
+  "stars": 12,
   "tag": "#GJPQPR80"
  },
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T214157.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLR9GCQ0"
