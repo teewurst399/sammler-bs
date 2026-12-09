@@ -1,8 +1,163 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GV9PCUR8Q",
+   "ath": 19,
+   "d": "#RQRJJRRG",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9J0GCUJQ",
+   "ath": 19,
+   "d": "#QV0YJGGU8",
+   "dth": 19,
+   "dur": 162,
+   "o": 2,
+   "p": 93,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#82C2YQQYG",
+   "ath": 19,
+   "d": "#GV9PCUR8Q",
+   "dth": 19,
+   "dur": 174,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UC8J9GVV",
+   "ath": 19,
+   "d": "#Q9R8GLR9",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 94,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PRQ02YPQ",
+   "ath": 19,
+   "d": "#2UC8J9GVV",
+   "dth": 19,
+   "dur": 178,
+   "o": 5,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PPJQ0LY",
+   "ath": 19,
+   "d": "#P9J0GCUJQ",
+   "dth": 19,
+   "dur": 99,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVPL0Q2RV",
+   "ath": 19,
+   "d": "#L0UUPQ2GG",
+   "dth": 19,
+   "dur": 168,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RP9QL0GJ",
+   "ath": 19,
+   "d": "#9GLQRV82P",
+   "dth": 19,
+   "dur": 159,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9R8GLR9",
+   "ath": 19,
+   "d": "#YVGLPQ90Y",
+   "dth": 19,
+   "dur": 169,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQRJJRRG",
+   "ath": 19,
+   "d": "#QCY0VYR8V",
+   "dth": 19,
+   "dur": 163,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLGQRVJQ2",
+   "ath": 19,
+   "d": "#9G882G8CQ",
+   "dth": 19,
+   "dur": 130,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCY0VYR8V",
+   "ath": 19,
+   "d": "#90U2Q9PV9",
+   "dth": 19,
+   "dur": 168,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JLQQPGPQ",
+   "ath": 19,
+   "d": "#82C2YQQYG",
+   "dth": 19,
+   "dur": 180,
+   "o": 13,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV00JLGUR",
+   "ath": 19,
+   "d": "#LVGGYUU8",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 38.4,
   "members": [
    {
     "name": "⭐MOHD⭐[ HeRo ]⭐",
@@ -96,12 +251,12 @@
    }
   ],
   "name": "Max",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2J0GCLG9Q"
  },
  "end": "20261209T213915.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 52.666666666666664,
   "members": [
    {
     "name": "༒ ᏦᏫᏝᏫᏪ ༒",
@@ -195,13 +350,13 @@
    }
   ],
   "name": "EliteWarriors",
-  "stars": 0,
+  "stars": 21,
   "tag": "#UQLQ9C8C"
  },
  "round": 6,
  "season": "2026-12-02",
  "start": "20261208T213915.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLQJ8YC0"

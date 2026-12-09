@@ -109,11 +109,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#20RQCRPCU",
+   "ath": 19,
+   "d": "#2QJJ2VV8R",
+   "dth": 19,
+   "dur": 108,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PYVQJ0VCP",
+   "ath": 19,
+   "d": "#GJVGJVR0P",
+   "dth": 19,
+   "dur": 128,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RVU0Q9G8",
+   "ath": 19,
+   "d": "#GCJY822P",
+   "dth": 19,
+   "dur": 139,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VVYY0QR2",
+   "ath": 19,
+   "d": "#PYVQJ0VCP",
+   "dth": 19,
+   "dur": 170,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 53.333333333333336,
+  "destruction": 66.66666666666667,
   "members": [
    {
     "name": "zeldaboat",
@@ -207,12 +251,12 @@
    }
   ],
   "name": "Foederation",
-  "stars": 24,
+  "stars": 30,
   "tag": "#G2Q82UCC"
  },
  "end": "20261209T204341.000Z",
  "opponent": {
-  "destruction": 13.333333333333334,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "XAL丶ＤＬＯＯ™01",
@@ -306,7 +350,7 @@
    }
   ],
   "name": "KING DUHOK",
-  "stars": 6,
+  "stars": 12,
   "tag": "#RQCGU2RV"
  },
  "round": 7,
