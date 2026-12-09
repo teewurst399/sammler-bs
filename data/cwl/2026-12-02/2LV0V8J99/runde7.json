@@ -87,11 +87,66 @@
    "p": 80,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#LQ2UJQYPV",
+   "ath": 19,
+   "d": "#GGPJ9CJV0",
+   "dth": 16,
+   "dur": 64,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99GV0UGQ2",
+   "ath": 19,
+   "d": "#LQ2UJQYPV",
+   "dth": 19,
+   "dur": 140,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCQRGUCQL",
+   "ath": 19,
+   "d": "#CLP22UJP",
+   "dth": 19,
+   "dur": 154,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYQ2QPY22",
+   "ath": 19,
+   "d": "#8800RY8RC",
+   "dth": 18,
+   "dur": 97,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8P2C808Q",
+   "ath": 19,
+   "d": "#J0JLR982",
+   "dth": 19,
+   "dur": 90,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 25.0,
+  "destruction": 45.0,
   "members": [
    {
     "name": "Blockstar 01",
@@ -185,12 +240,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 9,
+  "stars": 18,
   "tag": "#2LV0V8J99"
  },
  "end": "20261210T085029.000Z",
  "opponent": {
-  "destruction": 25.533333333333335,
+  "destruction": 38.86666666666667,
   "members": [
    {
     "name": "yong",
@@ -284,7 +339,7 @@
    }
   ],
   "name": "追梦人",
-  "stars": 11,
+  "stars": 17,
   "tag": "#Q9QRYRV9"
  },
  "round": 7,

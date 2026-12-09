@@ -593,11 +593,121 @@
    "p": 96,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#20VV2VR2V",
+   "ath": 19,
+   "d": "#L8J0Y8LPR",
+   "dth": 19,
+   "dur": 131,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20VV2VR2V",
+   "ath": 19,
+   "d": "#2YRLPPRPJ",
+   "dth": 19,
+   "dur": 133,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVC2PLL8",
+   "ath": 19,
+   "d": "#YQ8CC2VLL",
+   "dth": 19,
+   "dur": 180,
+   "o": 57,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPRGLUVU",
+   "ath": 19,
+   "d": "#Q2G0CPLGG",
+   "dth": 19,
+   "dur": 161,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVC2PLL8",
+   "ath": 19,
+   "d": "#QG0VGGPGR",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPRGLUVU",
+   "ath": 19,
+   "d": "#8CC2JYQCJ",
+   "dth": 19,
+   "dur": 147,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUQRL0JQ",
+   "ath": 18,
+   "d": "#9RQG298YU",
+   "dth": 15,
+   "dur": 139,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUQRL0JQ",
+   "ath": 18,
+   "d": "#YPL2YPGUP",
+   "dth": 15,
+   "dur": 112,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99PL8VGVR",
+   "ath": 19,
+   "d": "#G9LU9G9G8",
+   "dth": 18,
+   "dur": 22,
+   "o": 63,
+   "p": 25,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#99PL8VGVR",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 10,
+   "o": 64,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 65.13333,
+  "destruction": 81.933334,
   "members": [
    {
     "name": "Eliwood",
@@ -781,12 +891,12 @@
    }
   ],
   "name": "RAINBOW",
-  "stars": 54,
+  "stars": 68,
   "tag": "#VGGPC802"
  },
  "end": "20261209T195010.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 96.666664,
   "members": [
    {
     "name": "Hades",
@@ -970,7 +1080,7 @@
    }
   ],
   "name": "DreadMoon War",
-  "stars": 81,
+  "stars": 87,
   "tag": "#2RLPQ8JPU"
  },
  "start": "20261208T195010.000Z",
