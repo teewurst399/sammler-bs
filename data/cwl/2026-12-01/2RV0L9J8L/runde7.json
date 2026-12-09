@@ -263,11 +263,55 @@
    "p": 68,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#22QR2C2GG",
+   "ath": 16,
+   "d": "#PJ9QP9CCG",
+   "dth": 16,
+   "dur": 176,
+   "o": 25,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G80LJRQL2",
+   "ath": 17,
+   "d": "#GPPP9099P",
+   "dth": 18,
+   "dur": 93,
+   "o": 26,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R9JPJQPG",
+   "ath": 19,
+   "d": "#8LCYULCC9",
+   "dth": 19,
+   "dur": 112,
+   "o": 27,
+   "p": 61,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ9QP9CCG",
+   "ath": 16,
+   "d": "#22QR2C2GG",
+   "dth": 16,
+   "dur": 101,
+   "o": 28,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 77.8,
+  "destruction": 87.93333333333334,
   "members": [
    {
     "name": "alligadigerboss",
@@ -361,12 +405,12 @@
    }
   ],
   "name": "The Chiefs",
-  "stars": 30,
+  "stars": 34,
   "tag": "#2RV0L9J8L"
  },
  "end": "20261209T195807.000Z",
  "opponent": {
-  "destruction": 50.666666666666664,
+  "destruction": 61.0,
   "members": [
    {
     "name": "Ujjal_4",
@@ -460,7 +504,7 @@
    }
   ],
   "name": "Gold Fish",
-  "stars": 20,
+  "stars": 24,
   "tag": "#V200RLP"
  },
  "round": 7,
