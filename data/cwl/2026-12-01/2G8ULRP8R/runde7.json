@@ -208,11 +208,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PPQU0PLQL",
+   "ath": 19,
+   "d": "#Y8RQ090U2",
+   "dth": 18,
+   "dur": 110,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQJ2P2LV",
+   "ath": 19,
+   "d": "#P08JGG9RU",
+   "dth": 19,
+   "dur": 155,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8RQ090U2",
+   "ath": 18,
+   "d": "#808LGVRV8",
+   "dth": 17,
+   "dur": 96,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 39.53333333333333,
+  "destruction": 52.86666666666667,
   "members": [
    {
     "name": "Moritz ;)",
@@ -306,12 +339,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 16,
+  "stars": 22,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261209T195215.000Z",
  "opponent": {
-  "destruction": 85.86666666666666,
+  "destruction": 92.53333333333333,
   "members": [
    {
     "name": "Mohammed",
@@ -405,7 +438,7 @@
    }
   ],
   "name": "الا طحين",
-  "stars": 36,
+  "stars": 39,
   "tag": "#LRURP9CG"
  },
  "round": 7,

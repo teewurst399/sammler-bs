@@ -219,11 +219,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PGCLVR9C8",
+   "ath": 19,
+   "d": "#98QLY9VU",
+   "dth": 19,
+   "dur": 156,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRR8Y8LG2",
+   "ath": 19,
+   "d": "#PR2J0GGCJ",
+   "dth": 19,
+   "dur": 123,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2QPU9YJP",
+   "ath": 19,
+   "d": "#Y8G2CC890",
+   "dth": 19,
+   "dur": 148,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VLUP082P",
+   "ath": 19,
+   "d": "#YLP2LRYUY",
+   "dth": 19,
+   "dur": 145,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JUQ9Y02U",
+   "ath": 19,
+   "d": "#2PLY90QUY",
+   "dth": 19,
+   "dur": 153,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLQCGVGVY",
+   "ath": 19,
+   "d": "#8J8RUGGLP",
+   "dth": 19,
+   "dur": 142,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GYQPR8P",
+   "ath": 19,
+   "d": "#YGRQJPYGP",
+   "dth": 19,
+   "dur": 122,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUCPP00VG",
+   "ath": 19,
+   "d": "#YQRUVY89",
+   "dth": 19,
+   "dur": 156,
+   "o": 28,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 73.0,
+  "destruction": 99.66666666666667,
   "members": [
    {
     "name": "fury",
@@ -317,12 +405,12 @@
    }
   ],
   "name": "Legends",
-  "stars": 31,
+  "stars": 43,
   "tag": "#2P2L9YPVQ"
  },
  "end": "20261209T163148.000Z",
  "opponent": {
-  "destruction": 58.2,
+  "destruction": 84.53333333333333,
   "members": [
    {
     "name": "prîtäm",
@@ -416,13 +504,13 @@
    }
   ],
   "name": "INDIAN knight'$",
-  "stars": 25,
+  "stars": 36,
   "tag": "#2PYY0L2GC"
  },
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T163148.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8J8L2PVUC"

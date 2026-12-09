@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GGGC9LLLR",
+   "ath": 19,
+   "d": "#2RR20PVV8",
+   "dth": 19,
+   "dur": 94,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGJ2GJYL8",
+   "ath": 19,
+   "d": "#88UQ0QJPP",
+   "dth": 19,
+   "dur": 162,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG80UQQ0",
+   "ath": 19,
+   "d": "#PUPRC8J9",
+   "dth": 19,
+   "dur": 122,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "The Extremes",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "WORLD's KING",
-  "stars": 0,
+  "stars": 9,
   "tag": "#LUY2RVP8"
  },
  "end": "20261210T162044.000Z",
@@ -201,7 +235,7 @@
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T162044.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L0Y0GCGY"

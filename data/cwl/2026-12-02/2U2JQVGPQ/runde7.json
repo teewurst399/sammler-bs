@@ -208,11 +208,22 @@
    "p": 63,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#280VJQ9UQ",
+   "ath": 19,
+   "d": "#28LUV2828",
+   "dth": 19,
+   "dur": 107,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 57.0,
+  "destruction": 63.666666666666664,
   "members": [
    {
     "name": "CowTippingDwarf",
@@ -306,7 +317,7 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 25,
+  "stars": 28,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261210T040430.000Z",
