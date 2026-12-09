@@ -43,11 +43,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G9UQ8C9YU",
+   "ath": 9,
+   "d": "#9LU0UL2GR",
+   "dth": 12,
+   "dur": 62,
+   "o": 5,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G22QQLUYV",
+   "ath": 11,
+   "d": "#2L88UQ02P",
+   "dth": 14,
+   "dur": 78,
+   "o": 6,
+   "p": 55,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9LU0UL2GR",
+   "ath": 12,
+   "d": "#GL9UVL9Q9",
+   "dth": 10,
+   "dur": 83,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 4.2,
+  "destruction": 11.2,
   "members": [
    {
     "name": "spartan",
@@ -141,12 +174,12 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 2,
+  "stars": 5,
   "tag": "#PLYCV080"
  },
  "end": "20261209T212711.000Z",
  "opponent": {
-  "destruction": 19.333333333333332,
+  "destruction": 26.0,
   "members": [
    {
     "name": "Harshal",
@@ -240,7 +273,7 @@
    }
   ],
   "name": "10 MIGHTY HEROS",
-  "stars": 8,
+  "stars": 11,
   "tag": "#JGR28GJ2"
  },
  "round": 7,

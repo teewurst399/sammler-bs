@@ -208,6 +208,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PV0G8V8V8",
+   "ath": 19,
+   "d": "#YCJGQRJVR",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VR0092J0",
+   "ath": 19,
+   "d": "#L9JL2P8LL",
+   "dth": 19,
+   "dur": 90,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -311,7 +333,7 @@
  },
  "end": "20261209T202202.000Z",
  "opponent": {
-  "destruction": 78.13333333333334,
+  "destruction": 90.93333333333334,
   "members": [
    {
     "name": "Brofessor",
@@ -405,7 +427,7 @@
    }
   ],
   "name": "MUDGERIAN ARMY",
-  "stars": 33,
+  "stars": 38,
   "tag": "#298UYCY9"
  },
  "round": 7,

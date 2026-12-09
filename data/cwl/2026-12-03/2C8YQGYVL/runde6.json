@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#92YQGRVY2",
+   "ath": 19,
+   "d": "#RGCU8CL9",
+   "dth": 19,
+   "dur": 132,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8VCP0YLR",
+   "ath": 19,
+   "d": "#200YGYULL",
+   "dth": 19,
+   "dur": 147,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PYCG9LUQR",
+   "ath": 19,
+   "d": "#GPGU8GPCQ",
+   "dth": 19,
+   "dur": 124,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJVY2G82P",
+   "ath": 19,
+   "d": "#V2JR880G",
+   "dth": 19,
+   "dur": 169,
+   "o": 4,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JQL0PYJR",
+   "ath": 19,
+   "d": "#8QQYR2RGU",
+   "dth": 19,
+   "dur": 160,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P999JYCVJ",
+   "ath": 19,
+   "d": "#Y9VQQ2J",
+   "dth": 19,
+   "dur": 179,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGQQUQ0LV",
+   "ath": 19,
+   "d": "#V9J02VQ",
+   "dth": 19,
+   "dur": 137,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YQC8GR9",
+   "ath": 19,
+   "d": "#PGR0008Y",
+   "dth": 19,
+   "dur": 126,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 53.2,
   "members": [
    {
     "name": "RaFi拉菲",
@@ -96,7 +185,7 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 0,
+  "stars": 23,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261210T083906.000Z",
@@ -201,7 +290,7 @@
  "round": 6,
  "season": "2026-12-03",
  "start": "20261209T083906.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLGQPU88"

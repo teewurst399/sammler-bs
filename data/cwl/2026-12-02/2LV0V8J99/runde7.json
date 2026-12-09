@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LR2YUPPQP",
+   "ath": 19,
+   "d": "#G88VLG2Y8",
+   "dth": 19,
+   "dur": 123,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#V20LG2LV",
+   "ath": 19,
+   "d": "#20VYGLRY",
+   "dth": 19,
+   "dur": 168,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J0JLR982",
+   "ath": 19,
+   "d": "#8YYCYRQVC",
+   "dth": 19,
+   "dur": 143,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90PR9L8QV",
+   "ath": 19,
+   "d": "#QL9VVUCLU",
+   "dth": 19,
+   "dur": 150,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CLP22UJP",
+   "ath": 19,
+   "d": "#QCQRGUCQL",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#82YUJL8LC",
+   "ath": 19,
+   "d": "#L9PJPG9JG",
+   "dth": 19,
+   "dur": 136,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YYCYRQVC",
+   "ath": 19,
+   "d": "#Y9V9UL2C",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L9PJPG9JG",
+   "ath": 19,
+   "d": "#Q29C8RUU",
+   "dth": 19,
+   "dur": 100,
+   "o": 8,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.0,
   "members": [
    {
     "name": "Blockstar 01",
@@ -96,12 +185,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2LV0V8J99"
  },
  "end": "20261210T085029.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 25.533333333333335,
   "members": [
    {
     "name": "yong",
@@ -195,13 +284,13 @@
    }
   ],
   "name": "追梦人",
-  "stars": 0,
+  "stars": 11,
   "tag": "#Q9QRYRV9"
  },
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T085029.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GQ8CPLGY"

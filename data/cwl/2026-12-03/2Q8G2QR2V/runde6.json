@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#JUYRUPG9",
+   "ath": 19,
+   "d": "#8CLPP9VQ",
+   "dth": 19,
+   "dur": 155,
+   "o": 1,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CVRGR0UU",
+   "ath": 19,
+   "d": "#RP09GUQ2",
+   "dth": 19,
+   "dur": 163,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VU9PU09",
+   "ath": 19,
+   "d": "#2YJC9GC9C",
+   "dth": 19,
+   "dur": 139,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGY9UPURJ",
+   "ath": 19,
+   "d": "#9LJ0QJUJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CLPP9VQ",
+   "ath": 19,
+   "d": "#JUYRUPG9",
+   "dth": 19,
+   "dur": 125,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "•Paddyson•",
@@ -96,12 +152,12 @@
    }
   ],
   "name": "Konvergenz",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2Q8G2QR2V"
  },
  "end": "20261210T084148.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 18.066666666666666,
   "members": [
    {
     "name": "FF X SATHW!K",
@@ -195,13 +251,13 @@
    }
   ],
   "name": "Friends Forever",
-  "stars": 0,
+  "stars": 7,
   "tag": "#8QRUYP9U"
  },
  "round": 6,
  "season": "2026-12-03",
  "start": "20261209T084148.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG8YJC09"

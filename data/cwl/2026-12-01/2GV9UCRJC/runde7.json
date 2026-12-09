@@ -131,11 +131,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R9P9P9GJU",
+   "ath": 13,
+   "d": "#QQV8LGC29",
+   "dth": 16,
+   "dur": 124,
+   "o": 13,
+   "p": 55,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GG00LJRJ9",
+   "ath": 14,
+   "d": "#QUYUVJ2JQ",
+   "dth": 16,
+   "dur": 168,
+   "o": 14,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R0CPU8UCU",
+   "ath": 14,
+   "d": "#U009208J",
+   "dth": 16,
+   "dur": 124,
+   "o": 15,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GR2GQ8PLY",
+   "ath": 15,
+   "d": "#2PRG0PUUG",
+   "dth": 16,
+   "dur": 180,
+   "o": 16,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 4.6,
+  "destruction": 25.2,
   "members": [
    {
     "name": "Mega |V",
@@ -229,7 +273,7 @@
    }
   ],
   "name": "BlaueWelle",
-  "stars": 2,
+  "stars": 10,
   "tag": "#2GV9UCRJC"
  },
  "end": "20261209T203228.000Z",

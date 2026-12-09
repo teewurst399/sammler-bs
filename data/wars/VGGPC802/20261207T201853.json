@@ -505,11 +505,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P00RLV9Q",
+   "ath": 19,
+   "d": "#99PL8VGVR",
+   "dth": 19,
+   "dur": 167,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC0L2VP20",
+   "ath": 19,
+   "d": "#2J20LVRG9",
+   "dth": 19,
+   "dur": 128,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P00RLV9Q",
+   "ath": 19,
+   "d": "#PCCV2P9LC",
+   "dth": 19,
+   "dur": 139,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC0L2VP20",
+   "ath": 19,
+   "d": "#92UC8VUQ",
+   "dth": 19,
+   "dur": 144,
+   "o": 50,
+   "p": 93,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#GVQPPQG2J",
+   "dth": 19,
+   "dur": 133,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#JGQV9QU0",
+   "dth": 19,
+   "dur": 130,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J20CRGJR",
+   "ath": 19,
+   "d": "#GL20RC0RR",
+   "dth": 16,
+   "dur": 62,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J20CRGJR",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 144,
+   "o": 54,
+   "p": 96,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 55.066666,
+  "destruction": 65.13333,
   "members": [
    {
     "name": "Eliwood",
@@ -693,12 +781,12 @@
    }
   ],
   "name": "RAINBOW",
-  "stars": 43,
+  "stars": 54,
   "tag": "#VGGPC802"
  },
  "end": "20261209T195010.000Z",
  "opponent": {
-  "destruction": 86.666664,
+  "destruction": 90.0,
   "members": [
    {
     "name": "Hades",
@@ -882,7 +970,7 @@
    }
   ],
   "name": "DreadMoon War",
-  "stars": 78,
+  "stars": 81,
   "tag": "#2RLPQ8JPU"
  },
  "start": "20261208T195010.000Z",
