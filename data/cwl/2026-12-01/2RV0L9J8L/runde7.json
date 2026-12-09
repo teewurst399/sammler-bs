@@ -307,6 +307,28 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8LCYULCC9",
+   "ath": 19,
+   "d": "#2R9JPJQPG",
+   "dth": 19,
+   "dur": 67,
+   "o": 29,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29VYPJJ2P",
+   "ath": 18,
+   "d": "#Y0RLP2LPY",
+   "dth": 19,
+   "dur": 80,
+   "o": 30,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -410,7 +432,7 @@
  },
  "end": "20261209T195807.000Z",
  "opponent": {
-  "destruction": 61.0,
+  "destruction": 70.06666666666666,
   "members": [
    {
     "name": "Ujjal_4",
@@ -504,7 +526,7 @@
    }
   ],
   "name": "Gold Fish",
-  "stars": 24,
+  "stars": 28,
   "tag": "#V200RLP"
  },
  "round": 7,

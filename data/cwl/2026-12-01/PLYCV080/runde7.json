@@ -109,11 +109,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R808UYYQY",
+   "ath": 9,
+   "d": "#G28CGLJ2G",
+   "dth": 5,
+   "dur": 26,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GL9UVL9Q9",
+   "ath": 10,
+   "d": "#GYCYYUVRV",
+   "dth": 14,
+   "dur": 76,
+   "o": 12,
+   "p": 43,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#RPGLUGYUV",
+   "ath": 11,
+   "d": "#V0GQ0YL8",
+   "dth": 14,
+   "dur": 105,
+   "o": 13,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GLC08LV0R",
+   "ath": 13,
+   "d": "#GYCYYUVRV",
+   "dth": 14,
+   "dur": 160,
+   "o": 14,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LGY209Y92",
+   "ath": 14,
+   "d": "#9QJ9PQYRP",
+   "dth": 16,
+   "dur": 180,
+   "o": 15,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 14.0,
+  "destruction": 34.06666666666667,
   "members": [
    {
     "name": "spartan",
@@ -207,7 +262,7 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 5,
+  "stars": 14,
   "tag": "#PLYCV080"
  },
  "end": "20261209T212711.000Z",

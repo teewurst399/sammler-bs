@@ -263,6 +263,116 @@
    "p": 12,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#8LLQQ2Q0C",
+   "ath": 19,
+   "d": "#VGJY082R",
+   "dth": 19,
+   "dur": 178,
+   "o": 25,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LLQQ2Q0C",
+   "ath": 19,
+   "d": "#92YRGJ8",
+   "dth": 19,
+   "dur": 149,
+   "o": 26,
+   "p": 59,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVJPVL0V9",
+   "ath": 19,
+   "d": "#LCY9VGY9",
+   "dth": 19,
+   "dur": 164,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8J2P9RG",
+   "ath": 19,
+   "d": "#P0QRCQQ2",
+   "dth": 19,
+   "dur": 116,
+   "o": 28,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVJPVL0V9",
+   "ath": 19,
+   "d": "#YUCY2QGU",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8J2P9RG",
+   "ath": 19,
+   "d": "#92YRGJ8",
+   "dth": 19,
+   "dur": 144,
+   "o": 30,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJJ2Y92Q",
+   "ath": 19,
+   "d": "#LCG8UUQC",
+   "dth": 19,
+   "dur": 177,
+   "o": 31,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJJ2Y92Q",
+   "ath": 19,
+   "d": "#VGJY082R",
+   "dth": 19,
+   "dur": 160,
+   "o": 32,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90GV9RP2P",
+   "ath": 19,
+   "d": "#YUCY2QGU",
+   "dth": 19,
+   "dur": 141,
+   "o": 33,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90GV9RP2P",
+   "ath": 19,
+   "d": "#LCG8UUQC",
+   "dth": 19,
+   "dur": 180,
+   "o": 34,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -336,7 +446,7 @@
  },
  "end": "20261209T194340.000Z",
  "opponent": {
-  "destruction": 49.2,
+  "destruction": 89.8,
   "members": [
    {
     "name": "RyaaaaN",
@@ -400,11 +510,11 @@
    }
   ],
   "name": "The BATTLEFIELD",
-  "stars": 14,
+  "stars": 24,
   "tag": "#2PU0PVL0J"
  },
  "start": "20261208T194340.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
