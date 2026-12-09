@@ -10,11 +10,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#VRY88Q8P",
+   "ath": 19,
+   "d": "#8RQ22UVJ",
+   "dth": 19,
+   "dur": 155,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGCUP0YC",
+   "ath": 19,
+   "d": "#PC0LCUP9G",
+   "dth": 19,
+   "dur": 152,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LCUYCL8P",
+   "ath": 19,
+   "d": "#8GLYCP8YL",
+   "dth": 19,
+   "dur": 170,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "JL✨alex1007",
@@ -108,12 +141,12 @@
    }
   ],
   "name": "\"janda lovers\"",
-  "stars": 0,
+  "stars": 6,
   "tag": "#VJRRJQ8Y"
  },
  "end": "20261210T084012.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "Dean LOL 20",
@@ -207,7 +240,7 @@
    }
   ],
   "name": "Dark Prime",
-  "stars": 3,
+  "stars": 6,
   "tag": "#2Y08CVYG"
  },
  "round": 6,

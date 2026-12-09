@@ -76,11 +76,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LLJ2JVCPU",
+   "ath": 19,
+   "d": "#PP8UU88R8",
+   "dth": 19,
+   "dur": 104,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#980CR9J0L",
+   "ath": 19,
+   "d": "#28JYGYYQ0",
+   "dth": 19,
+   "dur": 124,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 13.333333333333334,
+  "destruction": 20.0,
   "members": [
    {
     "name": "•Paddyson•",
@@ -174,12 +196,12 @@
    }
   ],
   "name": "Konvergenz",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2Q8G2QR2V"
  },
  "end": "20261210T084148.000Z",
  "opponent": {
-  "destruction": 30.2,
+  "destruction": 36.86666666666667,
   "members": [
    {
     "name": "FF X SATHW!K",
@@ -273,7 +295,7 @@
    }
   ],
   "name": "Friends Forever",
-  "stars": 11,
+  "stars": 14,
   "tag": "#8QRUYP9U"
  },
  "round": 6,

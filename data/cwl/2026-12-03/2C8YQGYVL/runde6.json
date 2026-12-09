@@ -109,11 +109,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8U8CCCQ8P",
+   "ath": 19,
+   "d": "#YQCQYRQC",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GPGU8GPCQ",
+   "ath": 19,
+   "d": "#P8YQC8GR9",
+   "dth": 19,
+   "dur": 129,
+   "o": 12,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#V2JR880G",
+   "ath": 19,
+   "d": "#PGQQUQ0LV",
+   "dth": 19,
+   "dur": 114,
+   "o": 13,
+   "p": 81,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 53.2,
+  "destruction": 59.6,
   "members": [
    {
     "name": "RaFi拉菲",
@@ -207,12 +240,12 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 23,
+  "stars": 25,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261210T083906.000Z",
  "opponent": {
-  "destruction": 12.666666666666666,
+  "destruction": 23.6,
   "members": [
    {
     "name": "⚡Calvente7⚡",
@@ -306,7 +339,7 @@
    }
   ],
   "name": "BOQUERONES",
-  "stars": 5,
+  "stars": 8,
   "tag": "#2888C0P"
  },
  "round": 6,

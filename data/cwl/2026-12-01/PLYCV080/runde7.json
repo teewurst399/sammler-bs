@@ -76,11 +76,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22VQCR2PY",
+   "ath": 10,
+   "d": "#GYCYYUVRV",
+   "dth": 14,
+   "dur": 103,
+   "o": 8,
+   "p": 42,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#YQCRPY9R",
+   "ath": 15,
+   "d": "#LGY209Y92",
+   "dth": 14,
+   "dur": 103,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8RYJVRQ",
+   "ath": 16,
+   "d": "#GRQ8GPJ9U",
+   "dth": 14,
+   "dur": 94,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 11.2,
+  "destruction": 14.0,
   "members": [
    {
     "name": "spartan",
@@ -179,7 +212,7 @@
  },
  "end": "20261209T212711.000Z",
  "opponent": {
-  "destruction": 26.0,
+  "destruction": 39.333333333333336,
   "members": [
    {
     "name": "Harshal",
@@ -273,7 +306,7 @@
    }
   ],
   "name": "10 MIGHTY HEROS",
-  "stars": 11,
+  "stars": 17,
   "tag": "#JGR28GJ2"
  },
  "round": 7,

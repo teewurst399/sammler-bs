@@ -76,11 +76,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QRR00C0G9",
+   "ath": 19,
+   "d": "#9C8GU8R0",
+   "dth": 19,
+   "dur": 97,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR9CLCJRY",
+   "ath": 19,
+   "d": "#90PUQL00J",
+   "dth": 19,
+   "dur": 140,
+   "o": 9,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJVRJJRQ0",
+   "ath": 19,
+   "d": "#8JGUCVQ8C",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJU0QC9JJ",
+   "ath": 19,
+   "d": "#2PRGP8VU",
+   "dth": 19,
+   "dur": 153,
+   "o": 11,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C928Q289",
+   "ath": 19,
+   "d": "#YQPQVC8J",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9U8GL9CV",
+   "ath": 19,
+   "d": "#PPYR8VC2R",
+   "dth": 19,
+   "dur": 146,
+   "o": 13,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JQRU0C9C",
+   "ath": 19,
+   "d": "#YVLYUCUP",
+   "dth": 19,
+   "dur": 140,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGY0QQ0YP",
+   "ath": 19,
+   "d": "#Y8UUY2QY",
+   "dth": 19,
+   "dur": 102,
+   "o": 15,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 26.666666666666668,
   "members": [
    {
     "name": "Wolfsflow",
@@ -174,12 +262,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 9,
+  "stars": 12,
   "tag": "#2J922VYQ0"
  },
  "end": "20261210T083509.000Z",
  "opponent": {
-  "destruction": 25.133333333333333,
+  "destruction": 64.93333333333334,
   "members": [
    {
     "name": "Tim",
@@ -273,7 +361,7 @@
    }
   ],
   "name": "咿呀咿呀柚",
-  "stars": 11,
+  "stars": 26,
   "tag": "#222GVL0YL"
  },
  "round": 6,

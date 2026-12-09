@@ -175,11 +175,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y08Q9UJ2C",
+   "ath": 19,
+   "d": "#98Y9L0QJ9",
+   "dth": 19,
+   "dur": 112,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGRQJPYGP",
+   "ath": 19,
+   "d": "#PJYU888Y9",
+   "dth": 18,
+   "dur": 104,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98Y9L0QJ9",
+   "ath": 19,
+   "d": "#P2G9R2UC9",
+   "dth": 18,
+   "dur": 142,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PLY90QUY",
+   "ath": 19,
+   "d": "#9GYQPR8P",
+   "dth": 19,
+   "dur": 126,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 53.0,
+  "destruction": 73.0,
   "members": [
    {
     "name": "fury",
@@ -273,12 +317,12 @@
    }
   ],
   "name": "Legends",
-  "stars": 22,
+  "stars": 31,
   "tag": "#2P2L9YPVQ"
  },
  "end": "20261209T163148.000Z",
  "opponent": {
-  "destruction": 51.53333333333333,
+  "destruction": 58.2,
   "members": [
    {
     "name": "prîtäm",
@@ -372,7 +416,7 @@
    }
   ],
   "name": "INDIAN knight'$",
-  "stars": 22,
+  "stars": 25,
   "tag": "#2PYY0L2GC"
  },
  "round": 7,
