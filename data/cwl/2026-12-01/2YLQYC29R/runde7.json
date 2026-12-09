@@ -318,11 +318,22 @@
    "p": 86,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GCYCCQR8P",
+   "ath": 19,
+   "d": "#P8U8CCQGU",
+   "dth": 19,
+   "dur": 90,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 86.93333333333334,
+  "destruction": 93.6,
   "members": [
    {
     "name": "sava",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 36,
+  "stars": 39,
   "tag": "#2YLQYC29R"
  },
  "end": "20261209T202202.000Z",
@@ -521,7 +532,7 @@
  "round": 7,
  "season": "2026-12-01",
  "start": "20261208T202202.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L09GVC82"

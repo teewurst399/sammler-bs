@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#28LL2L02P",
+   "ath": 19,
+   "d": "#G9P092R0J",
+   "dth": 19,
+   "dur": 113,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRPVGLVG2",
+   "ath": 18,
+   "d": "#9VG2L89C8",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9L209JRC",
+   "ath": 19,
+   "d": "#8PQ99YLC0",
+   "dth": 19,
+   "dur": 158,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "mowbray",
@@ -96,7 +130,7 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 0,
+  "stars": 9,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261210T204409.000Z",
@@ -201,7 +235,7 @@
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T204409.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8QCPLCJLU"
