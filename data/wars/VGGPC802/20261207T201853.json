@@ -417,6 +417,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2YRLPPRPJ",
+   "ath": 19,
+   "d": "#GRR08G99P",
+   "dth": 19,
+   "dur": 150,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -610,7 +621,7 @@
  },
  "end": "20261209T195010.000Z",
  "opponent": {
-  "destruction": 76.666664,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Hades",
@@ -794,7 +805,7 @@
    }
   ],
   "name": "DreadMoon War",
-  "stars": 69,
+  "stars": 72,
   "tag": "#2RLPQ8JPU"
  },
  "start": "20261208T195010.000Z",

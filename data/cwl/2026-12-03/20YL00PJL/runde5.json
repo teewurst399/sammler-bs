@@ -307,6 +307,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2LPL9JRCR",
+   "ath": 19,
+   "d": "#P9G89G0P",
+   "dth": 19,
+   "dur": 122,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G89Q0VR2J",
+   "ath": 19,
+   "d": "#RLGJJRYQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -410,7 +432,7 @@
  },
  "end": "20261209T085232.000Z",
  "opponent": {
-  "destruction": 86.53333333333333,
+  "destruction": 99.53333333333333,
   "members": [
    {
     "name": "Rumpel",
@@ -504,7 +526,7 @@
    }
   ],
   "name": "TICOS COC",
-  "stars": 37,
+  "stars": 42,
   "tag": "#2LC0VQPC9"
  },
  "round": 5,

@@ -10,11 +10,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9VPJC2JL",
+   "ath": 19,
+   "d": "#GU0Q9V98C",
+   "dth": 19,
+   "dur": 148,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VPPQJULG",
+   "ath": 19,
+   "d": "#2QRUJVYP8",
+   "dth": 19,
+   "dur": 113,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RQCVPURJ",
+   "ath": 19,
+   "d": "#VPPQJULG",
+   "dth": 19,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9PCUY89",
+   "ath": 19,
+   "d": "#RC0PQ0RL",
+   "dth": 19,
+   "dur": 108,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Q82RJGQP",
+   "ath": 19,
+   "d": "#Q8PPJRL82",
+   "dth": 19,
+   "dur": 140,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89VPYQQ8G",
+   "ath": 19,
+   "d": "#R9PCUY89",
+   "dth": 19,
+   "dur": 171,
+   "o": 7,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YCC2J9JC",
+   "ath": 19,
+   "d": "#280VJQ9UQ",
+   "dth": 19,
+   "dur": 78,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQUUQYG08",
+   "ath": 19,
+   "d": "#2JJ90QCV9",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 18.866666666666667,
   "members": [
    {
     "name": "CowTippingDwarf",
@@ -108,12 +196,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261210T040430.000Z",
  "opponent": {
-  "destruction": 6.666666666666667,
+  "destruction": 39.93333333333333,
   "members": [
    {
     "name": "Dylan",
@@ -207,7 +295,7 @@
    }
   ],
   "name": "Cave Man Clan",
-  "stars": 3,
+  "stars": 17,
   "tag": "#9RGPV0U"
  },
  "round": 7,
