@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8V92UPG9L",
+   "ath": 19,
+   "d": "#YCU9JJ0Y2",
+   "dth": 19,
+   "dur": 178,
+   "o": 1,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261211T083645.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.466666666666667,
   "members": [
    {
     "name": "Nikoツ",
@@ -164,6 +176,12 @@
     "th": 19
    },
    {
+    "name": "CNF zLSirchx",
+    "pos": 2,
+    "tag": "#2LGV9G8P",
+    "th": 19
+   },
+   {
     "name": "Xandi",
     "pos": 13,
     "tag": "#98LG28G8C",
@@ -182,12 +200,6 @@
     "th": 19
    },
    {
-    "name": "MathisX",
-    "pos": 17,
-    "tag": "#LGY09QLY8",
-    "th": 19
-   },
-   {
     "name": "♛Nσ☆ɱҽɾƈყ™Ⅱ★",
     "pos": 1,
     "tag": "#2C00LVP2Q",
@@ -195,13 +207,13 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2J2RY0GRL"
  },
  "round": 7,
  "season": "2026-12-03",
  "start": "20261210T083645.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9VGR8GR"

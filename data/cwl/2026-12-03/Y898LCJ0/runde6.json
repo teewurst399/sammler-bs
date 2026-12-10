@@ -219,11 +219,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Q8LY2VGUJ",
+   "ath": 19,
+   "d": "#UJ0PGC9G",
+   "dth": 19,
+   "dur": 125,
+   "o": 21,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CYJCVPGL",
+   "ath": 19,
+   "d": "#82JV0VPL",
+   "dth": 19,
+   "dur": 128,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#288U9RVGG",
+   "ath": 19,
+   "d": "#2VPR20CGP",
+   "dth": 19,
+   "dur": 178,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y02PY2YR9",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 148,
+   "o": 24,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#J2UL2U2U",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 164,
+   "o": 25,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCU9JJ0Y2",
+   "ath": 19,
+   "d": "#2CYJCVPGL",
+   "dth": 19,
+   "dur": 178,
+   "o": 26,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2L2U9YURY",
+   "ath": 19,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 179,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29Y0URU0Q",
+   "ath": 19,
+   "d": "#2PPYL9YPU",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PUQYJRCQ",
+   "ath": 19,
+   "d": "#QPRGLUVU",
+   "dth": 19,
+   "dur": 148,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGC2UJ9R",
+   "ath": 19,
+   "d": "#GQQ02YVY",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 88.8,
+  "destruction": 95.4,
   "members": [
    {
     "name": "s3m",
@@ -317,12 +427,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 37,
+  "stars": 39,
   "tag": "#Y898LCJ0"
  },
  "end": "20261210T083632.000Z",
  "opponent": {
-  "destruction": 31.6,
+  "destruction": 88.73333333333333,
   "members": [
    {
     "name": "TekaysorRYL",
@@ -416,13 +526,13 @@
    }
   ],
   "name": "-_EFSANEVİLER_-",
-  "stars": 12,
+  "stars": 31,
   "tag": "#2Y280PQLP"
  },
  "round": 6,
  "season": "2026-12-03",
  "start": "20261209T083632.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8G9UQ0RRQ"

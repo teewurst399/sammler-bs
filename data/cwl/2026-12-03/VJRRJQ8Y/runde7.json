@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8GLYCP8YL",
+   "ath": 19,
+   "d": "#9U0892PC2",
+   "dth": 19,
+   "dur": 131,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28LCLCL0R",
+   "ath": 19,
+   "d": "#VPCGLJC2",
+   "dth": 19,
+   "dur": 159,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.333333333333334,
   "members": [
    {
     "name": "JL✨alex1007",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "\"janda lovers\"",
-  "stars": 0,
+  "stars": 6,
   "tag": "#VJRRJQ8Y"
  },
  "end": "20261211T084324.000Z",
@@ -201,7 +224,7 @@
  "round": 7,
  "season": "2026-12-03",
  "start": "20261210T084324.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLJ9R9GQ"

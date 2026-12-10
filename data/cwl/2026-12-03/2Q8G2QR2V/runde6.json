@@ -285,6 +285,50 @@
    "p": 97,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LPU0YCUQ",
+   "ath": 19,
+   "d": "#88GR0P0LG",
+   "dth": 19,
+   "dur": 137,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P82VCYJGJ",
+   "ath": 19,
+   "d": "#LU8PJGQCL",
+   "dth": 19,
+   "dur": 152,
+   "o": 28,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#898G8LLY9",
+   "ath": 19,
+   "d": "#QPVJQPPCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P20VLYQ29",
+   "ath": 19,
+   "d": "#PUCVGLGYL",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -388,7 +432,7 @@
  },
  "end": "20261210T084148.000Z",
  "opponent": {
-  "destruction": 70.0,
+  "destruction": 93.33333333333333,
   "members": [
    {
     "name": "FF X SATHW!K",
@@ -482,13 +526,13 @@
    }
   ],
   "name": "Friends Forever",
-  "stars": 28,
+  "stars": 37,
   "tag": "#8QRUYP9U"
  },
  "round": 6,
  "season": "2026-12-03",
  "start": "20261209T084148.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RG8YJC09"
