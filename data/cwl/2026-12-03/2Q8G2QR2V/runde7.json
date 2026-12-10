@@ -142,11 +142,44 @@
    "p": 93,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LYJ00U0R9",
+   "ath": 19,
+   "d": "#VU9PU09",
+   "dth": 19,
+   "dur": 162,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29P9RUQQ",
+   "ath": 19,
+   "d": "#LR8PPC2VR",
+   "dth": 19,
+   "dur": 125,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GL0QJL",
+   "ath": 19,
+   "d": "#9RPCJ2UR2",
+   "dth": 19,
+   "dur": 157,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 31.666666666666668,
+  "destruction": 45.0,
   "members": [
    {
     "name": "•Paddyson•",
@@ -240,12 +273,12 @@
    }
   ],
   "name": "Konvergenz",
-  "stars": 14,
+  "stars": 20,
   "tag": "#2Q8G2QR2V"
  },
  "end": "20261211T084152.000Z",
  "opponent": {
-  "destruction": 52.06666666666667,
+  "destruction": 58.733333333333334,
   "members": [
    {
     "name": "BB •Nico•",
@@ -339,7 +372,7 @@
    }
   ],
   "name": "BrawlerBaller",
-  "stars": 20,
+  "stars": 23,
   "tag": "#2GCRL8L8L"
  },
  "round": 7,
