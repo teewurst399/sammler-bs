@@ -1,0 +1,330 @@
+{
+ "attacks": [
+  {
+   "a": "#R9QR8PVP",
+   "ath": 19,
+   "d": "#YRQGYQ989",
+   "dth": 19,
+   "dur": 178,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JUPVL80L",
+   "ath": 19,
+   "d": "#2R28RU920",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CURJRGCP",
+   "ath": 19,
+   "d": "#L8G2V809J",
+   "dth": 19,
+   "dur": 94,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UQL8YQP0",
+   "ath": 19,
+   "d": "#2QY9PUCCC",
+   "dth": 19,
+   "dur": 145,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUGVY0VU8",
+   "ath": 19,
+   "d": "#QQG0992RV",
+   "dth": 19,
+   "dur": 128,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20YVLUCP8",
+   "ath": 19,
+   "d": "#2R8YPQC9Y",
+   "dth": 19,
+   "dur": 178,
+   "o": 6,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8G228L8G",
+   "ath": 19,
+   "d": "#QPQR8ULLL",
+   "dth": 19,
+   "dur": 167,
+   "o": 7,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#89VJR9LYG",
+   "ath": 19,
+   "d": "#2UQL8YQP0",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPQR8ULLL",
+   "ath": 19,
+   "d": "#LUGVY0VU8",
+   "dth": 19,
+   "dur": 155,
+   "o": 9,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2R8YPQC9Y",
+   "ath": 19,
+   "d": "#20YVLUCP8",
+   "dth": 19,
+   "dur": 111,
+   "o": 10,
+   "p": 65,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2R28RU920",
+   "ath": 19,
+   "d": "#P00LJVJR",
+   "dth": 19,
+   "dur": 173,
+   "o": 11,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": null,
+ "clan": {
+  "destruction": 19.933333333333334,
+  "members": [
+   {
+    "name": "Goose",
+    "pos": 6,
+    "tag": "#U0R89QGU",
+    "th": 19
+   },
+   {
+    "name": "flipswatz",
+    "pos": 9,
+    "tag": "#YLRV829",
+    "th": 19
+   },
+   {
+    "name": "puroosso",
+    "pos": 7,
+    "tag": "#G9PYY9J8",
+    "th": 19
+   },
+   {
+    "name": "B⭕️unc3® ^^,",
+    "pos": 11,
+    "tag": "#JCR9CRQP",
+    "th": 19
+   },
+   {
+    "name": "traanito",
+    "pos": 2,
+    "tag": "#YRQGYQ989",
+    "th": 19
+   },
+   {
+    "name": "puroosso 2.0",
+    "pos": 5,
+    "tag": "#QQLPC0LPL",
+    "th": 19
+   },
+   {
+    "name": "Wukong",
+    "pos": 10,
+    "tag": "#2R28RU920",
+    "th": 19
+   },
+   {
+    "name": "Avenger",
+    "pos": 20,
+    "tag": "#89VJR9LYG",
+    "th": 19
+   },
+   {
+    "name": "Baby Goose",
+    "pos": 8,
+    "tag": "#QQG0992RV",
+    "th": 19
+   },
+   {
+    "name": "LARGEppeee!",
+    "pos": 4,
+    "tag": "#2RPGCLVV0",
+    "th": 19
+   },
+   {
+    "name": "Paritosh",
+    "pos": 16,
+    "tag": "#2R8YPQC9Y",
+    "th": 19
+   },
+   {
+    "name": "MINI HOUND YT",
+    "pos": 13,
+    "tag": "#2QY9PUCCC",
+    "th": 19
+   },
+   {
+    "name": "flipswats",
+    "pos": 18,
+    "tag": "#QPQR8ULLL",
+    "th": 19
+   },
+   {
+    "name": "SAR",
+    "pos": 3,
+    "tag": "#LR098JGVV",
+    "th": 19
+   },
+   {
+    "name": "B⭕️unc3®️^^,",
+    "pos": 12,
+    "tag": "#L8G2V809J",
+    "th": 19
+   }
+  ],
+  "name": "Fist Blister",
+  "stars": 7,
+  "tag": "#RCPRLRRG"
+ },
+ "end": "20261211T015217.000Z",
+ "opponent": {
+  "destruction": 43.06666666666667,
+  "members": [
+   {
+    "name": "marinaul",
+    "pos": 2,
+    "tag": "#JRY0R000",
+    "th": 19
+   },
+   {
+    "name": "LeKZinho",
+    "pos": 9,
+    "tag": "#P00LJVJR",
+    "th": 19
+   },
+   {
+    "name": "Atzkaaa",
+    "pos": 7,
+    "tag": "#R8UVG00R",
+    "th": 19
+   },
+   {
+    "name": "IMPERADOR JOÃO",
+    "pos": 14,
+    "tag": "#P8G228L8G",
+    "th": 19
+   },
+   {
+    "name": "Meliodas",
+    "pos": 5,
+    "tag": "#P2VPPRR8",
+    "th": 19
+   },
+   {
+    "name": "乃モ乙モ尺尺丹",
+    "pos": 10,
+    "tag": "#9CUVR088",
+    "th": 19
+   },
+   {
+    "name": "policarpo",
+    "pos": 4,
+    "tag": "#R9QR8PVP",
+    "th": 19
+   },
+   {
+    "name": "DANCA",
+    "pos": 8,
+    "tag": "#2JUPVL80L",
+    "th": 19
+   },
+   {
+    "name": "marinou",
+    "pos": 1,
+    "tag": "#LU0Y0GCU0",
+    "th": 19
+   },
+   {
+    "name": "Yondaime",
+    "pos": 3,
+    "tag": "#2CURJRGCP",
+    "th": 19
+   },
+   {
+    "name": "JOHN",
+    "pos": 11,
+    "tag": "#20YVLUCP8",
+    "th": 19
+   },
+   {
+    "name": "JOHN, O BRABO",
+    "pos": 16,
+    "tag": "#2UQL8YQP0",
+    "th": 19
+   },
+   {
+    "name": "MASSACRE",
+    "pos": 15,
+    "tag": "#LUGVY0VU8",
+    "th": 19
+   },
+   {
+    "name": "Monkey D. Luffy",
+    "pos": 6,
+    "tag": "#RGVJVPQJ",
+    "th": 19
+   },
+   {
+    "name": "™〆 ｚｅｔｓｕ ϟツ",
+    "pos": 13,
+    "tag": "#8L9ULVJV8",
+    "th": 19
+   }
+  ],
+  "name": "FORÇA BRASIL",
+  "stars": 18,
+  "tag": "#9ULVGUVG"
+ },
+ "round": 7,
+ "season": "2026-12-03",
+ "start": "20261210T015217.000Z",
+ "state": "inWar",
+ "teamSize": 15,
+ "type": "cwl",
+ "warTag": "#8GG9YYRUC"
+}

@@ -285,6 +285,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q2PQQYRJ",
+   "ath": 19,
+   "d": "#V20LG2LV",
+   "dth": 19,
+   "dur": 169,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q29C8RUU",
+   "ath": 19,
+   "d": "#Y8GY8CQQY",
+   "dth": 19,
+   "dur": 113,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GQYJ9CC",
+   "ath": 19,
+   "d": "#LG8L8Q0G0",
+   "dth": 19,
+   "dur": 86,
+   "o": 29,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGPJ9CJV0",
+   "ath": 16,
+   "d": "#G9YLRPUG0",
+   "dth": 19,
+   "dur": 88,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
@@ -388,7 +432,7 @@
  },
  "end": "20261210T085029.000Z",
  "opponent": {
-  "destruction": 72.0,
+  "destruction": 96.4,
   "members": [
    {
     "name": "yong",
@@ -482,7 +526,7 @@
    }
   ],
   "name": "追梦人",
-  "stars": 31,
+  "stars": 42,
   "tag": "#Q9QRYRV9"
  },
  "round": 7,
