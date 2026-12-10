@@ -142,11 +142,44 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PYCG9LUQR",
+   "ath": 19,
+   "d": "#PL8QJCVU",
+   "dth": 19,
+   "dur": 157,
+   "o": 14,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2L9U9GY0J",
+   "ath": 19,
+   "d": "#PYCG9LUQR",
+   "dth": 19,
+   "dur": 171,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLGUV0UVQ",
+   "ath": 19,
+   "d": "#2CCY22CQ9",
+   "dth": 19,
+   "dur": 173,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 39.733333333333334,
+  "destruction": 52.4,
   "members": [
    {
     "name": "RaFi拉菲",
@@ -240,12 +273,12 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 16,
+  "stars": 21,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261211T084145.000Z",
  "opponent": {
-  "destruction": 45.93333333333333,
+  "destruction": 52.6,
   "members": [
    {
     "name": "ˢᶜ×ᵃᵍ ⳑⲉғυ",
@@ -339,7 +372,7 @@
    }
   ],
   "name": "Scarlet Agony",
-  "stars": 19,
+  "stars": 22,
   "tag": "#29QY0YQJR"
  },
  "round": 7,

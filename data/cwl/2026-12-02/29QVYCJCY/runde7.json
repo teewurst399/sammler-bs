@@ -351,11 +351,55 @@
    "p": 95,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Y82VYCVP0",
+   "ath": 19,
+   "d": "#82V02VCJJ",
+   "dth": 19,
+   "dur": 73,
+   "o": 33,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PG8YR8RR2",
+   "ath": 19,
+   "d": "#2C9GYVP9",
+   "dth": 19,
+   "dur": 106,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJGRJ9CY",
+   "ath": 18,
+   "d": "#8JQJ2LR",
+   "dth": 19,
+   "dur": 180,
+   "o": 35,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2909LJC2V",
+   "ath": 19,
+   "d": "#G80R2J8CL",
+   "dth": 19,
+   "dur": 180,
+   "o": 36,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 39.1,
+  "destruction": 41.5,
   "members": [
    {
     "name": "fcb.162;6",
@@ -539,12 +583,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 32,
+  "stars": 34,
   "tag": "#29QVYCJCY"
  },
  "end": "20261210T202555.000Z",
  "opponent": {
-  "destruction": 59.266666666666666,
+  "destruction": 69.03333333333333,
   "members": [
    {
     "name": "(b)ISRAEL\\m/",
@@ -728,7 +772,7 @@
    }
   ],
   "name": "The Ades",
-  "stars": 50,
+  "stars": 57,
   "tag": "#9G90QLQ9"
  },
  "round": 7,
