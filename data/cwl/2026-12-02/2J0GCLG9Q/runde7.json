@@ -307,11 +307,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9G882G8CQ",
+   "ath": 19,
+   "d": "#9LJC9CCRP",
+   "dth": 19,
+   "dur": 138,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 83.93333333333334,
+  "destruction": 90.6,
   "members": [
    {
     "name": "L♪7♫N ♛ ᴹᵃˣ",
@@ -405,7 +416,7 @@
    }
   ],
   "name": "Max",
-  "stars": 37,
+  "stars": 40,
   "tag": "#2J0GCLG9Q"
  },
  "end": "20261210T214157.000Z",
@@ -510,7 +521,7 @@
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T214157.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8GLR9GCQ0"

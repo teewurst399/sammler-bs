@@ -10,11 +10,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9CQJL0PU9",
+   "ath": 19,
+   "d": "#LGCURJJ0",
+   "dth": 19,
+   "dur": 134,
+   "o": 2,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#PCP8RRLY2",
+   "dth": 19,
+   "dur": 166,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGCURJJ0",
+   "ath": 19,
+   "d": "#RLY89U9L",
+   "dth": 19,
+   "dur": 178,
+   "o": 4,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RLY89U9L",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVQC8QLCC",
+   "ath": 19,
+   "d": "#PYQU08UVR",
+   "dth": 19,
+   "dur": 166,
+   "o": 6,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C8V8VQR",
+   "ath": 19,
+   "d": "#28JPJCYUV",
+   "dth": 19,
+   "dur": 150,
+   "o": 7,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYQU08UVR",
+   "ath": 19,
+   "d": "#C8V8VQR",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#9CQJL0PU9",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 90.0,
   "members": [
    {
     "name": "LUX ZEUS",
@@ -48,12 +136,12 @@
    }
   ],
   "name": "Horizon Esports",
-  "stars": 3,
+  "stars": 12,
   "tag": "#2GY90QU9J"
  },
  "end": "20261210T234336.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 62.2,
   "members": [
    {
     "name": "CN™️ TIRIRIKA",
@@ -87,7 +175,7 @@
    }
   ],
   "name": "COSA NOSTRA™️",
-  "stars": 0,
+  "stars": 8,
   "tag": "#2Y2GGQJY9"
  },
  "start": "20261210T194336.000Z",
