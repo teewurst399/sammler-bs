@@ -318,11 +318,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QLQ8VJLP9",
+   "ath": 19,
+   "d": "#P0RY9GQ8R",
+   "dth": 19,
+   "dur": 178,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 93.13333333333334,
+  "destruction": 99.8,
   "members": [
    {
     "name": "The Extremes",
@@ -416,7 +427,7 @@
    }
   ],
   "name": "WORLD's KING",
-  "stars": 41,
+  "stars": 44,
   "tag": "#LUY2RVP8"
  },
  "end": "20261210T162044.000Z",
@@ -521,7 +532,7 @@
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T162044.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8L0Y0GCGY"

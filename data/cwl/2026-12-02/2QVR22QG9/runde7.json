@@ -307,11 +307,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9PR0JUQU",
+   "ath": 19,
+   "d": "#L9URUYG9Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LCYGP0UG",
+   "ath": 19,
+   "d": "#P0C9Y8VPV",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 80.73333333333333,
+  "destruction": 91.66666666666667,
   "members": [
    {
     "name": "KRM●☣PREDATOR☣",
@@ -405,7 +427,7 @@
    }
   ],
   "name": "I BOMBER",
-  "stars": 29,
+  "stars": 33,
   "tag": "#2QVR22QG9"
  },
  "end": "20261210T162439.000Z",
@@ -510,7 +532,7 @@
  "round": 7,
  "season": "2026-12-02",
  "start": "20261209T162439.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RUJC0RGR"
