@@ -208,11 +208,55 @@
    "p": 93,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#CYL8QUUU",
+   "ath": 19,
+   "d": "#Y8UUY2QY",
+   "dth": 19,
+   "dur": 168,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U99YQVLQ",
+   "ath": 19,
+   "d": "#22UUU0VCR",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQPQVC8J",
+   "ath": 19,
+   "d": "#QYQ88VP",
+   "dth": 19,
+   "dur": 167,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#VC0G9U22",
+   "dth": 19,
+   "dur": 142,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 56.86666666666667,
+  "destruction": 70.2,
   "members": [
    {
     "name": "Wolfsflow",
@@ -306,12 +350,12 @@
    }
   ],
   "name": "Get Cooked!",
-  "stars": 21,
+  "stars": 27,
   "tag": "#2J922VYQ0"
  },
  "end": "20261211T083515.000Z",
  "opponent": {
-  "destruction": 61.2,
+  "destruction": 73.4,
   "members": [
    {
     "name": "2L4S Sushi",
@@ -405,7 +449,7 @@
    }
   ],
   "name": "2Sad4You",
-  "stars": 23,
+  "stars": 28,
   "tag": "#29CCLVGL8"
  },
  "round": 7,

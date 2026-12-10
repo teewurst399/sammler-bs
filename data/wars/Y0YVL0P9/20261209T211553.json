@@ -1,0 +1,381 @@
+{
+ "attacks": [
+  {
+   "a": "#PPCYYCGU0",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 166,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8P200JGJ8",
+   "ath": 19,
+   "d": "#2LCRY8V2",
+   "dth": 19,
+   "dur": 135,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPCYYCGU0",
+   "ath": 19,
+   "d": "#L0G2PRL8V",
+   "dth": 19,
+   "dur": 81,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U0Q2UUR",
+   "ath": 19,
+   "d": "#G88YGJ8PR",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8P200JGJ8",
+   "ath": 19,
+   "d": "#QRY9Q2UQJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 11.36,
+  "members": [
+   {
+    "name": "Bizzy",
+    "pos": 19,
+    "tag": "#20R9JLRYL",
+    "th": 19
+   },
+   {
+    "name": "lars",
+    "pos": 3,
+    "tag": "#2802GLC0",
+    "th": 19
+   },
+   {
+    "name": "DM",
+    "pos": 4,
+    "tag": "#20P99CVLL",
+    "th": 19
+   },
+   {
+    "name": "PP_UNDERTAKER",
+    "pos": 1,
+    "tag": "#VQ9P90VR",
+    "th": 19
+   },
+   {
+    "name": "Mirage.PowerB",
+    "pos": 21,
+    "tag": "#8U0Q2UUR",
+    "th": 19
+   },
+   {
+    "name": "Ал.Великий",
+    "pos": 12,
+    "tag": "#Q9UYPVUQ2",
+    "th": 19
+   },
+   {
+    "name": "Jaques007",
+    "pos": 22,
+    "tag": "#PJ09UPUQ",
+    "th": 19
+   },
+   {
+    "name": "Maximilian",
+    "pos": 17,
+    "tag": "#2VJYJP0P",
+    "th": 19
+   },
+   {
+    "name": "Captain-Iglo",
+    "pos": 8,
+    "tag": "#R8RQ8RGQ",
+    "th": 19
+   },
+   {
+    "name": "MatzZe91",
+    "pos": 14,
+    "tag": "#PL0LRGPGU",
+    "th": 19
+   },
+   {
+    "name": "Braveheart",
+    "pos": 7,
+    "tag": "#8P200JGJ8",
+    "th": 19
+   },
+   {
+    "name": "Alex(•‿•)",
+    "pos": 9,
+    "tag": "#P0LVYYPY2",
+    "th": 19
+   },
+   {
+    "name": "PP_mig.acca_10",
+    "pos": 15,
+    "tag": "#9J80P0RP",
+    "th": 19
+   },
+   {
+    "name": "ZK",
+    "pos": 16,
+    "tag": "#20C2JVC88",
+    "th": 19
+   },
+   {
+    "name": "Leo01",
+    "pos": 23,
+    "tag": "#Q8LCP2JY",
+    "th": 19
+   },
+   {
+    "name": "visuaL",
+    "pos": 5,
+    "tag": "#9UYL209L",
+    "th": 19
+   },
+   {
+    "name": "billyhaizz",
+    "pos": 10,
+    "tag": "#LYULGLGGG",
+    "th": 19
+   },
+   {
+    "name": "Karmesin_Fps",
+    "pos": 24,
+    "tag": "#Q98JG8PG8",
+    "th": 19
+   },
+   {
+    "name": "Erdmännchen",
+    "pos": 20,
+    "tag": "#LPYJLUU0Y",
+    "th": 19
+   },
+   {
+    "name": "Jannis934",
+    "pos": 6,
+    "tag": "#22QPVPPVL",
+    "th": 19
+   },
+   {
+    "name": "WildFly",
+    "pos": 13,
+    "tag": "#Y0PJY9R8G",
+    "th": 19
+   },
+   {
+    "name": "[TC] Kevin",
+    "pos": 18,
+    "tag": "#992Y8922Q",
+    "th": 19
+   },
+   {
+    "name": "PainWulf",
+    "pos": 25,
+    "tag": "#98JGVVGR9",
+    "th": 19
+   },
+   {
+    "name": "Schmutz",
+    "pos": 11,
+    "tag": "#2GJ8PLVJR",
+    "th": 19
+   },
+   {
+    "name": "Grinch",
+    "pos": 2,
+    "tag": "#L0G2PRL8V",
+    "th": 19
+   }
+  ],
+  "name": "Principality",
+  "stars": 7,
+  "tag": "#Y0YVL0P9"
+ },
+ "end": "20261211T201553.000Z",
+ "opponent": {
+  "destruction": 8.0,
+  "members": [
+   {
+    "name": "Fei",
+    "pos": 13,
+    "tag": "#99VYQLG2",
+    "th": 19
+   },
+   {
+    "name": "louis",
+    "pos": 7,
+    "tag": "#PCG8GYJL",
+    "th": 19
+   },
+   {
+    "name": "Sir LT",
+    "pos": 1,
+    "tag": "#2LCRY8V2",
+    "th": 19
+   },
+   {
+    "name": "菜不是原罪",
+    "pos": 24,
+    "tag": "#G2PQPRUR8",
+    "th": 19
+   },
+   {
+    "name": "心若々奈何",
+    "pos": 11,
+    "tag": "#QV8R00CVU",
+    "th": 19
+   },
+   {
+    "name": "西游记☁️降尤",
+    "pos": 2,
+    "tag": "#P9UR8RYY2",
+    "th": 19
+   },
+   {
+    "name": "sundar",
+    "pos": 9,
+    "tag": "#PU0CGYU98",
+    "th": 19
+   },
+   {
+    "name": "懒惰的小猫",
+    "pos": 16,
+    "tag": "#G2GL8V22U",
+    "th": 19
+   },
+   {
+    "name": "Nightmare丶柒",
+    "pos": 15,
+    "tag": "#29UC8URL0",
+    "th": 19
+   },
+   {
+    "name": "Rosé丶朴彩英",
+    "pos": 6,
+    "tag": "#RY8LGGLJ",
+    "th": 19
+   },
+   {
+    "name": "NoMercy",
+    "pos": 10,
+    "tag": "#2G89GRY9R",
+    "th": 19
+   },
+   {
+    "name": "elbaf",
+    "pos": 19,
+    "tag": "#PPCYYCGU0",
+    "th": 19
+   },
+   {
+    "name": "小七",
+    "pos": 8,
+    "tag": "#8U2VYCQC",
+    "th": 19
+   },
+   {
+    "name": "dengeki",
+    "pos": 18,
+    "tag": "#PPUL08GYC",
+    "th": 19
+   },
+   {
+    "name": "Liushao",
+    "pos": 21,
+    "tag": "#G8UPCULV9",
+    "th": 19
+   },
+   {
+    "name": "阿巴阿巴阿巴阿巴阿巴",
+    "pos": 25,
+    "tag": "#GVJYYUQGL",
+    "th": 19
+   },
+   {
+    "name": "Hee",
+    "pos": 22,
+    "tag": "#G2299YLQ2",
+    "th": 19
+   },
+   {
+    "name": "DaJohnU",
+    "pos": 3,
+    "tag": "#QRY9Q2UQJ",
+    "th": 19
+   },
+   {
+    "name": "练练练",
+    "pos": 23,
+    "tag": "#80UCPV8L",
+    "th": 19
+   },
+   {
+    "name": "烈風",
+    "pos": 17,
+    "tag": "#28JCUUJ28",
+    "th": 19
+   },
+   {
+    "name": "༩ཻྲ心ཽ念ཽ༡ི࿐ོ",
+    "pos": 4,
+    "tag": "#GQ9822VRQ",
+    "th": 19
+   },
+   {
+    "name": "冰冰",
+    "pos": 12,
+    "tag": "#PQJQ0JUR",
+    "th": 19
+   },
+   {
+    "name": "G A M E R",
+    "pos": 14,
+    "tag": "#LYCUGGRQ9",
+    "th": 19
+   },
+   {
+    "name": "❤️格格❤️",
+    "pos": 5,
+    "tag": "#QULV00VGL",
+    "th": 19
+   },
+   {
+    "name": "dreamyflorasky",
+    "pos": 20,
+    "tag": "#G88YGJ8PR",
+    "th": 19
+   }
+  ],
+  "name": "ROYALE HUNTERS",
+  "stars": 6,
+  "tag": "#JPJ2J2Y8"
+ },
+ "start": "20261210T201553.000Z",
+ "state": "inWar",
+ "teamSize": 25,
+ "type": "krieg"
+}
