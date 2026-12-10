@@ -153,11 +153,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PQ0982P0P",
+   "ath": 19,
+   "d": "#GPVPC09RC",
+   "dth": 19,
+   "dur": 72,
+   "o": 15,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#V9CUYY8J",
+   "ath": 18,
+   "d": "#9VLG9V0GU",
+   "dth": 19,
+   "dur": 175,
+   "o": 16,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VLG9V0GU",
+   "ath": 19,
+   "d": "#V9CUYY8J",
+   "dth": 18,
+   "dur": 109,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 59.733333333333334,
+  "destruction": 71.0,
   "members": [
    {
     "name": "mowbray",
@@ -251,12 +284,12 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 26,
+  "stars": 31,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261210T204409.000Z",
  "opponent": {
-  "destruction": 27.866666666666667,
+  "destruction": 32.6,
   "members": [
    {
     "name": "Jagjit Singh",
@@ -350,7 +383,7 @@
    }
   ],
   "name": "Angry hunter",
-  "stars": 11,
+  "stars": 13,
   "tag": "#8LVRL0GG"
  },
  "round": 7,

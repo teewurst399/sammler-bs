@@ -307,11 +307,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9UJ08GQL",
+   "ath": 19,
+   "d": "#2LPY2V0LJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89UQGQP2",
+   "ath": 19,
+   "d": "#JPLJJV92",
+   "dth": 18,
+   "dur": 120,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 89.6,
+  "destruction": 96.26666666666667,
   "members": [
    {
     "name": "Calamus",
@@ -405,12 +427,12 @@
    }
   ],
   "name": "Chirigotis99",
-  "stars": 39,
+  "stars": 42,
   "tag": "#2GGYGUUYJ"
  },
  "end": "20261210T041543.000Z",
  "opponent": {
-  "destruction": 87.93333333333334,
+  "destruction": 94.6,
   "members": [
    {
     "name": "matador",
@@ -504,13 +526,13 @@
    }
   ],
   "name": "TROPA DO CRIAS",
-  "stars": 36,
+  "stars": 39,
   "tag": "#2RQRLR0YR"
  },
  "round": 6,
  "season": "2026-12-03",
  "start": "20261209T041543.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQP2YCYC"
