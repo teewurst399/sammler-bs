@@ -340,11 +340,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8JGCV2VV",
+   "ath": 19,
+   "d": "#2QJCPQ8JJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 46.666668,
   "members": [
    {
     "name": "Maiko",
@@ -438,7 +449,7 @@
    }
   ],
   "name": "Elixr Enforcers",
-  "stars": 18,
+  "stars": 21,
   "tag": "#2QJJYLLLJ"
  },
  "end": "20261212T105930.000Z",

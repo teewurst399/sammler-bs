@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#YQP0G22C2",
+   "ath": 19,
+   "d": "#8JCG9C0L",
+   "dth": 19,
+   "dur": 160,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JCG9C0L",
+   "ath": 19,
+   "d": "#88CUYCRU0",
+   "dth": 19,
+   "dur": 170,
+   "o": 2,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GUG0VLLRP",
+   "ath": 19,
+   "d": "#2JJ28PY0V",
+   "dth": 19,
+   "dur": 108,
+   "o": 3,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0L2GQ82",
+   "ath": 19,
+   "d": "#LVJ2CU8CJ",
+   "dth": 19,
+   "dur": 174,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88CUYCRU0",
+   "ath": 19,
+   "d": "#Y2CGUQG",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JJ28PY0V",
+   "ath": 19,
+   "d": "#292RVJCPY",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LVJ2CU8CJ",
+   "ath": 19,
+   "d": "#Q0L2GQ82",
+   "dth": 19,
+   "dur": 163,
+   "o": 7,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2CGUQG",
+   "ath": 19,
+   "d": "#GUG0VLLRP",
+   "dth": 19,
+   "dur": 147,
+   "o": 8,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#292RVJCPY",
+   "ath": 19,
+   "d": "#YUYQCPYQV",
+   "dth": 19,
+   "dur": 157,
+   "o": 9,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 73.2,
+  "members": [
+   {
+    "name": "騎士王 Luca",
+    "pos": 3,
+    "tag": "#Q0L2GQ82",
+    "th": 19
+   },
+   {
+    "name": "WАLТЗЯ",
+    "pos": 4,
+    "tag": "#Y2CGUQG",
+    "th": 19
+   },
+   {
+    "name": "LUX Kuki",
+    "pos": 1,
+    "tag": "#YUYQCPYQV",
+    "th": 19
+   },
+   {
+    "name": "Vivy",
+    "pos": 2,
+    "tag": "#8JCG9C0L",
+    "th": 19
+   },
+   {
+    "name": "LUX VENOM!!",
+    "pos": 5,
+    "tag": "#2JJ28PY0V",
+    "th": 19
+   }
+  ],
+  "name": "LuxAeterna",
+  "stars": 9,
+  "tag": "#L2VRC2QP"
+ },
+ "end": "20261211T185333.000Z",
+ "opponent": {
+  "destruction": 88.6,
+  "members": [
+   {
+    "name": "Clash con Mr.",
+    "pos": 5,
+    "tag": "#88CUYCRU0",
+    "th": 19
+   },
+   {
+    "name": "SE DNG500",
+    "pos": 1,
+    "tag": "#YQP0G22C2",
+    "th": 19
+   },
+   {
+    "name": "HG TITO",
+    "pos": 2,
+    "tag": "#GUG0VLLRP",
+    "th": 19
+   },
+   {
+    "name": "ThoRReZnO",
+    "pos": 4,
+    "tag": "#292RVJCPY",
+    "th": 19
+   },
+   {
+    "name": "ㅤx W O L Xㅤ",
+    "pos": 3,
+    "tag": "#LVJ2CU8CJ",
+    "th": 19
+   }
+  ],
+  "name": "Hornets Rising",
+  "stars": 11,
+  "tag": "#2CRLRU9JV"
+ },
+ "start": "20261211T180833.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

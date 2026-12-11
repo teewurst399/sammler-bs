@@ -571,11 +571,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#UU80UUJP",
+   "ath": 19,
+   "d": "#VCRU29Y",
+   "dth": 19,
+   "dur": 146,
+   "o": 53,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJ2QQCRL",
+   "ath": 19,
+   "d": "#VCRU29Y",
+   "dth": 19,
+   "dur": 125,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LJ288P8V",
+   "ath": 19,
+   "d": "#2PRLQUUL0",
+   "dth": 19,
+   "dur": 107,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2CPG9GRC",
+   "ath": 19,
+   "d": "#9C8YCGV",
+   "dth": 18,
+   "dur": 83,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C0088YPY",
+   "ath": 19,
+   "d": "#2PQVRUPUY",
+   "dth": 19,
+   "dur": 152,
+   "o": 57,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2RGQ8PR0",
+   "ath": 19,
+   "d": "#PUYLCQY8G",
+   "dth": 19,
+   "dur": 131,
+   "o": 58,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PRLQUUL0",
+   "ath": 19,
+   "d": "#YLQG80JJ8",
+   "dth": 18,
+   "dur": 113,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PRLQUUL0",
+   "ath": 19,
+   "d": "#Q2CPG9GRC",
+   "dth": 19,
+   "dur": 19,
+   "o": 60,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2VCPPLP",
+   "ath": 19,
+   "d": "#889U8R0QV",
+   "dth": 19,
+   "dur": 119,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.95,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Fakebutter",
@@ -699,12 +798,12 @@
    }
   ],
   "name": "Leviathan",
-  "stars": 59,
+  "stars": 60,
   "tag": "#2JLJVGRQU"
  },
  "end": "20261212T024027.000Z",
  "opponent": {
-  "destruction": 93.9,
+  "destruction": 100.0,
   "members": [
    {
     "name": "RAJES",
@@ -828,7 +927,7 @@
    }
   ],
   "name": "Fatal Blow",
-  "stars": 55,
+  "stars": 60,
   "tag": "#PQP08Q08"
  },
  "start": "20261211T014856.000Z",
