@@ -472,11 +472,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QVCQL9UR",
+   "ath": 19,
+   "d": "#VCRU29Y",
+   "dth": 19,
+   "dur": 92,
+   "o": 44,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVCQL9UR",
+   "ath": 19,
+   "d": "#QGY2UPRU9",
+   "dth": 19,
+   "dur": 163,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0080L8CV",
+   "ath": 19,
+   "d": "#PVJPYPP8",
+   "dth": 19,
+   "dur": 118,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9C8LGJGL",
+   "ath": 19,
+   "d": "#QLVJYQ9J",
+   "dth": 19,
+   "dur": 106,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0080L8CV",
+   "ath": 19,
+   "d": "#YLQJPVG22",
+   "dth": 19,
+   "dur": 138,
+   "o": 48,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UU80UUJP",
+   "ath": 19,
+   "d": "#L0080L8CV",
+   "dth": 19,
+   "dur": 128,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C0088YPY",
+   "ath": 19,
+   "d": "#C0V2RC99",
+   "dth": 19,
+   "dur": 152,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9C8LGJGL",
+   "ath": 19,
+   "d": "#YLQJPVG22",
+   "dth": 19,
+   "dur": 119,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2RGQ8PR0",
+   "ath": 19,
+   "d": "#2PUQPLJV8",
+   "dth": 19,
+   "dur": 116,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.1,
+  "destruction": 99.95,
   "members": [
    {
     "name": "Fakebutter",
@@ -600,12 +699,12 @@
    }
   ],
   "name": "Leviathan",
-  "stars": 56,
+  "stars": 59,
   "tag": "#2JLJVGRQU"
  },
  "end": "20261212T024027.000Z",
  "opponent": {
-  "destruction": 73.9,
+  "destruction": 93.9,
   "members": [
    {
     "name": "RAJES",
@@ -729,7 +828,7 @@
    }
   ],
   "name": "Fatal Blow",
-  "stars": 43,
+  "stars": 55,
   "tag": "#PQP08Q08"
  },
  "start": "20261211T014856.000Z",
