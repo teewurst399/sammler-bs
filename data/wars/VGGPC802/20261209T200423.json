@@ -846,6 +846,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QQLJV9YR8",
+   "ath": 19,
+   "d": "#J2R0V9P",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UCURJLRV",
+   "ath": 19,
+   "d": "#QVC2PLL8",
+   "dth": 19,
+   "dur": 99,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UCURJLRV",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 104,
+   "o": 80,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9L99YVVY",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 172,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9L99YVVY",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 174,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQYPVY0CQ",
+   "ath": 18,
+   "d": "#J2R0V9P",
+   "dth": 19,
+   "dur": 97,
+   "o": 83,
+   "p": 58,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQYPVY0CQ",
+   "ath": 18,
+   "d": "#QLPP2LPQG",
+   "dth": 19,
+   "dur": 160,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1009,7 +1086,7 @@
  },
  "end": "20261211T195616.000Z",
  "opponent": {
-  "destruction": 91.8,
+  "destruction": 99.92,
   "members": [
    {
     "name": "JIGNIL",
@@ -1163,11 +1240,11 @@
    }
   ],
   "name": "THUNDER BEAST",
-  "stars": 66,
+  "stars": 74,
   "tag": "#20Q2R0P0G"
  },
  "start": "20261210T190423.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

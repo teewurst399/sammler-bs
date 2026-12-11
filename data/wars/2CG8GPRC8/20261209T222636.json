@@ -538,6 +538,72 @@
    "p": 86,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#809UU0VPQ",
+   "ath": 18,
+   "d": "#LVV9VLGRV",
+   "dth": 19,
+   "dur": 180,
+   "o": 50,
+   "p": 97,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#809UU0VPQ",
+   "ath": 18,
+   "d": "#GQ0CJ9PPC",
+   "dth": 19,
+   "dur": 178,
+   "o": 51,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GYVLRUQ9",
+   "ath": 19,
+   "d": "#YRGGVRRU",
+   "dth": 19,
+   "dur": 14,
+   "o": 52,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9LGJJ08LP",
+   "ath": 19,
+   "d": "#L90QJUG2",
+   "dth": 18,
+   "dur": 123,
+   "o": 53,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUQ8RU0JJ",
+   "ath": 19,
+   "d": "#9QQ2Y99PY",
+   "dth": 18,
+   "dur": 135,
+   "o": 54,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#992LJC0V",
+   "ath": 19,
+   "d": "#L90QJUG2",
+   "dth": 18,
+   "dur": 138,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -671,7 +737,7 @@
  },
  "end": "20261211T221758.000Z",
  "opponent": {
-  "destruction": 84.65,
+  "destruction": 90.45,
   "members": [
    {
     "name": "Hamin king",
@@ -795,7 +861,7 @@
    }
   ],
   "name": "IRAN",
-  "stars": 47,
+  "stars": 51,
   "tag": "#2QUPUC0JQ"
  },
  "start": "20261210T212636.000Z",

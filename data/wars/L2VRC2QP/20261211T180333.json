@@ -98,11 +98,22 @@
    "p": 94,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YUYQCPYQV",
+   "ath": 19,
+   "d": "#YQP0G22C2",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 73.2,
+  "destruction": 87.2,
   "members": [
    {
     "name": "騎士王 Luca",
@@ -136,7 +147,7 @@
    }
   ],
   "name": "LuxAeterna",
-  "stars": 9,
+  "stars": 11,
   "tag": "#L2VRC2QP"
  },
  "end": "20261211T185333.000Z",
@@ -179,7 +190,7 @@
   "tag": "#2CRLRU9JV"
  },
  "start": "20261211T180833.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 5,
  "type": "krieg"
 }
