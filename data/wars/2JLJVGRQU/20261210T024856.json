@@ -175,11 +175,187 @@
    "p": 85,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PL08V00U",
+   "ath": 19,
+   "d": "#QLVJYQ9J",
+   "dth": 19,
+   "dur": 115,
+   "o": 17,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9YP8G2GR2",
+   "ath": 19,
+   "d": "#L0C8VVU9V",
+   "dth": 19,
+   "dur": 98,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YP8G2GR2",
+   "ath": 19,
+   "d": "#GY9UQJUG",
+   "dth": 19,
+   "dur": 89,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL08V00U",
+   "ath": 19,
+   "d": "#PVJPYPP8",
+   "dth": 19,
+   "dur": 95,
+   "o": 20,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RV0CVRL0",
+   "ath": 19,
+   "d": "#PL08V00U",
+   "dth": 19,
+   "dur": 120,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RV0CVRL0",
+   "ath": 19,
+   "d": "#Q9R8QL8L",
+   "dth": 19,
+   "dur": 111,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RLVCGPG",
+   "ath": 19,
+   "d": "#2CRGCR8",
+   "dth": 19,
+   "dur": 143,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RLVCGPG",
+   "ath": 19,
+   "d": "#PJR2UGVJQ",
+   "dth": 19,
+   "dur": 159,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9992GGP9",
+   "ath": 19,
+   "d": "#9YP8G2GR2",
+   "dth": 19,
+   "dur": 141,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9992GGP9",
+   "ath": 19,
+   "d": "#QVCQL9UR",
+   "dth": 19,
+   "dur": 153,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUYLCQY8G",
+   "ath": 19,
+   "d": "#UU80UUJP",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#292U9JL82",
+   "ath": 19,
+   "d": "#2PQVRUPUY",
+   "dth": 19,
+   "dur": 163,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUYLCQY8G",
+   "ath": 19,
+   "d": "#C0088YPY",
+   "dth": 19,
+   "dur": 147,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGY2UPRU9",
+   "ath": 19,
+   "d": "#8RV0CVRL0",
+   "dth": 19,
+   "dur": 117,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGY2UPRU9",
+   "ath": 19,
+   "d": "#GRQ22LYG",
+   "dth": 19,
+   "dur": 135,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#292U9JL82",
+   "ath": 19,
+   "d": "#9U90VLC00",
+   "dth": 19,
+   "dur": 160,
+   "o": 32,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 44.2,
+  "destruction": 92.05,
   "members": [
    {
     "name": "Fakebutter",
@@ -303,12 +479,12 @@
    }
   ],
   "name": "Leviathan",
-  "stars": 25,
+  "stars": 52,
   "tag": "#2JLJVGRQU"
  },
- "end": "20261212T014856.000Z",
+ "end": "20261212T024027.000Z",
  "opponent": {
-  "destruction": 24.95,
+  "destruction": 49.05,
   "members": [
    {
     "name": "RAJES",
@@ -432,7 +608,7 @@
    }
   ],
   "name": "Fatal Blow",
-  "stars": 14,
+  "stars": 29,
   "tag": "#PQP08Q08"
  },
  "start": "20261211T014856.000Z",
