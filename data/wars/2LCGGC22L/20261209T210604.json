@@ -549,11 +549,66 @@
    "p": 98,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#V9GQYUCJ",
+   "ath": 19,
+   "d": "#YLQJVYJV0",
+   "dth": 19,
+   "dur": 160,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8QY08ULP",
+   "ath": 19,
+   "d": "#Y9UQCC9VQ",
+   "dth": 19,
+   "dur": 86,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QY08ULP",
+   "ath": 19,
+   "d": "#LL2UYUVCV",
+   "dth": 19,
+   "dur": 113,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92U2JGQ9",
+   "ath": 19,
+   "d": "#C2PYPQLL",
+   "dth": 19,
+   "dur": 164,
+   "o": 54,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92U2JGQ9",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 150,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 81.0,
+  "destruction": 84.333336,
   "members": [
    {
     "name": "WB Teewurst",
@@ -737,12 +792,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 67,
+  "stars": 70,
   "tag": "#2LCGGC22L"
  },
  "end": "20261211T205659.000Z",
  "opponent": {
-  "destruction": 58.566666,
+  "destruction": 71.4,
   "members": [
    {
     "name": "Louis",
@@ -926,7 +981,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 49,
+  "stars": 60,
   "tag": "#2JPJ8J8CQ"
  },
  "start": "20261210T200604.000Z",

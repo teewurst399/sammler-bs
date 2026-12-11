@@ -329,11 +329,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2UGJQUGY2",
+   "ath": 18,
+   "d": "#GJP0J2UVQ",
+   "dth": 17,
+   "dur": 109,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UGJQUGY2",
+   "ath": 18,
+   "d": "#G8LY9Y90V",
+   "dth": 18,
+   "dur": 128,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9QGQG0JL",
+   "ath": 19,
+   "d": "#PL228VQ22",
+   "dth": 19,
+   "dur": 135,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 73.8,
+  "destruction": 78.8,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -457,12 +490,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 43,
+  "stars": 46,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261211T221758.000Z",
  "opponent": {
-  "destruction": 54.45,
+  "destruction": 64.45,
   "members": [
    {
     "name": "Hamin king",
@@ -586,7 +619,7 @@
    }
   ],
   "name": "IRAN",
-  "stars": 29,
+  "stars": 35,
   "tag": "#2QUPUC0JQ"
  },
  "start": "20261210T212636.000Z",

@@ -593,11 +593,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L8VLCVL89",
+   "ath": 19,
+   "d": "#LQ2GQV8Q",
+   "dth": 19,
+   "dur": 130,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JQP08RUR",
+   "ath": 19,
+   "d": "#92J2LU0J",
+   "dth": 19,
+   "dur": 180,
+   "o": 56,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9C2LRQJ",
+   "ath": 19,
+   "d": "#92J2LU0J",
+   "dth": 19,
+   "dur": 150,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.72,
+  "destruction": 79.72,
   "members": [
    {
     "name": "[AO] MadMax",
@@ -751,12 +784,12 @@
    }
   ],
   "name": "AUSTRIA ONE",
-  "stars": 55,
+  "stars": 58,
   "tag": "#2YVYLVYJV"
  },
  "end": "20261211T220311.000Z",
  "opponent": {
-  "destruction": 91.16,
+  "destruction": 91.84,
   "members": [
    {
     "name": "David",
@@ -910,7 +943,7 @@
    }
   ],
   "name": "Killerkommando",
-  "stars": 65,
+  "stars": 66,
   "tag": "#Q89GGYLL"
  },
  "start": "20261210T211223.000Z",
