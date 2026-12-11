@@ -1088,6 +1088,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CY9YPYP",
+   "ath": 19,
+   "d": "#20YVJUG0J",
+   "dth": 19,
+   "dur": 161,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JCUCLLPG",
+   "ath": 19,
+   "d": "#J90CCPC0",
+   "dth": 19,
+   "dur": 4,
+   "o": 101,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JCUCLLPG",
+   "ath": 19,
+   "d": "#90U88CR",
+   "dth": 19,
+   "dur": 8,
+   "o": 102,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#CY9YPYP",
+   "ath": 19,
+   "d": "#G00RYCJG",
+   "dth": 19,
+   "dur": 81,
+   "o": 103,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YYYQC9R",
+   "ath": 19,
+   "d": "#J90CCPC0",
+   "dth": 19,
+   "dur": 52,
+   "o": 104,
+   "p": 29,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YYYQC9R",
+   "ath": 19,
+   "d": "#8GR0P9UQL",
+   "dth": 19,
+   "dur": 16,
+   "o": 105,
+   "p": 30,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#VVYJ9YLQ",
+   "ath": 19,
+   "d": "#8GR0P9UQL",
+   "dth": 19,
+   "dur": 19,
+   "o": 106,
+   "p": 35,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#VVYJ9YLQ",
+   "ath": 19,
+   "d": "#20YVJUG0J",
+   "dth": 19,
+   "dur": 21,
+   "o": 107,
+   "p": 22,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1281,7 +1369,7 @@
  },
  "end": "20261211T205659.000Z",
  "opponent": {
-  "destruction": 99.066666,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Louis",
@@ -1465,11 +1553,11 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 89,
+  "stars": 90,
   "tag": "#2JPJ8J8CQ"
  },
  "start": "20261210T200604.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

@@ -824,6 +824,105 @@
    "p": 97,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8L98U2G2",
+   "ath": 19,
+   "d": "#YYJYCJR80",
+   "dth": 19,
+   "dur": 107,
+   "o": 76,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L98U2G2",
+   "ath": 19,
+   "d": "#GUVU2LY2C",
+   "dth": 8,
+   "dur": 37,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8Y8JLP2Y",
+   "ath": 19,
+   "d": "#2LJGU9Y0C",
+   "dth": 19,
+   "dur": 93,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L9QPR9PQ",
+   "ath": 19,
+   "d": "#YYJYCJR80",
+   "dth": 19,
+   "dur": 111,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG88P2RL",
+   "ath": 19,
+   "d": "#G8Y8JLP2Y",
+   "dth": 19,
+   "dur": 146,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG88P2RL",
+   "ath": 19,
+   "d": "#Q28VGPLU8",
+   "dth": 19,
+   "dur": 166,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY90809Q",
+   "ath": 19,
+   "d": "#2LJGU9Y0C",
+   "dth": 19,
+   "dur": 160,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QY90809Q",
+   "ath": 19,
+   "d": "#LJQ9LCGP",
+   "dth": 19,
+   "dur": 180,
+   "o": 83,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8L9QPR9PQ",
+   "ath": 19,
+   "d": "#PGUQGPQ8",
+   "dth": 19,
+   "dur": 164,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -987,7 +1086,7 @@
  },
  "end": "20261211T220311.000Z",
  "opponent": {
-  "destruction": 95.88,
+  "destruction": 100.0,
   "members": [
    {
     "name": "David",
@@ -1141,7 +1240,7 @@
    }
   ],
   "name": "Killerkommando",
-  "stars": 71,
+  "stars": 75,
   "tag": "#Q89GGYLL"
  },
  "start": "20261210T211223.000Z",
