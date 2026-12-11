@@ -252,11 +252,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LGCURJJ0",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 176,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UCPJ2QPL",
+   "ath": 19,
+   "d": "#2PPYL9YPU",
+   "dth": 19,
+   "dur": 126,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#2LGV9G8P",
+   "dth": 19,
+   "dur": 161,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 58.733333333333334,
+  "destruction": 65.4,
   "members": [
    {
     "name": "s3m",
@@ -350,12 +383,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 23,
+  "stars": 26,
   "tag": "#Y898LCJ0"
  },
  "end": "20261211T083645.000Z",
  "opponent": {
-  "destruction": 84.93333333333334,
+  "destruction": 98.26666666666667,
   "members": [
    {
     "name": "Nikoツ",
@@ -449,7 +482,7 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 36,
+  "stars": 42,
   "tag": "#2J2RY0GRL"
  },
  "round": 7,

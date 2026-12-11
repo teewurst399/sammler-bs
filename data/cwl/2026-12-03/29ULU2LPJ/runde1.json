@@ -274,11 +274,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LPYPYGLU2",
+   "ath": 19,
+   "d": "#9U90JCYL",
+   "dth": 19,
+   "dur": 152,
+   "o": 26,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99GC9P2PR",
+   "ath": 19,
+   "d": "#LC2C2080",
+   "dth": 19,
+   "dur": 178,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89VV8LVJP",
+   "ath": 19,
+   "d": "#9J8JJC0Q",
+   "dth": 19,
+   "dur": 165,
+   "o": 28,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#U829C9QQ",
+   "ath": 19,
+   "d": "#LPC0CVQ8C",
+   "dth": 19,
+   "dur": 145,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9G2PLLRR",
+   "ath": 19,
+   "d": "#JPUCYJC",
+   "dth": 19,
+   "dur": 173,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 62.46666666666667,
+  "destruction": 94.73333333333333,
   "members": [
    {
     "name": "Nils36",
@@ -372,7 +427,7 @@
    }
   ],
   "name": "Bergdrachen",
-  "stars": 24,
+  "stars": 37,
   "tag": "#29ULU2LPJ"
  },
  "end": "20261205T080104.000Z",
@@ -477,7 +532,7 @@
  "round": 1,
  "season": "2026-12-03",
  "start": "20261204T080104.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RQY0GLP8"
