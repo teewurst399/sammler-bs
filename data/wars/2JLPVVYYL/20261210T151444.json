@@ -197,11 +197,55 @@
    "p": 88,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9C9JJYV08",
+   "ath": 16,
+   "d": "#LJ00GR2LY",
+   "dth": 18,
+   "dur": 145,
+   "o": 19,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G8JR0YRLV",
+   "ath": 16,
+   "d": "#QYUCY8JUY",
+   "dth": 16,
+   "dur": 114,
+   "o": 20,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YP8JPG8RR",
+   "ath": 16,
+   "d": "#LLVPPCQ2G",
+   "dth": 16,
+   "dur": 180,
+   "o": 21,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YP8JPG8RR",
+   "ath": 16,
+   "d": "#289RYGL2P",
+   "dth": 15,
+   "dur": 155,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 45.2,
+  "destruction": 51.466667,
   "members": [
    {
     "name": "ultrauru",
@@ -295,12 +339,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 20,
+  "stars": 22,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261212T150532.000Z",
  "opponent": {
-  "destruction": 59.933334,
+  "destruction": 71.2,
   "members": [
    {
     "name": "Толя",
@@ -394,7 +438,7 @@
    }
   ],
   "name": "Asgard",
-  "stars": 23,
+  "stars": 28,
   "tag": "#2CGUGRV89"
  },
  "start": "20261211T150532.000Z",
