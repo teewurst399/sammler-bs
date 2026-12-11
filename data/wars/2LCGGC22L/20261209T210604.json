@@ -714,11 +714,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L82CYVRVG",
+   "ath": 19,
+   "d": "#G0L9Q8P0P",
+   "dth": 19,
+   "dur": 105,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L82CYVRVG",
+   "ath": 19,
+   "d": "#QL2LQCGR",
+   "dth": 19,
+   "dur": 106,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVPJ0VUC",
+   "ath": 19,
+   "d": "#8JRJP8JV",
+   "dth": 19,
+   "dur": 180,
+   "o": 68,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PVPJ0VUC",
+   "ath": 19,
+   "d": "#P9PC0R99",
+   "dth": 19,
+   "dur": 127,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PRV0Q0RU",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 150,
+   "o": 70,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJL9L0CLR",
+   "ath": 19,
+   "d": "#PVPJ0VUC",
+   "dth": 19,
+   "dur": 178,
+   "o": 71,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9PC0R99",
+   "ath": 19,
+   "d": "#UUV2R80",
+   "dth": 19,
+   "dur": 149,
+   "o": 72,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJL9L0CLR",
+   "ath": 19,
+   "d": "#9V00PRGU",
+   "dth": 19,
+   "dur": 163,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9PC0R99",
+   "ath": 19,
+   "d": "#G9YGCC228",
+   "dth": 19,
+   "dur": 151,
+   "o": 74,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.6,
+  "destruction": 97.933334,
   "members": [
    {
     "name": "WB Teewurst",
@@ -902,12 +1001,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 80,
+  "stars": 83,
   "tag": "#2LCGGC22L"
  },
  "end": "20261211T205659.000Z",
  "opponent": {
-  "destruction": 80.566666,
+  "destruction": 92.86667,
   "members": [
    {
     "name": "Louis",
@@ -1091,7 +1190,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 68,
+  "stars": 79,
   "tag": "#2JPJ8J8CQ"
  },
  "start": "20261210T200604.000Z",
