@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GCRY9CJ99",
+   "ath": 19,
+   "d": "#2ULR2LGPC",
+   "dth": 19,
+   "dur": 119,
+   "o": 1,
+   "p": 74,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 7.4,
   "members": [
    {
     "name": "Grand Champion",
@@ -66,7 +78,7 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 0,
+  "stars": 1,
   "tag": "#2RLULP90R"
  },
  "end": "20261211T235601.000Z",

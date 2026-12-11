@@ -120,11 +120,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJR2UGVJQ",
+   "ath": 19,
+   "d": "#9C8LGJGL",
+   "dth": 19,
+   "dur": 121,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CV88PLL",
+   "ath": 19,
+   "d": "#LYJ2QQCRL",
+   "dth": 19,
+   "dur": 129,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CV88PLL",
+   "ath": 19,
+   "d": "#8QUPCJVYU",
+   "dth": 19,
+   "dur": 112,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PUQPLJV8",
+   "ath": 19,
+   "d": "#YLQG80JJ8",
+   "dth": 18,
+   "dur": 180,
+   "o": 15,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PUQPLJV8",
+   "ath": 19,
+   "d": "#YLQJPVG22",
+   "dth": 19,
+   "dur": 172,
+   "o": 16,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.0,
+  "destruction": 44.2,
   "members": [
    {
     "name": "Fakebutter",
@@ -248,12 +303,12 @@
    }
   ],
   "name": "Leviathan",
-  "stars": 18,
+  "stars": 25,
   "tag": "#2JLJVGRQU"
  },
  "end": "20261212T014856.000Z",
  "opponent": {
-  "destruction": 19.95,
+  "destruction": 24.95,
   "members": [
    {
     "name": "RAJES",
@@ -377,7 +432,7 @@
    }
   ],
   "name": "Fatal Blow",
-  "stars": 11,
+  "stars": 14,
   "tag": "#PQP08Q08"
  },
  "start": "20261211T014856.000Z",

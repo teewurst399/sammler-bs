@@ -395,6 +395,127 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GVJYYUQGL",
+   "ath": 19,
+   "d": "#2VJYJP0P",
+   "dth": 19,
+   "dur": 180,
+   "o": 37,
+   "p": 31,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9UR8RYY2",
+   "ath": 19,
+   "d": "#2VJYJP0P",
+   "dth": 19,
+   "dur": 95,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9UR8RYY2",
+   "ath": 19,
+   "d": "#992Y8922Q",
+   "dth": 19,
+   "dur": 95,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRY9Q2UQJ",
+   "ath": 19,
+   "d": "#LPYJLUU0Y",
+   "dth": 19,
+   "dur": 121,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRY9Q2UQJ",
+   "ath": 19,
+   "d": "#8U0Q2UUR",
+   "dth": 19,
+   "dur": 126,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8UPCULV9",
+   "ath": 19,
+   "d": "#PJ09UPUQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8UPCULV9",
+   "ath": 19,
+   "d": "#Q8LCP2JY",
+   "dth": 19,
+   "dur": 180,
+   "o": 43,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV8R00CVU",
+   "ath": 19,
+   "d": "#Q8LCP2JY",
+   "dth": 19,
+   "dur": 87,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV8R00CVU",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 9,
+   "o": 45,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LCRY8V2",
+   "ath": 19,
+   "d": "#Q8LCP2JY",
+   "dth": 19,
+   "dur": 132,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LCRY8V2",
+   "ath": 19,
+   "d": "#20R9JLRYL",
+   "dth": 19,
+   "dur": 125,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -558,7 +679,7 @@
  },
  "end": "20261211T201553.000Z",
  "opponent": {
-  "destruction": 76.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Fei",
@@ -712,7 +833,7 @@
    }
   ],
   "name": "ROYALE HUNTERS",
-  "stars": 57,
+  "stars": 75,
   "tag": "#JPJ2J2Y8"
  },
  "start": "20261210T201553.000Z",
