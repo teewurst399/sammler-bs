@@ -318,11 +318,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P8CJC2JGY",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J2R0V9P",
+   "ath": 19,
+   "d": "#YQYPVY0CQ",
+   "dth": 18,
+   "dur": 88,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 67.8,
+  "destruction": 71.8,
   "members": [
    {
     "name": "Sinan |",
@@ -476,12 +498,12 @@
    }
   ],
   "name": "RAINBOW",
-  "stars": 49,
+  "stars": 52,
   "tag": "#VGGPC802"
  },
  "end": "20261211T195616.000Z",
  "opponent": {
-  "destruction": 39.92,
+  "destruction": 43.72,
   "members": [
    {
     "name": "JIGNIL",
@@ -635,7 +657,7 @@
    }
   ],
   "name": "THUNDER BEAST",
-  "stars": 29,
+  "stars": 31,
   "tag": "#20Q2R0P0G"
  },
  "start": "20261210T190423.000Z",

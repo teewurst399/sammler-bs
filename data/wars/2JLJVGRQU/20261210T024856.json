@@ -351,11 +351,44 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PJR2UGVJQ",
+   "ath": 19,
+   "d": "#CV88PLL",
+   "dth": 19,
+   "dur": 112,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9U90VLC00",
+   "ath": 19,
+   "d": "#YLQJPVG22",
+   "dth": 19,
+   "dur": 180,
+   "o": 34,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9U90VLC00",
+   "ath": 19,
+   "d": "#QLVJYQ9J",
+   "dth": 19,
+   "dur": 141,
+   "o": 35,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.05,
+  "destruction": 92.45,
   "members": [
    {
     "name": "Fakebutter",
@@ -484,7 +517,7 @@
  },
  "end": "20261212T024027.000Z",
  "opponent": {
-  "destruction": 49.05,
+  "destruction": 54.05,
   "members": [
    {
     "name": "RAJES",
@@ -608,7 +641,7 @@
    }
   ],
   "name": "Fatal Blow",
-  "stars": 29,
+  "stars": 32,
   "tag": "#PQP08Q08"
  },
  "start": "20261211T014856.000Z",
