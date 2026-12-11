@@ -604,11 +604,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G00RYCJG",
+   "ath": 19,
+   "d": "#89RR0RCCV",
+   "dth": 19,
+   "dur": 167,
+   "o": 56,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8GR0P9UQL",
+   "ath": 19,
+   "d": "#LYLL0J9G8",
+   "dth": 19,
+   "dur": 151,
+   "o": 57,
+   "p": 91,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G00RYCJG",
+   "ath": 19,
+   "d": "#8GVLGCQ2C",
+   "dth": 19,
+   "dur": 149,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQJ0YJ20R",
+   "ath": 19,
+   "d": "#PVPJ0VUC",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQJ0YJ20R",
+   "ath": 19,
+   "d": "#PG0JJ9U",
+   "dth": 19,
+   "dur": 140,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JU0QC0U0",
+   "ath": 19,
+   "d": "#PJL2V290P",
+   "dth": 19,
+   "dur": 96,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JU0QC0U0",
+   "ath": 19,
+   "d": "#G0L9Q8P0P",
+   "dth": 19,
+   "dur": 162,
+   "o": 62,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V00PRGU",
+   "ath": 19,
+   "d": "#29VL00R8P",
+   "dth": 19,
+   "dur": 163,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9UQCC9VQ",
+   "ath": 19,
+   "d": "#9UC9GL8Q8",
+   "dth": 19,
+   "dur": 138,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9UQCC9VQ",
+   "ath": 19,
+   "d": "#QJL9L0CLR",
+   "dth": 19,
+   "dur": 167,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 84.333336,
+  "destruction": 94.6,
   "members": [
    {
     "name": "WB Teewurst",
@@ -792,12 +902,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 70,
+  "stars": 80,
   "tag": "#2LCGGC22L"
  },
  "end": "20261211T205659.000Z",
  "opponent": {
-  "destruction": 71.4,
+  "destruction": 80.566666,
   "members": [
    {
     "name": "Louis",
@@ -981,7 +1091,7 @@
    }
   ],
   "name": "Pokerzone",
-  "stars": 60,
+  "stars": 68,
   "tag": "#2JPJ8J8CQ"
  },
  "start": "20261210T200604.000Z",

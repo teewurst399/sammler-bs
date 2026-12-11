@@ -604,11 +604,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQ9JP9VU9",
+   "ath": 17,
+   "d": "#G2PYC2J2U",
+   "dth": 13,
+   "dur": 103,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8PG0LRG",
+   "ath": 19,
+   "d": "#PYRLRQULC",
+   "dth": 19,
+   "dur": 117,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ9JP9VU9",
+   "ath": 17,
+   "d": "#8CJGJY29",
+   "dth": 17,
+   "dur": 122,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8PG0LRG",
+   "ath": 19,
+   "d": "#2PPP8UV0J",
+   "dth": 19,
+   "dur": 105,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JQQR8G0G",
+   "ath": 19,
+   "d": "#PCUU00YQ9",
+   "dth": 18,
+   "dur": 102,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.16,
+  "destruction": 100.0,
   "members": [
    {
     "name": "icetea3720",
@@ -762,12 +817,12 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 70,
+  "stars": 75,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261211T223305.000Z",
  "opponent": {
-  "destruction": 64.0,
+  "destruction": 72.0,
   "members": [
    {
     "name": "こうみーる",
@@ -921,7 +976,7 @@
    }
   ],
   "name": "超新星ひざくりげ",
-  "stars": 48,
+  "stars": 54,
   "tag": "#2R020RVRG"
  },
  "start": "20261210T214143.000Z",

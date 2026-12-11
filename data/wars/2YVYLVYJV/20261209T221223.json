@@ -626,11 +626,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LR8RLVYG",
+   "ath": 19,
+   "d": "#RQLY8CQJ",
+   "dth": 19,
+   "dur": 133,
+   "o": 58,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CP80CVY",
+   "ath": 19,
+   "d": "#2VPYVLY9P",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YYJYCJR80",
+   "ath": 19,
+   "d": "#QLVULUQ2",
+   "dth": 19,
+   "dur": 95,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 79.72,
+  "destruction": 87.48,
   "members": [
    {
     "name": "[AO] MadMax",
@@ -784,7 +817,7 @@
    }
   ],
   "name": "AUSTRIA ONE",
-  "stars": 58,
+  "stars": 63,
   "tag": "#2YVYLVYJV"
  },
  "end": "20261211T220311.000Z",

@@ -846,11 +846,154 @@
    "p": 72,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#98ULRY28L",
+   "ath": 19,
+   "d": "#YY98UYL9R",
+   "dth": 19,
+   "dur": 112,
+   "o": 78,
+   "p": 79,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2UUU2PU2",
+   "ath": 19,
+   "d": "#Q92V92V8L",
+   "dth": 19,
+   "dur": 121,
+   "o": 79,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UQJUYG9C",
+   "ath": 19,
+   "d": "#YY98UYL9R",
+   "dth": 19,
+   "dur": 104,
+   "o": 80,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GUU8JLC9",
+   "ath": 18,
+   "d": "#Q92LC0VQQ",
+   "dth": 18,
+   "dur": 120,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GUU8JLC9",
+   "ath": 18,
+   "d": "#GULYPQQC",
+   "dth": 18,
+   "dur": 111,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8YGCC92Y",
+   "ath": 18,
+   "d": "#8GQGJ08PG",
+   "dth": 17,
+   "dur": 80,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YY98UYL9R",
+   "ath": 19,
+   "d": "#Q9Q000QG8",
+   "dth": 11,
+   "dur": 47,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YY98UYL9R",
+   "ath": 19,
+   "d": "#8898PQJJV",
+   "dth": 16,
+   "dur": 148,
+   "o": 85,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YC8C2RRPV",
+   "ath": 19,
+   "d": "#8898PQJJV",
+   "dth": 16,
+   "dur": 114,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G98UC0P0G",
+   "ath": 17,
+   "d": "#YC8C2RRPV",
+   "dth": 19,
+   "dur": 141,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GULYPQQC",
+   "ath": 18,
+   "d": "#YY98UYL9R",
+   "dth": 19,
+   "dur": 11,
+   "o": 88,
+   "p": 2,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#98ULRY28L",
+   "ath": 19,
+   "d": "#Q92V92V8L",
+   "dth": 19,
+   "dur": 75,
+   "o": 89,
+   "p": 45,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UQJUYG9C",
+   "ath": 19,
+   "d": "#Q92V92V8L",
+   "dth": 19,
+   "dur": 109,
+   "o": 90,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 89.46667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Rahul009",
@@ -1034,7 +1177,7 @@
    }
   ],
   "name": "Coc Legends",
-  "stars": 79,
+  "stars": 90,
   "tag": "#2JGPCQ9RU"
  },
  "end": "20261211T143601.000Z",
@@ -1227,7 +1370,7 @@
   "tag": "#Y9GRQ908"
  },
  "start": "20261210T134513.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }
