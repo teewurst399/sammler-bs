@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GRUY2UPLU",
+   "ath": 9,
+   "d": "#9P2RYPY9P",
+   "dth": 11,
+   "dur": 180,
+   "o": 1,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRUY2UPLU",
+   "ath": 9,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 96,
+   "o": 2,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -71,7 +94,7 @@
  },
  "end": "20261213T154131.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 16.9,
   "members": [
    {
     "name": "MـB",
@@ -135,7 +158,7 @@
    }
   ],
   "name": "شاهزاده ایرانی",
-  "stars": 0,
+  "stars": 3,
   "tag": "#YQ89Q29V"
  },
  "start": "20261212T154131.000Z",
