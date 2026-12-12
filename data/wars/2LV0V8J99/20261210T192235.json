@@ -406,6 +406,28 @@
    "p": 79,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9P2Y9JLVP",
+   "ath": 19,
+   "d": "#82CVLV8C",
+   "dth": 19,
+   "dur": 155,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P2Y9JLVP",
+   "ath": 19,
+   "d": "#LR2YUPPQP",
+   "dth": 19,
+   "dur": 161,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -569,7 +591,7 @@
  },
  "end": "20261212T191312.000Z",
  "opponent": {
-  "destruction": 55.12,
+  "destruction": 63.12,
   "members": [
    {
     "name": "Master",
@@ -723,7 +745,7 @@
    }
   ],
   "name": "#KDM",
-  "stars": 40,
+  "stars": 46,
   "tag": "#22RPC0RLP"
  },
  "start": "20261211T191312.000Z",
