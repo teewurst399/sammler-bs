@@ -681,11 +681,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#92JULUPR2",
+   "ath": 19,
+   "d": "#YQJGRR0P2",
+   "dth": 19,
+   "dur": 180,
+   "o": 63,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y02Y2V082",
+   "ath": 18,
+   "d": "#R2P9QPUL",
+   "dth": 17,
+   "dur": 128,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92JULUPR2",
+   "ath": 19,
+   "d": "#LG80UQQ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 65,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y02Y2V082",
+   "ath": 18,
+   "d": "#8LJUVP998",
+   "dth": 17,
+   "dur": 124,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q99VVCL2J",
+   "ath": 18,
+   "d": "#8J82JUQ8",
+   "dth": 19,
+   "dur": 140,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLQ8VJLP9",
+   "ath": 19,
+   "d": "#LC20LCYPJ",
+   "dth": 19,
+   "dur": 177,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8J82JUQ8",
+   "ath": 19,
+   "d": "#QQ2P9R2RL",
+   "dth": 18,
+   "dur": 78,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLQ8VJLP9",
+   "ath": 19,
+   "d": "#2QPR28G0R",
+   "dth": 19,
+   "dur": 157,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P29CLY0LL",
+   "ath": 19,
+   "d": "#YJ9VL0QL",
+   "dth": 19,
+   "dur": 117,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q99VVCL2J",
+   "ath": 18,
+   "d": "#PRQU02208",
+   "dth": 19,
+   "dur": 117,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P29CLY0LL",
+   "ath": 19,
+   "d": "#QGCGRPYPY",
+   "dth": 19,
+   "dur": 152,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCPL2VR88",
+   "ath": 18,
+   "d": "#20PPR2RLU",
+   "dth": 18,
+   "dur": 131,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCPL2VR88",
+   "ath": 18,
+   "d": "#8V9V82QQR",
+   "dth": 17,
+   "dur": 106,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLYJ999CP",
+   "ath": 19,
+   "d": "#LP2J0P2U2",
+   "dth": 15,
+   "dur": 79,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 86.3,
+  "destruction": 95.0,
   "members": [
    {
     "name": "Yaha",
@@ -929,12 +1083,12 @@
    }
   ],
   "name": "WORLD's KING",
-  "stars": 100,
+  "stars": 114,
   "tag": "#LUY2RVP8"
  },
  "end": "20261213T145136.000Z",
  "opponent": {
-  "destruction": 37.75,
+  "destruction": 50.525,
   "members": [
    {
     "name": "Prince Alireza",
@@ -1178,7 +1332,7 @@
    }
   ],
   "name": "افغانستان",
-  "stars": 44,
+  "stars": 58,
   "tag": "#V0UVYV02"
  },
  "start": "20261212T145136.000Z",
