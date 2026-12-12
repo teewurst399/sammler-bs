@@ -164,11 +164,77 @@
    "p": 88,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GPVQGYCV",
+   "ath": 19,
+   "d": "#QJCU8GYPG",
+   "dth": 19,
+   "dur": 87,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPVQGYCV",
+   "ath": 19,
+   "d": "#GYPJVGRJJ",
+   "dth": 18,
+   "dur": 85,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYGLU2QC8",
+   "ath": 19,
+   "d": "#99Y00VG9",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYGLU2QC8",
+   "ath": 19,
+   "d": "#RGQ00YV0",
+   "dth": 19,
+   "dur": 154,
+   "o": 19,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8J29QRYUU",
+   "ath": 19,
+   "d": "#L2RJVJG0",
+   "dth": 19,
+   "dur": 100,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUG220VY0",
+   "ath": 17,
+   "d": "#8PYYYURJ",
+   "dth": 17,
+   "dur": 135,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 6.4666667,
+  "destruction": 30.0,
   "members": [
    {
     "name": "GoCubsGo",
@@ -262,12 +328,12 @@
    }
   ],
   "name": "FAZE KNIGHTS",
-  "stars": 2,
+  "stars": 12,
   "tag": "#2P0JGUQ29"
  },
  "end": "20261213T033019.000Z",
  "opponent": {
-  "destruction": 72.53333,
+  "destruction": 85.86667,
   "members": [
    {
     "name": "PUNISHER",
@@ -361,7 +427,7 @@
    }
   ],
   "name": "DEVIATIONS",
-  "stars": 32,
+  "stars": 38,
   "tag": "#PPQP0GJY"
  },
  "start": "20261212T033019.000Z",
