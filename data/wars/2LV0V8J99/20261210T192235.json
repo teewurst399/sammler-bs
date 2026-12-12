@@ -263,11 +263,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QCQRGUCQL",
+   "ath": 19,
+   "d": "#9QVC82R0U",
+   "dth": 19,
+   "dur": 116,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20QLPGV2U",
+   "ath": 18,
+   "d": "#LG8L8Q0G0",
+   "dth": 19,
+   "dur": 103,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCQRGUCQL",
+   "ath": 19,
+   "d": "#9Q9YP2PG0",
+   "dth": 19,
+   "dur": 134,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGGGUVP02",
+   "ath": 19,
+   "d": "#QCRUC2JL",
+   "dth": 19,
+   "dur": 160,
+   "o": 28,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ2UJQYPV",
+   "ath": 19,
+   "d": "#20YYVG29J",
+   "dth": 19,
+   "dur": 99,
+   "o": 29,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ2UJQYPV",
+   "ath": 19,
+   "d": "#PCC0VQJYV",
+   "dth": 19,
+   "dur": 82,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 38.76,
+  "destruction": 54.24,
   "members": [
    {
     "name": "Blockstar 01",
@@ -421,12 +487,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 26,
+  "stars": 37,
   "tag": "#2LV0V8J99"
  },
  "end": "20261212T191312.000Z",
  "opponent": {
-  "destruction": 43.12,
+  "destruction": 47.12,
   "members": [
    {
     "name": "Master",
@@ -580,7 +646,7 @@
    }
   ],
   "name": "#KDM",
-  "stars": 29,
+  "stars": 32,
   "tag": "#22RPC0RLP"
  },
  "start": "20261211T191312.000Z",

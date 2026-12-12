@@ -230,11 +230,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8J29QRYUU",
+   "ath": 19,
+   "d": "#9UVPGL9LP",
+   "dth": 19,
+   "dur": 120,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUG220VY0",
+   "ath": 17,
+   "d": "#80QYG00J",
+   "dth": 18,
+   "dur": 180,
+   "o": 23,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LPJU08R02",
+   "ath": 19,
+   "d": "#20GQPULVJ",
+   "dth": 19,
+   "dur": 143,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPJU08R02",
+   "ath": 19,
+   "d": "#8J29QRYUU",
+   "dth": 19,
+   "dur": 145,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U02LCLR8",
+   "ath": 19,
+   "d": "#LYGLU2QC8",
+   "dth": 19,
+   "dur": 155,
+   "o": 26,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2RJVJG0",
+   "ath": 19,
+   "d": "#LYGLU2QC8",
+   "dth": 19,
+   "dur": 163,
+   "o": 27,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLYYQGU2U",
+   "ath": 19,
+   "d": "#LYGLU2QC8",
+   "dth": 19,
+   "dur": 159,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLYYQGU2U",
+   "ath": 19,
+   "d": "#PPCJVJ8YL",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q98G0GVQV",
+   "ath": 19,
+   "d": "#9C9CQQL8V",
+   "dth": 19,
+   "dur": 152,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U02LCLR8",
+   "ath": 19,
+   "d": "#PPCJVJ8YL",
+   "dth": 19,
+   "dur": 180,
+   "o": 31,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.0,
+  "destruction": 49.666668,
   "members": [
    {
     "name": "GoCubsGo",
@@ -328,12 +438,12 @@
    }
   ],
   "name": "FAZE KNIGHTS",
-  "stars": 12,
+  "stars": 20,
   "tag": "#2P0JGUQ29"
  },
  "end": "20261213T033019.000Z",
  "opponent": {
-  "destruction": 85.86667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "PUNISHER",
@@ -427,7 +537,7 @@
    }
   ],
   "name": "DEVIATIONS",
-  "stars": 38,
+  "stars": 45,
   "tag": "#PPQP0GJY"
  },
  "start": "20261212T033019.000Z",
