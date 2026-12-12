@@ -76,11 +76,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YCC8V2UY9",
+   "ath": 19,
+   "d": "#G9QGQG0JL",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R9Y2JUYQ",
+   "ath": 19,
+   "d": "#YCC8V2UY9",
+   "dth": 19,
+   "dur": 161,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J8YCGPCL",
+   "ath": 19,
+   "d": "#PQJGUCRGP",
+   "dth": 19,
+   "dur": 142,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQGGUYLV",
+   "ath": 18,
+   "d": "#J8YCGPCL",
+   "dth": 19,
+   "dur": 144,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R9Y2JUYQ",
+   "ath": 19,
+   "d": "#C8GU0GC",
+   "dth": 19,
+   "dur": 104,
+   "o": 12,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#C8GU0GC",
+   "ath": 19,
+   "d": "#G9QGQG0JL",
+   "dth": 19,
+   "dur": 157,
+   "o": 13,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C8GU0GC",
+   "ath": 19,
+   "d": "#2GYVLRUQ9",
+   "dth": 19,
+   "dur": 170,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2QY92PRC",
+   "ath": 17,
+   "d": "#GLPJ0C8Q",
+   "dth": 17,
+   "dur": 163,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2R888Y89V",
+   "ath": 18,
+   "d": "#2YLU0RR8U",
+   "dth": 18,
+   "dur": 180,
+   "o": 16,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 24.0,
+  "destruction": 39.0,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -234,12 +333,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 18,
+  "stars": 29,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261213T212854.000Z",
  "opponent": {
-  "destruction": 4.0,
+  "destruction": 19.84,
   "members": [
    {
     "name": "Abu Rahim",
@@ -393,7 +492,7 @@
    }
   ],
   "name": "OOPS MY BAD",
-  "stars": 3,
+  "stars": 13,
   "tag": "#28GCVV0C"
  },
  "start": "20261212T212854.000Z",

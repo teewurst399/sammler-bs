@@ -197,11 +197,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PQ9YL90R",
+   "ath": 19,
+   "d": "#LVJLCU2V0",
+   "dth": 19,
+   "dur": 146,
+   "o": 19,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQ9YL90R",
+   "ath": 19,
+   "d": "#22J29QV29",
+   "dth": 19,
+   "dur": 136,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGJGQ9VPC",
+   "ath": 17,
+   "d": "#2UQULYJLV",
+   "dth": 17,
+   "dur": 136,
+   "o": 21,
+   "p": 82,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QGJGQ9VPC",
+   "ath": 17,
+   "d": "#Y0PQYPCLR",
+   "dth": 17,
+   "dur": 139,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQPVPJ9QQ",
+   "ath": 17,
+   "d": "#2UQULYJLV",
+   "dth": 17,
+   "dur": 180,
+   "o": 23,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9CRYV0PY",
+   "ath": 19,
+   "d": "#990CGUYP",
+   "dth": 19,
+   "dur": 177,
+   "o": 24,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YQPVPJ9QQ",
+   "ath": 17,
+   "d": "#2GGGQPURY",
+   "dth": 17,
+   "dur": 147,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVJLCU2V0",
+   "ath": 19,
+   "d": "#PLUUYLU0Q",
+   "dth": 19,
+   "dur": 150,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L9C9Y299",
+   "ath": 16,
+   "d": "#PUJ00YJY8",
+   "dth": 16,
+   "dur": 119,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9L9C9Y299",
+   "ath": 16,
+   "d": "#G88VUU8R9",
+   "dth": 16,
+   "dur": 135,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPYCV9JU0",
+   "ath": 16,
+   "d": "#GQLL89RCR",
+   "dth": 18,
+   "dur": 131,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPYCV9JU0",
+   "ath": 16,
+   "d": "#2UQULYJLV",
+   "dth": 17,
+   "dur": 180,
+   "o": 30,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98UUCRVC2",
+   "ath": 18,
+   "d": "#G8UQCGVCG",
+   "dth": 15,
+   "dur": 115,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P0YJPRY9",
+   "ath": 19,
+   "d": "#LVJLCU2V0",
+   "dth": 19,
+   "dur": 149,
+   "o": 32,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 18.36,
+  "destruction": 53.8,
   "members": [
    {
     "name": "Lordina Emma",
@@ -355,12 +509,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 10,
+  "stars": 36,
   "tag": "#2YLQYC29R"
  },
  "end": "20261213T191124.000Z",
  "opponent": {
-  "destruction": 46.72,
+  "destruction": 50.72,
   "members": [
    {
     "name": "yosuif",
@@ -514,7 +668,7 @@
    }
   ],
   "name": "شباب صحم",
-  "stars": 34,
+  "stars": 37,
   "tag": "#99CY22GY"
  },
  "start": "20261212T191124.000Z",

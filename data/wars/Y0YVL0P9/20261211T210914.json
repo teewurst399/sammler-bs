@@ -175,6 +175,28 @@
    "p": 75,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2QY8JJGQ",
+   "ath": 19,
+   "d": "#LYULGLGGG",
+   "dth": 19,
+   "dur": 166,
+   "o": 17,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPYGVV8PQ",
+   "ath": 17,
+   "d": "#9UJJQJLU8",
+   "dth": 18,
+   "dur": 180,
+   "o": 18,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -338,7 +360,7 @@
  },
  "end": "20261213T200914.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.96,
   "members": [
    {
     "name": "Ole",
@@ -492,7 +514,7 @@
    }
   ],
   "name": "Clash'n Honor",
-  "stars": 0,
+  "stars": 4,
   "tag": "#80Q9U0QL"
  },
  "start": "20261212T200914.000Z",

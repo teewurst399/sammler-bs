@@ -120,11 +120,220 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GUV099LY",
+   "ath": 19,
+   "d": "#2L9CVUVYJ",
+   "dth": 19,
+   "dur": 113,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU8RG9VP2",
+   "ath": 19,
+   "d": "#Q2VRLRPC",
+   "dth": 19,
+   "dur": 108,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLVQCYYUL",
+   "ath": 19,
+   "d": "#2U02CVP8G",
+   "dth": 19,
+   "dur": 134,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U02CVP8G",
+   "ath": 19,
+   "d": "#282Y8PYV8",
+   "dth": 19,
+   "dur": 130,
+   "o": 15,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U02CVP8G",
+   "ath": 19,
+   "d": "#JJ99JRUR",
+   "dth": 19,
+   "dur": 80,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLVQCYYUL",
+   "ath": 19,
+   "d": "#PLUYR2UG2",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 94,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#282Y8PYV8",
+   "ath": 19,
+   "d": "#U0P992QU",
+   "dth": 19,
+   "dur": 164,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9RQCJLVY",
+   "ath": 19,
+   "d": "#28CR99LJR",
+   "dth": 19,
+   "dur": 148,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#282Y8PYV8",
+   "ath": 19,
+   "d": "#V9CJQPU2",
+   "dth": 19,
+   "dur": 163,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9RQCJLVY",
+   "ath": 19,
+   "d": "#8028QQQLV",
+   "dth": 19,
+   "dur": 144,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8CGU989",
+   "ath": 19,
+   "d": "#28P8C890Q",
+   "dth": 19,
+   "dur": 95,
+   "o": 22,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JP899Y9C",
+   "ath": 19,
+   "d": "#GUV099LY",
+   "dth": 19,
+   "dur": 101,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JP899Y9C",
+   "ath": 19,
+   "d": "#PGUQGPQ8",
+   "dth": 19,
+   "dur": 120,
+   "o": 24,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8CGU989",
+   "ath": 19,
+   "d": "#8CQYYGYUQ",
+   "dth": 19,
+   "dur": 120,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CYGV0RJ2",
+   "ath": 19,
+   "d": "#Q8VR8UGQ",
+   "dth": 19,
+   "dur": 150,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CYGV0RJ2",
+   "ath": 19,
+   "d": "#G8Y8JLP2Y",
+   "dth": 19,
+   "dur": 156,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88U2L08Q0",
+   "ath": 19,
+   "d": "#RLGJJRYQ",
+   "dth": 19,
+   "dur": 114,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88U2L08Q0",
+   "ath": 19,
+   "d": "#28P8C890Q",
+   "dth": 19,
+   "dur": 90,
+   "o": 29,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY90809Q",
+   "ath": 19,
+   "d": "#G8R99JY0Y",
+   "dth": 19,
+   "dur": 162,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.0,
+  "destruction": 24.85,
   "members": [
    {
     "name": "[AO] MadMax",
@@ -368,12 +577,12 @@
    }
   ],
   "name": "AUSTRIA ONE",
-  "stars": 6,
+  "stars": 28,
   "tag": "#2YVYLVYJV"
  },
  "end": "20261213T213827.000Z",
  "opponent": {
-  "destruction": 21.35,
+  "destruction": 44.9,
   "members": [
    {
     "name": "7's ✧ ᴅᴏᴍɪɴɪᴄ",
@@ -617,7 +826,7 @@
    }
   ],
   "name": "sevens",
-  "stars": 25,
+  "stars": 52,
   "tag": "#2QRU2VRV"
  },
  "start": "20261212T213827.000Z",
