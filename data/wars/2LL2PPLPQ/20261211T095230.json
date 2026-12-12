@@ -1,0 +1,190 @@
+{
+ "attacks": [
+  {
+   "a": "#G20P9Y92R",
+   "ath": 19,
+   "d": "#PYYPPYJ0",
+   "dth": 19,
+   "dur": 131,
+   "o": 1,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G20P9Y92R",
+   "ath": 19,
+   "d": "#GGUURJ9JG",
+   "dth": 15,
+   "dur": 99,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJV8RGY2U",
+   "ath": 18,
+   "d": "#GUY98CG28",
+   "dth": 18,
+   "dur": 178,
+   "o": 3,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYYPPYJ0",
+   "ath": 19,
+   "d": "#G20P9Y92R",
+   "dth": 19,
+   "dur": 165,
+   "o": 4,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 8.5,
+  "members": [
+   {
+    "name": "0815 Nico",
+    "pos": 5,
+    "tag": "#G9VYJ8J8V",
+    "th": 16
+   },
+   {
+    "name": "Azan2.0",
+    "pos": 10,
+    "tag": "#YG0GYL2CQ",
+    "th": 12
+   },
+   {
+    "name": "Dark Wolve",
+    "pos": 8,
+    "tag": "#QRYGLCCCJ",
+    "th": 13
+   },
+   {
+    "name": "Flossi007#1",
+    "pos": 2,
+    "tag": "#GUY98CG28",
+    "th": 18
+   },
+   {
+    "name": "schnauze2005",
+    "pos": 3,
+    "tag": "#PYYPPYJ0",
+    "th": 19
+   },
+   {
+    "name": "Johann",
+    "pos": 4,
+    "tag": "#GGUURJ9JG",
+    "th": 15
+   },
+   {
+    "name": "Flossi007",
+    "pos": 1,
+    "tag": "#GCLJLPLJ8",
+    "th": 19
+   },
+   {
+    "name": "ÖööDe",
+    "pos": 6,
+    "tag": "#GJ090GL9V",
+    "th": 14
+   },
+   {
+    "name": "Flossi007AF2",
+    "pos": 7,
+    "tag": "#RPLJVL8LY",
+    "th": 14
+   },
+   {
+    "name": "(:",
+    "pos": 9,
+    "tag": "#8C290LGR2",
+    "th": 13
+   }
+  ],
+  "name": "Deutsche Wölfe",
+  "stars": 2,
+  "tag": "#2LL2PPLPQ"
+ },
+ "end": "20261213T085230.000Z",
+ "opponent": {
+  "destruction": 28.0,
+  "members": [
+   {
+    "name": "yser",
+    "pos": 7,
+    "tag": "#GU9U20UC2",
+    "th": 13
+   },
+   {
+    "name": "zeus",
+    "pos": 8,
+    "tag": "#LJQR2LYL2",
+    "th": 12
+   },
+   {
+    "name": "KÜRDİSTAN47",
+    "pos": 3,
+    "tag": "#G20P9Y92R",
+    "th": 19
+   },
+   {
+    "name": "#-STERK-#",
+    "pos": 9,
+    "tag": "#GVJPRLQQV",
+    "th": 12
+   },
+   {
+    "name": "Bilal",
+    "pos": 10,
+    "tag": "#R8RYJ2VYC",
+    "th": 9
+   },
+   {
+    "name": "karaağıl1",
+    "pos": 2,
+    "tag": "#LJV8RGY2U",
+    "th": 18
+   },
+   {
+    "name": "sarılarınsülo",
+    "pos": 4,
+    "tag": "#R2LPPPCP2",
+    "th": 16
+   },
+   {
+    "name": "serhat",
+    "pos": 6,
+    "tag": "#9CL82YY0C",
+    "th": 13
+   },
+   {
+    "name": "yasin",
+    "pos": 5,
+    "tag": "#GCRVPP8J0",
+    "th": 16
+   },
+   {
+    "name": "şervan",
+    "pos": 1,
+    "tag": "#QULVV0PJV",
+    "th": 19
+   }
+  ],
+  "name": "MUZUR",
+  "stars": 7,
+  "tag": "#2JC2J2U0U"
+ },
+ "start": "20261212T085230.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

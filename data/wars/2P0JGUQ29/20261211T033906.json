@@ -340,11 +340,44 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q98G0GVQV",
+   "ath": 19,
+   "d": "#2R8VPUGCQ",
+   "dth": 19,
+   "dur": 146,
+   "o": 32,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#80QYG00J",
+   "ath": 18,
+   "d": "#GU8RVJ0V",
+   "dth": 19,
+   "dur": 153,
+   "o": 33,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9JR2JP2",
+   "ath": 19,
+   "d": "#99Y00VG9",
+   "dth": 19,
+   "dur": 166,
+   "o": 34,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 49.666668,
+  "destruction": 55.666668,
   "members": [
    {
     "name": "GoCubsGo",
@@ -438,7 +471,7 @@
    }
   ],
   "name": "FAZE KNIGHTS",
-  "stars": 20,
+  "stars": 22,
   "tag": "#2P0JGUQ29"
  },
  "end": "20261213T033019.000Z",
