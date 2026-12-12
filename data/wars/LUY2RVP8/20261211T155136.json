@@ -835,11 +835,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LLYJ999CP",
+   "ath": 19,
+   "d": "#YQ8YRYL99",
+   "dth": 16,
+   "dur": 144,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYVJGCPPP",
+   "ath": 19,
+   "d": "#P82ULL9RY",
+   "dth": 19,
+   "dur": 93,
+   "o": 78,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GYVJGCPPP",
+   "ath": 19,
+   "d": "#8G9V2CR88",
+   "dth": 19,
+   "dur": 94,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20LGYL08V",
+   "ath": 19,
+   "d": "#Y9RUU2Q2V",
+   "dth": 19,
+   "dur": 168,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#292PVLJ9R",
+   "ath": 19,
+   "d": "#2QPR28G0R",
+   "dth": 19,
+   "dur": 109,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R09GCR2JY",
+   "ath": 19,
+   "d": "#YQJGRR0P2",
+   "dth": 19,
+   "dur": 112,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUVGL0J2Q",
+   "ath": 19,
+   "d": "#R82J8PJU0",
+   "dth": 14,
+   "dur": 51,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Yaha",
@@ -1083,12 +1160,12 @@
    }
   ],
   "name": "WORLD's KING",
-  "stars": 114,
+  "stars": 120,
   "tag": "#LUY2RVP8"
  },
  "end": "20261213T145136.000Z",
  "opponent": {
-  "destruction": 50.525,
+  "destruction": 53.175,
   "members": [
    {
     "name": "Prince Alireza",
@@ -1332,7 +1409,7 @@
    }
   ],
   "name": "افغانستان",
-  "stars": 58,
+  "stars": 62,
   "tag": "#V0UVYV02"
  },
  "start": "20261212T145136.000Z",
