@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2YR2888QY",
+   "ath": 17,
+   "d": "#2UPC88LRC",
+   "dth": 16,
+   "dur": 170,
+   "o": 1,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R2LQRGP8",
+   "ath": 15,
+   "d": "#G022VUCYY",
+   "dth": 16,
+   "dur": 168,
+   "o": 2,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2YR2888QY",
+   "ath": 17,
+   "d": "#GPLPP2VLY",
+   "dth": 15,
+   "dur": 122,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GUGLJGJC",
+   "ath": 18,
+   "d": "#LYY9RYC80",
+   "dth": 19,
+   "dur": 99,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GUGLJGJC",
+   "ath": 18,
+   "d": "#QU2URLGR0",
+   "dth": 17,
+   "dur": 101,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P2UGV0CL",
+   "ath": 18,
+   "d": "#LJGLVJR8G",
+   "dth": 18,
+   "dur": 80,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2YYJC0J2",
+   "ath": 16,
+   "d": "#9RJ22QRPC",
+   "dth": 16,
+   "dur": 150,
+   "o": 7,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2P2UGV0CL",
+   "ath": 18,
+   "d": "#920UY0J0V",
+   "dth": 18,
+   "dur": 84,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2YYJC0J2",
+   "ath": 16,
+   "d": "#GGYV8CJ0P",
+   "dth": 15,
+   "dur": 173,
+   "o": 9,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9R2LQRGP8",
+   "ath": 15,
+   "d": "#9RJ22QRPC",
+   "dth": 16,
+   "dur": 180,
+   "o": 10,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PRGQVV2JC",
+   "ath": 19,
+   "d": "#GQ0VC0L92",
+   "dth": 17,
+   "dur": 59,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRGQVV2JC",
+   "ath": 19,
+   "d": "#G20JGR080",
+   "dth": 19,
+   "dur": 62,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 34.32,
   "members": [
    {
     "name": "Tʜᴏᴍᴀs Sʜᴇʟʙʏ",
@@ -156,12 +289,12 @@
    }
   ],
   "name": "#SUPER DAZZLERS",
-  "stars": 0,
+  "stars": 23,
   "tag": "#QJR2GVUV"
  },
  "end": "20261213T154703.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 7.4,
   "members": [
    {
     "name": "NIGHT MARE 2",
@@ -315,7 +448,7 @@
    }
   ],
   "name": "ALFALA TIGERS",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2LY2UVGUV"
  },
  "start": "20261212T154703.000Z",
