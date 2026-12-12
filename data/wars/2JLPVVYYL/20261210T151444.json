@@ -362,11 +362,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9C9JJYV08",
+   "ath": 16,
+   "d": "#9YJPYPUY",
+   "dth": 19,
+   "dur": 114,
+   "o": 34,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPRVG02YL",
+   "ath": 15,
+   "d": "#QGGRCU8QP",
+   "dth": 15,
+   "dur": 120,
+   "o": 35,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPRVG02YL",
+   "ath": 15,
+   "d": "#G8R0UPJCC",
+   "dth": 15,
+   "dur": 114,
+   "o": 36,
+   "p": 81,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPURV2L9V",
+   "ath": 16,
+   "d": "#9YJPYPUY",
+   "dth": 19,
+   "dur": 152,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ00GR2LY",
+   "ath": 18,
+   "d": "#G8R0UPJCC",
+   "dth": 15,
+   "dur": 140,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ00GR2LY",
+   "ath": 18,
+   "d": "#2RGUYYRY9",
+   "dth": 15,
+   "dur": 149,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CVU9RVPP",
+   "ath": 16,
+   "d": "#QPRVG02YL",
+   "dth": 15,
+   "dur": 180,
+   "o": 40,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8CUJQ8JR",
+   "ath": 16,
+   "d": "#Q90L8PYVU",
+   "dth": 15,
+   "dur": 146,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGGRCU8QP",
+   "ath": 15,
+   "d": "#QPRVG02YL",
+   "dth": 15,
+   "dur": 136,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.53333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ultrauru",
@@ -460,12 +559,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 41,
+  "stars": 45,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261212T150532.000Z",
  "opponent": {
-  "destruction": 85.53333,
+  "destruction": 92.53333,
   "members": [
    {
     "name": "Толя",
@@ -559,7 +658,7 @@
    }
   ],
   "name": "Asgard",
-  "stars": 31,
+  "stars": 37,
   "tag": "#2CGUGRV89"
  },
  "start": "20261211T150532.000Z",
