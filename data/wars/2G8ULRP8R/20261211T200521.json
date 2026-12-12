@@ -65,11 +65,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R8LRQRQRL",
+   "ath": 14,
+   "d": "#GU9GUJPJG",
+   "dth": 14,
+   "dur": 149,
+   "o": 7,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8LRQRQRL",
+   "ath": 14,
+   "d": "#LPJ2VC9C9",
+   "dth": 14,
+   "dur": 180,
+   "o": 8,
+   "p": 65,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU9GUJPJG",
+   "ath": 14,
+   "d": "#R8LRQRQRL",
+   "dth": 14,
+   "dur": 88,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 30.0,
   "members": [
    {
     "name": "Mega |V",
@@ -133,12 +166,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 6,
+  "stars": 9,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261213T190521.000Z",
  "opponent": {
-  "destruction": 36.3,
+  "destruction": 48.0,
   "members": [
    {
     "name": "TASIN",
@@ -202,7 +235,7 @@
    }
   ],
   "name": "GANG OF WAR BD",
-  "stars": 9,
+  "stars": 11,
   "tag": "#229VR9L89"
  },
  "start": "20261212T190521.000Z",

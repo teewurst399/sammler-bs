@@ -230,11 +230,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9R2V22PYV",
+   "ath": 18,
+   "d": "#PRJPJYRCV",
+   "dth": 17,
+   "dur": 136,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#980C8YUVG",
+   "ath": 18,
+   "d": "#P80P990LG",
+   "dth": 17,
+   "dur": 135,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJLRVPV98",
+   "ath": 19,
+   "d": "#9R2V22PYV",
+   "dth": 18,
+   "dur": 162,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU2LPLP2C",
+   "ath": 19,
+   "d": "#PLP8V0QPJ",
+   "dth": 19,
+   "dur": 149,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU2LPLP2C",
+   "ath": 19,
+   "d": "#GL0GJUCJ2",
+   "dth": 19,
+   "dur": 124,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJLRVPV98",
+   "ath": 19,
+   "d": "#Q09YVV2PC",
+   "dth": 19,
+   "dur": 144,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RUC8R0RJ",
+   "ath": 19,
+   "d": "#22QU0CUQL",
+   "dth": 19,
+   "dur": 128,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 42.32,
+  "destruction": 62.32,
   "members": [
    {
     "name": "Tʜᴏᴍᴀs Sʜᴇʟʙʏ",
@@ -388,12 +465,12 @@
    }
   ],
   "name": "#SUPER DAZZLERS",
-  "stars": 29,
+  "stars": 44,
   "tag": "#QJR2GVUV"
  },
  "end": "20261213T154703.000Z",
  "opponent": {
-  "destruction": 34.64,
+  "destruction": 42.64,
   "members": [
    {
     "name": "NIGHT MARE 2",
@@ -547,7 +624,7 @@
    }
   ],
   "name": "ALFALA TIGERS",
-  "stars": 23,
+  "stars": 29,
   "tag": "#2LY2UVGUV"
  },
  "start": "20261212T154703.000Z",

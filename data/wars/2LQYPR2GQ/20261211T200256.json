@@ -109,6 +109,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9LJ8Q0YV9",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 37,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LJ8Q0YV9",
+   "ath": 19,
+   "d": "#RQJ2P2LV",
+   "dth": 19,
+   "dur": 160,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2009U8LU",
+   "ath": 16,
+   "d": "#GPQJC209Y",
+   "dth": 16,
+   "dur": 141,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2009U8LU",
+   "ath": 16,
+   "d": "#PVQC9222",
+   "dth": 18,
+   "dur": 160,
+   "o": 14,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -362,7 +406,7 @@
  },
  "end": "20261213T190256.000Z",
  "opponent": {
-  "destruction": 5.0,
+  "destruction": 12.85,
   "members": [
    {
     "name": "RAJ PATEL 002",
@@ -606,7 +650,7 @@
    }
   ],
   "name": "99.99%",
-  "stars": 6,
+  "stars": 14,
   "tag": "#2Q0PRYCCL"
  },
  "start": "20261212T190256.000Z",

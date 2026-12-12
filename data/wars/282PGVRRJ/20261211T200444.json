@@ -307,11 +307,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#28UGQ09LG",
+   "ath": 19,
+   "d": "#28VPRGCVJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28UGQ09LG",
+   "ath": 19,
+   "d": "#PYUYPU20",
+   "dth": 19,
+   "dur": 136,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92G0Y299R",
+   "ath": 19,
+   "d": "#28UGQ09LG",
+   "dth": 19,
+   "dur": 121,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92G0Y299R",
+   "ath": 19,
+   "d": "#V9VCG02G",
+   "dth": 19,
+   "dur": 142,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 51.92,
+  "destruction": 59.92,
   "members": [
    {
     "name": "#BS# T,",
@@ -465,12 +509,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 38,
+  "stars": 44,
   "tag": "#282PGVRRJ"
  },
  "end": "20261213T190444.000Z",
  "opponent": {
-  "destruction": 49.12,
+  "destruction": 57.12,
   "members": [
    {
     "name": "Das imperium",
@@ -624,7 +668,7 @@
    }
   ],
   "name": "Stuttgart 1893",
-  "stars": 35,
+  "stars": 41,
   "tag": "#Y2LPP9JJ"
  },
  "start": "20261212T190444.000Z",
