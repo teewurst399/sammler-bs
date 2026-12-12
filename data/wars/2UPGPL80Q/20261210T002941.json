@@ -1,0 +1,421 @@
+{
+ "attacks": [
+  {
+   "a": "#Q89UPQCP2",
+   "ath": 12,
+   "d": "#GLPVRQV9U",
+   "dth": 13,
+   "dur": 60,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8280VUYVJ",
+   "ath": 14,
+   "d": "#GLG2CU8YV",
+   "dth": 15,
+   "dur": 17,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCUJYLV9Q",
+   "ath": 13,
+   "d": "#8RQL8V8JU",
+   "dth": 12,
+   "dur": 111,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCUJYLV9Q",
+   "ath": 13,
+   "d": "#9QQRUGU9V",
+   "dth": 12,
+   "dur": 110,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8UUVGP8U",
+   "ath": 11,
+   "d": "#P22UVRUQU",
+   "dth": 11,
+   "dur": 107,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2RYGY8GC",
+   "ath": 13,
+   "d": "#PJ2YU9QQ",
+   "dth": 15,
+   "dur": 125,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2RYGY8GC",
+   "ath": 13,
+   "d": "#PCRJ8L0YC",
+   "dth": 18,
+   "dur": 74,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0Q0VQ0UC",
+   "ath": 15,
+   "d": "#9UCP089YR",
+   "dth": 13,
+   "dur": 100,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0Q0VQ0UC",
+   "ath": 15,
+   "d": "#GRYQRR0QY",
+   "dth": 13,
+   "dur": 32,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJC899YJY",
+   "ath": 17,
+   "d": "#2P20CL20Y",
+   "dth": 19,
+   "dur": 150,
+   "o": 10,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJC899YJY",
+   "ath": 17,
+   "d": "#PCRJ8L0YC",
+   "dth": 18,
+   "dur": 86,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8280VUYVJ",
+   "ath": 14,
+   "d": "#2P20CL20Y",
+   "dth": 19,
+   "dur": 80,
+   "o": 12,
+   "p": 48,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q89UPQCP2",
+   "ath": 12,
+   "d": "#PCRJ8L0YC",
+   "dth": 18,
+   "dur": 103,
+   "o": 13,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P20CL20Y",
+   "ath": 19,
+   "d": "#PJC899YJY",
+   "dth": 17,
+   "dur": 129,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P20CL20Y",
+   "ath": 19,
+   "d": "#Q0Q0VQ0UC",
+   "dth": 15,
+   "dur": 69,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#8280VUYVJ",
+   "dth": 14,
+   "dur": 67,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#9V8PU9J9P",
+   "dth": 13,
+   "dur": 81,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#Q8UUVGP8U",
+   "dth": 11,
+   "dur": 62,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCRJ8L0YC",
+   "ath": 18,
+   "d": "#PJC899YJY",
+   "dth": 17,
+   "dur": 8,
+   "o": 19,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#L2RYGY8GC",
+   "dth": 13,
+   "dur": 69,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#Q89UPQCP2",
+   "dth": 12,
+   "dur": 83,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#YCUJYLV9Q",
+   "dth": 13,
+   "dur": 68,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#R890UQJ2L",
+   "dth": 11,
+   "dur": 54,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#9YCU2GULC",
+   "dth": 12,
+   "dur": 65,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCRJ8L0YC",
+   "ath": 18,
+   "d": "#Q0Q0VQ0UC",
+   "dth": 15,
+   "dur": 8,
+   "o": 25,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "Verwalter Rush",
+    "pos": 3,
+    "tag": "#PJ2YU9QQ",
+    "th": 15
+   },
+   {
+    "name": "66wunder4",
+    "pos": 5,
+    "tag": "#9QQRUGU9V",
+    "th": 12
+   },
+   {
+    "name": "aNOOB™Verwalter",
+    "pos": 1,
+    "tag": "#2P20CL20Y",
+    "th": 19
+   },
+   {
+    "name": "v.engineered1",
+    "pos": 4,
+    "tag": "#GLG2CU8YV",
+    "th": 15
+   },
+   {
+    "name": "Verwalter Cwl",
+    "pos": 6,
+    "tag": "#8RQL8V8JU",
+    "th": 12
+   },
+   {
+    "name": "v.engineered2",
+    "pos": 8,
+    "tag": "#GLPVRQV9U",
+    "th": 13
+   },
+   {
+    "name": "cw Verw./ ck128",
+    "pos": 10,
+    "tag": "#P22UVRUQU",
+    "th": 11
+   },
+   {
+    "name": "Alter\"RUSHER\" 4",
+    "pos": 2,
+    "tag": "#PCRJ8L0YC",
+    "th": 18
+   },
+   {
+    "name": "Verwalter low13",
+    "pos": 7,
+    "tag": "#9UCP089YR",
+    "th": 13
+   },
+   {
+    "name": "v.engineered6",
+    "pos": 9,
+    "tag": "#GRYQRR0QY",
+    "th": 13
+   }
+  ],
+  "name": "Alter Verwalter",
+  "stars": 30,
+  "tag": "#2UPGPL80Q"
+ },
+ "end": "20261212T002044.000Z",
+ "opponent": {
+  "destruction": 97.6,
+  "members": [
+   {
+    "name": "MONSTER",
+    "pos": 3,
+    "tag": "#8280VUYVJ",
+    "th": 14
+   },
+   {
+    "name": "Hatty3",
+    "pos": 6,
+    "tag": "#YCUJYLV9Q",
+    "th": 13
+   },
+   {
+    "name": "COC MASTER",
+    "pos": 8,
+    "tag": "#9YCU2GULC",
+    "th": 12
+   },
+   {
+    "name": "guddy",
+    "pos": 7,
+    "tag": "#Q89UPQCP2",
+    "th": 12
+   },
+   {
+    "name": "hatty 2",
+    "pos": 4,
+    "tag": "#L2RYGY8GC",
+    "th": 13
+   },
+   {
+    "name": "thunder lion",
+    "pos": 1,
+    "tag": "#PJC899YJY",
+    "th": 17
+   },
+   {
+    "name": "Zàñis",
+    "pos": 5,
+    "tag": "#9V8PU9J9P",
+    "th": 13
+   },
+   {
+    "name": "sagar",
+    "pos": 10,
+    "tag": "#R890UQJ2L",
+    "th": 11
+   },
+   {
+    "name": "Hatty 4",
+    "pos": 9,
+    "tag": "#Q8UUVGP8U",
+    "th": 11
+   },
+   {
+    "name": "SMAR",
+    "pos": 2,
+    "tag": "#Q0Q0VQ0UC",
+    "th": 15
+   }
+  ],
+  "name": "Bombaiya Boys",
+  "stars": 29,
+  "tag": "#2CV9VVJ0V"
+ },
+ "start": "20261210T232941.000Z",
+ "state": "warEnded",
+ "teamSize": 10,
+ "type": "krieg"
+}

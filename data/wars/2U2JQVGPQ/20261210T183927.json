@@ -505,11 +505,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2J80GCLCR",
+   "ath": 18,
+   "d": "#U8QC99GP",
+   "dth": 19,
+   "dur": 180,
+   "o": 47,
+   "p": 93,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2J80GCLCR",
+   "ath": 18,
+   "d": "#GYC2JVLCR",
+   "dth": 18,
+   "dur": 144,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22QJJ28QY",
+   "ath": 19,
+   "d": "#2QRVPVYG",
+   "dth": 19,
+   "dur": 111,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22QJJ28QY",
+   "ath": 19,
+   "d": "#VPPCJG9G",
+   "dth": 19,
+   "dur": 136,
+   "o": 50,
+   "p": 91,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LC9LUJQR8",
+   "ath": 19,
+   "d": "#L9UPURR2P",
+   "dth": 19,
+   "dur": 136,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC9LUJQR8",
+   "ath": 19,
+   "d": "#90Q8Q8JYG",
+   "dth": 19,
+   "dur": 143,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 42.85,
+  "destruction": 50.125,
   "members": [
    {
     "name": "justin",
@@ -753,12 +819,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 47,
+  "stars": 54,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261212T183112.000Z",
  "opponent": {
-  "destruction": 54.875,
+  "destruction": 59.875,
   "members": [
    {
     "name": "BS LEOPERCHA",
@@ -1002,7 +1068,7 @@
    }
   ],
   "name": "Balad Sunda",
-  "stars": 65,
+  "stars": 71,
   "tag": "#2JU02LCQ2"
  },
  "start": "20261211T183112.000Z",
