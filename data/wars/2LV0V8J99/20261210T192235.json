@@ -98,11 +98,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PLL9YLG9V",
+   "ath": 15,
+   "d": "#PLULCYG",
+   "dth": 14,
+   "dur": 119,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUVJCCGYV",
+   "ath": 19,
+   "d": "#8P2C808Q",
+   "dth": 19,
+   "dur": 137,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUVJCCGYV",
+   "ath": 19,
+   "d": "#L9PJPG9JG",
+   "dth": 19,
+   "dur": 167,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 23.08,
+  "destruction": 27.08,
   "members": [
    {
     "name": "Blockstar 01",
@@ -256,12 +289,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2LV0V8J99"
  },
  "end": "20261212T191312.000Z",
  "opponent": {
-  "destruction": 8.0,
+  "destruction": 16.0,
   "members": [
    {
     "name": "Master",
@@ -415,7 +448,7 @@
    }
   ],
   "name": "#KDM",
-  "stars": 6,
+  "stars": 12,
   "tag": "#22RPC0RLP"
  },
  "start": "20261211T191312.000Z",
