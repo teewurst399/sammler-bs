@@ -1374,6 +1374,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QP9VG8LU8",
+   "ath": 19,
+   "d": "#PL9RUVLUV",
+   "dth": 18,
+   "dur": 112,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP9VG8LU8",
+   "ath": 19,
+   "d": "#QJRYGVLP2",
+   "dth": 18,
+   "dur": 100,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JGJLR0GC",
+   "ath": 19,
+   "d": "#Y02Y2V082",
+   "dth": 18,
+   "dur": 118,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#292PVLJ9R",
+   "ath": 19,
+   "d": "#P29CLY0LL",
+   "dth": 19,
+   "dur": 91,
+   "o": 129,
+   "p": 52,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YG8YG8JJ9",
+   "ath": 19,
+   "d": "#9C0PUU22L",
+   "dth": 19,
+   "dur": 97,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YG8YG8JJ9",
+   "ath": 19,
+   "d": "#QUVGL0J2Q",
+   "dth": 19,
+   "dur": 156,
+   "o": 131,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29RRURVG2",
+   "ath": 19,
+   "d": "#QUVGL0J2Q",
+   "dth": 19,
+   "dur": 70,
+   "o": 132,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29RRURVG2",
+   "ath": 19,
+   "d": "#8QL89PQ82",
+   "dth": 19,
+   "dur": 27,
+   "o": 133,
+   "p": 15,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1627,7 +1715,7 @@
  },
  "end": "20261213T145136.000Z",
  "opponent": {
-  "destruction": 92.3,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Prince Alireza",
@@ -1871,7 +1959,7 @@
    }
   ],
   "name": "افغانستان",
-  "stars": 110,
+  "stars": 120,
   "tag": "#V0UVYV02"
  },
  "start": "20261212T145136.000Z",

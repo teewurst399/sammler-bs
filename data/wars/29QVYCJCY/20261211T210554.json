@@ -307,11 +307,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LUCLG0GP",
+   "ath": 19,
+   "d": "#G0GQ8RG9C",
+   "dth": 19,
+   "dur": 82,
+   "o": 29,
+   "p": 66,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#899C8LQCQ",
+   "ath": 19,
+   "d": "#G9L0P8GPJ",
+   "dth": 19,
+   "dur": 118,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8VU89V0",
+   "ath": 19,
+   "d": "#PUJ0Y2CLC",
+   "dth": 19,
+   "dur": 137,
+   "o": 31,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 29.64,
+  "destruction": 31.4,
   "members": [
    {
     "name": "fcb.162;6",
@@ -465,12 +498,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 18,
+  "stars": 20,
   "tag": "#29QVYCJCY"
  },
  "end": "20261213T200554.000Z",
  "opponent": {
-  "destruction": 68.0,
+  "destruction": 72.0,
   "members": [
    {
     "name": "Bu3owf",
@@ -624,7 +657,7 @@
    }
   ],
   "name": "GOD LOVE YOU",
-  "stars": 51,
+  "stars": 54,
   "tag": "#UYYLJ8GR"
  },
  "start": "20261212T200554.000Z",

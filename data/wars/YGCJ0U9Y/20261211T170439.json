@@ -1242,6 +1242,182 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GU2LV0QQ",
+   "ath": 19,
+   "d": "#8LJ2CVY82",
+   "dth": 19,
+   "dur": 126,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0YC9CLVV",
+   "ath": 19,
+   "d": "#PJCPJPPL9",
+   "dth": 19,
+   "dur": 180,
+   "o": 115,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0YC9CLVV",
+   "ath": 19,
+   "d": "#8RLU92J2P",
+   "dth": 19,
+   "dur": 166,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JRQJPJU2",
+   "ath": 19,
+   "d": "#GJYUPQLJ0",
+   "dth": 19,
+   "dur": 101,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CCYRGPV",
+   "ath": 19,
+   "d": "#9VJ0LGP22",
+   "dth": 19,
+   "dur": 156,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L8YCJJ2",
+   "ath": 19,
+   "d": "#YJCPYVYLQ",
+   "dth": 19,
+   "dur": 104,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CCYRGPV",
+   "ath": 19,
+   "d": "#PJCPJPPL9",
+   "dth": 19,
+   "dur": 141,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2VLUGQQY",
+   "ath": 19,
+   "d": "#GJYUPQLJ0",
+   "dth": 19,
+   "dur": 90,
+   "o": 121,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L2VLUGQQY",
+   "ath": 19,
+   "d": "#GV2UGPL9",
+   "dth": 19,
+   "dur": 108,
+   "o": 122,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9902VURLG",
+   "ath": 19,
+   "d": "#QUR9Q0GVV",
+   "dth": 19,
+   "dur": 140,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LJ2CVY82",
+   "ath": 19,
+   "d": "#GGQRR99JC",
+   "dth": 19,
+   "dur": 4,
+   "o": 124,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8LJ2CVY82",
+   "ath": 19,
+   "d": "#YRJ0VLJP",
+   "dth": 19,
+   "dur": 3,
+   "o": 125,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G2UYRC8GC",
+   "ath": 19,
+   "d": "#VPY8YUYU",
+   "dth": 19,
+   "dur": 172,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2UYRC8GC",
+   "ath": 19,
+   "d": "#LJJQC8C8U",
+   "dth": 18,
+   "dur": 180,
+   "o": 127,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#82ULQUYJ2",
+   "ath": 19,
+   "d": "#GJYUPQLJ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 128,
+   "p": 52,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#82ULQUYJ2",
+   "ath": 19,
+   "d": "#GV2UGPL9",
+   "dth": 19,
+   "dur": 180,
+   "o": 129,
+   "p": 42,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1525,7 +1701,7 @@
  },
  "end": "20261213T160439.000Z",
  "opponent": {
-  "destruction": 85.46667,
+  "destruction": 97.066666,
   "members": [
    {
     "name": "seni-enemi",
@@ -1799,7 +1975,7 @@
    }
   ],
   "name": "Night Warriors",
-  "stars": 113,
+  "stars": 130,
   "tag": "#2PCCRLYP"
  },
  "start": "20261212T160439.000Z",
