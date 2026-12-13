@@ -626,11 +626,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R8CCLGL9",
+   "ath": 18,
+   "d": "#PG2G8YQVV",
+   "dth": 18,
+   "dur": 118,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLPJ0C8Q",
+   "ath": 17,
+   "d": "#GJP0J2UVQ",
+   "dth": 17,
+   "dur": 103,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9L8G8RVC",
+   "ath": 17,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 27,
+   "o": 60,
+   "p": 28,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9L8G8RVC",
+   "ath": 17,
+   "d": "#G9QGQG0JL",
+   "dth": 19,
+   "dur": 20,
+   "o": 61,
+   "p": 21,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VJU0UR2V",
+   "ath": 15,
+   "d": "#R8Y9VYLQL",
+   "dth": 15,
+   "dur": 126,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9QGQG0JL",
+   "ath": 19,
+   "d": "#C8GU0GC",
+   "dth": 19,
+   "dur": 144,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GYVLRUQ9",
+   "ath": 19,
+   "d": "#C8GU0GC",
+   "dth": 19,
+   "dur": 57,
+   "o": 64,
+   "p": 88,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GYVLRUQ9",
+   "ath": 19,
+   "d": "#GLJC8RUQU",
+   "dth": 19,
+   "dur": 50,
+   "o": 65,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GQGGUYLV",
+   "ath": 18,
+   "d": "#Y2QY92PRC",
+   "dth": 17,
+   "dur": 105,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLJC8RUQU",
+   "ath": 19,
+   "d": "#2QQ9UPRUY",
+   "dth": 17,
+   "dur": 141,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -784,12 +894,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 72,
+  "stars": 75,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261213T212854.000Z",
  "opponent": {
-  "destruction": 89.72,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Abu Rahim",
@@ -943,7 +1053,7 @@
    }
   ],
   "name": "OOPS MY BAD",
-  "stars": 67,
+  "stars": 75,
   "tag": "#28GCVV0C"
  },
  "start": "20261212T212854.000Z",

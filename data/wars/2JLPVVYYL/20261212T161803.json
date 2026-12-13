@@ -142,11 +142,77 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G8R0UPJCC",
+   "ath": 15,
+   "d": "#QU9U2VPJU",
+   "dth": 15,
+   "dur": 130,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8UJQRL0R",
+   "ath": 16,
+   "d": "#QCLRL8YRL",
+   "dth": 14,
+   "dur": 85,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8UJQRL0R",
+   "ath": 16,
+   "d": "#2RGUYYRY9",
+   "dth": 15,
+   "dur": 148,
+   "o": 16,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QU9U2VPJU",
+   "ath": 15,
+   "d": "#G8R0UPJCC",
+   "dth": 15,
+   "dur": 180,
+   "o": 17,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QU9U2VPJU",
+   "ath": 15,
+   "d": "#2RGUYYRY9",
+   "dth": 15,
+   "dur": 149,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8R0UPJCC",
+   "ath": 15,
+   "d": "#G8UJQRL0R",
+   "dth": 16,
+   "dur": 116,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.2,
+  "destruction": 79.5,
   "members": [
    {
     "name": "ultrauru",
@@ -210,12 +276,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 19,
+  "stars": 23,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261214T151803.000Z",
  "opponent": {
-  "destruction": 29.6,
+  "destruction": 49.2,
   "members": [
    {
     "name": "GOD OF WAR",
@@ -279,7 +345,7 @@
    }
   ],
   "name": "persian nexus",
-  "stars": 8,
+  "stars": 14,
   "tag": "#P9UQ8YP"
  },
  "start": "20261213T151803.000Z",

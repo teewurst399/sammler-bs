@@ -758,11 +758,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2C9GYVP9",
+   "ath": 19,
+   "d": "#Q02YQR80J",
+   "dth": 19,
+   "dur": 121,
+   "o": 70,
+   "p": 51,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G80R2J8CL",
+   "ath": 19,
+   "d": "#P0YP0U9CY",
+   "dth": 19,
+   "dur": 99,
+   "o": 71,
+   "p": 85,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G80R2J8CL",
+   "ath": 19,
+   "d": "#Q2RGV8VPU",
+   "dth": 19,
+   "dur": 178,
+   "o": 72,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#922UR2CQL",
+   "ath": 19,
+   "d": "#L8GJUCQJV",
+   "dth": 19,
+   "dur": 69,
+   "o": 73,
+   "p": 23,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGCQURGJ",
+   "ath": 19,
+   "d": "#899C8LQCQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 74,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q8JVLGYL",
+   "ath": 19,
+   "d": "#PCJQVP0Y2",
+   "dth": 19,
+   "dur": 149,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q8JVLGYL",
+   "ath": 19,
+   "d": "#YGLYPYPP",
+   "dth": 19,
+   "dur": 176,
+   "o": 76,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 79.08,
+  "destruction": 83.88,
   "members": [
    {
     "name": "fcb.162;6",
@@ -916,7 +993,7 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 56,
+  "stars": 59,
   "tag": "#29QVYCJCY"
  },
  "end": "20261213T200554.000Z",
@@ -1079,7 +1156,7 @@
   "tag": "#UYYLJ8GR"
  },
  "start": "20261212T200554.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
