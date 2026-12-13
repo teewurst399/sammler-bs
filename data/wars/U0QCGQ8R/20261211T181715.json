@@ -813,11 +813,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9GLQRV82P",
+   "ath": 19,
+   "d": "#QJYQ8PPUV",
+   "dth": 18,
+   "dur": 180,
+   "o": 75,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RUCC0LUU",
+   "ath": 19,
+   "d": "#8QR9099RJ",
+   "dth": 18,
+   "dur": 150,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GRPGQ22G",
+   "ath": 19,
+   "d": "#QCLRVQVCP",
+   "dth": 19,
+   "dur": 82,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCQUG8RRG",
+   "ath": 19,
+   "d": "#QJYQ8PPUV",
+   "dth": 18,
+   "dur": 101,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCQUG8RRG",
+   "ath": 19,
+   "d": "#29V992GCQ",
+   "dth": 19,
+   "dur": 22,
+   "o": 79,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8GRPGQ22G",
+   "ath": 19,
+   "d": "#8RJVQPQ0C",
+   "dth": 19,
+   "dur": 122,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.71429,
+  "destruction": 100.0,
   "members": [
    {
     "name": "²⁴⁹ALONE ♛ ᴹᵃˣ",
@@ -1031,12 +1097,12 @@
    }
   ],
   "name": "Max",
-  "stars": 101,
+  "stars": 105,
   "tag": "#U0QCGQ8R"
  },
  "end": "20261213T171715.000Z",
  "opponent": {
-  "destruction": 68.37143,
+  "destruction": 74.08572,
   "members": [
    {
     "name": "Trooper 9",
@@ -1250,7 +1316,7 @@
    }
   ],
   "name": "MYANMAR HEROS",
-  "stars": 71,
+  "stars": 77,
   "tag": "#CQ2LQUP"
  },
  "start": "20261212T171715.000Z",
