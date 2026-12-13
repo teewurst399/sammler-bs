@@ -692,6 +692,39 @@
    "p": 96,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#PRGL82QJ",
+   "ath": 18,
+   "d": "#29LCQPJCV",
+   "dth": 18,
+   "dur": 159,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#990CGUYP",
+   "ath": 19,
+   "d": "#GURV8JG2V",
+   "dth": 16,
+   "dur": 69,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22J29QV29",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 113,
+   "o": 66,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -855,7 +888,7 @@
  },
  "end": "20261213T191124.000Z",
  "opponent": {
-  "destruction": 95.76,
+  "destruction": 100.0,
   "members": [
    {
     "name": "yosuif",
@@ -1009,7 +1042,7 @@
    }
   ],
   "name": "شباب صحم",
-  "stars": 71,
+  "stars": 75,
   "tag": "#99CY22GY"
  },
  "start": "20261212T191124.000Z",

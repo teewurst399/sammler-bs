@@ -703,6 +703,61 @@
    "p": 91,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GGYV8CJ0P",
+   "ath": 15,
+   "d": "#L2YYJC0J2",
+   "dth": 16,
+   "dur": 180,
+   "o": 65,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGYV8CJ0P",
+   "ath": 15,
+   "d": "#P9VLYG8RC",
+   "dth": 14,
+   "dur": 140,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22QU0CUQL",
+   "ath": 19,
+   "d": "#2GYR99QGY",
+   "dth": 18,
+   "dur": 180,
+   "o": 67,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22QU0CUQL",
+   "ath": 19,
+   "d": "#89CQRR20G",
+   "dth": 19,
+   "dur": 111,
+   "o": 68,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL8J9L0RU",
+   "ath": 15,
+   "d": "#L2YYJC0J2",
+   "dth": 16,
+   "dur": 119,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -866,7 +921,7 @@
  },
  "end": "20261213T154703.000Z",
  "opponent": {
-  "destruction": 85.72,
+  "destruction": 92.6,
   "members": [
    {
     "name": "NIGHT MARE 2",
@@ -1020,7 +1075,7 @@
    }
   ],
   "name": "ALFALA TIGERS",
-  "stars": 57,
+  "stars": 64,
   "tag": "#2LY2UVGUV"
  },
  "start": "20261212T154703.000Z",

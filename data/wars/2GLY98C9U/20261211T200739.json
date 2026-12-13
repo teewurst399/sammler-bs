@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Q9Y2L888G",
+   "ath": 19,
+   "d": "#GYYPJJV99",
+   "dth": 19,
+   "dur": 162,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -41,7 +53,7 @@
  },
  "end": "20261213T190739.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Kuda",
@@ -75,7 +87,7 @@
    }
   ],
   "name": "GET GOOD INC",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2RUQ0RQCQ"
  },
  "start": "20261212T190739.000Z",

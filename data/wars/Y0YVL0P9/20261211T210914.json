@@ -527,11 +527,198 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LRLGYCQC0",
+   "ath": 16,
+   "d": "#82PYR82RV",
+   "dth": 17,
+   "dur": 151,
+   "o": 49,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20C2JVC88",
+   "ath": 19,
+   "d": "#2Y0UP28VG",
+   "dth": 19,
+   "dur": 180,
+   "o": 50,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PLRQJJ8GP",
+   "ath": 19,
+   "d": "#28UP992GG",
+   "dth": 19,
+   "dur": 177,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0LVYYPY2",
+   "ath": 19,
+   "d": "#8GGVP9PQJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 52,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PLRQJJ8GP",
+   "ath": 19,
+   "d": "#8Y2PJVJU",
+   "dth": 19,
+   "dur": 154,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0LVYYPY2",
+   "ath": 19,
+   "d": "#VUQR8Q0R",
+   "dth": 19,
+   "dur": 147,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYULGLGGG",
+   "ath": 19,
+   "d": "#Q0RCCJ9",
+   "dth": 19,
+   "dur": 149,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VJYJP0P",
+   "ath": 19,
+   "d": "#2Y0UP28VG",
+   "dth": 19,
+   "dur": 156,
+   "o": 56,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGYR0V9V",
+   "ath": 19,
+   "d": "#L0G2PRL8V",
+   "dth": 19,
+   "dur": 119,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20R9JLRYL",
+   "ath": 19,
+   "d": "#LUUCGG92",
+   "dth": 19,
+   "dur": 163,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUL0UGYLQ",
+   "ath": 19,
+   "d": "#YLJYCRG28",
+   "dth": 19,
+   "dur": 132,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20R9JLRYL",
+   "ath": 19,
+   "d": "#2Y0UP28VG",
+   "dth": 19,
+   "dur": 180,
+   "o": 60,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYULGLGGG",
+   "ath": 19,
+   "d": "#8GGVP9PQJ",
+   "dth": 19,
+   "dur": 121,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGYR0V9V",
+   "ath": 19,
+   "d": "#P0LVYYPY2",
+   "dth": 19,
+   "dur": 173,
+   "o": 62,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JVVJL22",
+   "ath": 18,
+   "d": "#9UJJQJLU8",
+   "dth": 18,
+   "dur": 153,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPYGVV8PQ",
+   "ath": 17,
+   "d": "#82PYR82RV",
+   "dth": 17,
+   "dur": 148,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VQ9P90VR",
+   "ath": 19,
+   "d": "#2Y0UP28VG",
+   "dth": 19,
+   "dur": 180,
+   "o": 65,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.28,
+  "destruction": 99.88,
   "members": [
    {
     "name": "Bizzy",
@@ -685,12 +872,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 62,
+  "stars": 74,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261213T200914.000Z",
  "opponent": {
-  "destruction": 78.8,
+  "destruction": 91.24,
   "members": [
    {
     "name": "Ole",
@@ -844,7 +1031,7 @@
    }
   ],
   "name": "Clash'n Honor",
-  "stars": 51,
+  "stars": 60,
   "tag": "#80Q9U0QL"
  },
  "start": "20261212T200914.000Z",
