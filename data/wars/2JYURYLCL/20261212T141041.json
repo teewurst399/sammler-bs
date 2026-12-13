@@ -1,0 +1,108 @@
+{
+ "attacks": [
+  {
+   "a": "#82QGY9Q9U",
+   "ath": 19,
+   "d": "#28CVLRLU",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82QGY9Q9U",
+   "ath": 19,
+   "d": "#GV2GJLRVG",
+   "dth": 19,
+   "dur": 120,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "WB Teewurst₃",
+    "pos": 2,
+    "tag": "#28CVLRLU",
+    "th": 19
+   },
+   {
+    "name": "WB Teewurst₄",
+    "pos": 1,
+    "tag": "#GPCQPUQ0Q",
+    "th": 19
+   },
+   {
+    "name": "WB Helene",
+    "pos": 5,
+    "tag": "#Q0Q8JG0QP",
+    "th": 9
+   },
+   {
+    "name": "Pr3d4tor:97",
+    "pos": 3,
+    "tag": "#GV2GJLRVG",
+    "th": 19
+   },
+   {
+    "name": "WB Teewurst₅",
+    "pos": 4,
+    "tag": "#LCY2C20YR",
+    "th": 16
+   }
+  ],
+  "name": "Würstchenbude",
+  "stars": 0,
+  "tag": "#2JYURYLCL"
+ },
+ "end": "20261214T131041.000Z",
+ "opponent": {
+  "destruction": 40.0,
+  "members": [
+   {
+    "name": "Hell",
+    "pos": 1,
+    "tag": "#L8YV9009R",
+    "th": 19
+   },
+   {
+    "name": "Saurab magar",
+    "pos": 2,
+    "tag": "#82QGY9Q9U",
+    "th": 19
+   },
+   {
+    "name": "bimal",
+    "pos": 4,
+    "tag": "#QGCQQ0R80",
+    "th": 19
+   },
+   {
+    "name": "SANTOSH BALAL",
+    "pos": 5,
+    "tag": "#JPGCG8LQ",
+    "th": 16
+   },
+   {
+    "name": "lx thapa magar",
+    "pos": 3,
+    "tag": "#L8UJVYYLU",
+    "th": 18
+   }
+  ],
+  "name": "WOLVERINE BOYZ",
+  "stars": 6,
+  "tag": "#22UQ8UVV2"
+ },
+ "start": "20261213T131041.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
