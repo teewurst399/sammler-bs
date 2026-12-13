@@ -175,11 +175,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LJV8RGY2U",
+   "ath": 18,
+   "d": "#G9VYJ8J8V",
+   "dth": 16,
+   "dur": 64,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULVV0PJV",
+   "ath": 19,
+   "d": "#GCLJLPLJ8",
+   "dth": 19,
+   "dur": 155,
+   "o": 18,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULVV0PJV",
+   "ath": 19,
+   "d": "#QRYGLCCCJ",
+   "dth": 13,
+   "dur": 60,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9VYJ8J8V",
+   "ath": 16,
+   "d": "#R2LPPPCP2",
+   "dth": 16,
+   "dur": 100,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9VYJ8J8V",
+   "ath": 16,
+   "d": "#QULVV0PJV",
+   "dth": 19,
+   "dur": 109,
+   "o": 21,
+   "p": 55,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.5,
+  "destruction": 98.5,
   "members": [
    {
     "name": "0815 Nico",
@@ -243,12 +298,12 @@
    }
   ],
   "name": "Deutsche Wölfe",
-  "stars": 28,
+  "stars": 29,
   "tag": "#2LL2PPLPQ"
  },
  "end": "20261213T085230.000Z",
  "opponent": {
-  "destruction": 48.0,
+  "destruction": 76.2,
   "members": [
    {
     "name": "yser",
@@ -312,11 +367,11 @@
    }
   ],
   "name": "MUZUR",
-  "stars": 13,
+  "stars": 21,
   "tag": "#2JC2J2U0U"
  },
  "start": "20261212T085230.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

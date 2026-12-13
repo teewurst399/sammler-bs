@@ -1066,11 +1066,110 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YCU9JJ0Y2",
+   "ath": 19,
+   "d": "#LR0C8CCCC",
+   "dth": 19,
+   "dur": 135,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCU9JJ0Y2",
+   "ath": 19,
+   "d": "#809PVUVR0",
+   "dth": 19,
+   "dur": 151,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#809PVUVR0",
+   "ath": 19,
+   "d": "#GVV89RLC",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 18,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#809PVUVR0",
+   "ath": 19,
+   "d": "#8VV8JYVJP",
+   "dth": 19,
+   "dur": 154,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P00RLV9Q",
+   "ath": 19,
+   "d": "#QRCLQVG2",
+   "dth": 19,
+   "dur": 171,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P00RLV9Q",
+   "ath": 19,
+   "d": "#8JPUYQGV",
+   "dth": 19,
+   "dur": 167,
+   "o": 103,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#C9PQLUR0",
+   "ath": 19,
+   "d": "#YLG92YJ8U",
+   "dth": 19,
+   "dur": 166,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C9PQLUR0",
+   "ath": 19,
+   "d": "#Y29Q00Y0Y",
+   "dth": 19,
+   "dur": 170,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8CQUYUQ",
+   "ath": 19,
+   "d": "#2LY8GPUUP",
+   "dth": 19,
+   "dur": 138,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 75.26667,
   "members": [
    {
     "name": "Sinan |",
@@ -1344,12 +1443,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 81,
+  "stars": 101,
   "tag": "#Y898LCJ0"
  },
  "end": "20261213T190509.000Z",
  "opponent": {
-  "destruction": 99.755554,
+  "destruction": 99.77778,
   "members": [
    {
     "name": "meisam.1364.av",
@@ -1623,7 +1722,7 @@
    }
   ],
   "name": "اهورا",
-  "stars": 133,
+  "stars": 134,
   "tag": "#LRV8LU80"
  },
  "start": "20261212T190509.000Z",

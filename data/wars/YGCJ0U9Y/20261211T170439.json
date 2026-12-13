@@ -1418,6 +1418,61 @@
    "p": 42,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#JVCVVP9",
+   "ath": 19,
+   "d": "#GJYUPQLJ0",
+   "dth": 19,
+   "dur": 88,
+   "o": 130,
+   "p": 63,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QC9J09P2",
+   "ath": 19,
+   "d": "#J20P2LPL",
+   "dth": 19,
+   "dur": 73,
+   "o": 131,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC9J09P2",
+   "ath": 19,
+   "d": "#LJJQC8C8U",
+   "dth": 18,
+   "dur": 87,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2QQUCRYU",
+   "ath": 19,
+   "d": "#2G2G8VPRY",
+   "dth": 19,
+   "dur": 106,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2QQUCRYU",
+   "ath": 19,
+   "d": "#J20P2LPL",
+   "dth": 19,
+   "dur": 88,
+   "o": 134,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1701,7 +1756,7 @@
  },
  "end": "20261213T160439.000Z",
  "opponent": {
-  "destruction": 97.066666,
+  "destruction": 100.0,
   "members": [
    {
     "name": "seni-enemi",
@@ -1975,7 +2030,7 @@
    }
   ],
   "name": "Night Warriors",
-  "stars": 130,
+  "stars": 135,
   "tag": "#2PCCRLYP"
  },
  "start": "20261212T160439.000Z",

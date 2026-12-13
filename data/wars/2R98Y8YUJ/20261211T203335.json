@@ -824,11 +824,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9RGRQC2CP",
+   "ath": 19,
+   "d": "#RJRV20CC",
+   "dth": 19,
+   "dur": 113,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9QYP288L",
+   "ath": 19,
+   "d": "#2QP8PV2CG",
+   "dth": 19,
+   "dur": 136,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y9VUY02L",
+   "ath": 19,
+   "d": "#9GUC9VRYG",
+   "dth": 19,
+   "dur": 157,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y9VUY02L",
+   "ath": 19,
+   "d": "#Y8CJV82UR",
+   "dth": 19,
+   "dur": 124,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.37143,
+  "destruction": 91.42857,
   "members": [
    {
     "name": "Marius",
@@ -1042,12 +1086,12 @@
    }
   ],
   "name": "Get Buttered!",
-  "stars": 92,
+  "stars": 96,
   "tag": "#2R98Y8YUJ"
  },
  "end": "20261213T193335.000Z",
  "opponent": {
-  "destruction": 99.71429,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Filip",
@@ -1261,7 +1305,7 @@
    }
   ],
   "name": "CROATIA",
-  "stars": 104,
+  "stars": 105,
   "tag": "#80P90LVY"
  },
  "start": "20261212T193335.000Z",
