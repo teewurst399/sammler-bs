@@ -670,6 +670,28 @@
    "p": 82,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#88GL88UL8",
+   "ath": 19,
+   "d": "#QV0C0QY2U",
+   "dth": 19,
+   "dur": 109,
+   "o": 62,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJ8PYLJ0U",
+   "ath": 19,
+   "d": "#JQQR8G0G",
+   "dth": 19,
+   "dur": 123,
+   "o": 63,
+   "p": 81,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -803,7 +825,7 @@
  },
  "end": "20261213T223932.000Z",
  "opponent": {
-  "destruction": 93.6,
+  "destruction": 97.45,
   "members": [
    {
     "name": "brosky",
@@ -927,11 +949,11 @@
    }
   ],
   "name": "Yeti Spam™️",
-  "stars": 51,
+  "stars": 52,
   "tag": "#2J9RCVJVQ"
  },
  "start": "20261212T223932.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }
