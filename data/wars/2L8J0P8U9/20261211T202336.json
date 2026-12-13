@@ -1220,6 +1220,127 @@
    "p": 96,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#V0GVVGGG",
+   "ath": 19,
+   "d": "#2PLPQLYGJ",
+   "dth": 19,
+   "dur": 174,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUJCRYY80",
+   "ath": 18,
+   "d": "#8CG92CVP2",
+   "dth": 18,
+   "dur": 180,
+   "o": 113,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LUJCRYY80",
+   "ath": 18,
+   "d": "#P2CQYJ0PY",
+   "dth": 18,
+   "dur": 151,
+   "o": 114,
+   "p": 84,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9Y8VL20RC",
+   "ath": 18,
+   "d": "#LQVLYJVCR",
+   "dth": 18,
+   "dur": 180,
+   "o": 115,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90P8UYJYY",
+   "ath": 19,
+   "d": "#9UR899GCL",
+   "dth": 19,
+   "dur": 143,
+   "o": 116,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C8JG0JGY",
+   "ath": 19,
+   "d": "#QG9R9V8UY",
+   "dth": 18,
+   "dur": 137,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGLJLCQQC",
+   "ath": 19,
+   "d": "#Q99VQC0LP",
+   "dth": 18,
+   "dur": 174,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGLJLCQQC",
+   "ath": 19,
+   "d": "#GPVLCJ9RJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 119,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQRQP0JGJ",
+   "ath": 19,
+   "d": "#LQVLYJVCR",
+   "dth": 18,
+   "dur": 119,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQRQP0JGJ",
+   "ath": 19,
+   "d": "#GPVLCJ9RJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90P8UYJYY",
+   "ath": 19,
+   "d": "#QCYL2UQ2C",
+   "dth": 19,
+   "dur": 8,
+   "o": 122,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1473,7 +1594,7 @@
  },
  "end": "20261213T192336.000Z",
  "opponent": {
-  "destruction": 94.325,
+  "destruction": 99.875,
   "members": [
    {
     "name": "MD:IMRAN HASAN",
@@ -1717,7 +1838,7 @@
    }
   ],
   "name": "PLACIDIAN BOYS.",
-  "stars": 111,
+  "stars": 119,
   "tag": "#Q9JU8080"
  },
  "start": "20261212T192336.000Z",
