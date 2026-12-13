@@ -714,6 +714,72 @@
    "p": 97,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#9UYL209L",
+   "ath": 19,
+   "d": "#2Y0UP28VG",
+   "dth": 19,
+   "dur": 104,
+   "o": 66,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y0UP28VG",
+   "ath": 19,
+   "d": "#20P99CVLL",
+   "dth": 19,
+   "dur": 180,
+   "o": 67,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JGGYJR0",
+   "ath": 19,
+   "d": "#2Y0UP28VG",
+   "dth": 19,
+   "dur": 144,
+   "o": 68,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PLCPUU0L",
+   "ath": 19,
+   "d": "#20C2JVC88",
+   "dth": 19,
+   "dur": 147,
+   "o": 69,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0RCCJ9",
+   "ath": 19,
+   "d": "#LPYJLUU0Y",
+   "dth": 19,
+   "dur": 169,
+   "o": 70,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0RCCJ9",
+   "ath": 19,
+   "d": "#JUUQ8CQU",
+   "dth": 19,
+   "dur": 131,
+   "o": 71,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -877,7 +943,7 @@
  },
  "end": "20261213T200914.000Z",
  "opponent": {
-  "destruction": 91.24,
+  "destruction": 91.6,
   "members": [
    {
     "name": "Ole",

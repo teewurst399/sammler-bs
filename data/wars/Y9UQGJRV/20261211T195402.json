@@ -593,6 +593,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8L0VP88CR",
+   "ath": 15,
+   "d": "#LC0V98PRP",
+   "dth": 13,
+   "dur": 180,
+   "o": 55,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L0VP88CR",
+   "ath": 15,
+   "d": "#28L0GQG20",
+   "dth": 17,
+   "dur": 166,
+   "o": 56,
+   "p": 68,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -726,7 +748,7 @@
  },
  "end": "20261213T185402.000Z",
  "opponent": {
-  "destruction": 91.9,
+  "destruction": 96.85,
   "members": [
    {
     "name": "Ynot",
@@ -850,7 +872,7 @@
    }
   ],
   "name": "Grebliny",
-  "stars": 54,
+  "stars": 56,
   "tag": "#2YVV8G9VL"
  },
  "start": "20261212T185402.000Z",

@@ -846,6 +846,39 @@
    "p": 60,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P028P2LC2",
+   "ath": 19,
+   "d": "#2YVGCC2L",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P028P2LC2",
+   "ath": 19,
+   "d": "#8P2Q9C8P",
+   "dth": 19,
+   "dur": 132,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V0RQVY0",
+   "ath": 19,
+   "d": "#2YCY2RJGC",
+   "dth": 19,
+   "dur": 151,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1039,7 +1072,7 @@
  },
  "end": "20261213T174126.000Z",
  "opponent": {
-  "destruction": 84.2,
+  "destruction": 90.833336,
   "members": [
    {
     "name": "Patrick",
@@ -1223,7 +1256,7 @@
    }
   ],
   "name": "#INDO NUSANTARA",
-  "stars": 73,
+  "stars": 78,
   "tag": "#8UJYGVQ0"
  },
  "start": "20261212T174126.000Z",
