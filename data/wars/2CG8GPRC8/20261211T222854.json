@@ -538,11 +538,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R8Y9VYLQL",
+   "ath": 15,
+   "d": "#2QQ9UPRUY",
+   "dth": 17,
+   "dur": 124,
+   "o": 50,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ92GP8YU",
+   "ath": 18,
+   "d": "#9QQ2Y99PY",
+   "dth": 18,
+   "dur": 144,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ28CYJ92",
+   "ath": 17,
+   "d": "#LCPU2PPQ",
+   "dth": 15,
+   "dur": 142,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.0,
+  "destruction": 96.0,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -696,12 +729,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 69,
+  "stars": 72,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261213T212854.000Z",
  "opponent": {
-  "destruction": 71.04,
+  "destruction": 77.68,
   "members": [
    {
     "name": "Abu Rahim",
@@ -855,7 +888,7 @@
    }
   ],
   "name": "OOPS MY BAD",
-  "stars": 52,
+  "stars": 57,
   "tag": "#28GCVV0C"
  },
  "start": "20261212T212854.000Z",

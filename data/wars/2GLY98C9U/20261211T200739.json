@@ -76,11 +76,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G02GU02Y",
+   "ath": 18,
+   "d": "#GYYPJJV99",
+   "dth": 19,
+   "dur": 141,
+   "o": 8,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G02GU02Y",
+   "ath": 18,
+   "d": "#JVCRQ200",
+   "dth": 19,
+   "dur": 113,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GYQJJRPL",
+   "ath": 14,
+   "d": "#GJGGJVYYQ",
+   "dth": 10,
+   "dur": 120,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYYPJJV99",
+   "ath": 19,
+   "d": "#Q9Y2L888G",
+   "dth": 19,
+   "dur": 119,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYYPJJV99",
+   "ath": 19,
+   "d": "#PLU80QCY",
+   "dth": 17,
+   "dur": 107,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 38.6,
+  "destruction": 80.0,
   "members": [
    {
     "name": "CANi RUSH",
@@ -114,7 +169,7 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 4,
+  "stars": 12,
   "tag": "#2GLY98C9U"
  },
  "end": "20261213T190739.000Z",
