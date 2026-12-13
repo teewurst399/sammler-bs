@@ -186,11 +186,33 @@
    "p": 90,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#LU8VVQU8Y",
+   "ath": 19,
+   "d": "#YULVUP8Y9",
+   "dth": 19,
+   "dur": 152,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PCP8J2UV",
+   "ath": 19,
+   "d": "#88GL88UL8",
+   "dth": 19,
+   "dur": 164,
+   "o": 19,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 44.4,
+  "destruction": 53.2,
   "members": [
    {
     "name": "the transporter",
@@ -314,7 +336,7 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 25,
+  "stars": 30,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261213T223932.000Z",

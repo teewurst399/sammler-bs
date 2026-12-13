@@ -362,6 +362,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#89YGQPJGU",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 147,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89YGQPJGU",
+   "ath": 19,
+   "d": "#LRJU9YJY9",
+   "dth": 19,
+   "dur": 122,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GGGQPURY",
+   "ath": 17,
+   "d": "#Q222JG28",
+   "dth": 17,
+   "dur": 155,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVJLCU2V0",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 163,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GGGQPURY",
+   "ath": 17,
+   "d": "#YQPVPJ9QQ",
+   "dth": 17,
+   "dur": 176,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -525,7 +580,7 @@
  },
  "end": "20261213T191124.000Z",
  "opponent": {
-  "destruction": 50.72,
+  "destruction": 64.0,
   "members": [
    {
     "name": "yosuif",
@@ -679,7 +734,7 @@
    }
   ],
   "name": "شباب صحم",
-  "stars": 37,
+  "stars": 48,
   "tag": "#99CY22GY"
  },
  "start": "20261212T191124.000Z",
