@@ -483,6 +483,116 @@
    "p": 74,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#90GLUJCU0",
+   "ath": 19,
+   "d": "#LUQU9YR0",
+   "dth": 19,
+   "dur": 174,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90GLUJCU0",
+   "ath": 19,
+   "d": "#PU90PL8QJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 46,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QR9099RJ",
+   "ath": 18,
+   "d": "#2UJCR2200",
+   "dth": 9,
+   "dur": 66,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QR9099RJ",
+   "ath": 18,
+   "d": "#9RUPCUR9",
+   "dth": 9,
+   "dur": 69,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRUG9PY",
+   "ath": 19,
+   "d": "#PUC2VURYR",
+   "dth": 19,
+   "dur": 159,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22Y0RJL0Y",
+   "ath": 19,
+   "d": "#PU90PL8QJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 50,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRUG9PY",
+   "ath": 19,
+   "d": "#90UU8R8QU",
+   "dth": 19,
+   "dur": 180,
+   "o": 51,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22Y0RJL0Y",
+   "ath": 19,
+   "d": "#9UJ0P88Q2",
+   "dth": 19,
+   "dur": 164,
+   "o": 52,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJYQ8PPUV",
+   "ath": 18,
+   "d": "#LLCVPPL2",
+   "dth": 15,
+   "dur": 137,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJYQ8PPUV",
+   "ath": 18,
+   "d": "#9P8JG2GC2",
+   "dth": 19,
+   "dur": 169,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -706,7 +816,7 @@
  },
  "end": "20261213T171715.000Z",
  "opponent": {
-  "destruction": 36.057144,
+  "destruction": 53.45714,
   "members": [
    {
     "name": "Trooper 9",
@@ -920,7 +1030,7 @@
    }
   ],
   "name": "MYANMAR HEROS",
-  "stars": 36,
+  "stars": 54,
   "tag": "#CQ2LQUP"
  },
  "start": "20261212T171715.000Z",

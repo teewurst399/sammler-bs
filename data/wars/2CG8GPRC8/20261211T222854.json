@@ -252,11 +252,55 @@
    "p": 96,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#J8PLQ9LG",
+   "ath": 16,
+   "d": "#Y2QY92PRC",
+   "dth": 17,
+   "dur": 132,
+   "o": 24,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8PLQ9LG",
+   "ath": 16,
+   "d": "#2VJU0UR2V",
+   "dth": 15,
+   "dur": 135,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRYVYPCG8",
+   "ath": 18,
+   "d": "#YQ92GP8YU",
+   "dth": 18,
+   "dur": 105,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRYVYPCG8",
+   "ath": 18,
+   "d": "#GPYJYUP8",
+   "dth": 18,
+   "dur": 74,
+   "o": 27,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 42.84,
+  "destruction": 49.84,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -410,12 +454,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 31,
+  "stars": 35,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261213T212854.000Z",
  "opponent": {
-  "destruction": 35.96,
+  "destruction": 43.04,
   "members": [
    {
     "name": "Abu Rahim",
@@ -569,7 +613,7 @@
    }
   ],
   "name": "OOPS MY BAD",
-  "stars": 26,
+  "stars": 31,
   "tag": "#28GCVV0C"
  },
  "start": "20261212T212854.000Z",

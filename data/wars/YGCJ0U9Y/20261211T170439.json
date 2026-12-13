@@ -1132,6 +1132,116 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28UG2GC20",
+   "ath": 19,
+   "d": "#9VJ0LGP22",
+   "dth": 19,
+   "dur": 180,
+   "o": 104,
+   "p": 61,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYUPJRJC2",
+   "ath": 19,
+   "d": "#GJYUPQLJ0",
+   "dth": 19,
+   "dur": 116,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYUPJRJC2",
+   "ath": 19,
+   "d": "#GV2UGPL9",
+   "dth": 19,
+   "dur": 140,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PULGYUJ",
+   "ath": 19,
+   "d": "#JVCVVP9",
+   "dth": 19,
+   "dur": 150,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PULGYUJ",
+   "ath": 19,
+   "d": "#8QCP9JY0U",
+   "dth": 19,
+   "dur": 145,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVYUPYLQQ",
+   "ath": 19,
+   "d": "#L2VLUGQQY",
+   "dth": 19,
+   "dur": 146,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV2UGPL9",
+   "ath": 19,
+   "d": "#YQYRVLQ8R",
+   "dth": 19,
+   "dur": 143,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV2UGPL9",
+   "ath": 19,
+   "d": "#LC2U8L2J0",
+   "dth": 19,
+   "dur": 120,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVYUPYLQQ",
+   "ath": 19,
+   "d": "#82ULQUYJ2",
+   "dth": 19,
+   "dur": 141,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU2LV0QQ",
+   "ath": 19,
+   "d": "#8LP0PQCC2",
+   "dth": 19,
+   "dur": 153,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1415,7 +1525,7 @@
  },
  "end": "20261213T160439.000Z",
  "opponent": {
-  "destruction": 69.91111,
+  "destruction": 85.46667,
   "members": [
    {
     "name": "seni-enemi",
@@ -1689,7 +1799,7 @@
    }
   ],
   "name": "Night Warriors",
-  "stars": 92,
+  "stars": 113,
   "tag": "#2PCCRLYP"
  },
  "start": "20261212T160439.000Z",
