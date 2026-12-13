@@ -692,11 +692,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#82RCYC809",
+   "ath": 19,
+   "d": "#2LP2VU8R",
+   "dth": 19,
+   "dur": 146,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89LCVR2J8",
+   "ath": 17,
+   "d": "#8L0VP88CR",
+   "dth": 15,
+   "dur": 122,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89LCVR2J8",
+   "ath": 17,
+   "d": "#P2RJGUPLQ",
+   "dth": 17,
+   "dur": 155,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.65,
+  "destruction": 100.0,
   "members": [
    {
     "name": "jasonpang1001",
@@ -820,7 +853,7 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 56,
+  "stars": 60,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261213T185402.000Z",

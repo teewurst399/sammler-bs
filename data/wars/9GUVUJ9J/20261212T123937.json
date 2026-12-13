@@ -494,11 +494,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2C2QP8PGQ",
+   "ath": 19,
+   "d": "#2U9V2QUUU",
+   "dth": 19,
+   "dur": 119,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C2QP8PGQ",
+   "ath": 19,
+   "d": "#2QLLVJR0J",
+   "dth": 19,
+   "dur": 130,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UUC82L9G",
+   "ath": 18,
+   "d": "#989PR92CY",
+   "dth": 19,
+   "dur": 104,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UUC82L9G",
+   "ath": 18,
+   "d": "#PPJVPYG8U",
+   "dth": 19,
+   "dur": 180,
+   "o": 49,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQY2Y2RJV",
+   "ath": 18,
+   "d": "#9QLVLU9CV",
+   "dth": 18,
+   "dur": 115,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQY2Y2RJV",
+   "ath": 18,
+   "d": "#Y9JJ9PGQL",
+   "dth": 18,
+   "dur": 128,
+   "o": 51,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQLYGVV9",
+   "ath": 19,
+   "d": "#8QU0U0CLC",
+   "dth": 18,
+   "dur": 136,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQLYGVV9",
+   "ath": 19,
+   "d": "#GRJ2QUJC8",
+   "dth": 18,
+   "dur": 180,
+   "o": 53,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PJCV08YVC",
+   "ath": 19,
+   "d": "#GRJ2QUJC8",
+   "dth": 18,
+   "dur": 162,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJCV08YVC",
+   "ath": 19,
+   "d": "#Y9JJ9PGQL",
+   "dth": 18,
+   "dur": 180,
+   "o": 55,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLQVGPUJY",
+   "ath": 19,
+   "d": "#Y9JJ9PGQL",
+   "dth": 18,
+   "dur": 146,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLQVGPUJY",
+   "ath": 19,
+   "d": "#CL99V2QQ",
+   "dth": 18,
+   "dur": 153,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 69.875,
+  "destruction": 80.0,
   "members": [
    {
     "name": "RAJDON",
@@ -742,12 +874,12 @@
    }
   ],
   "name": "INDI SKY",
-  "stars": 83,
+  "stars": 96,
   "tag": "#9GUVUJ9J"
  },
  "end": "20261214T113937.000Z",
  "opponent": {
-  "destruction": 29.9,
+  "destruction": 39.775,
   "members": [
    {
     "name": "دليمى",
@@ -991,7 +1123,7 @@
    }
   ],
   "name": "آل النصراوي",
-  "stars": 31,
+  "stars": 42,
   "tag": "#QQP289RC"
  },
  "start": "20261213T113937.000Z",

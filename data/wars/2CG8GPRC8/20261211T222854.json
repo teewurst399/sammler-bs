@@ -494,6 +494,50 @@
    "p": 90,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#PC82GVVC",
+   "ath": 17,
+   "d": "#LLVJ80QRJ",
+   "dth": 17,
+   "dur": 106,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC82GVVC",
+   "ath": 17,
+   "d": "#CUQLC2G0",
+   "dth": 17,
+   "dur": 136,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPYJYUP8",
+   "ath": 18,
+   "d": "#G8LY9Y90V",
+   "dth": 18,
+   "dur": 112,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPYJYUP8",
+   "ath": 18,
+   "d": "#LYRGQV80C",
+   "dth": 18,
+   "dur": 105,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -657,7 +701,7 @@
  },
  "end": "20261213T212854.000Z",
  "opponent": {
-  "destruction": 55.04,
+  "destruction": 71.04,
   "members": [
    {
     "name": "Abu Rahim",
@@ -811,7 +855,7 @@
    }
   ],
   "name": "OOPS MY BAD",
-  "stars": 40,
+  "stars": 52,
   "tag": "#28GCVV0C"
  },
  "start": "20261212T212854.000Z",

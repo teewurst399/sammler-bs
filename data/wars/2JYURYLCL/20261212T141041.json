@@ -21,6 +21,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L8YV9009R",
+   "ath": 19,
+   "d": "#LCY2C20YR",
+   "dth": 16,
+   "dur": 82,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8YV9009R",
+   "ath": 19,
+   "d": "#Q0Q8JG0QP",
+   "dth": 9,
+   "dur": 93,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -64,7 +86,7 @@
  },
  "end": "20261214T131041.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Hell",
@@ -98,7 +120,7 @@
    }
   ],
   "name": "WOLVERINE BOYZ",
-  "stars": 6,
+  "stars": 12,
   "tag": "#22UQ8UVV2"
  },
  "start": "20261213T131041.000Z",

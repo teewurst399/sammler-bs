@@ -10,11 +10,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q89GVUJ9G",
+   "ath": 14,
+   "d": "#GGP2VCC08",
+   "dth": 18,
+   "dur": 132,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#Q9Y2L888G",
+   "dth": 19,
+   "dur": 115,
+   "o": 3,
+   "p": 93,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#G02GU02Y",
+   "dth": 18,
+   "dur": 94,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q89GVUJ9G",
+   "ath": 14,
+   "d": "#9GYQJJRPL",
+   "dth": 14,
+   "dur": 171,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLU80QCY",
+   "ath": 17,
+   "d": "#YUY8PJGVR",
+   "dth": 17,
+   "dur": 109,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PLU80QCY",
+   "ath": 17,
+   "d": "#JVCRQ200",
+   "dth": 19,
+   "dur": 167,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 38.6,
   "members": [
    {
     "name": "CANi RUSH",
@@ -48,12 +114,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2GLY98C9U"
  },
  "end": "20261213T190739.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Kuda",
@@ -87,7 +153,7 @@
    }
   ],
   "name": "GET GOOD INC",
-  "stars": 3,
+  "stars": 15,
   "tag": "#2RUQ0RQCQ"
  },
  "start": "20261212T190739.000Z",
