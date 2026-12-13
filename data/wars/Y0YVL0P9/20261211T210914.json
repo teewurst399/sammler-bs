@@ -197,11 +197,77 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#28UP992GG",
+   "ath": 19,
+   "d": "#LY2J99UYQ",
+   "dth": 19,
+   "dur": 109,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28UP992GG",
+   "ath": 19,
+   "d": "#PUL0UGYLQ",
+   "dth": 19,
+   "dur": 110,
+   "o": 20,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJJVL88J",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJJVL88J",
+   "ath": 19,
+   "d": "#2802GLC0",
+   "dth": 19,
+   "dur": 147,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0G2PRL8V",
+   "ath": 19,
+   "d": "#CVLLJGLP",
+   "dth": 19,
+   "dur": 105,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2802GLC0",
+   "ath": 19,
+   "d": "#Q0RCCJ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 56.36,
+  "destruction": 60.72,
   "members": [
    {
     "name": "Bizzy",
@@ -355,12 +421,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 40,
+  "stars": 43,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261213T200914.000Z",
  "opponent": {
-  "destruction": 6.96,
+  "destruction": 22.4,
   "members": [
    {
     "name": "Ole",
@@ -514,7 +580,7 @@
    }
   ],
   "name": "Clash'n Honor",
-  "stars": 4,
+  "stars": 14,
   "tag": "#80Q9U0QL"
  },
  "start": "20261212T200914.000Z",

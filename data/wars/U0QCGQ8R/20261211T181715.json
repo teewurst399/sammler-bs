@@ -362,6 +362,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P90YV92GY",
+   "ath": 19,
+   "d": "#JUVQV290",
+   "dth": 19,
+   "dur": 144,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPP2VRQCC",
+   "ath": 19,
+   "d": "#90U2Q9PV9",
+   "dth": 19,
+   "dur": 135,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -585,7 +607,7 @@
  },
  "end": "20261213T171715.000Z",
  "opponent": {
-  "destruction": 8.314285,
+  "destruction": 14.028571,
   "members": [
    {
     "name": "Trooper 9",
@@ -799,7 +821,7 @@
    }
   ],
   "name": "MYANMAR HEROS",
-  "stars": 8,
+  "stars": 14,
   "tag": "#CQ2LQUP"
  },
  "start": "20261212T171715.000Z",

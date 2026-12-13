@@ -1066,11 +1066,33 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PJCPJPPL9",
+   "ath": 19,
+   "d": "#28UG2GC20",
+   "dth": 19,
+   "dur": 108,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJCPJPPL9",
+   "ath": 19,
+   "d": "#GJYUPQLJ0",
+   "dth": 19,
+   "dur": 89,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.844444,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Teletubby",
@@ -1344,7 +1366,7 @@
    }
   ],
   "name": "Vongola_Knights",
-  "stars": 134,
+  "stars": 135,
   "tag": "#YGCJ0U9Y"
  },
  "end": "20261213T160439.000Z",

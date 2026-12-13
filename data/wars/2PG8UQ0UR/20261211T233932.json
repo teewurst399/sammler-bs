@@ -109,11 +109,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QGPGGCC9V",
+   "ath": 13,
+   "d": "#2Y2C8GCRC",
+   "dth": 14,
+   "dur": 69,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGPGGCC9V",
+   "ath": 13,
+   "d": "#2QCY90908",
+   "dth": 13,
+   "dur": 94,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC92PJQYJ",
+   "ath": 17,
+   "d": "#92C2VYCPP",
+   "dth": 17,
+   "dur": 91,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCP8JRL9P",
+   "ath": 19,
+   "d": "#L00PQCGP8",
+   "dth": 16,
+   "dur": 109,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCP8JRL9P",
+   "ath": 19,
+   "d": "#QPCRUV0RJ",
+   "dth": 16,
+   "dur": 121,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9V9VP9",
+   "ath": 19,
+   "d": "#LU8VVQU8Y",
+   "dth": 19,
+   "dur": 120,
+   "o": 16,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9V9VP9",
+   "ath": 19,
+   "d": "#CUV80QVP",
+   "dth": 19,
+   "dur": 119,
+   "o": 17,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 29.4,
+  "destruction": 44.4,
   "members": [
    {
     "name": "the transporter",
@@ -237,12 +314,12 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 16,
+  "stars": 25,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261213T223932.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 38.95,
   "members": [
    {
     "name": "brosky",
@@ -366,7 +443,7 @@
    }
   ],
   "name": "Yeti Spam™️",
-  "stars": 12,
+  "stars": 20,
   "tag": "#2J9RCVJVQ"
  },
  "start": "20261212T223932.000Z",
