@@ -219,11 +219,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LGCL9V9LP",
+   "ath": 15,
+   "d": "#9RLGVY0CY",
+   "dth": 15,
+   "dur": 93,
+   "o": 21,
+   "p": 81,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2V92CQLC",
+   "ath": 15,
+   "d": "#9RLGVY0CY",
+   "dth": 15,
+   "dur": 144,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 90.0,
   "members": [
    {
     "name": "ultrauru",
@@ -287,7 +309,7 @@
    }
   ],
   "name": "German Classic",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261214T151803.000Z",

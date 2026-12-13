@@ -791,11 +791,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8UY20QJL9",
+   "ath": 18,
+   "d": "#8UQ22JCVG",
+   "dth": 17,
+   "dur": 112,
+   "o": 73,
+   "p": 94,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ2ULGV08",
+   "ath": 18,
+   "d": "#YQGGL20CC",
+   "dth": 18,
+   "dur": 180,
+   "o": 74,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPJCG0YUR",
+   "ath": 18,
+   "d": "#P8YJ2LV02",
+   "dth": 17,
+   "dur": 87,
+   "o": 75,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPJCG0YUR",
+   "ath": 18,
+   "d": "#YQGGL20CC",
+   "dth": 18,
+   "dur": 91,
+   "o": 76,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#80QPYYG02",
+   "ath": 18,
+   "d": "#LLV2QQRCR",
+   "dth": 18,
+   "dur": 127,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "RAJDON",
@@ -1039,12 +1094,12 @@
    }
   ],
   "name": "INDI SKY",
-  "stars": 117,
+  "stars": 120,
   "tag": "#9GUVUJ9J"
  },
  "end": "20261214T113937.000Z",
  "opponent": {
-  "destruction": 52.2,
+  "destruction": 59.25,
   "members": [
    {
     "name": "دليمى",
@@ -1288,7 +1343,7 @@
    }
   ],
   "name": "آل النصراوي",
-  "stars": 56,
+  "stars": 60,
   "tag": "#QQP289RC"
  },
  "start": "20261213T113937.000Z",
