@@ -362,11 +362,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2802GLC0",
+   "ath": 19,
+   "d": "#LL0U9L9G",
+   "dth": 19,
+   "dur": 166,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PUL0UGYLQ",
+   "ath": 19,
+   "d": "#20JLRLGLY",
+   "dth": 19,
+   "dur": 115,
+   "o": 35,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PUL0UGYLQ",
+   "ath": 19,
+   "d": "#LP0Q2QCV",
+   "dth": 19,
+   "dur": 111,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJYG22JRV",
+   "ath": 19,
+   "d": "#20P99CVLL",
+   "dth": 19,
+   "dur": 168,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJYG22JRV",
+   "ath": 19,
+   "d": "#22QPVPPVL",
+   "dth": 19,
+   "dur": 180,
+   "o": 38,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYULGLGGG",
+   "ath": 19,
+   "d": "#2C8VRGRJC",
+   "dth": 19,
+   "dur": 118,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.12,
+  "destruction": 83.32,
   "members": [
    {
     "name": "lars",
@@ -520,12 +586,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 44,
+  "stars": 55,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261215T192729.000Z",
  "opponent": {
-  "destruction": 33.56,
+  "destruction": 41.52,
   "members": [
    {
     "name": "luis soria",
@@ -679,7 +745,7 @@
    }
   ],
   "name": "LAS ALEXIAS",
-  "stars": 23,
+  "stars": 28,
   "tag": "#PGLLCCQ2"
  },
  "start": "20261214T192729.000Z",

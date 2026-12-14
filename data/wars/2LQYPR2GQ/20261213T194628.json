@@ -65,11 +65,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#29JC90YRP",
+   "ath": 19,
+   "d": "#PQ2U90C2",
+   "dth": 19,
+   "dur": 143,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCG8UUQC",
+   "ath": 19,
+   "d": "#2089Q2QLR",
+   "dth": 19,
+   "dur": 101,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8G9R9QYR",
+   "ath": 19,
+   "d": "#P889RQJUV",
+   "dth": 19,
+   "dur": 162,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29JC90YRP",
+   "ath": 19,
+   "d": "#Q9G9JLU2Q",
+   "dth": 19,
+   "dur": 134,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8G9R9QYR",
+   "ath": 19,
+   "d": "#PCJYPQ920",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2089Q2QLR",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 143,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2089Q2QLR",
+   "ath": 19,
+   "d": "#J9LCJ8J",
+   "dth": 19,
+   "dur": 124,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL98CUGY9",
+   "ath": 17,
+   "d": "#JVJJGQJJ",
+   "dth": 18,
+   "dur": 139,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RQUG2GU",
+   "ath": 19,
+   "d": "#G82UJJPP",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RQUG2GU",
+   "ath": 19,
+   "d": "#Y0RYQPU9R",
+   "dth": 18,
+   "dur": 174,
+   "o": 16,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2VCRV0JC9",
+   "ath": 19,
+   "d": "#RQJ2P2LV",
+   "dth": 19,
+   "dur": 117,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 7.2,
+  "destruction": 33.72,
   "members": [
    {
     "name": "Eliwood",
@@ -223,12 +344,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 4,
+  "stars": 22,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261215T184628.000Z",
  "opponent": {
-  "destruction": 15.28,
+  "destruction": 31.28,
   "members": [
    {
     "name": "sam86",
@@ -382,7 +503,7 @@
    }
   ],
   "name": "War Legends",
-  "stars": 11,
+  "stars": 23,
   "tag": "#2QLVV2CV8"
  },
  "start": "20261214T184628.000Z",
