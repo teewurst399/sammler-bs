@@ -1,8 +1,31 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YP0RL99L0",
+   "ath": 16,
+   "d": "#288CQ2R8Y",
+   "dth": 15,
+   "dur": 96,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8UCRGPYL",
+   "ath": 17,
+   "d": "#8RR8J09",
+   "dth": 17,
+   "dur": 180,
+   "o": 2,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.266666,
   "members": [
    {
     "name": "Catler00",
@@ -96,7 +119,7 @@
    }
   ],
   "name": "DUNE",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2RRV92JL0"
  },
  "end": "20261215T172802.000Z",

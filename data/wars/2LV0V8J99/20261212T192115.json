@@ -758,11 +758,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U0C0V8UG",
+   "ath": 18,
+   "d": "#GQ99QGJGL",
+   "dth": 19,
+   "dur": 174,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL2C800PQ",
+   "ath": 19,
+   "d": "#GQ99QGJGL",
+   "dth": 19,
+   "dur": 13,
+   "o": 71,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QL2C800PQ",
+   "ath": 19,
+   "d": "#Q9RG892P2",
+   "dth": 19,
+   "dur": 20,
+   "o": 72,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.92,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Blockstar 01",
@@ -916,7 +949,7 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 74,
+  "stars": 75,
   "tag": "#2LV0V8J99"
  },
  "end": "20261214T182115.000Z",
@@ -1079,7 +1112,7 @@
   "tag": "#UUYJGC90"
  },
  "start": "20261213T182115.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
