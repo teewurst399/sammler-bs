@@ -241,11 +241,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LGV2U0922",
+   "ath": 19,
+   "d": "#GLYURP02P",
+   "dth": 19,
+   "dur": 157,
+   "o": 23,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV0JJ88LY",
+   "ath": 17,
+   "d": "#LRUR8CLL2",
+   "dth": 14,
+   "dur": 114,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV0JJ88LY",
+   "ath": 17,
+   "d": "#GLYURP02P",
+   "dth": 19,
+   "dur": 165,
+   "o": 25,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UQ90LG2",
+   "ath": 19,
+   "d": "#9QRG2R00J",
+   "dth": 19,
+   "dur": 84,
+   "o": 26,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CG99Q8QR",
+   "ath": 16,
+   "d": "#GYQ20GLJU",
+   "dth": 17,
+   "dur": 111,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CG99Q8QR",
+   "ath": 16,
+   "d": "#88RJGVJR8",
+   "dth": 18,
+   "dur": 168,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 29.433332,
+  "destruction": 33.3,
   "members": [
    {
     "name": "MoKawa",
@@ -429,12 +495,12 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 24,
+  "stars": 29,
   "tag": "#G0YPR9V"
  },
  "end": "20261215T173931.000Z",
  "opponent": {
-  "destruction": 33.333332,
+  "destruction": 41.866665,
   "members": [
    {
     "name": "BARIŞ",
@@ -618,7 +684,7 @@
    }
   ],
   "name": "Usta Klan",
-  "stars": 30,
+  "stars": 37,
   "tag": "#2QGP02YVY"
  },
  "start": "20261214T173931.000Z",

@@ -208,11 +208,165 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P0LVYYPY2",
+   "ath": 19,
+   "d": "#UL2JJ00",
+   "dth": 19,
+   "dur": 178,
+   "o": 20,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P0LVYYPY2",
+   "ath": 19,
+   "d": "#PCUYY08V",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2JUL8R2V8",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 146,
+   "o": 22,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0PJY9R8G",
+   "ath": 19,
+   "d": "#P8QJ290R",
+   "dth": 19,
+   "dur": 117,
+   "o": 23,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9UYPVUQ2",
+   "ath": 19,
+   "d": "#UL2JJ00",
+   "dth": 19,
+   "dur": 172,
+   "o": 24,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2JUL8R2V8",
+   "ath": 19,
+   "d": "#9J80P0RP",
+   "dth": 19,
+   "dur": 106,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9UYPVUQ2",
+   "ath": 19,
+   "d": "#PCUYY08V",
+   "dth": 19,
+   "dur": 164,
+   "o": 26,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RPJ8P9JP",
+   "ath": 19,
+   "d": "#2802GLC0",
+   "dth": 19,
+   "dur": 137,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPJ8P9JP",
+   "ath": 19,
+   "d": "#L0G2PRL8V",
+   "dth": 19,
+   "dur": 146,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8LCP2JY",
+   "ath": 19,
+   "d": "#UCC9RV8",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8LCP2JY",
+   "ath": 19,
+   "d": "#80PC8L8UC",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9JGGYJR0",
+   "ath": 19,
+   "d": "#RJY9J00",
+   "dth": 19,
+   "dur": 170,
+   "o": 31,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PLRQJJ8GP",
+   "ath": 19,
+   "d": "#G99LJCUQ",
+   "dth": 19,
+   "dur": 146,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLRQJJ8GP",
+   "ath": 19,
+   "d": "#LJYG22JRV",
+   "dth": 19,
+   "dur": 165,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 39.04,
+  "destruction": 68.12,
   "members": [
    {
     "name": "lars",
@@ -366,12 +520,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 26,
+  "stars": 44,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261215T192729.000Z",
  "opponent": {
-  "destruction": 21.44,
+  "destruction": 33.56,
   "members": [
    {
     "name": "luis soria",
@@ -525,7 +679,7 @@
    }
   ],
   "name": "LAS ALEXIAS",
-  "stars": 14,
+  "stars": 23,
   "tag": "#PGLLCCQ2"
  },
  "start": "20261214T192729.000Z",

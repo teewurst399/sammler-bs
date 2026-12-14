@@ -43,11 +43,22 @@
    "p": 81,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#PU82Q9RP8",
+   "ath": 14,
+   "d": "#GV2PVU2U8",
+   "dth": 14,
+   "dur": 120,
+   "o": 5,
+   "p": 81,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 16.2,
   "members": [
    {
     "name": "vepex",
@@ -81,7 +92,7 @@
    }
   ],
   "name": "ReloadingBill",
-  "stars": 0,
+  "stars": 1,
   "tag": "#2C2URQVPY"
  },
  "end": "20261215T140544.000Z",
