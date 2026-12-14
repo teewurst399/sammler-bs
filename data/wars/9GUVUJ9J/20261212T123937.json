@@ -1198,6 +1198,50 @@
    "p": 2,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#8UQ22JCVG",
+   "ath": 17,
+   "d": "#2C2QP8PGQ",
+   "dth": 19,
+   "dur": 42,
+   "o": 110,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQ22JCVG",
+   "ath": 17,
+   "d": "#8YVRRYUL0",
+   "dth": 19,
+   "dur": 8,
+   "o": 111,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YJ2LV02",
+   "ath": 17,
+   "d": "#2C2QP8PGQ",
+   "dth": 19,
+   "dur": 17,
+   "o": 112,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YJ2LV02",
+   "ath": 17,
+   "d": "#8YVRRYUL0",
+   "dth": 19,
+   "dur": 5,
+   "o": 113,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1699,7 +1743,7 @@
   "tag": "#QQP289RC"
  },
  "start": "20261213T113937.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

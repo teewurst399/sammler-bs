@@ -1022,6 +1022,105 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P2L08PCU2",
+   "ath": 18,
+   "d": "#2RPRC8GJ8",
+   "dth": 18,
+   "dur": 142,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2L08PCU2",
+   "ath": 18,
+   "d": "#2QGLLYRGL",
+   "dth": 19,
+   "dur": 110,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VGRRYUJ0",
+   "ath": 17,
+   "d": "#L9RPLPL29",
+   "dth": 17,
+   "dur": 120,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VGRRYUJ0",
+   "ath": 17,
+   "d": "#PUQVGRUR",
+   "dth": 18,
+   "dur": 108,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP9UG8Y9P",
+   "ath": 19,
+   "d": "#GPRGGRLY8",
+   "dth": 19,
+   "dur": 150,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QUQY0U8L",
+   "ath": 19,
+   "d": "#LJYG00R9Q",
+   "dth": 19,
+   "dur": 169,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R089V2R2",
+   "ath": 19,
+   "d": "#QVPR89Q29",
+   "dth": 19,
+   "dur": 106,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P8YUPC9V",
+   "ath": 18,
+   "d": "#98YCVVYQ9",
+   "dth": 18,
+   "dur": 180,
+   "o": 101,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P8YUPC9V",
+   "ath": 18,
+   "d": "#PLRCYYLCC",
+   "dth": 19,
+   "dur": 57,
+   "o": 102,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1305,7 +1404,7 @@
  },
  "end": "20261214T185630.000Z",
  "opponent": {
-  "destruction": 72.666664,
+  "destruction": 90.111115,
   "members": [
    {
     "name": "sajad",
@@ -1579,7 +1678,7 @@
    }
   ],
   "name": "زلزال الجنوب",
-  "stars": 98,
+  "stars": 121,
   "tag": "#PUQ9QUJ0"
  },
  "start": "20261213T185630.000Z",
