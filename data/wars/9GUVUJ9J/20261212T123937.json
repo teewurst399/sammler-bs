@@ -934,6 +934,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LGJGJU9YP",
+   "ath": 18,
+   "d": "#LPP929JV",
+   "dth": 18,
+   "dur": 80,
+   "o": 86,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGJGJU9YP",
+   "ath": 18,
+   "d": "#LLQVGPUJY",
+   "dth": 19,
+   "dur": 120,
+   "o": 87,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVLLURYC",
+   "ath": 18,
+   "d": "#8YVRRYUL0",
+   "dth": 19,
+   "dur": 19,
+   "o": 88,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YVLLURYC",
+   "ath": 18,
+   "d": "#8C2P008Q2",
+   "dth": 19,
+   "dur": 45,
+   "o": 89,
+   "p": 28,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YV0JL9VGL",
+   "ath": 18,
+   "d": "#GRGVGCJY0",
+   "dth": 18,
+   "dur": 151,
+   "o": 90,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1187,7 +1242,7 @@
  },
  "end": "20261214T113937.000Z",
  "opponent": {
-  "destruction": 77.525,
+  "destruction": 82.5,
   "members": [
    {
     "name": "دليمى",
@@ -1431,7 +1486,7 @@
    }
   ],
   "name": "آل النصراوي",
-  "stars": 81,
+  "stars": 86,
   "tag": "#QQP289RC"
  },
  "start": "20261213T113937.000Z",

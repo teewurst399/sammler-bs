@@ -186,11 +186,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LQ2UJQYPV",
+   "ath": 19,
+   "d": "#2LQCLLY8V",
+   "dth": 18,
+   "dur": 99,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ2UJQYPV",
+   "ath": 19,
+   "d": "#PY8RRJQL",
+   "dth": 19,
+   "dur": 117,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YJRUQQ20",
+   "ath": 19,
+   "d": "#QCQRGUCQL",
+   "dth": 19,
+   "dur": 163,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G90YLCV2C",
+   "ath": 19,
+   "d": "#YCJ9LUUQC",
+   "dth": 19,
+   "dur": 155,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G90YLCV2C",
+   "ath": 19,
+   "d": "#P8R89LRVG",
+   "dth": 19,
+   "dur": 154,
+   "o": 22,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGQY80JL8",
+   "ath": 15,
+   "d": "#GU2909P8C",
+   "dth": 16,
+   "dur": 120,
+   "o": 23,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LR2YUPPQP",
+   "ath": 19,
+   "d": "#29CQCYPL",
+   "dth": 19,
+   "dur": 128,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LR2YUPPQP",
+   "ath": 19,
+   "d": "#G8PCRQ222",
+   "dth": 19,
+   "dur": 104,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC9JJ90QP",
+   "ath": 18,
+   "d": "#2GU2VGRY",
+   "dth": 18,
+   "dur": 73,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC9JJ90QP",
+   "ath": 18,
+   "d": "#GPU9J8RJV",
+   "dth": 18,
+   "dur": 128,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 32.0,
+  "destruction": 59.36,
   "members": [
    {
     "name": "Blockstar 01",
@@ -344,12 +454,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 24,
+  "stars": 44,
   "tag": "#2LV0V8J99"
  },
  "end": "20261214T182115.000Z",
  "opponent": {
-  "destruction": 35.32,
+  "destruction": 47.0,
   "members": [
    {
     "name": "♛玉米✞胡子♚",
@@ -503,7 +613,7 @@
    }
   ],
   "name": "500年后",
-  "stars": 24,
+  "stars": 32,
   "tag": "#UUYJGC90"
  },
  "start": "20261213T182115.000Z",
