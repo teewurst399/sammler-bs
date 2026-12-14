@@ -483,6 +483,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PLPCGQLRJ",
+   "ath": 19,
+   "d": "#89Q8PJUJG",
+   "dth": 19,
+   "dur": 74,
+   "o": 45,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PLPCGQLRJ",
+   "ath": 19,
+   "d": "#YP8JJQRQ2",
+   "dth": 19,
+   "dur": 102,
+   "o": 46,
+   "p": 31,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QCJYRJCL",
+   "ath": 19,
+   "d": "#YP8JJQRQ2",
+   "dth": 19,
+   "dur": 6,
+   "o": 47,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q99V8L2GY",
+   "ath": 19,
+   "d": "#89Q8PJUJG",
+   "dth": 19,
+   "dur": 166,
+   "o": 48,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PGYVYQ0YC",
+   "ath": 15,
+   "d": "#PQQCUC9QR",
+   "dth": 17,
+   "dur": 116,
+   "o": 49,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GPCYRJ80",
+   "ath": 19,
+   "d": "#GJULLCUR8",
+   "dth": 18,
+   "dur": 124,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCP928888",
+   "ath": 18,
+   "d": "#QCJYRJCL",
+   "dth": 19,
+   "dur": 109,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCP928888",
+   "ath": 18,
+   "d": "#2YQ0RLR8G",
+   "dth": 18,
+   "dur": 91,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -616,7 +704,7 @@
  },
  "end": "20261214T181854.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 95.0,
   "members": [
    {
     "name": "Eren",
@@ -740,7 +828,7 @@
    }
   ],
   "name": "PARADOX",
-  "stars": 48,
+  "stars": 57,
   "tag": "#YCLV9GU2"
  },
  "start": "20261213T181854.000Z",
