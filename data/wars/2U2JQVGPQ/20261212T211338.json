@@ -681,11 +681,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#98UV2GYL2",
+   "ath": 19,
+   "d": "#2R22C22L9",
+   "dth": 19,
+   "dur": 175,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G8RQL00J",
+   "ath": 19,
+   "d": "#280VJQ9UQ",
+   "dth": 19,
+   "dur": 176,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C9GUGP",
+   "ath": 19,
+   "d": "#L9UPURR2P",
+   "dth": 19,
+   "dur": 180,
+   "o": 65,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0YJQQ202",
+   "ath": 19,
+   "d": "#22J280JCP",
+   "dth": 19,
+   "dur": 112,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C9GUGP",
+   "ath": 19,
+   "d": "#LL2LY8QQU",
+   "dth": 19,
+   "dur": 160,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98LGJ0JYL",
+   "ath": 19,
+   "d": "#J9LV9JJ0",
+   "dth": 19,
+   "dur": 97,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98LGJ0JYL",
+   "ath": 19,
+   "d": "#LVY2CRUQ2",
+   "dth": 19,
+   "dur": 119,
+   "o": 69,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#J9LV9JJ0",
+   "ath": 19,
+   "d": "#98LGJ0JYL",
+   "dth": 19,
+   "dur": 180,
+   "o": 70,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU0Q9V98C",
+   "ath": 19,
+   "d": "#UVQRJJQC",
+   "dth": 19,
+   "dur": 135,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GC909ULQ",
+   "ath": 19,
+   "d": "#Y9PCR0UG2",
+   "dth": 19,
+   "dur": 159,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 77.425,
+  "destruction": 86.95,
   "members": [
    {
     "name": "CowTippingDwarf",
@@ -929,12 +1039,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 92,
+  "stars": 103,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261214T201338.000Z",
  "opponent": {
-  "destruction": 59.225,
+  "destruction": 69.475,
   "members": [
    {
     "name": "SAIDREN",
@@ -1178,7 +1288,7 @@
    }
   ],
   "name": "With TVXQ",
-  "stars": 69,
+  "stars": 81,
   "tag": "#QRJGVCY9"
  },
  "start": "20261213T201338.000Z",
