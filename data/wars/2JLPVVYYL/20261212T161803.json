@@ -329,11 +329,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CVU9RVPP",
+   "ath": 17,
+   "d": "#2QPGRVGGC",
+   "dth": 15,
+   "dur": 110,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ultrauru",
@@ -397,7 +408,7 @@
    }
   ],
   "name": "German Classic",
-  "stars": 28,
+  "stars": 30,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261214T151803.000Z",
