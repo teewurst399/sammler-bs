@@ -142,11 +142,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQ28CR0Q0",
+   "ath": 19,
+   "d": "#92YRGJ8",
+   "dth": 19,
+   "dur": 143,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28UGQ09LG",
+   "ath": 19,
+   "d": "#PR98V9YPQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28UGQ09LG",
+   "ath": 19,
+   "d": "#9P0C8V8RU",
+   "dth": 19,
+   "dur": 139,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR2VCLJPV",
+   "ath": 19,
+   "d": "#P0QRCQQ2",
+   "dth": 19,
+   "dur": 148,
+   "o": 17,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR2VCLJPV",
+   "ath": 19,
+   "d": "#2CQQ20JV",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R099QJ2",
+   "ath": 19,
+   "d": "#GGQQGPQUP",
+   "dth": 19,
+   "dur": 170,
+   "o": 19,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VV88LG2G",
+   "ath": 19,
+   "d": "#Y22QYU90P",
+   "dth": 19,
+   "dur": 136,
+   "o": 20,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VGJY082R",
+   "ath": 19,
+   "d": "#RVJCLQ8R",
+   "dth": 19,
+   "dur": 122,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V80YQCLP",
+   "ath": 19,
+   "d": "#222L9V0C",
+   "dth": 19,
+   "dur": 137,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2V80YQCLP",
+   "ath": 19,
+   "d": "#PLP0RUJ",
+   "dth": 19,
+   "dur": 126,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0QRCQQ2",
+   "ath": 19,
+   "d": "#GR2VCLJPV",
+   "dth": 19,
+   "dur": 83,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 13.266666,
+  "destruction": 23.333334,
   "members": [
    {
     "name": "#BS# T,",
@@ -330,12 +451,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 11,
+  "stars": 21,
   "tag": "#282PGVRRJ"
  },
  "end": "20261215T182341.000Z",
  "opponent": {
-  "destruction": 26.433332,
+  "destruction": 48.333332,
   "members": [
    {
     "name": "neiltownwar",
@@ -519,7 +640,7 @@
    }
   ],
   "name": "Gold Bush",
-  "stars": 22,
+  "stars": 38,
   "tag": "#PCG2Y0UL"
  },
  "start": "20261214T182341.000Z",

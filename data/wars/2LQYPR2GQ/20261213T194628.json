@@ -1,8 +1,20 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YGYY2LU80",
+   "ath": 18,
+   "d": "#J9PJCYQ9",
+   "dth": 18,
+   "dur": 127,
+   "o": 1,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 3.2,
   "members": [
    {
     "name": "Eliwood",
@@ -156,7 +168,7 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 0,
+  "stars": 1,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261215T184628.000Z",
