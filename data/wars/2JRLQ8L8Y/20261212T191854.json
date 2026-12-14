@@ -142,11 +142,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L829Q8YVU",
+   "ath": 19,
+   "d": "#9RCCGLGQR",
+   "dth": 19,
+   "dur": 124,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L829Q8YVU",
+   "ath": 19,
+   "d": "#9R9QYG0",
+   "dth": 19,
+   "dur": 124,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JPPJ8YUU",
+   "ath": 19,
+   "d": "#2GPCYRJ80",
+   "dth": 19,
+   "dur": 147,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JPPJ8YUU",
+   "ath": 19,
+   "d": "#2U99VLJ9P",
+   "dth": 19,
+   "dur": 108,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "MoroceanDragon",
@@ -270,12 +314,12 @@
    }
   ],
   "name": "The Silent Paws",
-  "stars": 18,
+  "stars": 24,
   "tag": "#2JRLQ8L8Y"
  },
  "end": "20261214T181854.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Eren",
@@ -399,7 +443,7 @@
    }
   ],
   "name": "PARADOX",
-  "stars": 18,
+  "stars": 24,
   "tag": "#YCLV9GU2"
  },
  "start": "20261213T181854.000Z",
