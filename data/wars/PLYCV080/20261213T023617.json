@@ -208,11 +208,187 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2V0YYLPRP",
+   "ath": 13,
+   "d": "#R9PCR9929",
+   "dth": 13,
+   "dur": 115,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGVQVR2UY",
+   "ath": 16,
+   "d": "#GLCJU2RLJ",
+   "dth": 15,
+   "dur": 79,
+   "o": 21,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJY9Y82VY",
+   "ath": 11,
+   "d": "#GVJ8J22R0",
+   "dth": 11,
+   "dur": 92,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRVQUPPRC",
+   "ath": 11,
+   "d": "#G22QQLUYV",
+   "dth": 11,
+   "dur": 97,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0P0C2282",
+   "ath": 11,
+   "d": "#LQQG2YP8Q",
+   "dth": 10,
+   "dur": 83,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUL80PRPV",
+   "ath": 10,
+   "d": "#22VQCR2PY",
+   "dth": 10,
+   "dur": 92,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPG0CY8RQ",
+   "ath": 12,
+   "d": "#R0C0C898C",
+   "dth": 12,
+   "dur": 137,
+   "o": 26,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJV89Y8UU",
+   "ath": 12,
+   "d": "#R0C0C898C",
+   "dth": 12,
+   "dur": 81,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2V0YYLPRP",
+   "ath": 13,
+   "d": "#GG9PV09VR",
+   "dth": 13,
+   "dur": 77,
+   "o": 28,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCCPG0JG2",
+   "ath": 13,
+   "d": "#GLC08LV0R",
+   "dth": 13,
+   "dur": 125,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPG2V8P8U",
+   "ath": 13,
+   "d": "#8Q9U220U0",
+   "dth": 13,
+   "dur": 107,
+   "o": 30,
+   "p": 50,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9UYJJC2Q",
+   "ath": 9,
+   "d": "#GYLQVCVGC",
+   "dth": 9,
+   "dur": 98,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R9UYJJC2Q",
+   "ath": 9,
+   "d": "#QLQG8CYRR",
+   "dth": 9,
+   "dur": 93,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L290CLLRY",
+   "ath": 9,
+   "d": "#G9QJRLRYY",
+   "dth": 9,
+   "dur": 102,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R808UYYQY",
+   "ath": 9,
+   "d": "#QUL80PRPV",
+   "dth": 10,
+   "dur": 109,
+   "o": 34,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R808UYYQY",
+   "ath": 9,
+   "d": "#GL0UVUJUR",
+   "dth": 10,
+   "dur": 116,
+   "o": 35,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 13.257143,
   "members": [
    {
     "name": "Florian#2",
@@ -426,12 +602,12 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 0,
+  "stars": 12,
   "tag": "#PLYCV080"
  },
  "end": "20261215T013617.000Z",
  "opponent": {
-  "destruction": 42.228573,
+  "destruction": 67.542854,
   "members": [
    {
     "name": "OppaiDaisuki69",
@@ -645,7 +821,7 @@
    }
   ],
   "name": "✓HYDRO'S HOUSE✓",
-  "stars": 43,
+  "stars": 69,
   "tag": "#2JLJQQYU0"
  },
  "start": "20261214T013617.000Z",

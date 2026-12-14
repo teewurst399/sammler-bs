@@ -989,6 +989,94 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QV8J8CGLL",
+   "ath": 19,
+   "d": "#2C2QP8PGQ",
+   "dth": 19,
+   "dur": 174,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV8J8CGLL",
+   "ath": 19,
+   "d": "#2QRUL0PCL",
+   "dth": 19,
+   "dur": 180,
+   "o": 92,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#989PR92CY",
+   "ath": 19,
+   "d": "#2C2QP8PGQ",
+   "dth": 19,
+   "dur": 81,
+   "o": 93,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#989PR92CY",
+   "ath": 19,
+   "d": "#8YVRRYUL0",
+   "dth": 19,
+   "dur": 75,
+   "o": 94,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#C9RPUR9J",
+   "ath": 19,
+   "d": "#2CQLYGVV9",
+   "dth": 19,
+   "dur": 180,
+   "o": 95,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#C9RPUR9J",
+   "ath": 19,
+   "d": "#PJCV08YVC",
+   "dth": 19,
+   "dur": 98,
+   "o": 96,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRJ2QUJC8",
+   "ath": 18,
+   "d": "#8PL98CV8Q",
+   "dth": 15,
+   "dur": 144,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRJ2QUJC8",
+   "ath": 18,
+   "d": "#VPG29UQV",
+   "dth": 15,
+   "dur": 120,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1242,7 +1330,7 @@
  },
  "end": "20261214T113937.000Z",
  "opponent": {
-  "destruction": 82.5,
+  "destruction": 87.675,
   "members": [
    {
     "name": "دليمى",
@@ -1486,7 +1574,7 @@
    }
   ],
   "name": "آل النصراوي",
-  "stars": 86,
+  "stars": 92,
   "tag": "#QQP289RC"
  },
  "start": "20261213T113937.000Z",
