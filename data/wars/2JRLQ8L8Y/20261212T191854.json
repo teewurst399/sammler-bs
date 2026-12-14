@@ -318,11 +318,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LCLCRQJ2",
+   "ath": 19,
+   "d": "#L829Q8YVU",
+   "dth": 19,
+   "dur": 134,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCLCRQJ2",
+   "ath": 19,
+   "d": "#GCP928888",
+   "dth": 18,
+   "dur": 133,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G90CLY0PJ",
+   "ath": 19,
+   "d": "#Q99V8L2GY",
+   "dth": 19,
+   "dur": 116,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YQ0RLR8G",
+   "ath": 18,
+   "d": "#PQQCUC9QR",
+   "dth": 17,
+   "dur": 145,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YQ0RLR8G",
+   "ath": 18,
+   "d": "#89Q8PJUJG",
+   "dth": 19,
+   "dur": 25,
+   "o": 34,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q99V8L2GY",
+   "ath": 19,
+   "d": "#QLVGPLGP2",
+   "dth": 18,
+   "dur": 180,
+   "o": 35,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G90CLY0PJ",
+   "ath": 19,
+   "d": "#2PV20G90",
+   "dth": 19,
+   "dur": 139,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RCCGLGQR",
+   "ath": 19,
+   "d": "#QLVGPLGP2",
+   "dth": 18,
+   "dur": 113,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RCCGLGQR",
+   "ath": 19,
+   "d": "#QRL20UVU2",
+   "dth": 19,
+   "dur": 120,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPGPP92G8",
+   "ath": 19,
+   "d": "#9LJ8J0Q29",
+   "dth": 19,
+   "dur": 138,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCJYRJCL",
+   "ath": 19,
+   "d": "#89Q8PJUJG",
+   "dth": 19,
+   "dur": 15,
+   "o": 40,
+   "p": 58,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PYVQ2C0YL",
+   "ath": 18,
+   "d": "#YP8JJQRQ2",
+   "dth": 19,
+   "dur": 110,
+   "o": 41,
+   "p": 77,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PYVQ2C0YL",
+   "ath": 18,
+   "d": "#89Q8PJUJG",
+   "dth": 19,
+   "dur": 98,
+   "o": 42,
+   "p": 76,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2VCCRQLU",
+   "ath": 19,
+   "d": "#Y2R0G0LQQ",
+   "dth": 19,
+   "dur": 87,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR0JURLPV",
+   "ath": 19,
+   "d": "#PYVQ2C0YL",
+   "dth": 18,
+   "dur": 97,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 74.85,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MoroceanDragon",
@@ -446,12 +611,12 @@
    }
   ],
   "name": "The Silent Paws",
-  "stars": 43,
+  "stars": 60,
   "tag": "#2JRLQ8L8Y"
  },
  "end": "20261214T181854.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Eren",
@@ -575,7 +740,7 @@
    }
   ],
   "name": "PARADOX",
-  "stars": 36,
+  "stars": 48,
   "tag": "#YCLV9GU2"
  },
  "start": "20261213T181854.000Z",

@@ -1,0 +1,130 @@
+{
+ "attacks": [
+  {
+   "a": "#L8Y9JVRGQ",
+   "ath": 19,
+   "d": "#G2CLLVRP9",
+   "dth": 14,
+   "dur": 95,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV2PVU2U8",
+   "ath": 14,
+   "d": "#GCC20VL9G",
+   "dth": 13,
+   "dur": 95,
+   "o": 2,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJLCR222",
+   "ath": 17,
+   "d": "#9UL8CP9L",
+   "dth": 14,
+   "dur": 74,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJLCR222",
+   "ath": 17,
+   "d": "#PU82Q9RP8",
+   "dth": 14,
+   "dur": 180,
+   "o": 4,
+   "p": 81,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "vepex",
+    "pos": 1,
+    "tag": "#YQCRVJ8LG",
+    "th": 19
+   },
+   {
+    "name": "Oliver Kahn",
+    "pos": 3,
+    "tag": "#9UL8CP9L",
+    "th": 14
+   },
+   {
+    "name": "Marv",
+    "pos": 4,
+    "tag": "#PU82Q9RP8",
+    "th": 14
+   },
+   {
+    "name": "Leon",
+    "pos": 5,
+    "tag": "#GCC20VL9G",
+    "th": 13
+   },
+   {
+    "name": "Anest",
+    "pos": 2,
+    "tag": "#G2CLLVRP9",
+    "th": 14
+   }
+  ],
+  "name": "ReloadingBill",
+  "stars": 0,
+  "tag": "#2C2URQVPY"
+ },
+ "end": "20261215T140544.000Z",
+ "opponent": {
+  "destruction": 73.6,
+  "members": [
+   {
+    "name": "AmirMaghare",
+    "pos": 4,
+    "tag": "#GV2PVU2U8",
+    "th": 14
+   },
+   {
+    "name": "بو",
+    "pos": 5,
+    "tag": "#R2UYQVGLY",
+    "th": 10
+   },
+   {
+    "name": "Soheil Veisi",
+    "pos": 1,
+    "tag": "#L8Y9JVRGQ",
+    "th": 19
+   },
+   {
+    "name": "Justin Beiber",
+    "pos": 2,
+    "tag": "#LYJLCR222",
+    "th": 17
+   },
+   {
+    "name": "Mehdi Ahmadvand",
+    "pos": 3,
+    "tag": "#R2U8J2CY0",
+    "th": 14
+   }
+  ],
+  "name": "RMA.FCB.JUV",
+  "stars": 8,
+  "tag": "#2Q2P0RRQC"
+ },
+ "start": "20261214T140544.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
