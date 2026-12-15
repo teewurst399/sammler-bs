@@ -98,11 +98,187 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#9G22QQ0R2",
+   "dth": 19,
+   "dur": 145,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0YPP8YG",
+   "ath": 16,
+   "d": "#8LQCGVLYL",
+   "dth": 16,
+   "dur": 123,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2L20G80C",
+   "ath": 13,
+   "d": "#R99290LLG",
+   "dth": 13,
+   "dur": 105,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR88LQG02",
+   "ath": 13,
+   "d": "#GRRLVU22U",
+   "dth": 13,
+   "dur": 118,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P2RYPY9P",
+   "ath": 11,
+   "d": "#R9YUGJ2GP",
+   "dth": 4,
+   "dur": 8,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P2RYPY9P",
+   "ath": 11,
+   "d": "#R9CLGPLVU",
+   "dth": 11,
+   "dur": 71,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LQCGVLYL",
+   "ath": 16,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 134,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LQCGVLYL",
+   "ath": 16,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 97,
+   "o": 17,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2L20G80C",
+   "ath": 13,
+   "d": "#GUCVCYR20",
+   "dth": 13,
+   "dur": 70,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR88LQG02",
+   "ath": 13,
+   "d": "#GJ9JQCG2Q",
+   "dth": 13,
+   "dur": 79,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYL8VUP00",
+   "ath": 13,
+   "d": "#2CU9GQ890",
+   "dth": 12,
+   "dur": 95,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#8UPG8LL82",
+   "dth": 17,
+   "dur": 101,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9VCUJQL0",
+   "ath": 18,
+   "d": "#9G22QQ0R2",
+   "dth": 19,
+   "dur": 25,
+   "o": 22,
+   "p": 42,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L0YPP8YG",
+   "ath": 16,
+   "d": "#9G22QQ0R2",
+   "dth": 19,
+   "dur": 28,
+   "o": 23,
+   "p": 52,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9VCUJQL0",
+   "ath": 18,
+   "d": "#8LQCGVLYL",
+   "dth": 16,
+   "dur": 12,
+   "o": 24,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R9CLGPLVU",
+   "ath": 11,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 60,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Alter\"RUSHER\" 1",
@@ -166,12 +342,12 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 0,
+  "stars": 30,
   "tag": "#2RGVRLQ8V"
  },
  "end": "20261215T161816.000Z",
  "opponent": {
-  "destruction": 88.5,
+  "destruction": 96.1,
   "members": [
    {
     "name": "محمد شاكونة",
@@ -235,7 +411,7 @@
    }
   ],
   "name": "ωε я βδ ςιαζнεπ",
-  "stars": 26,
+  "stars": 29,
   "tag": "#GPCJ0R28"
  },
  "start": "20261214T161816.000Z",
