@@ -186,11 +186,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2VCRV0JC9",
+   "ath": 19,
+   "d": "#JVCRQ200",
+   "dth": 19,
+   "dur": 135,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9LCJ8J",
+   "ath": 19,
+   "d": "#900QG99PL",
+   "dth": 19,
+   "dur": 162,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J9LCJ8J",
+   "ath": 19,
+   "d": "#2VCRV0JC9",
+   "dth": 19,
+   "dur": 166,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P889RQJUV",
+   "ath": 19,
+   "d": "#YGYY2LU80",
+   "dth": 18,
+   "dur": 114,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9PJCYQ9",
+   "ath": 18,
+   "d": "#JGGQYRLC",
+   "dth": 19,
+   "dur": 164,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9PJCYQ9",
+   "ath": 18,
+   "d": "#8G9R9QYR",
+   "dth": 19,
+   "dur": 160,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R9LCPR2V",
+   "ath": 18,
+   "d": "#LL98CUGY9",
+   "dth": 17,
+   "dur": 125,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.72,
+  "destruction": 45.72,
   "members": [
    {
     "name": "Eliwood",
@@ -344,12 +421,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 22,
+  "stars": 31,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261215T184628.000Z",
  "opponent": {
-  "destruction": 31.28,
+  "destruction": 47.28,
   "members": [
    {
     "name": "sam86",
@@ -503,7 +580,7 @@
    }
   ],
   "name": "War Legends",
-  "stars": 23,
+  "stars": 35,
   "tag": "#2QLVV2CV8"
  },
  "start": "20261214T184628.000Z",
