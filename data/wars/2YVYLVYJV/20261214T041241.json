@@ -1011,11 +1011,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q2VRLRPC",
+   "ath": 19,
+   "d": "#9LURVU9GP",
+   "dth": 19,
+   "dur": 113,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2VRLRPC",
+   "ath": 19,
+   "d": "#9RUG0LLUJ",
+   "dth": 19,
+   "dur": 159,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RUG0LLUJ",
+   "ath": 19,
+   "d": "#LJ8QVVVJG",
+   "dth": 19,
+   "dur": 96,
+   "o": 95,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RUG0LLUJ",
+   "ath": 19,
+   "d": "#282Y8PYV8",
+   "dth": 19,
+   "dur": 105,
+   "o": 96,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JY889LPQ",
+   "ath": 19,
+   "d": "#LJ8QVVVJG",
+   "dth": 19,
+   "dur": 138,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JY889LPQ",
+   "ath": 19,
+   "d": "#C09V8PP",
+   "dth": 19,
+   "dur": 153,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LURVU9GP",
+   "ath": 19,
+   "d": "#282Y8PYV8",
+   "dth": 19,
+   "dur": 140,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.1,
+  "destruction": 87.5,
   "members": [
    {
     "name": "[AO] MadMax",
@@ -1259,12 +1336,12 @@
    }
   ],
   "name": "AUSTRIA ONE",
-  "stars": 103,
+  "stars": 105,
   "tag": "#2YVYLVYJV"
  },
  "end": "20261216T031241.000Z",
  "opponent": {
-  "destruction": 99.1,
+  "destruction": 100.0,
   "members": [
    {
     "name": "GrÅñd DärkrãÍ",
@@ -1508,7 +1585,7 @@
    }
   ],
   "name": "Perfect Gamer",
-  "stars": 117,
+  "stars": 120,
   "tag": "#2G2L8229V"
  },
  "start": "20261215T031241.000Z",

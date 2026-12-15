@@ -879,11 +879,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J0V9UCU8",
+   "ath": 19,
+   "d": "#8P200JGJ8",
+   "dth": 19,
+   "dur": 100,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J0V9UCU8",
+   "ath": 19,
+   "d": "#992Y8922Q",
+   "dth": 19,
+   "dur": 121,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C8VRGRJC",
+   "ath": 19,
+   "d": "#PUL0UGYLQ",
+   "dth": 19,
+   "dur": 139,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C8VRGRJC",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 34,
+   "o": 84,
+   "p": 32,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPYJLUU0Y",
+   "ath": 19,
+   "d": "#UCC9RV8",
+   "dth": 19,
+   "dur": 111,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPYJLUU0Y",
+   "ath": 19,
+   "d": "#RJY9J00",
+   "dth": 19,
+   "dur": 98,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VRRJJ0CJ",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 164,
+   "o": 87,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VRRJJ0CJ",
+   "ath": 19,
+   "d": "#82PYR82RV",
+   "dth": 17,
+   "dur": 134,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20P99CVLL",
+   "ath": 19,
+   "d": "#LJYG22JRV",
+   "dth": 19,
+   "dur": 129,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.16,
+  "destruction": 100.0,
   "members": [
    {
     "name": "lars",
@@ -1037,12 +1136,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 73,
+  "stars": 75,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261215T192729.000Z",
  "opponent": {
-  "destruction": 98.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "luis soria",
@@ -1196,7 +1295,7 @@
    }
   ],
   "name": "LAS ALEXIAS",
-  "stars": 72,
+  "stars": 75,
   "tag": "#PGLLCCQ2"
  },
  "start": "20261214T192729.000Z",

@@ -296,6 +296,72 @@
    "p": 9,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#G0JC882J0",
+   "ath": 19,
+   "d": "#YJLV9UU9",
+   "dth": 19,
+   "dur": 121,
+   "o": 28,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0JC882J0",
+   "ath": 19,
+   "d": "#GP890LPUJ",
+   "dth": 19,
+   "dur": 80,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9CUGQGCL",
+   "ath": 19,
+   "d": "#YJLV9UU9",
+   "dth": 19,
+   "dur": 85,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9CUGQGCL",
+   "ath": 19,
+   "d": "#8J982QVR8",
+   "dth": 19,
+   "dur": 27,
+   "o": 31,
+   "p": 27,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCQP90RR2",
+   "ath": 19,
+   "d": "#8J982QVR8",
+   "dth": 19,
+   "dur": 30,
+   "o": 32,
+   "p": 28,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCQP90RR2",
+   "ath": 19,
+   "d": "#GP890LPUJ",
+   "dth": 19,
+   "dur": 37,
+   "o": 33,
+   "p": 37,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -369,7 +435,7 @@
  },
  "end": "20261215T194857.000Z",
  "opponent": {
-  "destruction": 87.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "CHOOSE",
@@ -433,7 +499,7 @@
    }
   ],
   "name": "KAMPONG",
-  "stars": 25,
+  "stars": 30,
   "tag": "#2GY9CJG8Y"
  },
  "start": "20261214T194857.000Z",

@@ -1088,11 +1088,187 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8JUGJPQQY",
+   "ath": 19,
+   "d": "#QGL2RQ8JY",
+   "dth": 18,
+   "dur": 74,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQY2Y2RJV",
+   "ath": 18,
+   "d": "#GPLQYPQ8V",
+   "dth": 17,
+   "dur": 100,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#CRGJYJGC",
+   "dth": 17,
+   "dur": 119,
+   "o": 102,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2080R22JY",
+   "ath": 19,
+   "d": "#8VUP2GVQ2",
+   "dth": 18,
+   "dur": 145,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQY2Y2RJV",
+   "ath": 18,
+   "d": "#90PPY2PCJ",
+   "dth": 17,
+   "dur": 108,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2080R22JY",
+   "ath": 19,
+   "d": "#QQQYR9CY9",
+   "dth": 18,
+   "dur": 107,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V02YVP80",
+   "ath": 18,
+   "d": "#GRGVGCJY0",
+   "dth": 18,
+   "dur": 171,
+   "o": 106,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#V02YVP80",
+   "ath": 18,
+   "d": "#989PR92CY",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU9V8UU8C",
+   "ath": 19,
+   "d": "#GRGVGCJY0",
+   "dth": 18,
+   "dur": 152,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#8JUGJPQQY",
+   "dth": 19,
+   "dur": 151,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU9V8UU8C",
+   "ath": 19,
+   "d": "#YQGGL20CC",
+   "dth": 18,
+   "dur": 144,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LURLV9PC",
+   "ath": 16,
+   "d": "#QYYCYJVGC",
+   "dth": 18,
+   "dur": 103,
+   "o": 111,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPP929JV",
+   "ath": 18,
+   "d": "#CRGJYJGC",
+   "dth": 17,
+   "dur": 154,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89QP29JQY",
+   "ath": 18,
+   "d": "#LPP929JV",
+   "dth": 18,
+   "dur": 157,
+   "o": 113,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#89QP29JQY",
+   "ath": 18,
+   "d": "#QQQYR9CY9",
+   "dth": 18,
+   "dur": 143,
+   "o": 114,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPJVPYG8U",
+   "ath": 19,
+   "d": "#QJLVURLGL",
+   "dth": 19,
+   "dur": 131,
+   "o": 115,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.7,
+  "destruction": 100.0,
   "members": [
    {
     "name": "RAJDON",
@@ -1336,12 +1512,12 @@
    }
   ],
   "name": "INDI SKY",
-  "stars": 110,
+  "stars": 120,
   "tag": "#9GUVUJ9J"
  },
  "end": "20261216T110232.000Z",
  "opponent": {
-  "destruction": 95.95,
+  "destruction": 100.0,
   "members": [
    {
     "name": "永遠Rakkun",
@@ -1585,7 +1761,7 @@
    }
   ],
   "name": "MERAH PUTIH",
-  "stars": 113,
+  "stars": 120,
   "tag": "#8L9LJLJ"
  },
  "start": "20261215T110232.000Z",

@@ -725,11 +725,110 @@
    "p": 68,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#VQR2Q9L",
+   "ath": 15,
+   "d": "#R8YVCCLP9",
+   "dth": 10,
+   "dur": 63,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VQR2Q9L",
+   "ath": 15,
+   "d": "#YV9R02P89",
+   "dth": 19,
+   "dur": 20,
+   "o": 68,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QGLPCL08Q",
+   "ath": 19,
+   "d": "#GJVPRJPR8",
+   "dth": 14,
+   "dur": 84,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#J9PJCYQ9",
+   "dth": 18,
+   "dur": 98,
+   "o": 70,
+   "p": 89,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9VRR8UUUR",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 109,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VRR8UUUR",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 87,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0YYCYRG8",
+   "ath": 19,
+   "d": "#J9PJCYQ9",
+   "dth": 18,
+   "dur": 132,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JGGQYRLC",
+   "ath": 19,
+   "d": "#QQLRQ8U2R",
+   "dth": 18,
+   "dur": 115,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0YYCYRG8",
+   "ath": 19,
+   "d": "#RY2JYJJG",
+   "dth": 19,
+   "dur": 14,
+   "o": 75,
+   "p": 62,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.6,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Eliwood",
@@ -883,7 +982,7 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 67,
+  "stars": 75,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261215T184628.000Z",
