@@ -967,11 +967,121 @@
    "p": 52,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G00RYCJG",
+   "ath": 19,
+   "d": "#JJ829GRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 89,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G00RYCJG",
+   "ath": 19,
+   "d": "#2P0LR88",
+   "dth": 19,
+   "dur": 180,
+   "o": 90,
+   "p": 91,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QVYJ9C0U9",
+   "ath": 19,
+   "d": "#20U2JCQQ2",
+   "dth": 19,
+   "dur": 102,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P0LR88",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 151,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UUU2UY99",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 82,
+   "o": 93,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#UUU2UY99",
+   "ath": 19,
+   "d": "#98GV90GCV",
+   "dth": 19,
+   "dur": 103,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P0LR88",
+   "ath": 19,
+   "d": "#8LJ088U0V",
+   "dth": 19,
+   "dur": 168,
+   "o": 95,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJV8UUGRJ",
+   "ath": 19,
+   "d": "#LYYY8QLQ",
+   "dth": 19,
+   "dur": 166,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJV8UUGRJ",
+   "ath": 19,
+   "d": "#QL8Q22CGV",
+   "dth": 19,
+   "dur": 92,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLVU9U2UG",
+   "ath": 19,
+   "d": "#98GV90GCV",
+   "dth": 19,
+   "dur": 149,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 76.0,
+  "destruction": 83.375,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1215,12 +1325,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 87,
+  "stars": 95,
   "tag": "#2LCGGC22L"
  },
  "end": "20261215T210620.000Z",
  "opponent": {
-  "destruction": 99.875,
+  "destruction": 100.0,
   "members": [
    {
     "name": "OCM",
@@ -1464,7 +1574,7 @@
    }
   ],
   "name": "Furia Española",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2LLL228"
  },
  "start": "20261214T210620.000Z",

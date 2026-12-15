@@ -527,11 +527,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8R9LCPR2V",
+   "ath": 18,
+   "d": "#P2GCUGGJP",
+   "dth": 17,
+   "dur": 87,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGUVCGL2",
+   "ath": 17,
+   "d": "#9P9RJLCYP",
+   "dth": 18,
+   "dur": 71,
+   "o": 50,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RR8U80YC",
+   "ath": 19,
+   "d": "#YV9R02P89",
+   "dth": 19,
+   "dur": 111,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 76.6,
+  "destruction": 87.4,
   "members": [
    {
     "name": "Eliwood",
@@ -685,7 +718,7 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 52,
+  "stars": 59,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261215T184628.000Z",

@@ -835,6 +835,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CV9LC02",
+   "ath": 19,
+   "d": "#J00CPCJ",
+   "dth": 19,
+   "dur": 131,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PR98V9YPQ",
+   "ath": 19,
+   "d": "#L9JL2P8LL",
+   "dth": 19,
+   "dur": 109,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR98V9YPQ",
+   "ath": 19,
+   "d": "#GY28YLCVP",
+   "dth": 19,
+   "dur": 124,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1028,7 +1061,7 @@
  },
  "end": "20261215T182341.000Z",
  "opponent": {
-  "destruction": 99.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "neiltownwar",
@@ -1212,7 +1245,7 @@
    }
   ],
   "name": "Gold Bush",
-  "stars": 88,
+  "stars": 90,
   "tag": "#PCG2Y0UL"
  },
  "start": "20261214T182341.000Z",

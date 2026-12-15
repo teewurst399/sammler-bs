@@ -384,11 +384,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QV0C0QY2U",
+   "ath": 19,
+   "d": "#9QUUY2P8L",
+   "dth": 18,
+   "dur": 129,
+   "o": 36,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2PYC2J2U",
+   "ath": 13,
+   "d": "#GCYL0URJ2",
+   "dth": 12,
+   "dur": 88,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2PYC2J2U",
+   "ath": 13,
+   "d": "#8LC22V8V0",
+   "dth": 14,
+   "dur": 89,
+   "o": 38,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GLR8YRUYU",
+   "ath": 17,
+   "d": "#GRVCGVLYQ",
+   "dth": 17,
+   "dur": 131,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLR8YRUYU",
+   "ath": 17,
+   "d": "#9QUUY2P8L",
+   "dth": 18,
+   "dur": 151,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 77.2,
+  "destruction": 90.55,
   "members": [
    {
     "name": "janaiss",
@@ -512,7 +567,7 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 45,
+  "stars": 54,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261215T224417.000Z",

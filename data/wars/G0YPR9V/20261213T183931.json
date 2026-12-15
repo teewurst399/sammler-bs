@@ -846,6 +846,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PR20JLYJR",
+   "ath": 19,
+   "d": "#YV9YYUCYQ",
+   "dth": 19,
+   "dur": 13,
+   "o": 78,
+   "p": 20,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PR20JLYJR",
+   "ath": 19,
+   "d": "#90RC98LC",
+   "dth": 19,
+   "dur": 21,
+   "o": 79,
+   "p": 36,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9CY9JYC09",
+   "ath": 19,
+   "d": "#YV9YYUCYQ",
+   "dth": 19,
+   "dur": 65,
+   "o": 80,
+   "p": 52,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9CY9JYC09",
+   "ath": 19,
+   "d": "#90RC98LC",
+   "dth": 19,
+   "dur": 98,
+   "o": 81,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2U9J0JVQ8",
+   "ath": 17,
+   "d": "#LRCPR09Q9",
+   "dth": 17,
+   "dur": 180,
+   "o": 82,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGV2U0922",
+   "ath": 19,
+   "d": "#LRCPR09Q9",
+   "dth": 17,
+   "dur": 132,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GVQ92QCC",
+   "ath": 19,
+   "d": "#8CG99Q8QR",
+   "dth": 16,
+   "dur": 105,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20RVU9RCY",
+   "ath": 17,
+   "d": "#YRGJLV9VC",
+   "dth": 16,
+   "dur": 122,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1039,7 +1127,7 @@
  },
  "end": "20261215T173931.000Z",
  "opponent": {
-  "destruction": 86.666664,
+  "destruction": 96.666664,
   "members": [
    {
     "name": "BARIŞ",
@@ -1223,7 +1311,7 @@
    }
   ],
   "name": "Usta Klan",
-  "stars": 78,
+  "stars": 87,
   "tag": "#2QGP02YVY"
  },
  "start": "20261214T173931.000Z",
