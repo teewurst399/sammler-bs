@@ -769,6 +769,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PURR8Q2YC",
+   "ath": 19,
+   "d": "#QLPP2LPQG",
+   "dth": 19,
+   "dur": 130,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PURR8Q2YC",
+   "ath": 19,
+   "d": "#QVC2PLL8",
+   "dth": 19,
+   "dur": 144,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1052,7 +1074,7 @@
  },
  "end": "20261215T200932.000Z",
  "opponent": {
-  "destruction": 77.422226,
+  "destruction": 81.86667,
   "members": [
    {
     "name": "Profouned",
@@ -1326,7 +1348,7 @@
    }
   ],
   "name": "A.R.M.E.",
-  "stars": 103,
+  "stars": 109,
   "tag": "#R02J99U"
  },
  "start": "20261214T200932.000Z",

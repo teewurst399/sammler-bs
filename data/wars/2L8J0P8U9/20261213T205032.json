@@ -670,11 +670,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#C0V2R20L",
+   "ath": 19,
+   "d": "#P82RCV9C2",
+   "dth": 19,
+   "dur": 119,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2992299Q",
+   "ath": 19,
+   "d": "#9UR899GCL",
+   "dth": 19,
+   "dur": 105,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPU0YR8UJ",
+   "ath": 19,
+   "d": "#8JLUYG2GV",
+   "dth": 19,
+   "dur": 159,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C0V2R20L",
+   "ath": 19,
+   "d": "#UYRVVR29",
+   "dth": 19,
+   "dur": 124,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPU0YR8UJ",
+   "ath": 19,
+   "d": "#2VJG2LJP8",
+   "dth": 19,
+   "dur": 168,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9G80VPR8J",
+   "ath": 19,
+   "d": "#LCCGGYCL2",
+   "dth": 19,
+   "dur": 159,
+   "o": 67,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPC9Y88JC",
+   "ath": 19,
+   "d": "#2Y0JL0ULP",
+   "dth": 19,
+   "dur": 158,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.88889,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Murod",
@@ -948,12 +1025,12 @@
    }
   ],
   "name": "UZBEKISTAN",
-  "stars": 68,
+  "stars": 81,
   "tag": "#2L8J0P8U9"
  },
  "end": "20261215T195032.000Z",
  "opponent": {
-  "destruction": 55.133335,
+  "destruction": 58.933334,
   "members": [
    {
     "name": "morteza",
@@ -1227,7 +1304,7 @@
    }
   ],
   "name": "sahar",
-  "stars": 72,
+  "stars": 76,
   "tag": "#202PU82QP"
  },
  "start": "20261214T195032.000Z",

@@ -120,11 +120,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GC2CLUJ0U",
+   "ath": 12,
+   "d": "#R2Q809Y9Y",
+   "dth": 18,
+   "dur": 95,
+   "o": 12,
+   "p": 82,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GLQL0VY2C",
+   "ath": 19,
+   "d": "#2PCQQ8YGL",
+   "dth": 18,
+   "dur": 115,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRY9UCYPG",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 81,
+   "o": 14,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJPPQUCYL",
+   "ath": 15,
+   "d": "#R2Q809Y9Y",
+   "dth": 18,
+   "dur": 77,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 73.333336,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Grand Champion",
@@ -218,12 +262,12 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 33,
+  "stars": 36,
   "tag": "#2RLULP90R"
  },
  "end": "20261216T015404.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.0,
   "members": [
    {
     "name": "Penchu",
@@ -317,7 +361,7 @@
    }
   ],
   "name": "TP Vinh",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2LQ0C22Q2"
  },
  "start": "20261215T015404.000Z",

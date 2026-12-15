@@ -208,11 +208,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LYJUQL9GJ",
+   "ath": 16,
+   "d": "#2VJU0UR2V",
+   "dth": 15,
+   "dur": 119,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJUQL9GJ",
+   "ath": 16,
+   "d": "#YV00VJUJV",
+   "dth": 15,
+   "dur": 89,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0UCG99UY",
+   "ath": 19,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VJU0UR2V",
+   "ath": 15,
+   "d": "#LYJUQL9GJ",
+   "dth": 16,
+   "dur": 143,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VJU0UR2V",
+   "ath": 15,
+   "d": "#228QQGR0G",
+   "dth": 17,
+   "dur": 143,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0UCG99UY",
+   "ath": 19,
+   "d": "#LJ8PPGUC",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8YCGPCL",
+   "ath": 19,
+   "d": "#28YGPV99Y",
+   "dth": 18,
+   "dur": 145,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.32,
+  "destruction": 38.92,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -366,12 +443,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 20,
+  "stars": 27,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261215T232249.000Z",
  "opponent": {
-  "destruction": 35.68,
+  "destruction": 47.44,
   "members": [
    {
     "name": "Dr.Muelitas",
@@ -525,7 +602,7 @@
    }
   ],
   "name": "LOS_INMORTALES",
-  "stars": 25,
+  "stars": 33,
   "tag": "#2PGPRGRLG"
  },
  "start": "20261214T232249.000Z",
