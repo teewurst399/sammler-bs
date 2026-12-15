@@ -681,11 +681,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PJGCRV80Y",
+   "ath": 19,
+   "d": "#G29PJQPRC",
+   "dth": 18,
+   "dur": 107,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJGCRV80Y",
+   "ath": 19,
+   "d": "#YV9YYUCYQ",
+   "dth": 19,
+   "dur": 56,
+   "o": 64,
+   "p": 53,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RVVLRVLC",
+   "ath": 19,
+   "d": "#GLYURP02P",
+   "dth": 19,
+   "dur": 160,
+   "o": 65,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RVVLRVLC",
+   "ath": 19,
+   "d": "#22P90Y0Q9",
+   "dth": 19,
+   "dur": 161,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RL200CQ",
+   "ath": 18,
+   "d": "#YL0G2R0L",
+   "dth": 18,
+   "dur": 142,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9CGJGULV",
+   "ath": 19,
+   "d": "#YLC8UP29C",
+   "dth": 19,
+   "dur": 180,
+   "o": 68,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U99P90GJ",
+   "ath": 19,
+   "d": "#PR20JLYJR",
+   "dth": 19,
+   "dur": 92,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U99P90GJ",
+   "ath": 19,
+   "d": "#YLC8UP29C",
+   "dth": 19,
+   "dur": 91,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9CGJGULV",
+   "ath": 19,
+   "d": "#GLYURP02P",
+   "dth": 19,
+   "dur": 106,
+   "o": 71,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLYURP02P",
+   "ath": 19,
+   "d": "#YV9YYUCYQ",
+   "dth": 19,
+   "dur": 14,
+   "o": 72,
+   "p": 53,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GLYURP02P",
+   "ath": 19,
+   "d": "#90RC98LC",
+   "dth": 19,
+   "dur": 16,
+   "o": 73,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#88RJGVJR8",
+   "ath": 18,
+   "d": "#C0Y0JP0C",
+   "dth": 13,
+   "dur": 103,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.86667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MoKawa",
@@ -869,12 +1001,12 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 88,
+  "stars": 90,
   "tag": "#G0YPR9V"
  },
  "end": "20261215T173931.000Z",
  "opponent": {
-  "destruction": 66.166664,
+  "destruction": 82.833336,
   "members": [
    {
     "name": "BARIŞ",
@@ -1058,7 +1190,7 @@
    }
   ],
   "name": "Usta Klan",
-  "stars": 59,
+  "stars": 74,
   "tag": "#2QGP02YVY"
  },
  "start": "20261214T173931.000Z",

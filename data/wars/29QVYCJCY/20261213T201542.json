@@ -230,11 +230,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LUCLG0GP",
+   "ath": 19,
+   "d": "#CUGLUL9Q",
+   "dth": 19,
+   "dur": 132,
+   "o": 22,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P8VU89V0",
+   "ath": 19,
+   "d": "#Y0P0GVQ00",
+   "dth": 19,
+   "dur": 141,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8VU89V0",
+   "ath": 19,
+   "d": "#Y9J0ULV8V",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.733334,
+  "destruction": 49.733334,
   "members": [
    {
     "name": "Henrik",
@@ -328,7 +361,7 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 13,
+  "stars": 19,
   "tag": "#29QVYCJCY"
  },
  "end": "20261215T191542.000Z",

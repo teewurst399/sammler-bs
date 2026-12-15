@@ -219,11 +219,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R0JRCPPPV",
+   "ath": 16,
+   "d": "#PJLCLUV0J",
+   "dth": 16,
+   "dur": 112,
+   "o": 21,
+   "p": 60,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RYJVGCJG",
+   "ath": 17,
+   "d": "#QU99RP2VP",
+   "dth": 17,
+   "dur": 102,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RP0JL0L",
+   "ath": 17,
+   "d": "#2RULVV2JP",
+   "dth": 16,
+   "dur": 149,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L99PJRYG2",
+   "ath": 17,
+   "d": "#Q9088VPRJ",
+   "dth": 17,
+   "dur": 105,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L99PJRYG2",
+   "ath": 17,
+   "d": "#2RP0JL0L",
+   "dth": 17,
+   "dur": 91,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29Q20Y80P",
+   "ath": 13,
+   "d": "#R0JRCPPPV",
+   "dth": 16,
+   "dur": 180,
+   "o": 26,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PR0R0C0U",
+   "ath": 18,
+   "d": "#QG0UQV8Q2",
+   "dth": 16,
+   "dur": 93,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29Q20Y80P",
+   "ath": 13,
+   "d": "#82LLRY0U8",
+   "dth": 16,
+   "dur": 137,
+   "o": 28,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PR0R0C0U",
+   "ath": 18,
+   "d": "#YP0RL99L0",
+   "dth": 16,
+   "dur": 108,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 66.13333,
+  "destruction": 83.46667,
   "members": [
    {
     "name": "Catler00",
@@ -317,12 +416,12 @@
    }
   ],
   "name": "DUNE",
-  "stars": 27,
+  "stars": 35,
   "tag": "#2RRV92JL0"
  },
  "end": "20261215T172802.000Z",
  "opponent": {
-  "destruction": 53.333332,
+  "destruction": 91.26667,
   "members": [
    {
     "name": "Lvl. 99 ACE⚔️",
@@ -416,7 +515,7 @@
    }
   ],
   "name": "KAPOPORT",
-  "stars": 24,
+  "stars": 40,
   "tag": "#2CJ0Q0CPL"
  },
  "start": "20261214T172802.000Z",

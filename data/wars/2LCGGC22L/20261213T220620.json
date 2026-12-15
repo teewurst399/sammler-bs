@@ -824,11 +824,110 @@
    "p": 89,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#LCLG8P020",
+   "ath": 19,
+   "d": "#QJV8UUGRJ",
+   "dth": 19,
+   "dur": 137,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG0JJ9U",
+   "ath": 19,
+   "d": "#LJ9VRPRC",
+   "dth": 19,
+   "dur": 148,
+   "o": 77,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0L9Q8P0P",
+   "ath": 19,
+   "d": "#QGYGVR",
+   "dth": 19,
+   "dur": 139,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRUU9QGU",
+   "ath": 19,
+   "d": "#8YYUV0RQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRUU9QGU",
+   "ath": 19,
+   "d": "#8RGVYPG2",
+   "dth": 19,
+   "dur": 156,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0JV98YR",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 165,
+   "o": 81,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0JV98YR",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 171,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V9GQYUCJ",
+   "ath": 19,
+   "d": "#GP0V88GL",
+   "dth": 19,
+   "dur": 180,
+   "o": 83,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#V9GQYUCJ",
+   "ath": 19,
+   "d": "#800VPPPG",
+   "dth": 19,
+   "dur": 176,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 59.2,
+  "destruction": 73.275,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1072,12 +1171,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 68,
+  "stars": 84,
   "tag": "#2LCGGC22L"
  },
  "end": "20261215T210620.000Z",
  "opponent": {
-  "destruction": 97.325,
+  "destruction": 99.825,
   "members": [
    {
     "name": "OCM",
@@ -1321,7 +1420,7 @@
    }
   ],
   "name": "Furia Española",
-  "stars": 116,
+  "stars": 119,
   "tag": "#2LLL228"
  },
  "start": "20261214T210620.000Z",

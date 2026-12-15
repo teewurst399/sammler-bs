@@ -142,6 +142,83 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L2Y9LP0CQ",
+   "ath": 19,
+   "d": "#QV0C0QY2U",
+   "dth": 19,
+   "dur": 78,
+   "o": 14,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2Y9LP0CQ",
+   "ath": 19,
+   "d": "#Y8PG0LRG",
+   "dth": 19,
+   "dur": 175,
+   "o": 15,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#82RJCYGQV",
+   "ath": 16,
+   "d": "#L00PQCGP8",
+   "dth": 16,
+   "dur": 66,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJYUQUJVP",
+   "ath": 17,
+   "d": "#GLR8YRUYU",
+   "dth": 17,
+   "dur": 98,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82RJCYGQV",
+   "ath": 16,
+   "d": "#QPCRUV0RJ",
+   "dth": 16,
+   "dur": 95,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJYUQUJVP",
+   "ath": 17,
+   "d": "#8CJGJY29",
+   "dth": 17,
+   "dur": 137,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQJJUPJYU",
+   "ath": 17,
+   "d": "#JQQR8G0G",
+   "dth": 19,
+   "dur": 86,
+   "o": 20,
+   "p": 45,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -275,7 +352,7 @@
  },
  "end": "20261215T224417.000Z",
  "opponent": {
-  "destruction": 29.85,
+  "destruction": 56.65,
   "members": [
    {
     "name": "aep mantan pope",
@@ -399,7 +476,7 @@
    }
   ],
   "name": "46*SQUAD",
-  "stars": 16,
+  "stars": 32,
   "tag": "#L292QP98"
  },
  "start": "20261214T224417.000Z",
