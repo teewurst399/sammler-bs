@@ -1220,6 +1220,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PJVVCQ8Q0",
+   "ath": 19,
+   "d": "#2G0UQRGJQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 112,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJ9JC2P",
+   "ath": 19,
+   "d": "#20LCQQ9LY",
+   "dth": 19,
+   "dur": 124,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJ9JC2P",
+   "ath": 19,
+   "d": "#PQQY80RLC",
+   "dth": 19,
+   "dur": 154,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CC0PC200",
+   "ath": 19,
+   "d": "#2G0UQRGJQ",
+   "dth": 19,
+   "dur": 171,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U80R2VLL",
+   "ath": 19,
+   "d": "#8PYQCYULU",
+   "dth": 19,
+   "dur": 90,
+   "o": 116,
+   "p": 84,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QYCVRL20J",
+   "ath": 19,
+   "d": "#2PRGP8VU",
+   "dth": 19,
+   "dur": 169,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYCVRL20J",
+   "ath": 19,
+   "d": "#LCYLR980G",
+   "dth": 19,
+   "dur": 180,
+   "o": 118,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1503,7 +1580,7 @@
  },
  "end": "20261215T200842.000Z",
  "opponent": {
-  "destruction": 95.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ACH FLETU",
@@ -1777,7 +1854,7 @@
    }
   ],
   "name": "Armia Chrystusa",
-  "stars": 128,
+  "stars": 135,
   "tag": "#PG8C0PJV"
  },
  "start": "20261214T200842.000Z",

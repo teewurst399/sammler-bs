@@ -362,11 +362,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2J8QR0RP9",
+   "ath": 16,
+   "d": "#8GCUJQ9Q",
+   "dth": 16,
+   "dur": 92,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J8QR0RP9",
+   "ath": 16,
+   "d": "#82LLRY0U8",
+   "dth": 16,
+   "dur": 106,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RULVV2JP",
+   "ath": 16,
+   "d": "#R0JRCPPPV",
+   "dth": 16,
+   "dur": 144,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRU89J02",
+   "ath": 18,
+   "d": "#8PRRGG8LJ",
+   "dth": 19,
+   "dur": 176,
+   "o": 37,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QRU89J02",
+   "ath": 18,
+   "d": "#8PR0R0C0U",
+   "dth": 18,
+   "dur": 168,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGC2UJUGG",
+   "ath": 17,
+   "d": "#8PRRGG8LJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 39,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.0,
+  "destruction": 99.666664,
   "members": [
    {
     "name": "Catler00",
@@ -460,12 +526,12 @@
    }
   ],
   "name": "DUNE",
-  "stars": 41,
+  "stars": 44,
   "tag": "#2RRV92JL0"
  },
  "end": "20261215T172802.000Z",
  "opponent": {
-  "destruction": 91.26667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Lvl. 99 ACE⚔️",
@@ -559,7 +625,7 @@
    }
   ],
   "name": "KAPOPORT",
-  "stars": 40,
+  "stars": 45,
   "tag": "#2CJ0Q0CPL"
  },
  "start": "20261214T172802.000Z",

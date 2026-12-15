@@ -307,11 +307,88 @@
    "p": 74,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#228PC0CCP",
+   "ath": 19,
+   "d": "#JL9PRRLY",
+   "dth": 19,
+   "dur": 128,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CUGLUL9Q",
+   "ath": 19,
+   "d": "#J8LGU2QP",
+   "dth": 18,
+   "dur": 171,
+   "o": 30,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#228PC0CCP",
+   "ath": 19,
+   "d": "#J8LGU2QP",
+   "dth": 18,
+   "dur": 118,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CUGLUL9Q",
+   "ath": 19,
+   "d": "#LUCLG0GP",
+   "dth": 19,
+   "dur": 172,
+   "o": 32,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LLUU0YCJ",
+   "ath": 19,
+   "d": "#UVJLUG8Y",
+   "dth": 19,
+   "dur": 35,
+   "o": 33,
+   "p": 35,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LLUU0YCJ",
+   "ath": 19,
+   "d": "#2C9GYVP9",
+   "dth": 19,
+   "dur": 37,
+   "o": 34,
+   "p": 54,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8LGU2QP",
+   "ath": 18,
+   "d": "#PV2VLR2R9",
+   "dth": 18,
+   "dur": 146,
+   "o": 35,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 59.6,
+  "destruction": 65.13333,
   "members": [
    {
     "name": "Henrik",
@@ -405,12 +482,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 23,
+  "stars": 25,
   "tag": "#29QVYCJCY"
  },
  "end": "20261215T191542.000Z",
  "opponent": {
-  "destruction": 86.666664,
+  "destruction": 100.0,
   "members": [
    {
     "name": "19/5/2024",
@@ -504,7 +581,7 @@
    }
   ],
   "name": "سيد الاحزان",
-  "stars": 39,
+  "stars": 45,
   "tag": "#LGJQVVCJ"
  },
  "start": "20261214T191542.000Z",
