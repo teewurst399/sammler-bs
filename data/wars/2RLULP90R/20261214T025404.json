@@ -274,6 +274,72 @@
    "p": 27,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#R9RGVUV2U",
+   "ath": 18,
+   "d": "#GCRY9CJ99",
+   "dth": 19,
+   "dur": 84,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9RGVUV2U",
+   "ath": 18,
+   "d": "#LU2Q29Q2P",
+   "dth": 19,
+   "dur": 125,
+   "o": 27,
+   "p": 81,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2LY8QGQY",
+   "ath": 18,
+   "d": "#LU2Q29Q2P",
+   "dth": 19,
+   "dur": 159,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2LY8QGQY",
+   "ath": 18,
+   "d": "#8JRRUGGGU",
+   "dth": 18,
+   "dur": 89,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2Q809Y9Y",
+   "ath": 18,
+   "d": "#GC2CLUJ0U",
+   "dth": 12,
+   "dur": 53,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R982CVVLL",
+   "ath": 18,
+   "d": "#Q82UJJUGG",
+   "dth": 19,
+   "dur": 123,
+   "o": 31,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -377,7 +443,7 @@
  },
  "end": "20261216T015404.000Z",
  "opponent": {
-  "destruction": 25.333334,
+  "destruction": 58.0,
   "members": [
    {
     "name": "Penchu",
@@ -471,7 +537,7 @@
    }
   ],
   "name": "TP Vinh",
-  "stars": 11,
+  "stars": 25,
   "tag": "#2LQ0C22Q2"
  },
  "start": "20261215T015404.000Z",
