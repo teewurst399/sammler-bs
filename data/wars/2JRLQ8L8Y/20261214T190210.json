@@ -219,11 +219,33 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GGPQPVR",
+   "ath": 19,
+   "d": "#G8JL8R8Q",
+   "dth": 19,
+   "dur": 80,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QGV000LL",
+   "ath": 19,
+   "d": "#YRUQVV0L",
+   "dth": 19,
+   "dur": 138,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "MoroceanDragon",
@@ -347,7 +369,7 @@
    }
   ],
   "name": "The Silent Paws",
-  "stars": 18,
+  "stars": 24,
   "tag": "#2JRLQ8L8Y"
  },
  "end": "20261216T180210.000Z",

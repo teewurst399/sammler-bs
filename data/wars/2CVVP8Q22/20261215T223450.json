@@ -1,0 +1,94 @@
+{
+ "attacks": [
+  {
+   "a": "#L2JPCJ9Q",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 165,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRL0J2R0C",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 148,
+   "o": 2,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#L2JPCJ9Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#LRL0J2R0C",
+   "dth": 19,
+   "dur": 149,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 95.0,
+  "members": [
+   {
+    "name": "2L4S T,",
+    "pos": 2,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 1,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   }
+  ],
+  "name": "TNeverCA",
+  "stars": 4,
+  "tag": "#2CVVP8Q22"
+ },
+ "end": "20261215T225450.000Z",
+ "opponent": {
+  "destruction": 85.0,
+  "members": [
+   {
+    "name": "al",
+    "pos": 1,
+    "tag": "#L2JPCJ9Q",
+    "th": 19
+   },
+   {
+    "name": "Storm",
+    "pos": 2,
+    "tag": "#LRL0J2R0C",
+    "th": 19
+   }
+  ],
+  "name": "Clash Afterdark",
+  "stars": 5,
+  "tag": "#2YJJ00902"
+ },
+ "start": "20261215T223950.000Z",
+ "state": "warEnded",
+ "teamSize": 2,
+ "type": "krieg"
+}
