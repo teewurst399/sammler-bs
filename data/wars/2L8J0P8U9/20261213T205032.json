@@ -1066,11 +1066,198 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2JJ8JRQRU",
+   "ath": 19,
+   "d": "#QQPJ8JC8J",
+   "dth": 19,
+   "dur": 163,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCYL2UQ2C",
+   "ath": 19,
+   "d": "#82YQ2UUY2",
+   "dth": 18,
+   "dur": 122,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJYVG09UQ",
+   "ath": 19,
+   "d": "#Q2V2YCYQ9",
+   "dth": 19,
+   "dur": 134,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCYL2UQ2C",
+   "ath": 19,
+   "d": "#GJ0P082C0",
+   "dth": 17,
+   "dur": 123,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YVGVRGJPP",
+   "ath": 19,
+   "d": "#28U0LVG",
+   "dth": 19,
+   "dur": 156,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YVGVRGJPP",
+   "ath": 19,
+   "d": "#9Y0VL2LCC",
+   "dth": 19,
+   "dur": 180,
+   "o": 103,
+   "p": 97,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QUYLV2090",
+   "ath": 19,
+   "d": "#GPJULJUQ9",
+   "dth": 19,
+   "dur": 119,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RLGU8V8R",
+   "ath": 19,
+   "d": "#LUY2VQ2LC",
+   "dth": 19,
+   "dur": 140,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUYLV2090",
+   "ath": 19,
+   "d": "#2PULU9Y9P",
+   "dth": 19,
+   "dur": 168,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CU0QCRJJ",
+   "ath": 19,
+   "d": "#QJCUQGQRL",
+   "dth": 19,
+   "dur": 154,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y0JL0ULP",
+   "ath": 19,
+   "d": "#Q99VQC0LP",
+   "dth": 18,
+   "dur": 80,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90PYGG0UV",
+   "ath": 19,
+   "d": "#9Y0VL2LCC",
+   "dth": 19,
+   "dur": 148,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP8VVUJ0R",
+   "ath": 19,
+   "d": "#QQP29QPQQ",
+   "dth": 17,
+   "dur": 88,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90PYGG0UV",
+   "ath": 19,
+   "d": "#2929P8299",
+   "dth": 19,
+   "dur": 144,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UYRVVR29",
+   "ath": 19,
+   "d": "#8Y990VJGP",
+   "dth": 19,
+   "dur": 101,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y0JL0ULP",
+   "ath": 19,
+   "d": "#QRYYJ2GJL",
+   "dth": 19,
+   "dur": 90,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8YY0C8V",
+   "ath": 19,
+   "d": "#QCYL2UQ2C",
+   "dth": 19,
+   "dur": 163,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.888885,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Murod",
@@ -1344,12 +1531,12 @@
    }
   ],
   "name": "UZBEKISTAN",
-  "stars": 120,
+  "stars": 135,
   "tag": "#2L8J0P8U9"
  },
  "end": "20261215T195032.000Z",
  "opponent": {
-  "destruction": 85.64445,
+  "destruction": 100.0,
   "members": [
    {
     "name": "morteza",
@@ -1623,7 +1810,7 @@
    }
   ],
   "name": "sahar",
-  "stars": 114,
+  "stars": 135,
   "tag": "#202PU82QP"
  },
  "start": "20261214T195032.000Z",

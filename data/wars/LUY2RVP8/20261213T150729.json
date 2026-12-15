@@ -1363,6 +1363,50 @@
    "p": 90,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#292PVLJ9R",
+   "ath": 19,
+   "d": "#9J9RGJU0",
+   "dth": 19,
+   "dur": 83,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82RUP2QCJ",
+   "ath": 16,
+   "d": "#QLQ8VJLP9",
+   "dth": 19,
+   "dur": 152,
+   "o": 126,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PRYU009",
+   "ath": 19,
+   "d": "#QLQ8VJLP9",
+   "dth": 19,
+   "dur": 161,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PRYU009",
+   "ath": 19,
+   "d": "#8QL89PQ82",
+   "dth": 19,
+   "dur": 130,
+   "o": 128,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1616,7 +1660,7 @@
  },
  "end": "20261215T140729.000Z",
  "opponent": {
-  "destruction": 99.925,
+  "destruction": 100.0,
   "members": [
    {
     "name": "AL MUJEB",
@@ -1860,7 +1904,7 @@
    }
   ],
   "name": "Tuban Id",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2G2R2QP2"
  },
  "start": "20261214T140729.000Z",

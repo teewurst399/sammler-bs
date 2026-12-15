@@ -219,11 +219,176 @@
    "p": 45,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#GVYC0Y9Q",
+   "ath": 16,
+   "d": "#GUGVVQ28P",
+   "dth": 15,
+   "dur": 85,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVYC0Y9Q",
+   "ath": 16,
+   "d": "#9QYL8CLP",
+   "dth": 14,
+   "dur": 81,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L00PQCGP8",
+   "ath": 16,
+   "d": "#8RRRR9GJY",
+   "dth": 16,
+   "dur": 135,
+   "o": 23,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L00PQCGP8",
+   "ath": 16,
+   "d": "#PG9CVGCU2",
+   "dth": 17,
+   "dur": 101,
+   "o": 24,
+   "p": 55,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QPCRUV0RJ",
+   "ath": 16,
+   "d": "#GVYC0Y9Q",
+   "dth": 16,
+   "dur": 161,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGPGGCC9V",
+   "ath": 13,
+   "d": "#GJ0CJYGPU",
+   "dth": 13,
+   "dur": 91,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGPGGCC9V",
+   "ath": 13,
+   "d": "#2YQJG8YR8",
+   "dth": 14,
+   "dur": 81,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CUV80QVP",
+   "ath": 19,
+   "d": "#82PL2Y8LP",
+   "dth": 19,
+   "dur": 103,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPCRUV0RJ",
+   "ath": 16,
+   "d": "#PG9CVGCU2",
+   "dth": 17,
+   "dur": 145,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20CCQCYRG",
+   "ath": 19,
+   "d": "#L2Y9LP0CQ",
+   "dth": 19,
+   "dur": 101,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CUV80QVP",
+   "ath": 19,
+   "d": "#Q88PRQRJ",
+   "dth": 19,
+   "dur": 111,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUGVVQ28P",
+   "ath": 15,
+   "d": "#GCLJVCGJ9",
+   "dth": 13,
+   "dur": 141,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PG9CVGCU2",
+   "ath": 17,
+   "d": "#8Y0YPPRQG",
+   "dth": 14,
+   "dur": 109,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUGVVQ28P",
+   "ath": 15,
+   "d": "#GQRCUVCQJ",
+   "dth": 13,
+   "dur": 118,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PG9CVGCU2",
+   "ath": 17,
+   "d": "#QGPGGCC9V",
+   "dth": 13,
+   "dur": 120,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 29.25,
+  "destruction": 77.2,
   "members": [
    {
     "name": "janaiss",
@@ -347,12 +512,12 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 16,
+  "stars": 45,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261215T224417.000Z",
  "opponent": {
-  "destruction": 56.65,
+  "destruction": 76.65,
   "members": [
    {
     "name": "aep mantan pope",
@@ -476,7 +641,7 @@
    }
   ],
   "name": "46*SQUAD",
-  "stars": 32,
+  "stars": 44,
   "tag": "#L292QP98"
  },
  "start": "20261214T224417.000Z",

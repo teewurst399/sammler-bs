@@ -923,11 +923,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R2Q8UU9U",
+   "ath": 19,
+   "d": "#JJ829GRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 85,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8YYUV0RQ",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 180,
+   "o": 86,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVYJ9C0U9",
+   "ath": 19,
+   "d": "#UUQYU8U8",
+   "dth": 17,
+   "dur": 88,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20U2JCQQ2",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 96,
+   "o": 88,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 73.275,
+  "destruction": 76.0,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1171,12 +1215,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 84,
+  "stars": 87,
   "tag": "#2LCGGC22L"
  },
  "end": "20261215T210620.000Z",
  "opponent": {
-  "destruction": 99.825,
+  "destruction": 99.875,
   "members": [
    {
     "name": "OCM",
