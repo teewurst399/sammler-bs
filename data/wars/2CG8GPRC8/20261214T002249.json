@@ -21,11 +21,198 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2R00CL9G2",
+   "ath": 19,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 80,
+   "o": 3,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20URCLPY9",
+   "ath": 19,
+   "d": "#2GYVLRUQ9",
+   "dth": 19,
+   "dur": 130,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLVJ80QRJ",
+   "ath": 17,
+   "d": "#82YG2J2L8",
+   "dth": 18,
+   "dur": 131,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLVJ80QRJ",
+   "ath": 17,
+   "d": "#2R00CL9G2",
+   "dth": 19,
+   "dur": 166,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2R00CL9G2",
+   "ath": 19,
+   "d": "#G9QGQG0JL",
+   "dth": 19,
+   "dur": 157,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20URCLPY9",
+   "ath": 19,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UY8G089U",
+   "ath": 19,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UY8G089U",
+   "ath": 19,
+   "d": "#2VLP08Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CUQLC2G0",
+   "ath": 17,
+   "d": "#228QQGR0G",
+   "dth": 17,
+   "dur": 135,
+   "o": 11,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2YLU0RR8U",
+   "ath": 18,
+   "d": "#2P8GRQR80",
+   "dth": 18,
+   "dur": 94,
+   "o": 12,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CUQLC2G0",
+   "ath": 17,
+   "d": "#GVJPJVPVY",
+   "dth": 17,
+   "dur": 168,
+   "o": 13,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2YLU0RR8U",
+   "ath": 18,
+   "d": "#LCCRRV8UV",
+   "dth": 18,
+   "dur": 117,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ8PPGUC",
+   "ath": 19,
+   "d": "#9UY8G089U",
+   "dth": 19,
+   "dur": 154,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUR2CL2LG",
+   "ath": 14,
+   "d": "#G8LJVRQQ8",
+   "dth": 13,
+   "dur": 130,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ8PPGUC",
+   "ath": 19,
+   "d": "#YGQ2JU0LP",
+   "dth": 19,
+   "dur": 179,
+   "o": 17,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9V28PPRJJ",
+   "ath": 19,
+   "d": "#L90QJUG2",
+   "dth": 18,
+   "dur": 158,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V28PPRJJ",
+   "ath": 19,
+   "d": "#2YLU0RR8U",
+   "dth": 18,
+   "dur": 122,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 30.32,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -179,12 +366,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 0,
+  "stars": 20,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261215T232249.000Z",
  "opponent": {
-  "destruction": 8.0,
+  "destruction": 35.68,
   "members": [
    {
     "name": "Dr.Muelitas",
@@ -338,7 +525,7 @@
    }
   ],
   "name": "LOS_INMORTALES",
-  "stars": 6,
+  "stars": 25,
   "tag": "#2PGPRGRLG"
  },
  "start": "20261214T232249.000Z",

@@ -153,11 +153,44 @@
    "p": 98,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PJLCLUV0J",
+   "ath": 16,
+   "d": "#9QRUGYY8P",
+   "dth": 16,
+   "dur": 130,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG0UQV8Q2",
+   "ath": 16,
+   "d": "#8RRQPG90L",
+   "dth": 16,
+   "dur": 155,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QG0UQV8Q2",
+   "ath": 16,
+   "d": "#8RR8J09",
+   "dth": 17,
+   "dur": 180,
+   "o": 17,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 52.8,
+  "destruction": 59.466667,
   "members": [
    {
     "name": "Catler00",
@@ -251,12 +284,12 @@
    }
   ],
   "name": "DUNE",
-  "stars": 21,
+  "stars": 24,
   "tag": "#2RRV92JL0"
  },
  "end": "20261215T172802.000Z",
  "opponent": {
-  "destruction": 33.333332,
+  "destruction": 40.0,
   "members": [
    {
     "name": "Lvl. 99 ACE⚔️",
@@ -350,7 +383,7 @@
    }
   ],
   "name": "KAPOPORT",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2CJ0Q0CPL"
  },
  "start": "20261214T172802.000Z",

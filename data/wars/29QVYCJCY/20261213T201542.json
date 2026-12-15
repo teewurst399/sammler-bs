@@ -153,6 +153,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GLQ28QPP8",
+   "ath": 19,
+   "d": "#Y82VYCVP0",
+   "dth": 19,
+   "dur": 155,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92JUU9UCG",
+   "ath": 19,
+   "d": "#2Q8JVLGYL",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9J0ULV8V",
+   "ath": 19,
+   "d": "#2Q8JVLGYL",
+   "dth": 19,
+   "dur": 121,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0P0GVQ00",
+   "ath": 19,
+   "d": "#LUCLG0GP",
+   "dth": 19,
+   "dur": 142,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0P0GVQ00",
+   "ath": 19,
+   "d": "#LJCCRR8YR",
+   "dth": 19,
+   "dur": 168,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -256,7 +311,7 @@
  },
  "end": "20261215T191542.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 66.666664,
   "members": [
    {
     "name": "19/5/2024",
@@ -350,7 +405,7 @@
    }
   ],
   "name": "سيد الاحزان",
-  "stars": 18,
+  "stars": 30,
   "tag": "#LGJQVVCJ"
  },
  "start": "20261214T191542.000Z",

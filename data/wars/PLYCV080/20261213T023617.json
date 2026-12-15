@@ -1176,6 +1176,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2CU2UUQ88",
+   "ath": 12,
+   "d": "#R9UYJJC2Q",
+   "dth": 9,
+   "dur": 38,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CU2UUQ88",
+   "ath": 12,
+   "d": "#GQRRGCP0V",
+   "dth": 8,
+   "dur": 43,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22QCCL92V",
+   "ath": 14,
+   "d": "#GRQ8GPJ9U",
+   "dth": 14,
+   "dur": 101,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1399,7 +1432,7 @@
  },
  "end": "20261215T013617.000Z",
  "opponent": {
-  "destruction": 88.71429,
+  "destruction": 97.28571,
   "members": [
    {
     "name": "OppaiDaisuki69",
@@ -1613,11 +1646,11 @@
    }
   ],
   "name": "✓HYDRO'S HOUSE✓",
-  "stars": 91,
+  "stars": 100,
   "tag": "#2JLJQQYU0"
  },
  "start": "20261214T013617.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }
