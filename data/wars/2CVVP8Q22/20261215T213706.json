@@ -1,0 +1,94 @@
+{
+ "attacks": [
+  {
+   "a": "#LPL2QRL92",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 150,
+   "o": 1,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#LPL2QRL92",
+   "dth": 19,
+   "dur": 140,
+   "o": 2,
+   "p": 82,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2VRR29P8L",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 163,
+   "o": 3,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#2VRR29P8L",
+   "dth": 19,
+   "dur": 158,
+   "o": 4,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 88.5,
+  "members": [
+   {
+    "name": "2L4S T,",
+    "pos": 2,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 1,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   }
+  ],
+  "name": "TNeverCA",
+  "stars": 3,
+  "tag": "#2CVVP8Q22"
+ },
+ "end": "20261215T215706.000Z",
+ "opponent": {
+  "destruction": 85.0,
+  "members": [
+   {
+    "name": "YYUM",
+    "pos": 2,
+    "tag": "#2VRR29P8L",
+    "th": 19
+   },
+   {
+    "name": "DL✨️Jelle",
+    "pos": 1,
+    "tag": "#LPL2QRL92",
+    "th": 19
+   }
+  ],
+  "name": "DL eSports",
+  "stars": 4,
+  "tag": "#2R0GUP2Q8"
+ },
+ "start": "20261215T214206.000Z",
+ "state": "warEnded",
+ "teamSize": 2,
+ "type": "krieg"
+}

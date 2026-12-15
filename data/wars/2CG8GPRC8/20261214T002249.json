@@ -780,6 +780,94 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LCQ2RRQR9",
+   "ath": 18,
+   "d": "#LYRGQV80C",
+   "dth": 18,
+   "dur": 110,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCQ2RRQR9",
+   "ath": 18,
+   "d": "#LJ28CYJ92",
+   "dth": 17,
+   "dur": 120,
+   "o": 73,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9QGQG0JL",
+   "ath": 19,
+   "d": "#2R00CL9G2",
+   "dth": 19,
+   "dur": 21,
+   "o": 74,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G9QGQG0JL",
+   "ath": 19,
+   "d": "#22UCYCLPQ",
+   "dth": 19,
+   "dur": 28,
+   "o": 75,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2LCU0208",
+   "ath": 18,
+   "d": "#LJ28CYJ92",
+   "dth": 17,
+   "dur": 131,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2LCU0208",
+   "ath": 18,
+   "d": "#PG2G8YQVV",
+   "dth": 18,
+   "dur": 122,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0CGY22JU",
+   "ath": 19,
+   "d": "#YRJYUL2P",
+   "dth": 19,
+   "dur": 108,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0CGY22JU",
+   "ath": 19,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 180,
+   "o": 79,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -943,7 +1031,7 @@
  },
  "end": "20261215T232249.000Z",
  "opponent": {
-  "destruction": 93.96,
+  "destruction": 99.16,
   "members": [
    {
     "name": "Dr.Muelitas",
@@ -1097,7 +1185,7 @@
    }
   ],
   "name": "LOS_INMORTALES",
-  "stars": 64,
+  "stars": 71,
   "tag": "#2PGPRGRLG"
  },
  "start": "20261214T232249.000Z",
