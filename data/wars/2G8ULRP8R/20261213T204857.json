@@ -153,6 +153,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GGJG09VRL",
+   "ath": 17,
+   "d": "#VLPPJ8CC",
+   "dth": 17,
+   "dur": 152,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGJG09VRL",
+   "ath": 17,
+   "d": "#GP890LPUJ",
+   "dth": 19,
+   "dur": 119,
+   "o": 16,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG00LJRJ9",
+   "ath": 14,
+   "d": "#G9CUGQGCL",
+   "dth": 19,
+   "dur": 44,
+   "o": 17,
+   "p": 30,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GG00LJRJ9",
+   "ath": 14,
+   "d": "#GPJPCJ98G",
+   "dth": 19,
+   "dur": 12,
+   "o": 18,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -226,7 +270,7 @@
  },
  "end": "20261215T194857.000Z",
  "opponent": {
-  "destruction": 49.7,
+  "destruction": 67.2,
   "members": [
    {
     "name": "CHOOSE",
@@ -290,7 +334,7 @@
    }
   ],
   "name": "KAMPONG",
-  "stars": 14,
+  "stars": 18,
   "tag": "#2GY9CJG8Y"
  },
  "start": "20261214T194857.000Z",

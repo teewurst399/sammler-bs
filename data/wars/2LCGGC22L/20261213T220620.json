@@ -703,11 +703,132 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G20RYP820",
+   "ath": 19,
+   "d": "#LCLG8P020",
+   "dth": 19,
+   "dur": 141,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UUV2R80",
+   "ath": 19,
+   "d": "#JJ829GRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 66,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UUV2R80",
+   "ath": 19,
+   "d": "#QPGPYL9Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 67,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJC2JLQ9U",
+   "ath": 19,
+   "d": "#YVUUVCVG8",
+   "dth": 19,
+   "dur": 110,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJC2JLQ9U",
+   "ath": 19,
+   "d": "#28PLJ2RVR",
+   "dth": 19,
+   "dur": 106,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RVVL2GUQ",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 180,
+   "o": 70,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RVVL2GUQ",
+   "ath": 19,
+   "d": "#QVYJ9C0U9",
+   "dth": 19,
+   "dur": 177,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PCRL8UUR",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 137,
+   "o": 72,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVUUVCVG8",
+   "ath": 19,
+   "d": "#2090P2Q0",
+   "dth": 19,
+   "dur": 113,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCRL8UUR",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 134,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVUUVCVG8",
+   "ath": 19,
+   "d": "#GYRQ2UJY",
+   "dth": 19,
+   "dur": 95,
+   "o": 75,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 47.4,
+  "destruction": 59.2,
   "members": [
    {
     "name": "WB Teewurst",
@@ -951,12 +1072,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 56,
+  "stars": 68,
   "tag": "#2LCGGC22L"
  },
  "end": "20261215T210620.000Z",
  "opponent": {
-  "destruction": 86.9,
+  "destruction": 97.325,
   "members": [
    {
     "name": "OCM",
@@ -1200,7 +1321,7 @@
    }
   ],
   "name": "Furia Española",
-  "stars": 104,
+  "stars": 116,
   "tag": "#2LLL228"
  },
  "start": "20261214T210620.000Z",
