@@ -274,6 +274,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YGRJQVYJC",
+   "ath": 19,
+   "d": "#JVCRQ200",
+   "dth": 19,
+   "dur": 128,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGRJQVYJC",
+   "ath": 19,
+   "d": "#GYRLV0JCV",
+   "dth": 19,
+   "dur": 166,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -467,7 +489,7 @@
  },
  "end": "20261217T192200.000Z",
  "opponent": {
-  "destruction": 31.933332,
+  "destruction": 38.6,
   "members": [
    {
     "name": "NINJA IV",
@@ -651,7 +673,7 @@
    }
   ],
   "name": "THE LEGEND",
-  "stars": 26,
+  "stars": 32,
   "tag": "#2QRQUYUV2"
  },
  "start": "20261216T192200.000Z",

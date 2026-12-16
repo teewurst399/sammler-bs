@@ -307,6 +307,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L029GU8Y",
+   "ath": 19,
+   "d": "#2802GLC0",
+   "dth": 19,
+   "dur": 113,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28YVCG",
+   "ath": 19,
+   "d": "#L0G2PRL8V",
+   "dth": 19,
+   "dur": 179,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28YVCG",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 180,
+   "o": 31,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGLYCPCV",
+   "ath": 19,
+   "d": "#P0LVYYPY2",
+   "dth": 19,
+   "dur": 180,
+   "o": 32,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -440,7 +484,7 @@
  },
  "end": "20261217T191325.000Z",
  "opponent": {
-  "destruction": 28.85,
+  "destruction": 43.55,
   "members": [
    {
     "name": "supermatteo28",
@@ -564,7 +608,7 @@
    }
   ],
   "name": "Sword of Dawn",
-  "stars": 15,
+  "stars": 23,
   "tag": "#2GYU2L9UR"
  },
  "start": "20261216T191325.000Z",
