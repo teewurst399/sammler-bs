@@ -1066,6 +1066,28 @@
    "p": 19,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#G8CLVLUV0",
+   "ath": 19,
+   "d": "#L9V9J2VR9",
+   "dth": 11,
+   "dur": 69,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8CLVLUV0",
+   "ath": 19,
+   "d": "#8GJLCPQJJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1289,7 +1311,7 @@
  },
  "end": "20261216T114130.000Z",
  "opponent": {
-  "destruction": 97.14286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "가끔씩 눈오는 날",
@@ -1503,7 +1525,7 @@
    }
   ],
   "name": "청 장 미",
-  "stars": 102,
+  "stars": 105,
   "tag": "#29UCYURLU"
  },
  "start": "20261215T114130.000Z",
