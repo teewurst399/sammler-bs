@@ -98,11 +98,154 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#UCGCYV8J",
+   "ath": 19,
+   "d": "#L80UU2VG0",
+   "dth": 19,
+   "dur": 102,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29VC0P9RP",
+   "ath": 19,
+   "d": "#QCPUPJ00",
+   "dth": 19,
+   "dur": 152,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UCGCYV8J",
+   "ath": 19,
+   "d": "#QRRL20GR",
+   "dth": 19,
+   "dur": 141,
+   "o": 12,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QPCCJQCV",
+   "ath": 19,
+   "d": "#QRRL20GR",
+   "dth": 19,
+   "dur": 110,
+   "o": 13,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QPCCJQCV",
+   "ath": 19,
+   "d": "#2QVCQLU0P",
+   "dth": 19,
+   "dur": 148,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LG8RJL9",
+   "ath": 18,
+   "d": "#LGUGQY08J",
+   "dth": 18,
+   "dur": 151,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPLG0JPQP",
+   "ath": 19,
+   "d": "#8GR2YY0P8",
+   "dth": 19,
+   "dur": 118,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#290G8VLRP",
+   "ath": 19,
+   "d": "#YGCRYJPV",
+   "dth": 19,
+   "dur": 164,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG8RJL9",
+   "ath": 18,
+   "d": "#Q0R229UVC",
+   "dth": 18,
+   "dur": 180,
+   "o": 18,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9PLULVPG",
+   "ath": 19,
+   "d": "#LJJUU9LC2",
+   "dth": 19,
+   "dur": 176,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G98YLLQR",
+   "ath": 19,
+   "d": "#LPLG0JPQP",
+   "dth": 19,
+   "dur": 150,
+   "o": 20,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#290G8VLRP",
+   "ath": 19,
+   "d": "#G98YLLQR",
+   "dth": 19,
+   "dur": 161,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9PLULVPG",
+   "ath": 19,
+   "d": "#P08QGJJL2",
+   "dth": 19,
+   "dur": 129,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 8.571428,
+  "destruction": 20.0,
   "members": [
    {
     "name": "PaPaPatrick",
@@ -316,12 +459,12 @@
    }
   ],
   "name": "Confusion II",
-  "stars": 9,
+  "stars": 21,
   "tag": "#2J2RY0GRL"
  },
  "end": "20261217T192425.000Z",
  "opponent": {
-  "destruction": 16.057142,
+  "destruction": 37.657143,
   "members": [
    {
     "name": "SV Jupp",
@@ -535,7 +678,7 @@
    }
   ],
   "name": "Monstergas jr.",
-  "stars": 17,
+  "stars": 38,
   "tag": "#29CV02VC"
  },
  "start": "20261216T192425.000Z",

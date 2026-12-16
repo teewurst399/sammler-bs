@@ -1,0 +1,130 @@
+{
+ "attacks": [
+  {
+   "a": "#28JPJCYUV",
+   "ath": 19,
+   "d": "#YGR9RP0Q",
+   "dth": 19,
+   "dur": 171,
+   "o": 1,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8LRLGQ8G",
+   "ath": 19,
+   "d": "#L8RUP2ULR",
+   "dth": 19,
+   "dur": 137,
+   "o": 2,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PGQ2JY",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 163,
+   "o": 3,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#8LRLGQ8G",
+   "dth": 19,
+   "dur": 168,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 38.8,
+  "members": [
+   {
+    "name": "LUX ZEUS",
+    "pos": 1,
+    "tag": "#LGCURJJ0",
+    "th": 19
+   },
+   {
+    "name": "Warlord",
+    "pos": 5,
+    "tag": "#28JPJCYUV",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 3,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 2,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   },
+   {
+    "name": "LOST★stefan",
+    "pos": 4,
+    "tag": "#L8RUP2ULR",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 5,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261216T205312.000Z",
+ "opponent": {
+  "destruction": 32.6,
+  "members": [
+   {
+    "name": "DSG Tony Gunk",
+    "pos": 2,
+    "tag": "#8LRLGQ8G",
+    "th": 19
+   },
+   {
+    "name": "❄️❄️LORE❄️❄️",
+    "pos": 5,
+    "tag": "#PL2JLCGUU",
+    "th": 19
+   },
+   {
+    "name": "HH Mariokarter",
+    "pos": 3,
+    "tag": "#9PGQ2JY",
+    "th": 19
+   },
+   {
+    "name": "SA: Banana",
+    "pos": 1,
+    "tag": "#YGR9RP0Q",
+    "th": 19
+   },
+   {
+    "name": "Varunツ",
+    "pos": 4,
+    "tag": "#P99Q900VV",
+    "th": 19
+   }
+  ],
+  "name": "DeepSouthGameCo",
+  "stars": 4,
+  "tag": "#LC0LUVYV"
+ },
+ "start": "20261216T200812.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

@@ -373,11 +373,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CV9LC02",
+   "ath": 19,
+   "d": "#GQR0G08R8",
+   "dth": 19,
+   "dur": 152,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CV9LC02",
+   "ath": 19,
+   "d": "#Q82VPU898",
+   "dth": 19,
+   "dur": 155,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 39.133335,
+  "destruction": 45.8,
   "members": [
    {
     "name": "FatMatt",
@@ -561,7 +583,7 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 33,
+  "stars": 39,
   "tag": "#282PGVRRJ"
  },
  "end": "20261217T172651.000Z",
