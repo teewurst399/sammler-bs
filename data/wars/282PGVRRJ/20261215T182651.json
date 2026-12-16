@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Q82VPU898",
+   "ath": 19,
+   "d": "#92YRGJ8",
+   "dth": 19,
+   "dur": 172,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR9R8U2QJ",
+   "ath": 19,
+   "d": "#2V2U22R2",
+   "dth": 19,
+   "dur": 106,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q82VPU898",
+   "ath": 19,
+   "d": "#PY89UPY92",
+   "dth": 19,
+   "dur": 148,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8YLJCPV",
+   "ath": 19,
+   "d": "#LGV92G9LQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JGLP2CQV",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 151,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR9R8U2QJ",
+   "ath": 19,
+   "d": "#P8YLJCPV",
+   "dth": 19,
+   "dur": 149,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8YLJCPV",
+   "ath": 19,
+   "d": "#9G98LRJU",
+   "dth": 19,
+   "dur": 139,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGV92G9LQ",
+   "ath": 19,
+   "d": "#G9P8P088U",
+   "dth": 19,
+   "dur": 105,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGQQGPQUP",
+   "ath": 19,
+   "d": "#LGP28UVR9",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JGLP2CQV",
+   "ath": 19,
+   "d": "#L9JL2P8LL",
+   "dth": 19,
+   "dur": 132,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGV92G9LQ",
+   "ath": 19,
+   "d": "#RGU82RQG",
+   "dth": 19,
+   "dur": 112,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGQQGPQUP",
+   "ath": 19,
+   "d": "#C9R0CCU9",
+   "dth": 19,
+   "dur": 120,
+   "o": 12,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 12.533334,
   "members": [
    {
     "name": "FatMatt",
@@ -186,12 +319,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 0,
+  "stars": 10,
   "tag": "#282PGVRRJ"
  },
  "end": "20261217T172651.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.433332,
   "members": [
    {
     "name": "Kafalar1milyon",
@@ -375,7 +508,7 @@
    }
   ],
   "name": "WØÅ",
-  "stars": 0,
+  "stars": 23,
   "tag": "#28PCQLUVL"
  },
  "start": "20261216T172651.000Z",

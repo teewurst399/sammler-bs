@@ -43,6 +43,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8JLGY2JR",
+   "ath": 19,
+   "d": "#9V8QPP9R",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JLGY2JR",
+   "ath": 19,
+   "d": "#2PJ8C29P2",
+   "dth": 18,
+   "dur": 114,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLQLYJ9Q8",
+   "ath": 16,
+   "d": "#YP0RL99L0",
+   "dth": 16,
+   "dur": 72,
+   "o": 7,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLQLYJ9Q8",
+   "ath": 16,
+   "d": "#Y08LRV0JC",
+   "dth": 16,
+   "dur": 75,
+   "o": 8,
+   "p": 62,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -176,7 +220,7 @@
  },
  "end": "20261217T171454.000Z",
  "opponent": {
-  "destruction": 15.0,
+  "destruction": 31.35,
   "members": [
    {
     "name": "Dionysos",
@@ -300,7 +344,7 @@
    }
   ],
   "name": "Légion FRANCE F",
-  "stars": 9,
+  "stars": 17,
   "tag": "#2JRJQJ9LL"
  },
  "start": "20261216T171454.000Z",

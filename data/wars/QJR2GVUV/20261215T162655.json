@@ -263,6 +263,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Q28Q28C0Q",
+   "ath": 17,
+   "d": "#9U2JU9P2J",
+   "dth": 16,
+   "dur": 108,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q28Q28C0Q",
+   "ath": 17,
+   "d": "#2UPC88LRC",
+   "dth": 16,
+   "dur": 110,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -426,7 +448,7 @@
  },
  "end": "20261217T152655.000Z",
  "opponent": {
-  "destruction": 14.72,
+  "destruction": 22.72,
   "members": [
    {
     "name": "liero",
@@ -580,7 +602,7 @@
    }
   ],
   "name": "¥UNDER DOGZ¥",
-  "stars": 10,
+  "stars": 16,
   "tag": "#2YLJ2PU9C"
  },
  "start": "20261216T152655.000Z",

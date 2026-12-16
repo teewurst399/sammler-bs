@@ -637,6 +637,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2LRVLR9RU",
+   "ath": 19,
+   "d": "#9R9QYG0",
+   "dth": 19,
+   "dur": 165,
+   "o": 59,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LRVLR9RU",
+   "ath": 19,
+   "d": "#YV0QCL0QU",
+   "dth": 19,
+   "dur": 111,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -770,7 +792,7 @@
  },
  "end": "20261216T180210.000Z",
  "opponent": {
-  "destruction": 98.25,
+  "destruction": 98.8,
   "members": [
    {
     "name": "DENİZ",
@@ -894,11 +916,11 @@
    }
   ],
   "name": "DÍRÍLÍŞ",
-  "stars": 56,
+  "stars": 57,
   "tag": "#LLUQU0YL"
  },
  "start": "20261215T180210.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }
