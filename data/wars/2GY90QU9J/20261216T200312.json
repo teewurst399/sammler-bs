@@ -43,11 +43,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#9PGQ2JY",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8RUP2ULR",
+   "ath": 19,
+   "d": "#P99Q900VV",
+   "dth": 19,
+   "dur": 121,
+   "o": 6,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YGR9RP0Q",
+   "ath": 19,
+   "d": "#28JPJCYUV",
+   "dth": 19,
+   "dur": 163,
+   "o": 7,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P99Q900VV",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 166,
+   "o": 8,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL2JLCGUU",
+   "ath": 19,
+   "d": "#LGCURJJ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 38.8,
+  "destruction": 72.0,
   "members": [
    {
     "name": "LUX ZEUS",
@@ -81,12 +136,12 @@
    }
   ],
   "name": "Horizon Esports",
-  "stars": 5,
+  "stars": 9,
   "tag": "#2GY90QU9J"
  },
  "end": "20261216T205312.000Z",
  "opponent": {
-  "destruction": 32.6,
+  "destruction": 80.2,
   "members": [
    {
     "name": "DSG Tony Gunk",
@@ -120,11 +175,11 @@
    }
   ],
   "name": "DeepSouthGameCo",
-  "stars": 4,
+  "stars": 10,
   "tag": "#LC0LUVYV"
  },
  "start": "20261216T200812.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 5,
  "type": "krieg"
 }

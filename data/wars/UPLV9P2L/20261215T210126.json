@@ -43,11 +43,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PRJYU2P88",
+   "ath": 19,
+   "d": "#U2RC9U0Q",
+   "dth": 19,
+   "dur": 111,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPQ22RQCV",
+   "ath": 13,
+   "d": "#PCGQQGPP0",
+   "dth": 14,
+   "dur": 155,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P88LU9UP8",
+   "ath": 19,
+   "d": "#9RGVP0LCC",
+   "dth": 18,
+   "dur": 165,
+   "o": 7,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 12.0,
+  "destruction": 16.0,
   "members": [
    {
     "name": "Prince",
@@ -201,12 +234,12 @@
    }
   ],
   "name": "Fun Center",
-  "stars": 9,
+  "stars": 12,
   "tag": "#UPLV9P2L"
  },
  "end": "20261217T200126.000Z",
  "opponent": {
-  "destruction": 4.0,
+  "destruction": 11.04,
   "members": [
    {
     "name": "F4bio05",
@@ -360,7 +393,7 @@
    }
   ],
   "name": "German Dream",
-  "stars": 3,
+  "stars": 8,
   "tag": "#9Q0GC0G9"
  },
  "start": "20261216T200126.000Z",
