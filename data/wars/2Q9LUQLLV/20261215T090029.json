@@ -329,11 +329,77 @@
    "p": 55,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2L2JRCL2U",
+   "ath": 19,
+   "d": "#LVY88RQCL",
+   "dth": 19,
+   "dur": 138,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PR0RYQL2",
+   "ath": 17,
+   "d": "#GJJP8QR0V",
+   "dth": 18,
+   "dur": 120,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CYLV8R0Q",
+   "ath": 16,
+   "d": "#YJ8LCQRVG",
+   "dth": 16,
+   "dur": 180,
+   "o": 33,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JQV8JVVC",
+   "ath": 18,
+   "d": "#JJQ89LJL",
+   "dth": 18,
+   "dur": 105,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CYLV8R0Q",
+   "ath": 16,
+   "d": "#YYRJCUG2Q",
+   "dth": 18,
+   "dur": 176,
+   "o": 35,
+   "p": 94,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JQV8JVVC",
+   "ath": 18,
+   "d": "#QR92RQPLU",
+   "dth": 17,
+   "dur": 124,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 82.96667,
+  "destruction": 95.9,
   "members": [
    {
     "name": "Ball_Wizard",
@@ -517,12 +583,12 @@
    }
   ],
   "name": "Gnadenlos",
-  "stars": 74,
+  "stars": 83,
   "tag": "#2Q9LUQLLV"
  },
  "end": "20261217T080029.000Z",
  "opponent": {
-  "destruction": 11.233334,
+  "destruction": 14.566667,
   "members": [
    {
     "name": "Gourmet slop",
@@ -706,7 +772,7 @@
    }
   ],
   "name": "Be QN",
-  "stars": 8,
+  "stars": 11,
   "tag": "#L8VG28Q9"
  },
  "start": "20261216T080029.000Z",
