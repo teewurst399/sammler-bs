@@ -76,11 +76,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#908C0R9PV",
+   "ath": 18,
+   "d": "#P20U0CLVY",
+   "dth": 18,
+   "dur": 179,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YJQ8UU0J",
+   "ath": 19,
+   "d": "#9CRYV0PY",
+   "dth": 19,
+   "dur": 141,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YJQ8UU0J",
+   "ath": 19,
+   "d": "#89JLCV8RR",
+   "dth": 19,
+   "dur": 139,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "Lordina Emma",
@@ -264,12 +297,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 9,
+  "stars": 12,
   "tag": "#2YLQYC29R"
  },
  "end": "20261217T183231.000Z",
  "opponent": {
-  "destruction": 10.7,
+  "destruction": 15.366667,
   "members": [
    {
     "name": "Xurshid",
@@ -453,7 +486,7 @@
    }
   ],
   "name": "БУХАРА 1",
-  "stars": 9,
+  "stars": 13,
   "tag": "#Q8Q208LR"
  },
  "start": "20261216T183231.000Z",

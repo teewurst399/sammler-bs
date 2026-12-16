@@ -296,11 +296,55 @@
    "p": 83,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#JVUP2PRP",
+   "ath": 19,
+   "d": "#989LRL0YY",
+   "dth": 19,
+   "dur": 131,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLC8UP29C",
+   "ath": 19,
+   "d": "#YRV89GLY2",
+   "dth": 19,
+   "dur": 141,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVUP2PRP",
+   "ath": 19,
+   "d": "#YRVU9YRYR",
+   "dth": 19,
+   "dur": 162,
+   "o": 30,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLC8UP29C",
+   "ath": 19,
+   "d": "#YGURU9RGL",
+   "dth": 19,
+   "dur": 152,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 12.5,
+  "destruction": 17.5,
   "members": [
    {
     "name": "MoKawa",
@@ -544,12 +588,12 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 15,
+  "stars": 21,
   "tag": "#G0YPR9V"
  },
  "end": "20261217T164645.000Z",
  "opponent": {
-  "destruction": 51.525,
+  "destruction": 51.925,
   "members": [
    {
     "name": "@ishu",
@@ -793,7 +837,7 @@
    }
   ],
   "name": "Request / leave",
-  "stars": 59,
+  "stars": 61,
   "tag": "#2J99J2GJ"
  },
  "start": "20261216T164645.000Z",

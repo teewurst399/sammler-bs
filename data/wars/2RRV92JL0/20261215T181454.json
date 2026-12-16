@@ -219,11 +219,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YG9RL2822",
+   "ath": 17,
+   "d": "#2UUQJGYC",
+   "dth": 17,
+   "dur": 129,
+   "o": 21,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QC22CLGGL",
+   "ath": 16,
+   "d": "#90CG9QG2L",
+   "dth": 16,
+   "dur": 131,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC22CLGGL",
+   "ath": 16,
+   "d": "#PJ0RGPLP",
+   "dth": 16,
+   "dur": 132,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.75,
+  "destruction": 23.4,
   "members": [
    {
     "name": "mercyy",
@@ -347,12 +380,12 @@
    }
   ],
   "name": "DUNE",
-  "stars": 11,
+  "stars": 13,
   "tag": "#2RRV92JL0"
  },
  "end": "20261217T171454.000Z",
  "opponent": {
-  "destruction": 61.45,
+  "destruction": 71.45,
   "members": [
    {
     "name": "Dionysos",
@@ -476,7 +509,7 @@
    }
   ],
   "name": "Légion FRANCE F",
-  "stars": 35,
+  "stars": 41,
   "tag": "#2JRJQJ9LL"
  },
  "start": "20261216T171454.000Z",

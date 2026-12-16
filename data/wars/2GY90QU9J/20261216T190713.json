@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#J9PY8V2",
+   "ath": 19,
+   "d": "#8UC9C280U",
+   "dth": 19,
+   "dur": 161,
+   "o": 1,
+   "p": 66,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8UC9C280U",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 174,
+   "o": 2,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29GVCULQR",
+   "ath": 19,
+   "d": "#L8RUP2ULR",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGPY2YQL",
+   "ath": 19,
+   "d": "#LGCURJJ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8PC0Y28",
+   "ath": 19,
+   "d": "#J9PY8V2",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#29GVCULQR",
+   "dth": 19,
+   "dur": 148,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8RUP2ULR",
+   "ath": 19,
+   "d": "#Q09U92PJ",
+   "dth": 19,
+   "dur": 166,
+   "o": 7,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LGCURJJ0",
+   "ath": 19,
+   "d": "#RGPY2YQL",
+   "dth": 19,
+   "dur": 162,
+   "o": 8,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#Y8PC0Y28",
+   "dth": 19,
+   "dur": 172,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 83.6,
+  "members": [
+   {
+    "name": "LUX ZEUS",
+    "pos": 2,
+    "tag": "#LGCURJJ0",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 4,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "99% ツ Marvin",
+    "pos": 1,
+    "tag": "#J9PY8V2",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 3,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   },
+   {
+    "name": "LOST★stefan",
+    "pos": 5,
+    "tag": "#L8RUP2ULR",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 12,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261216T195713.000Z",
+ "opponent": {
+  "destruction": 66.4,
+  "members": [
+   {
+    "name": "FL • Dеnnis1894",
+    "pos": 4,
+    "tag": "#Q09U92PJ",
+    "th": 19
+   },
+   {
+    "name": "Artemis",
+    "pos": 5,
+    "tag": "#Y8PC0Y28",
+    "th": 19
+   },
+   {
+    "name": "SKURIX",
+    "pos": 2,
+    "tag": "#29GVCULQR",
+    "th": 19
+   },
+   {
+    "name": "Gutfried",
+    "pos": 3,
+    "tag": "#RGPY2YQL",
+    "th": 19
+   },
+   {
+    "name": "FL • SASND",
+    "pos": 1,
+    "tag": "#8UC9C280U",
+    "th": 19
+   }
+  ],
+  "name": "FruchtLabor",
+  "stars": 8,
+  "tag": "#2JYJY9L08"
+ },
+ "start": "20261216T191213.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

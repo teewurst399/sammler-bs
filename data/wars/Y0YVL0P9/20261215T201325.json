@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#992Y8922Q",
+   "ath": 19,
+   "d": "#8QYPJJ8R2",
+   "dth": 19,
+   "dur": 137,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#992Y8922Q",
+   "ath": 19,
+   "d": "#L029GU8Y",
+   "dth": 19,
+   "dur": 167,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JUUQ8CQU",
+   "ath": 19,
+   "d": "#8R2V9CCJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JUUQ8CQU",
+   "ath": 19,
+   "d": "#LR802G922",
+   "dth": 19,
+   "dur": 76,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYULGLGGG",
+   "ath": 19,
+   "d": "#YJ22LJPR",
+   "dth": 19,
+   "dur": 121,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJ0CJRL9",
+   "ath": 19,
+   "d": "#992Y8922Q",
+   "dth": 19,
+   "dur": 125,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VQ9P90VR",
+   "ath": 19,
+   "d": "#28YVCG",
+   "dth": 19,
+   "dur": 178,
+   "o": 7,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2GJ8PLVJR",
+   "ath": 19,
+   "d": "#PVJJ9P90",
+   "dth": 19,
+   "dur": 105,
+   "o": 8,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VQ9P90VR",
+   "ath": 19,
+   "d": "#2J2PYPU9Q",
+   "dth": 19,
+   "dur": 172,
+   "o": 9,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 37.25,
   "members": [
    {
     "name": "lars",
@@ -126,12 +226,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 0,
+  "stars": 20,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261217T191325.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.0,
   "members": [
    {
     "name": "supermatteo28",
@@ -255,7 +355,7 @@
    }
   ],
   "name": "Sword of Dawn",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2GYU2L9UR"
  },
  "start": "20261216T191325.000Z",

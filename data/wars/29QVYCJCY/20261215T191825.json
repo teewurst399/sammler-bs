@@ -21,11 +21,77 @@
    "p": 79,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#YLLL8JYV",
+   "ath": 19,
+   "d": "#LUCLG0GP",
+   "dth": 19,
+   "dur": 94,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL8GVY9P",
+   "ath": 19,
+   "d": "#LLYJ202LQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8L8GQR",
+   "ath": 19,
+   "d": "#2Q8JVLGYL",
+   "dth": 19,
+   "dur": 128,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89LLV2YQP",
+   "ath": 19,
+   "d": "#LLYJ202LQ",
+   "dth": 19,
+   "dur": 140,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89LLV2YQP",
+   "ath": 19,
+   "d": "#Y82VYCVP0",
+   "dth": 19,
+   "dur": 154,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YUGQQVP88",
+   "ath": 19,
+   "d": "#UJPJ2J2Q",
+   "dth": 19,
+   "dur": 128,
+   "o": 8,
+   "p": 53,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 7.9,
+  "destruction": 13.2,
   "members": [
    {
     "name": "fcb.162;6",
@@ -89,12 +155,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 2,
+  "stars": 4,
   "tag": "#29QVYCJCY"
  },
  "end": "20261217T181825.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 50.0,
   "members": [
    {
     "name": "Nihatşngl",
@@ -158,7 +224,7 @@
    }
   ],
   "name": "BigTukishPower",
-  "stars": 3,
+  "stars": 15,
   "tag": "#Y8LRJV90"
  },
  "start": "20261216T181825.000Z",

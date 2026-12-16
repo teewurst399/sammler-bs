@@ -1,0 +1,327 @@
+{
+ "attacks": [
+  {
+   "a": "#9PGCJLJ0Q",
+   "ath": 14,
+   "d": "#YVPQR0R9G",
+   "dth": 17,
+   "dur": 64,
+   "o": 1,
+   "p": 54,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GY8CCCLLQ",
+   "ath": 18,
+   "d": "#LRC2ULUU0",
+   "dth": 18,
+   "dur": 140,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PGCJLJ0Q",
+   "ath": 14,
+   "d": "#L20LGYGYG",
+   "dth": 17,
+   "dur": 78,
+   "o": 3,
+   "p": 47,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YVPQR0R9G",
+   "ath": 17,
+   "d": "#9PGCJLJ0Q",
+   "dth": 14,
+   "dur": 109,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20Y2YL2J2",
+   "ath": 17,
+   "d": "#2GY0QJRJ",
+   "dth": 17,
+   "dur": 135,
+   "o": 5,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LGVLRUVC",
+   "ath": 17,
+   "d": "#Q9VCG8Y8Q",
+   "dth": 17,
+   "dur": 106,
+   "o": 6,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JG9UJ0G0",
+   "ath": 17,
+   "d": "#QV2PVLUJR",
+   "dth": 17,
+   "dur": 180,
+   "o": 7,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUJYVPQ8J",
+   "ath": 18,
+   "d": "#GYPU89CRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGGQL2J8C",
+   "ath": 19,
+   "d": "#98YVQLP0",
+   "dth": 19,
+   "dur": 163,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUJYVPQ8J",
+   "ath": 18,
+   "d": "#Q9VCG8Y8Q",
+   "dth": 17,
+   "dur": 119,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGGQL2J8C",
+   "ath": 19,
+   "d": "#2LJUVP2V2",
+   "dth": 19,
+   "dur": 136,
+   "o": 11,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 17.733334,
+  "members": [
+   {
+    "name": "Leo",
+    "pos": 5,
+    "tag": "#8LU0J9RJ",
+    "th": 19
+   },
+   {
+    "name": "Terminator",
+    "pos": 4,
+    "tag": "#R9L2JG8G",
+    "th": 19
+   },
+   {
+    "name": "funk",
+    "pos": 3,
+    "tag": "#QGGQL2J8C",
+    "th": 19
+   },
+   {
+    "name": "IbimsFussel",
+    "pos": 2,
+    "tag": "#LPJ92PJYJ",
+    "th": 19
+   },
+   {
+    "name": "Boban",
+    "pos": 8,
+    "tag": "#LRC2ULUU0",
+    "th": 18
+   },
+   {
+    "name": "dada0202",
+    "pos": 7,
+    "tag": "#GUPG2JUC",
+    "th": 18
+   },
+   {
+    "name": "DerFalke",
+    "pos": 14,
+    "tag": "#PVGCYRG0U",
+    "th": 17
+   },
+   {
+    "name": "selle",
+    "pos": 10,
+    "tag": "#2GY0QJRJ",
+    "th": 17
+   },
+   {
+    "name": "manuelweisz12",
+    "pos": 12,
+    "tag": "#QV2PVLUJR",
+    "th": 17
+   },
+   {
+    "name": "max",
+    "pos": 9,
+    "tag": "#2LU8CVU9G",
+    "th": 18
+   },
+   {
+    "name": "King_Karl_IV",
+    "pos": 13,
+    "tag": "#GYPU89CRQ",
+    "th": 19
+   },
+   {
+    "name": "krenx",
+    "pos": 15,
+    "tag": "#9PGCJLJ0Q",
+    "th": 14
+   },
+   {
+    "name": "Matteo",
+    "pos": 11,
+    "tag": "#Q9VCG8Y8Q",
+    "th": 17
+   },
+   {
+    "name": "kaiderhai",
+    "pos": 1,
+    "tag": "#G0J92PP98",
+    "th": 19
+   },
+   {
+    "name": "Fovee",
+    "pos": 6,
+    "tag": "#YYQ0RULYY",
+    "th": 18
+   }
+  ],
+  "name": "Intim im Team",
+  "stars": 8,
+  "tag": "#2LPPGPVGJ"
+ },
+ "end": "20261217T131111.000Z",
+ "opponent": {
+  "destruction": 35.0,
+  "members": [
+   {
+    "name": "MM",
+    "pos": 12,
+    "tag": "#JG9UJ0G0",
+    "th": 17
+   },
+   {
+    "name": "fadzliefx",
+    "pos": 7,
+    "tag": "#QJ0UP2ULP",
+    "th": 18
+   },
+   {
+    "name": "rick",
+    "pos": 3,
+    "tag": "#98YVQLP0",
+    "th": 19
+   },
+   {
+    "name": "zerol da caster",
+    "pos": 10,
+    "tag": "#20Y2YL2J2",
+    "th": 17
+   },
+   {
+    "name": "masturahshah",
+    "pos": 13,
+    "tag": "#LUJYVPQ8J",
+    "th": 18
+   },
+   {
+    "name": "lan",
+    "pos": 5,
+    "tag": "#82RRPQLC9",
+    "th": 19
+   },
+   {
+    "name": "MursyidZuhairi",
+    "pos": 1,
+    "tag": "#9J090LLJR",
+    "th": 19
+   },
+   {
+    "name": "¥Melaka_Vampire",
+    "pos": 11,
+    "tag": "#2LGVLRUVC",
+    "th": 17
+   },
+   {
+    "name": "PiLoTPaNdA9891",
+    "pos": 2,
+    "tag": "#2LJUVP2V2",
+    "th": 19
+   },
+   {
+    "name": "GGK",
+    "pos": 8,
+    "tag": "#GY8CCCLLQ",
+    "th": 18
+   },
+   {
+    "name": "ANAK,TABAWAN",
+    "pos": 6,
+    "tag": "#GJ0JQJLP2",
+    "th": 19
+   },
+   {
+    "name": "venu villanz",
+    "pos": 9,
+    "tag": "#P8Y09CVR",
+    "th": 18
+   },
+   {
+    "name": "Kãi",
+    "pos": 4,
+    "tag": "#QVCPCY8UV",
+    "th": 19
+   },
+   {
+    "name": "¥¤¤¤Victim¤¤¤¥",
+    "pos": 15,
+    "tag": "#YVPQR0R9G",
+    "th": 17
+   },
+   {
+    "name": "palong77",
+    "pos": 14,
+    "tag": "#L20LGYGYG",
+    "th": 17
+   }
+  ],
+  "name": "MALAYSIA",
+  "stars": 15,
+  "tag": "#2QQV8QU98"
+ },
+ "start": "20261216T131111.000Z",
+ "state": "inWar",
+ "teamSize": 15,
+ "type": "krieg"
+}
