@@ -175,11 +175,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L8QJPLYLG",
+   "ath": 19,
+   "d": "#V89PVCCL",
+   "dth": 19,
+   "dur": 28,
+   "o": 17,
+   "p": 15,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#L8QJPLYLG",
+   "ath": 19,
+   "d": "#VQLG9LQ0",
+   "dth": 19,
+   "dur": 98,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.2,
+  "destruction": 36.8,
   "members": [
    {
     "name": "fcb.162;6",
@@ -243,7 +265,7 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 10,
+  "stars": 11,
   "tag": "#29QVYCJCY"
  },
  "end": "20261217T181825.000Z",

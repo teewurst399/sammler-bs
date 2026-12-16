@@ -395,11 +395,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9P9Q8C8UP",
+   "ath": 18,
+   "d": "#2QPVPPVYJ",
+   "dth": 14,
+   "dur": 85,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YLGV9LG8U",
+   "ath": 19,
+   "d": "#LV8RLRVLC",
+   "dth": 14,
+   "dur": 89,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLGV9LG8U",
+   "ath": 19,
+   "d": "#9P9Q8C8UP",
+   "dth": 18,
+   "dur": 119,
+   "o": 39,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 76.2,
+  "destruction": 82.86667,
   "members": [
    {
     "name": "Fader",
@@ -493,12 +526,12 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 32,
+  "stars": 35,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261217T025659.000Z",
  "opponent": {
-  "destruction": 95.666664,
+  "destruction": 96.53333,
   "members": [
    {
     "name": "Aan",
@@ -592,7 +625,7 @@
    }
   ],
   "name": "FREEDOM",
-  "stars": 41,
+  "stars": 42,
   "tag": "#CUUGUY8V"
  },
  "start": "20261216T025659.000Z",
