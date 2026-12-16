@@ -1363,6 +1363,83 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#YJR0J092C",
+   "ath": 12,
+   "d": "#PCYJJPV8G",
+   "dth": 18,
+   "dur": 46,
+   "o": 125,
+   "p": 30,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#YJR0J092C",
+   "ath": 12,
+   "d": "#8V28GU2CJ",
+   "dth": 16,
+   "dur": 21,
+   "o": 126,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R8L2JGJVY",
+   "ath": 10,
+   "d": "#GJYC90089",
+   "dth": 11,
+   "dur": 41,
+   "o": 127,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R8L2JGJVY",
+   "ath": 10,
+   "d": "#QVCYPCJVQ",
+   "dth": 11,
+   "dur": 40,
+   "o": 128,
+   "p": 42,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R0LLJUV82",
+   "ath": 14,
+   "d": "#R0P9GVC92",
+   "dth": 14,
+   "dur": 78,
+   "o": 129,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8PU8GQQY",
+   "ath": 16,
+   "d": "#PLQQU9RQP",
+   "dth": 14,
+   "dur": 83,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUG98PPQ0",
+   "ath": 13,
+   "d": "#QQV2UC2YJ",
+   "dth": 14,
+   "dur": 109,
+   "o": 131,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1646,7 +1723,7 @@
  },
  "end": "20261216T112514.000Z",
  "opponent": {
-  "destruction": 98.91111,
+  "destruction": 99.13333,
   "members": [
    {
     "name": "Babang Al jadid",
@@ -1920,11 +1997,11 @@
    }
   ],
   "name": "TELUKAGUNG JAYA",
-  "stars": 131,
+  "stars": 133,
   "tag": "#2QYQ2PYGU"
  },
  "start": "20261215T112514.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 45,
  "type": "krieg"
 }
