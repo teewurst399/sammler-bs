@@ -395,11 +395,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q9LP2P892",
+   "ath": 17,
+   "d": "#QGU82J2J9",
+   "dth": 17,
+   "dur": 116,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVUR0J9Y9",
+   "ath": 19,
+   "d": "#R2GJ0QLR",
+   "dth": 18,
+   "dur": 153,
+   "o": 38,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVUR0J9Y9",
+   "ath": 19,
+   "d": "#Q9LP2P892",
+   "dth": 17,
+   "dur": 143,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 70.0,
+  "destruction": 75.0,
   "members": [
    {
     "name": "jasonpang1001",
@@ -523,12 +556,12 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 42,
+  "stars": 45,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261216T185550.000Z",
  "opponent": {
-  "destruction": 75.8,
+  "destruction": 85.7,
   "members": [
    {
     "name": "AZD",
@@ -652,7 +685,7 @@
    }
   ],
   "name": "OMAN",
-  "stars": 43,
+  "stars": 48,
   "tag": "#92QPU80Y"
  },
  "start": "20261215T185550.000Z",
