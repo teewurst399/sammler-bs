@@ -1,0 +1,108 @@
+{
+ "attacks": [
+  {
+   "a": "#QRPCU0G0P",
+   "ath": 13,
+   "d": "#GQ0LL828",
+   "dth": 14,
+   "dur": 125,
+   "o": 1,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRPCU0G0P",
+   "ath": 13,
+   "d": "#G2CLLVRP9",
+   "dth": 14,
+   "dur": 84,
+   "o": 2,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "vepex",
+    "pos": 1,
+    "tag": "#YQCRVJ8LG",
+    "th": 19
+   },
+   {
+    "name": "Knöllchen",
+    "pos": 5,
+    "tag": "#GQ0LL828",
+    "th": 14
+   },
+   {
+    "name": "AZ",
+    "pos": 2,
+    "tag": "#299VQRRCL",
+    "th": 17
+   },
+   {
+    "name": "Kaori Miyazono",
+    "pos": 3,
+    "tag": "#QRU9ULLLV",
+    "th": 16
+   },
+   {
+    "name": "Anest",
+    "pos": 4,
+    "tag": "#G2CLLVRP9",
+    "th": 14
+   }
+  ],
+  "name": "ReloadingBill",
+  "stars": 0,
+  "tag": "#2C2URQVPY"
+ },
+ "end": "20261217T141531.000Z",
+ "opponent": {
+  "destruction": 29.4,
+  "members": [
+   {
+    "name": "¥ãmãmōtō II",
+    "pos": 5,
+    "tag": "#QRPCU0G0P",
+    "th": 13
+   },
+   {
+    "name": "PRObutBORED",
+    "pos": 4,
+    "tag": "#GCRUPLG2J",
+    "th": 14
+   },
+   {
+    "name": "life",
+    "pos": 3,
+    "tag": "#QULVPGRPV",
+    "th": 14
+   },
+   {
+    "name": "Shirohige",
+    "pos": 1,
+    "tag": "#2Q9PC0PCV",
+    "th": 19
+   },
+   {
+    "name": "PRO",
+    "pos": 2,
+    "tag": "#2082PQQPG",
+    "th": 18
+   }
+  ],
+  "name": "Homies in house",
+  "stars": 4,
+  "tag": "#2CY0UJPRR"
+ },
+ "start": "20261216T141531.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YCJ9LUUQC",
+   "ath": 19,
+   "d": "#YYQ8R9YJ",
+   "dth": 19,
+   "dur": 132,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCJ9LUUQC",
+   "ath": 19,
+   "d": "#PQC2QQY0",
+   "dth": 19,
+   "dur": 136,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22JYC80JP",
+   "ath": 19,
+   "d": "#P8R89LRVG",
+   "dth": 19,
+   "dur": 177,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL80R9JP9",
+   "ath": 19,
+   "d": "#L9PJPG9JG",
+   "dth": 19,
+   "dur": 156,
+   "o": 4,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL80R9JP9",
+   "ath": 19,
+   "d": "#LR2YUPPQP",
+   "dth": 19,
+   "dur": 140,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22JYC80JP",
+   "ath": 19,
+   "d": "#Y8GY8CQQY",
+   "dth": 19,
+   "dur": 158,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.6666665,
   "members": [
    {
     "name": "Blockstar 01",
@@ -186,12 +253,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LV0V8J99"
  },
  "end": "20261217T123510.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.066667,
   "members": [
    {
     "name": "Sey Love Ny71",
@@ -375,7 +442,7 @@
    }
   ],
   "name": "KING of DRINK",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2LLCJ08VV"
  },
  "start": "20261216T123510.000Z",
