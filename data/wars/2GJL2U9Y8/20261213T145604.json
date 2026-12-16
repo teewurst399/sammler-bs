@@ -1,0 +1,229 @@
+{
+ "attacks": [
+  {
+   "a": "#8Q98LGVP2",
+   "ath": 18,
+   "d": "#P22L98PGV",
+   "dth": 18,
+   "dur": 132,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PQJ8VU8QL",
+   "ath": 19,
+   "d": "#9U0UQU99Q",
+   "dth": 19,
+   "dur": 99,
+   "o": 2,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQJ8VU8QL",
+   "ath": 19,
+   "d": "#Y8PVRP2UL",
+   "dth": 18,
+   "dur": 79,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Q98LGVP2",
+   "ath": 18,
+   "d": "#9U0UQU99Q",
+   "dth": 19,
+   "dur": 141,
+   "o": 4,
+   "p": 72,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P22L98PGV",
+   "ath": 18,
+   "d": "#G9VY2880Q",
+   "dth": 18,
+   "dur": 180,
+   "o": 5,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P22L98PGV",
+   "ath": 18,
+   "d": "#GQ8J9VJQQ",
+   "dth": 18,
+   "dur": 180,
+   "o": 6,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCYP8U2JY",
+   "ath": 18,
+   "d": "#PVVC2U9VC",
+   "dth": 18,
+   "dur": 115,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCYP8U2JY",
+   "ath": 18,
+   "d": "#PV92R20U9",
+   "dth": 11,
+   "dur": 91,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9U0UQU99Q",
+   "ath": 19,
+   "d": "#PQJ8VU8QL",
+   "dth": 19,
+   "dur": 162,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9U0UQU99Q",
+   "ath": 19,
+   "d": "#8Q98LGVP2",
+   "dth": 18,
+   "dur": 132,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8PVRP2UL",
+   "ath": 18,
+   "d": "#G9VY2880Q",
+   "dth": 18,
+   "dur": 180,
+   "o": 11,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVVC2U9VC",
+   "ath": 18,
+   "d": "#G9VY2880Q",
+   "dth": 18,
+   "dur": 142,
+   "o": 12,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVVC2U9VC",
+   "ath": 18,
+   "d": "#GCYP8U2JY",
+   "dth": 18,
+   "dur": 180,
+   "o": 13,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 98.0,
+  "members": [
+   {
+    "name": "GOPI STARK",
+    "pos": 1,
+    "tag": "#PQJ8VU8QL",
+    "th": 19
+   },
+   {
+    "name": "Beast Slayer",
+    "pos": 3,
+    "tag": "#G9VY2880Q",
+    "th": 18
+   },
+   {
+    "name": "unknown",
+    "pos": 2,
+    "tag": "#8Q98LGVP2",
+    "th": 18
+   },
+   {
+    "name": "Swyper",
+    "pos": 5,
+    "tag": "#GCYP8U2JY",
+    "th": 18
+   },
+   {
+    "name": "Baylee",
+    "pos": 4,
+    "tag": "#GQ8J9VJQQ",
+    "th": 18
+   }
+  ],
+  "name": "CrossGuild",
+  "stars": 14,
+  "tag": "#2GJL2U9Y8"
+ },
+ "end": "20261215T135604.000Z",
+ "opponent": {
+  "destruction": 94.2,
+  "members": [
+   {
+    "name": "SARF",
+    "pos": 1,
+    "tag": "#9U0UQU99Q",
+    "th": 19
+   },
+   {
+    "name": "MEMORIES",
+    "pos": 5,
+    "tag": "#PV92R20U9",
+    "th": 11
+   },
+   {
+    "name": "TIMES",
+    "pos": 4,
+    "tag": "#PVVC2U9VC",
+    "th": 18
+   },
+   {
+    "name": "$UHA$",
+    "pos": 2,
+    "tag": "#P22L98PGV",
+    "th": 18
+   },
+   {
+    "name": "LEADER",
+    "pos": 3,
+    "tag": "#Y8PVRP2UL",
+    "th": 18
+   }
+  ],
+  "name": "BLACK SHADOW",
+  "stars": 12,
+  "tag": "#2PJY8RCQL"
+ },
+ "start": "20261214T135604.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}
