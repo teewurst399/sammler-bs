@@ -318,6 +318,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8QUL82UQ0",
+   "ath": 13,
+   "d": "#L80YRLJYV",
+   "dth": 11,
+   "dur": 138,
+   "o": 30,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QUL82UQ0",
+   "ath": 13,
+   "d": "#Q0J0QG9PR",
+   "dth": 11,
+   "dur": 103,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9R9GLR99",
+   "ath": 11,
+   "d": "#GPQVYV2V8",
+   "dth": 11,
+   "dur": 109,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -421,7 +454,7 @@
  },
  "end": "20261216T171746.000Z",
  "opponent": {
-  "destruction": 61.266666,
+  "destruction": 76.4,
   "members": [
    {
     "name": "Arcuz",
@@ -515,11 +548,11 @@
    }
   ],
   "name": "BlackCat",
-  "stars": 25,
+  "stars": 32,
   "tag": "#2CYQPGVPL"
  },
  "start": "20261215T171746.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
