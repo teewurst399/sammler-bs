@@ -483,6 +483,138 @@
    "p": 55,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PGUYVJPY",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 101,
+   "o": 45,
+   "p": 60,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGUYVJPY",
+   "ath": 19,
+   "d": "#JGGU92GP",
+   "dth": 19,
+   "dur": 113,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUV98VUJ0",
+   "ath": 19,
+   "d": "#2G98229JQ",
+   "dth": 19,
+   "dur": 145,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUV98VUJ0",
+   "ath": 19,
+   "d": "#U02QVYCJ",
+   "dth": 19,
+   "dur": 150,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRY9UCYPG",
+   "ath": 19,
+   "d": "#JGGU92GP",
+   "dth": 19,
+   "dur": 14,
+   "o": 49,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLQL0VY2C",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 105,
+   "o": 50,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ2JQUPC0",
+   "ath": 19,
+   "d": "#JGGU92GP",
+   "dth": 19,
+   "dur": 27,
+   "o": 51,
+   "p": 28,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ2JQUPC0",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 88,
+   "o": 52,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G20RCYPCY",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 87,
+   "o": 53,
+   "p": 60,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G20RCYPCY",
+   "ath": 19,
+   "d": "#JGGU92GP",
+   "dth": 19,
+   "dur": 14,
+   "o": 54,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVVQ9YC00",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 90,
+   "o": 55,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVVQ9YC00",
+   "ath": 19,
+   "d": "#JGGU92GP",
+   "dth": 19,
+   "dur": 30,
+   "o": 56,
+   "p": 27,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -586,7 +718,7 @@
  },
  "end": "20261216T015404.000Z",
  "opponent": {
-  "destruction": 90.53333,
+  "destruction": 98.666664,
   "members": [
    {
     "name": "Penchu",
@@ -680,11 +812,11 @@
    }
   ],
   "name": "TP Vinh",
-  "stars": 39,
+  "stars": 44,
   "tag": "#2LQ0C22Q2"
  },
  "start": "20261215T015404.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
