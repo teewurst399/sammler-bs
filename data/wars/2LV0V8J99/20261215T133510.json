@@ -65,11 +65,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JUUR80V2",
+   "ath": 18,
+   "d": "#828GGJYC",
+   "dth": 19,
+   "dur": 150,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JUUR80V2",
+   "ath": 18,
+   "d": "#82CVLV8C",
+   "dth": 19,
+   "dur": 150,
+   "o": 8,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR2YUPPQP",
+   "ath": 19,
+   "d": "#Q9028YQJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#802Y2RCR0",
+   "ath": 19,
+   "d": "#82CVLV8C",
+   "dth": 19,
+   "dur": 176,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LR2YUPPQP",
+   "ath": 19,
+   "d": "#822JC80GL",
+   "dth": 19,
+   "dur": 161,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#802Y2RCR0",
+   "ath": 19,
+   "d": "#8P2C808Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC9JJ90QP",
+   "ath": 18,
+   "d": "#20RVLPJG",
+   "dth": 19,
+   "dur": 176,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC9JJ90QP",
+   "ath": 18,
+   "d": "#9RLPCJL9",
+   "dth": 19,
+   "dur": 114,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVG2Q9RR8",
+   "ath": 18,
+   "d": "#PYU2JLJ80",
+   "dth": 18,
+   "dur": 143,
+   "o": 15,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9028YQJ",
+   "ath": 19,
+   "d": "#PGGGUVP02",
+   "dth": 19,
+   "dur": 92,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9028YQJ",
+   "ath": 19,
+   "d": "#L9PJPG9JG",
+   "dth": 19,
+   "dur": 141,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 6.6666665,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Blockstar 01",
@@ -253,12 +374,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 6,
+  "stars": 18,
   "tag": "#2LV0V8J99"
  },
  "end": "20261217T123510.000Z",
  "opponent": {
-  "destruction": 13.066667,
+  "destruction": 29.266666,
   "members": [
    {
     "name": "Sey Love Ny71",
@@ -442,7 +563,7 @@
    }
   ],
   "name": "KING of DRINK",
-  "stars": 11,
+  "stars": 25,
   "tag": "#2LLCJ08VV"
  },
  "start": "20261216T123510.000Z",

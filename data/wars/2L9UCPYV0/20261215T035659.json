@@ -274,11 +274,44 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#R0LLUVGY0",
+   "ath": 19,
+   "d": "#YLGV9LG8U",
+   "dth": 19,
+   "dur": 116,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PY8J0PGRQ",
+   "ath": 14,
+   "d": "#GJPVGU0CY",
+   "dth": 14,
+   "dur": 115,
+   "o": 27,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9P9Q8C8UP",
+   "ath": 18,
+   "d": "#QPQ8Q2Q0L",
+   "dth": 18,
+   "dur": 180,
+   "o": 28,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 38.8,
+  "destruction": 56.933334,
   "members": [
    {
     "name": "Fader",
@@ -372,7 +405,7 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 16,
+  "stars": 23,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261217T025659.000Z",

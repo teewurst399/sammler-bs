@@ -21,11 +21,44 @@
    "p": 61,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YQCRVJ8LG",
+   "ath": 19,
+   "d": "#2Q9PC0PCV",
+   "dth": 19,
+   "dur": 129,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQCRVJ8LG",
+   "ath": 19,
+   "d": "#2082PQQPG",
+   "dth": 18,
+   "dur": 145,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRU9ULLLV",
+   "ath": 16,
+   "d": "#QRPCU0G0P",
+   "dth": 13,
+   "dur": 111,
+   "o": 5,
+   "p": 85,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 57.0,
   "members": [
    {
     "name": "vepex",
@@ -59,7 +92,7 @@
    }
   ],
   "name": "ReloadingBill",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2C2URQVPY"
  },
  "end": "20261217T141531.000Z",
