@@ -87,11 +87,143 @@
    "p": 62,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Q0JQ02JYU",
+   "ath": 17,
+   "d": "#Q8UCRGPYL",
+   "dth": 17,
+   "dur": 154,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0JRCPPPV",
+   "ath": 16,
+   "d": "#92JV0R9",
+   "dth": 16,
+   "dur": 180,
+   "o": 10,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#92JV0R9",
+   "ath": 16,
+   "d": "#YU029P2YR",
+   "dth": 16,
+   "dur": 145,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92JV0R9",
+   "ath": 16,
+   "d": "#R0JRCPPPV",
+   "dth": 16,
+   "dur": 145,
+   "o": 12,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CJYY2LU",
+   "ath": 17,
+   "d": "#G8RLG0PPP",
+   "dth": 17,
+   "dur": 158,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UUQJGYC",
+   "ath": 17,
+   "d": "#YG9RL2822",
+   "dth": 17,
+   "dur": 141,
+   "o": 14,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RYJVGCJG",
+   "ath": 17,
+   "d": "#LVGPQJ9Q8",
+   "dth": 17,
+   "dur": 99,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UUQJGYC",
+   "ath": 17,
+   "d": "#RYJVGCJG",
+   "dth": 17,
+   "dur": 134,
+   "o": 16,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0RGJGCP9",
+   "ath": 17,
+   "d": "#Q9088VPRJ",
+   "dth": 17,
+   "dur": 94,
+   "o": 17,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0JQ02JYU",
+   "ath": 17,
+   "d": "#YG9RL2822",
+   "dth": 17,
+   "dur": 138,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0RGJGCP9",
+   "ath": 17,
+   "d": "#Y08LRV0JC",
+   "dth": 16,
+   "dur": 105,
+   "o": 19,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL0GR9G99",
+   "ath": 18,
+   "d": "#2CJYY2LU",
+   "dth": 17,
+   "dur": 155,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.0,
+  "destruction": 19.75,
   "members": [
    {
     "name": "mercyy",
@@ -215,12 +347,12 @@
    }
   ],
   "name": "DUNE",
-  "stars": 3,
+  "stars": 11,
   "tag": "#2RRV92JL0"
  },
  "end": "20261217T171454.000Z",
  "opponent": {
-  "destruction": 31.35,
+  "destruction": 61.45,
   "members": [
    {
     "name": "Dionysos",
@@ -344,7 +476,7 @@
    }
   ],
   "name": "Légion FRANCE F",
-  "stars": 17,
+  "stars": 35,
   "tag": "#2JRJQJ9LL"
  },
  "start": "20261216T171454.000Z",
