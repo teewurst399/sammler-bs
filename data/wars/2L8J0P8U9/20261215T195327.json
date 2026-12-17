@@ -1143,11 +1143,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P8VY0Q0JU",
+   "ath": 19,
+   "d": "#Q99VQC0LP",
+   "dth": 18,
+   "dur": 162,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCYL2UQ2C",
+   "ath": 19,
+   "d": "#LUUGYCGVQ",
+   "dth": 17,
+   "dur": 174,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCYL2UQ2C",
+   "ath": 19,
+   "d": "#R998R9R9",
+   "dth": 19,
+   "dur": 40,
+   "o": 107,
+   "p": 28,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P8VY0Q0JU",
+   "ath": 19,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 147,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYR8PJRL0",
+   "ath": 19,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 6,
+   "o": 109,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYR8PJRL0",
+   "ath": 19,
+   "d": "#LR0RLGUR0",
+   "dth": 19,
+   "dur": 25,
+   "o": 110,
+   "p": 16,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCCGGYCL2",
+   "ath": 19,
+   "d": "#R998R9R9",
+   "dth": 19,
+   "dur": 142,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0LRV8QPL",
+   "ath": 19,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 145,
+   "o": 112,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCCGGYCL2",
+   "ath": 19,
+   "d": "#9UGCCY8UL",
+   "dth": 19,
+   "dur": 131,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0LRV8QPL",
+   "ath": 19,
+   "d": "#LR0RLGUR0",
+   "dth": 19,
+   "dur": 173,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8R9RP9Q8",
+   "ath": 19,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 180,
+   "o": 115,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.77778,
+  "destruction": 100.0,
   "members": [
    {
     "name": "⭐²⁰⁰⁰⭐",
@@ -1421,12 +1542,12 @@
    }
   ],
   "name": "UZBEKISTAN",
-  "stars": 132,
+  "stars": 135,
   "tag": "#2L8J0P8U9"
  },
  "end": "20261217T185327.000Z",
  "opponent": {
-  "destruction": 99.62222,
+  "destruction": 100.0,
   "members": [
    {
     "name": "⚡『FR』⚡hayal ♡",
@@ -1700,7 +1821,7 @@
    }
   ],
   "name": "أحباب العراق",
-  "stars": 134,
+  "stars": 135,
   "tag": "#L22C8V2C"
  },
  "start": "20261216T185327.000Z",

@@ -1,0 +1,354 @@
+{
+ "attacks": [
+  {
+   "a": "#YCYGRY080",
+   "ath": 16,
+   "d": "#GUGVVQ28P",
+   "dth": 15,
+   "dur": 90,
+   "o": 1,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2PYC2J2U",
+   "ath": 13,
+   "d": "#Q90Q0QPQ2",
+   "dth": 16,
+   "dur": 90,
+   "o": 2,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YCYGRY080",
+   "ath": 16,
+   "d": "#QGPGGCC9V",
+   "dth": 13,
+   "dur": 125,
+   "o": 3,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q90Q0QPQ2",
+   "ath": 16,
+   "d": "#R8JY9GQ0Y",
+   "dth": 14,
+   "dur": 65,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2PYC2J2U",
+   "ath": 13,
+   "d": "#GV80LULRG",
+   "dth": 11,
+   "dur": 73,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q90Q0QPQ2",
+   "ath": 16,
+   "d": "#Q99PVV0P2",
+   "dth": 13,
+   "dur": 48,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q99PVV0P2",
+   "ath": 13,
+   "d": "#RYJP9UR20",
+   "dth": 7,
+   "dur": 37,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PCP8J2UV",
+   "ath": 19,
+   "d": "#9P0Q9R920",
+   "dth": 19,
+   "dur": 149,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 19.0,
+  "members": [
+   {
+    "name": "the transporter",
+    "pos": 7,
+    "tag": "#JQQR8G0G",
+    "th": 19
+   },
+   {
+    "name": "darkmoon",
+    "pos": 1,
+    "tag": "#2PCP8J2UV",
+    "th": 19
+   },
+   {
+    "name": "⚡️Hellfire⚡️",
+    "pos": 3,
+    "tag": "#LU8VVQU8Y",
+    "th": 19
+   },
+   {
+    "name": "aaron",
+    "pos": 18,
+    "tag": "#G2PYC2J2U",
+    "th": 13
+   },
+   {
+    "name": "CRAZY DUDE",
+    "pos": 17,
+    "tag": "#QGPGGCC9V",
+    "th": 13
+   },
+   {
+    "name": "Nero",
+    "pos": 4,
+    "tag": "#20CCQCYRG",
+    "th": 19
+   },
+   {
+    "name": "Lucas",
+    "pos": 11,
+    "tag": "#8CJGJY29",
+    "th": 17
+   },
+   {
+    "name": "Bilbo Beutlin",
+    "pos": 2,
+    "tag": "#CUV80QVP",
+    "th": 19
+   },
+   {
+    "name": "R.Flammenwerfer",
+    "pos": 5,
+    "tag": "#QV0C0QY2U",
+    "th": 19
+   },
+   {
+    "name": "⚡Hubert Kah⚡",
+    "pos": 15,
+    "tag": "#GUGVVQ28P",
+    "th": 15
+   },
+   {
+    "name": "Blueblackdragon",
+    "pos": 6,
+    "tag": "#Y8PG0LRG",
+    "th": 19
+   },
+   {
+    "name": "darkman",
+    "pos": 20,
+    "tag": "#Q99PVV0P2",
+    "th": 13
+   },
+   {
+    "name": "Fl1zzy",
+    "pos": 14,
+    "tag": "#YR90J8CQR",
+    "th": 15
+   },
+   {
+    "name": "Joshischool",
+    "pos": 19,
+    "tag": "#R8JY9GQ0Y",
+    "th": 14
+   },
+   {
+    "name": "*deldro*",
+    "pos": 13,
+    "tag": "#L00PQCGP8",
+    "th": 16
+   },
+   {
+    "name": "derbigboss",
+    "pos": 10,
+    "tag": "#9L8PRQQ8",
+    "th": 17
+   },
+   {
+    "name": "Gondolf",
+    "pos": 8,
+    "tag": "#GC92PJQYJ",
+    "th": 17
+   },
+   {
+    "name": "Zertöter",
+    "pos": 12,
+    "tag": "#QPCRUV0RJ",
+    "th": 16
+   },
+   {
+    "name": "Itachi",
+    "pos": 9,
+    "tag": "#GLR8YRUYU",
+    "th": 17
+   },
+   {
+    "name": "Tasko 633",
+    "pos": 16,
+    "tag": "#8Y0YPPRQG",
+    "th": 14
+   }
+  ],
+  "name": "Clashgötter",
+  "stars": 11,
+  "tag": "#2PG8UQ0UR"
+ },
+ "end": "20261218T100948.000Z",
+ "opponent": {
+  "destruction": 18.7,
+  "members": [
+   {
+    "name": "berkaymaz",
+    "pos": 16,
+    "tag": "#YCYGRY080",
+    "th": 16
+   },
+   {
+    "name": "TK PATRON",
+    "pos": 6,
+    "tag": "#YJ8889GQQ",
+    "th": 19
+   },
+   {
+    "name": "crazy 42",
+    "pos": 3,
+    "tag": "#9LCQVGGRY",
+    "th": 19
+   },
+   {
+    "name": "YUSUF_46",
+    "pos": 18,
+    "tag": "#Q90Q0QPQ2",
+    "th": 16
+   },
+   {
+    "name": "TK SASA",
+    "pos": 12,
+    "tag": "#G8VVY0CVJ",
+    "th": 17
+   },
+   {
+    "name": "三日月",
+    "pos": 19,
+    "tag": "#GV80LULRG",
+    "th": 11
+   },
+   {
+    "name": "hll42",
+    "pos": 5,
+    "tag": "#YVGVRUR98",
+    "th": 19
+   },
+   {
+    "name": "Yiğit 42",
+    "pos": 8,
+    "tag": "#Q9UV2LGVJ",
+    "th": 18
+   },
+   {
+    "name": "TK CANAVAR",
+    "pos": 11,
+    "tag": "#G8Y9VY9J0",
+    "th": 17
+   },
+   {
+    "name": "SOLDİER",
+    "pos": 1,
+    "tag": "#9P0Q9R920",
+    "th": 19
+   },
+   {
+    "name": "emrecanTR",
+    "pos": 14,
+    "tag": "#QVUGYPRC0",
+    "th": 16
+   },
+   {
+    "name": "KARABATAK",
+    "pos": 15,
+    "tag": "#L28LUY822",
+    "th": 15
+   },
+   {
+    "name": "S.A.A.İMPARATOR",
+    "pos": 7,
+    "tag": "#LCY2929LR",
+    "th": 19
+   },
+   {
+    "name": "LORDGREGOR",
+    "pos": 10,
+    "tag": "#GJGU9YR28",
+    "th": 16
+   },
+   {
+    "name": "throwback",
+    "pos": 20,
+    "tag": "#RYJP9UR20",
+    "th": 7
+   },
+   {
+    "name": "42EFE42",
+    "pos": 4,
+    "tag": "#QPJGC9YJ",
+    "th": 19
+   },
+   {
+    "name": "TK",
+    "pos": 13,
+    "tag": "#GPVRQ8U2G",
+    "th": 17
+   },
+   {
+    "name": "TK MAMİ",
+    "pos": 2,
+    "tag": "#9CQPRCR9J",
+    "th": 19
+   },
+   {
+    "name": "atayyy",
+    "pos": 9,
+    "tag": "#GLVC9LJYQ",
+    "th": 17
+   },
+   {
+    "name": "crazyboy",
+    "pos": 17,
+    "tag": "#URCJVUYV",
+    "th": 15
+   }
+  ],
+  "name": "TÜRKLER GELİYOR",
+  "stars": 10,
+  "tag": "#2RG9CC0JV"
+ },
+ "start": "20261217T100948.000Z",
+ "state": "inWar",
+ "teamSize": 20,
+ "type": "krieg"
+}

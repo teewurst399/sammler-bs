@@ -593,6 +593,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L029GU8Y",
+   "ath": 19,
+   "d": "#P0LVYYPY2",
+   "dth": 19,
+   "dur": 105,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCR9LCCQ",
+   "ath": 19,
+   "d": "#JUUQ8CQU",
+   "dth": 19,
+   "dur": 136,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCR9LCCQ",
+   "ath": 19,
+   "d": "#2GJ8PLVJR",
+   "dth": 19,
+   "dur": 152,
+   "o": 57,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PVQ9GJ0C",
+   "ath": 19,
+   "d": "#2GJ8PLVJR",
+   "dth": 19,
+   "dur": 137,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -726,7 +770,7 @@
  },
  "end": "20261217T191325.000Z",
  "opponent": {
-  "destruction": 89.65,
+  "destruction": 100.0,
   "members": [
    {
     "name": "supermatteo28",
@@ -850,7 +894,7 @@
    }
   ],
   "name": "Sword of Dawn",
-  "stars": 53,
+  "stars": 60,
   "tag": "#2GYU2L9UR"
  },
  "start": "20261216T191325.000Z",
