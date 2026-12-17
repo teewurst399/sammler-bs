@@ -824,11 +824,198 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQVRJRYVG",
+   "ath": 19,
+   "d": "#LGVQ9289L",
+   "dth": 15,
+   "dur": 61,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQVJG8V0",
+   "ath": 18,
+   "d": "#8VY8Q80",
+   "dth": 19,
+   "dur": 150,
+   "o": 77,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#LGVQ9289L",
+   "dth": 15,
+   "dur": 92,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#VJ02J200",
+   "dth": 19,
+   "dur": 10,
+   "o": 79,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JVJJGQJJ",
+   "ath": 18,
+   "d": "#VJ02J200",
+   "dth": 19,
+   "dur": 31,
+   "o": 80,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#QQPUQRU02",
+   "dth": 19,
+   "dur": 116,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVJJGQJJ",
+   "ath": 18,
+   "d": "#8VY8Q80",
+   "dth": 19,
+   "dur": 106,
+   "o": 82,
+   "p": 44,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PVQC9222",
+   "ath": 18,
+   "d": "#8VY8Q80",
+   "dth": 19,
+   "dur": 41,
+   "o": 83,
+   "p": 57,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PVQC9222",
+   "ath": 18,
+   "d": "#VJ02J200",
+   "dth": 19,
+   "dur": 22,
+   "o": 84,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2J2RYYL8",
+   "ath": 19,
+   "d": "#8R9LCPR2V",
+   "dth": 18,
+   "dur": 84,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2J2RYYL8",
+   "ath": 19,
+   "d": "#LCQUQQYYR",
+   "dth": 17,
+   "dur": 107,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9LCJ8J",
+   "ath": 19,
+   "d": "#8VY8Q80",
+   "dth": 19,
+   "dur": 13,
+   "o": 87,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#J9LCJ8J",
+   "ath": 19,
+   "d": "#VJ02J200",
+   "dth": 19,
+   "dur": 3,
+   "o": 88,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YYP0VQGC0",
+   "ath": 18,
+   "d": "#VJ02J200",
+   "dth": 19,
+   "dur": 4,
+   "o": 89,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YYP0VQGC0",
+   "ath": 18,
+   "d": "#QQPUQRU02",
+   "dth": 19,
+   "dur": 23,
+   "o": 90,
+   "p": 30,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GR2U89VG",
+   "ath": 19,
+   "d": "#VJ02J200",
+   "dth": 19,
+   "dur": 4,
+   "o": 91,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GR2U89VG",
+   "ath": 19,
+   "d": "#LG99PQJV8",
+   "dth": 19,
+   "dur": 4,
+   "o": 92,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.666664,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Eliwood",
@@ -1012,12 +1199,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 87,
+  "stars": 90,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261217T192200.000Z",
  "opponent": {
-  "destruction": 98.7,
+  "destruction": 100.0,
   "members": [
    {
     "name": "NINJA IV",
@@ -1201,11 +1388,11 @@
    }
   ],
   "name": "THE LEGEND",
-  "stars": 88,
+  "stars": 90,
   "tag": "#2QRQUYUV2"
  },
  "start": "20261216T192200.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

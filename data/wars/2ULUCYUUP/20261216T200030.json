@@ -1,0 +1,201 @@
+{
+ "attacks": [
+  {
+   "a": "#2R2LGGJY0",
+   "ath": 19,
+   "d": "#YC28Y89UP",
+   "dth": 18,
+   "dur": 137,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#909C80UCV",
+   "ath": 11,
+   "d": "#R2GQCY2J2",
+   "dth": 9,
+   "dur": 70,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J0R9UPYG",
+   "ath": 19,
+   "d": "#29JURG0G2",
+   "dth": 19,
+   "dur": 172,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9J0R9UPYG",
+   "ath": 19,
+   "d": "#2R2LGGJY0",
+   "dth": 19,
+   "dur": 140,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#909C80UCV",
+   "ath": 11,
+   "d": "#QRGYQQ000",
+   "dth": 9,
+   "dur": 87,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 20.0,
+  "members": [
+   {
+    "name": "ItsDevon",
+    "pos": 1,
+    "tag": "#9J0R9UPYG",
+    "th": 19
+   },
+   {
+    "name": "SM1TTY",
+    "pos": 4,
+    "tag": "#GRYVCC92Q",
+    "th": 17
+   },
+   {
+    "name": "Damian",
+    "pos": 2,
+    "tag": "#2JY28VL8",
+    "th": 18
+   },
+   {
+    "name": "BOOM Smitty❤️",
+    "pos": 6,
+    "tag": "#9JCLQ0GCQ",
+    "th": 19
+   },
+   {
+    "name": "morbid™️",
+    "pos": 5,
+    "tag": "#Y9PQVGJ9",
+    "th": 17
+   },
+   {
+    "name": "BOOM Athena✨",
+    "pos": 3,
+    "tag": "#YC28Y89UP",
+    "th": 18
+   },
+   {
+    "name": "BOOMt|ty smitty",
+    "pos": 10,
+    "tag": "#R2GQCY2J2",
+    "th": 9
+   },
+   {
+    "name": "Vendetta v2.0",
+    "pos": 8,
+    "tag": "#9PGGPL0VP",
+    "th": 11
+   },
+   {
+    "name": "cameron",
+    "pos": 7,
+    "tag": "#28000RG9",
+    "th": 17
+   },
+   {
+    "name": "Forgotten ت",
+    "pos": 9,
+    "tag": "#QRGYQQ000",
+    "th": 9
+   }
+  ],
+  "name": "Nirvana",
+  "stars": 6,
+  "tag": "#2ULUCYUUP"
+ },
+ "end": "20261218T190030.000Z",
+ "opponent": {
+  "destruction": 30.0,
+  "members": [
+   {
+    "name": "Pitbull",
+    "pos": 4,
+    "tag": "#2GLCJP0GJ",
+    "th": 18
+   },
+   {
+    "name": "potemPoteL",
+    "pos": 9,
+    "tag": "#R98QGQ0G8",
+    "th": 11
+   },
+   {
+    "name": "jimaras",
+    "pos": 6,
+    "tag": "#2JL2LY9GJ",
+    "th": 16
+   },
+   {
+    "name": "john",
+    "pos": 7,
+    "tag": "#22G02QVJG",
+    "th": 17
+   },
+   {
+    "name": "keepdrinking",
+    "pos": 2,
+    "tag": "#2R2LGGJY0",
+    "th": 19
+   },
+   {
+    "name": "THE TERMINATOR",
+    "pos": 3,
+    "tag": "#2R08RPGLC",
+    "th": 18
+   },
+   {
+    "name": "kous",
+    "pos": 1,
+    "tag": "#29JURG0G2",
+    "th": 19
+   },
+   {
+    "name": "Tsantiri",
+    "pos": 10,
+    "tag": "#909C80UCV",
+    "th": 11
+   },
+   {
+    "name": "GEOKROU",
+    "pos": 8,
+    "tag": "#RL00U89G",
+    "th": 14
+   },
+   {
+    "name": "themis",
+    "pos": 5,
+    "tag": "#9890YPQ28",
+    "th": 17
+   }
+  ],
+  "name": "MarihuanaKranea",
+  "stars": 9,
+  "tag": "#22PGCR9PG"
+ },
+ "start": "20261217T190030.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

@@ -989,6 +989,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YYG22UCJV",
+   "ath": 18,
+   "d": "#PJCV08YVC",
+   "dth": 19,
+   "dur": 180,
+   "o": 91,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYG22UCJV",
+   "ath": 18,
+   "d": "#GQY2Y2RJV",
+   "dth": 18,
+   "dur": 180,
+   "o": 92,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPJVPYG8U",
+   "ath": 19,
+   "d": "#G89PUQP88",
+   "dth": 19,
+   "dur": 153,
+   "o": 93,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PPJVPYG8U",
+   "ath": 19,
+   "d": "#2J29CVYQ2",
+   "dth": 19,
+   "dur": 125,
+   "o": 94,
+   "p": 82,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#G89PUQP88",
+   "dth": 19,
+   "dur": 98,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#2J29CVYQ2",
+   "dth": 19,
+   "dur": 108,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1242,7 +1308,7 @@
  },
  "end": "20261218T112519.000Z",
  "opponent": {
-  "destruction": 74.5,
+  "destruction": 79.4,
   "members": [
    {
     "name": "10thJanuary",
@@ -1486,7 +1552,7 @@
    }
   ],
   "name": "Team đầu búa",
-  "stars": 86,
+  "stars": 89,
   "tag": "#2QR9GP99Q"
  },
  "start": "20261217T112519.000Z",

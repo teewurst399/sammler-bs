@@ -1451,6 +1451,138 @@
    "p": 9,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#VL020LG0",
+   "ath": 19,
+   "d": "#PVGPCJUY9",
+   "dth": 19,
+   "dur": 40,
+   "o": 133,
+   "p": 33,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#VL020LG0",
+   "ath": 19,
+   "d": "#CRLCU8LV",
+   "dth": 19,
+   "dur": 21,
+   "o": 134,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9UUCR9GCU",
+   "ath": 19,
+   "d": "#YUCY2QGU",
+   "dth": 19,
+   "dur": 86,
+   "o": 135,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C0LPJLP8",
+   "ath": 19,
+   "d": "#PVPJLVLV",
+   "dth": 19,
+   "dur": 156,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CYGUQULV",
+   "ath": 19,
+   "d": "#89CCLQLLG",
+   "dth": 19,
+   "dur": 149,
+   "o": 137,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VJ00C0LU",
+   "ath": 19,
+   "d": "#9G9GQ0LQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 138,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CRLCU8LV",
+   "ath": 19,
+   "d": "#9899820C",
+   "dth": 19,
+   "dur": 135,
+   "o": 139,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C0LPJLP8",
+   "ath": 19,
+   "d": "#89CCLQLLG",
+   "dth": 19,
+   "dur": 157,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VJ00C0LU",
+   "ath": 19,
+   "d": "#9UVPU8CUG",
+   "dth": 19,
+   "dur": 159,
+   "o": 141,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CRLCU8LV",
+   "ath": 19,
+   "d": "#9G9GQ0LQ",
+   "dth": 19,
+   "dur": 161,
+   "o": 142,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UPPLV9GV",
+   "ath": 19,
+   "d": "#CRLCU8LV",
+   "dth": 19,
+   "dur": 8,
+   "o": 143,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UPPLV9GV",
+   "ath": 19,
+   "d": "#2URJQVU9Q",
+   "dth": 19,
+   "dur": 6,
+   "o": 144,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1734,7 +1866,7 @@
  },
  "end": "20261217T201058.000Z",
  "opponent": {
-  "destruction": 98.51111,
+  "destruction": 100.0,
   "members": [
    {
     "name": "man danger",
@@ -2008,7 +2140,7 @@
    }
   ],
   "name": "BLACK TIGERS",
-  "stars": 129,
+  "stars": 135,
   "tag": "#9GCVCVG8"
  },
  "start": "20261216T201058.000Z",

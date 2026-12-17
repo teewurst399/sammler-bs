@@ -1,0 +1,108 @@
+{
+ "attacks": [
+  {
+   "a": "#LU92YQP8L",
+   "ath": 19,
+   "d": "#28CVLRLU",
+   "dth": 19,
+   "dur": 150,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVCVVVP9L",
+   "ath": 19,
+   "d": "#GPCQPUQ0Q",
+   "dth": 19,
+   "dur": 153,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "WB Teewurst₃",
+    "pos": 2,
+    "tag": "#28CVLRLU",
+    "th": 19
+   },
+   {
+    "name": "WB Teewurst₄",
+    "pos": 1,
+    "tag": "#GPCQPUQ0Q",
+    "th": 19
+   },
+   {
+    "name": "WB Helene",
+    "pos": 5,
+    "tag": "#Q0Q8JG0QP",
+    "th": 9
+   },
+   {
+    "name": "Pr3d4tor:97",
+    "pos": 3,
+    "tag": "#GV2GJLRVG",
+    "th": 19
+   },
+   {
+    "name": "WB Teewurst₅",
+    "pos": 4,
+    "tag": "#LCY2C20YR",
+    "th": 16
+   }
+  ],
+  "name": "Würstchenbude",
+  "stars": 0,
+  "tag": "#2JYURYLCL"
+ },
+ "end": "20261218T190407.000Z",
+ "opponent": {
+  "destruction": 40.0,
+  "members": [
+   {
+    "name": "pits is back mf",
+    "pos": 1,
+    "tag": "#LVCVVVP9L",
+    "th": 19
+   },
+   {
+    "name": "ΜΙΧΑΛΗΣ",
+    "pos": 5,
+    "tag": "#PLC9J9LLL",
+    "th": 13
+   },
+   {
+    "name": "pitsis jr",
+    "pos": 2,
+    "tag": "#LU92YQP8L",
+    "th": 19
+   },
+   {
+    "name": "striker9",
+    "pos": 4,
+    "tag": "#L92RPVLQ9",
+    "th": 16
+   },
+   {
+    "name": "michael",
+    "pos": 3,
+    "tag": "#UJ92P2QL",
+    "th": 16
+   }
+  ],
+  "name": "ΕΛΛΗΝΕΣ",
+  "stars": 6,
+  "tag": "#2YYC2JVCJ"
+ },
+ "start": "20261217T190407.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
