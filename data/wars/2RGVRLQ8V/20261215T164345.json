@@ -43,6 +43,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GVJGVCYC0",
+   "ath": 16,
+   "d": "#9P2RYPY9P",
+   "dth": 11,
+   "dur": 54,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVJGVCYC0",
+   "ath": 16,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 98,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -116,7 +138,7 @@
  },
  "end": "20261217T154345.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "sai",
@@ -180,7 +202,7 @@
    }
   ],
   "name": "缅甸部落竞赛",
-  "stars": 12,
+  "stars": 18,
   "tag": "#2JY902RJJ"
  },
  "start": "20261216T154345.000Z",
