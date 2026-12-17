@@ -241,11 +241,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GY0QJRJ",
+   "ath": 17,
+   "d": "#20Y2YL2J2",
+   "dth": 17,
+   "dur": 119,
+   "o": 23,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GY0QJRJ",
+   "ath": 17,
+   "d": "#2LGVLRUVC",
+   "dth": 17,
+   "dur": 170,
+   "o": 24,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9J090LLJR",
+   "ath": 19,
+   "d": "#LPJ92PJYJ",
+   "dth": 19,
+   "dur": 112,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.666666,
+  "destruction": 30.533333,
   "members": [
    {
     "name": "Leo",
@@ -339,12 +372,12 @@
    }
   ],
   "name": "Intim im Team",
-  "stars": 9,
+  "stars": 13,
   "tag": "#2LPPGPVGJ"
  },
  "end": "20261217T131111.000Z",
  "opponent": {
-  "destruction": 84.6,
+  "destruction": 86.53333,
   "members": [
    {
     "name": "MM",
@@ -438,7 +471,7 @@
    }
   ],
   "name": "MALAYSIA",
-  "stars": 36,
+  "stars": 37,
   "tag": "#2QQV8QU98"
  },
  "start": "20261216T131111.000Z",

@@ -813,11 +813,77 @@
    "p": 73,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8Q2RR2C8",
+   "ath": 19,
+   "d": "#2CGRGCPLL",
+   "dth": 18,
+   "dur": 127,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G20JJP0GL",
+   "ath": 19,
+   "d": "#GJLUR8R8",
+   "dth": 18,
+   "dur": 110,
+   "o": 76,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q2RR2C8",
+   "ath": 19,
+   "d": "#YYURVR98C",
+   "dth": 19,
+   "dur": 130,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G20JJP0GL",
+   "ath": 19,
+   "d": "#GJJQPYQLY",
+   "dth": 19,
+   "dur": 116,
+   "o": 78,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQG9YG8RQ",
+   "ath": 19,
+   "d": "#P0U0GLVY8",
+   "dth": 18,
+   "dur": 93,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0QLJUYPR",
+   "ath": 18,
+   "d": "#YUY0GLYGQ",
+   "dth": 16,
+   "dur": 132,
+   "o": 80,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 89.51428,
+  "destruction": 91.91428,
   "members": [
    {
     "name": "Barbier",
@@ -1031,12 +1097,12 @@
    }
   ],
   "name": "Asterstein",
-  "stars": 93,
+  "stars": 96,
   "tag": "#2J0C920UC"
  },
  "end": "20261217T133444.000Z",
  "opponent": {
-  "destruction": 75.37143,
+  "destruction": 79.34286,
   "members": [
    {
     "name": "SALİH",
@@ -1250,7 +1316,7 @@
    }
   ],
   "name": "Türkiye",
-  "stars": 73,
+  "stars": 76,
   "tag": "#YP8888UU"
  },
  "start": "20261216T133444.000Z",
