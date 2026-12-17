@@ -373,11 +373,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2UCYL8JQR",
+   "ath": 19,
+   "d": "#82JP8RLC8",
+   "dth": 18,
+   "dur": 129,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9J9CGG9Y9",
+   "ath": 19,
+   "d": "#GV29R0YL0",
+   "dth": 14,
+   "dur": 118,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 72.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Prince",
@@ -531,7 +553,7 @@
    }
   ],
   "name": "Fun Center",
-  "stars": 54,
+  "stars": 60,
   "tag": "#UPLV9P2L"
  },
  "end": "20261217T200126.000Z",

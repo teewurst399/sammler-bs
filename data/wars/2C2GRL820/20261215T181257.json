@@ -1341,6 +1341,127 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LRGQQU982",
+   "ath": 19,
+   "d": "#P29GPLYV2",
+   "dth": 19,
+   "dur": 155,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVQ8PQ0VQ",
+   "ath": 18,
+   "d": "#GPU22JJRU",
+   "dth": 16,
+   "dur": 118,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YVQ8PQ0VQ",
+   "ath": 18,
+   "d": "#QJ2LJYVU0",
+   "dth": 17,
+   "dur": 137,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GCQGC8P0",
+   "ath": 19,
+   "d": "#YVQ8PQ0VQ",
+   "dth": 18,
+   "dur": 113,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRGQQU982",
+   "ath": 19,
+   "d": "#Q008G2GPP",
+   "dth": 18,
+   "dur": 138,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJ2LJYVU0",
+   "ath": 17,
+   "d": "#GJ28VG0UP",
+   "dth": 18,
+   "dur": 130,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJ2LJYVU0",
+   "ath": 17,
+   "d": "#20URUC0VR",
+   "dth": 19,
+   "dur": 83,
+   "o": 129,
+   "p": 55,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9C2R88LY0",
+   "ath": 19,
+   "d": "#2UC8J9GVV",
+   "dth": 19,
+   "dur": 178,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82C2YQQYG",
+   "ath": 19,
+   "d": "#2PQUYYGG",
+   "dth": 19,
+   "dur": 180,
+   "o": 131,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#82C2YQQYG",
+   "ath": 19,
+   "d": "#8GCQGC8P0",
+   "dth": 19,
+   "dur": 180,
+   "o": 132,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9C2R88LY0",
+   "ath": 19,
+   "d": "#20URUC0VR",
+   "dth": 19,
+   "dur": 169,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1624,7 +1745,7 @@
  },
  "end": "20261217T171257.000Z",
  "opponent": {
-  "destruction": 97.71111,
+  "destruction": 100.0,
   "members": [
    {
     "name": "®®CyBeR®®KinG®®",
@@ -1898,7 +2019,7 @@
    }
   ],
   "name": "Uzbekistan",
-  "stars": 128,
+  "stars": 135,
   "tag": "#2LQ82VYGC"
  },
  "start": "20261216T171257.000Z",

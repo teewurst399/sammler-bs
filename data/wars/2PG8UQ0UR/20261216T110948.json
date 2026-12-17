@@ -384,11 +384,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QGPGGCC9V",
+   "ath": 13,
+   "d": "#URCJVUYV",
+   "dth": 15,
+   "dur": 100,
+   "o": 36,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9CQPRCR9J",
+   "ath": 19,
+   "d": "#CUV80QVP",
+   "dth": 19,
+   "dur": 180,
+   "o": 37,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CQPRCR9J",
+   "ath": 19,
+   "d": "#LU8VVQU8Y",
+   "dth": 19,
+   "dur": 141,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLVC9LJYQ",
+   "ath": 17,
+   "d": "#JQQR8G0G",
+   "dth": 19,
+   "dur": 81,
+   "o": 39,
+   "p": 48,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLVC9LJYQ",
+   "ath": 17,
+   "d": "#QV0C0QY2U",
+   "dth": 19,
+   "dur": 101,
+   "o": 40,
+   "p": 55,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJ8889GQQ",
+   "ath": 19,
+   "d": "#20CCQCYRG",
+   "dth": 19,
+   "dur": 151,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJ8889GQQ",
+   "ath": 19,
+   "d": "#CUV80QVP",
+   "dth": 19,
+   "dur": 150,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCY2929LR",
+   "ath": 19,
+   "d": "#QV0C0QY2U",
+   "dth": 19,
+   "dur": 118,
+   "o": 43,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCY2929LR",
+   "ath": 19,
+   "d": "#JQQR8G0G",
+   "dth": 19,
+   "dur": 131,
+   "o": 44,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L8PRQQ8",
+   "ath": 17,
+   "d": "#G8Y9VY9J0",
+   "dth": 17,
+   "dur": 74,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9L8PRQQ8",
+   "ath": 17,
+   "d": "#G8VVY0CVJ",
+   "dth": 17,
+   "dur": 78,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8VVY0CVJ",
+   "ath": 17,
+   "d": "#JQQR8G0G",
+   "dth": 19,
+   "dur": 164,
+   "o": 47,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20CCQCYRG",
+   "ath": 19,
+   "d": "#YVGVRUR98",
+   "dth": 19,
+   "dur": 100,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPCRUV0RJ",
+   "ath": 16,
+   "d": "#GPVRQ8U2G",
+   "dth": 17,
+   "dur": 133,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPCRUV0RJ",
+   "ath": 16,
+   "d": "#QVUGYPRC0",
+   "dth": 16,
+   "dur": 180,
+   "o": 50,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 45.4,
+  "destruction": 70.8,
   "members": [
    {
     "name": "the transporter",
@@ -512,12 +677,12 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 26,
+  "stars": 40,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261218T100948.000Z",
  "opponent": {
-  "destruction": 92.8,
+  "destruction": 97.85,
   "members": [
    {
     "name": "berkaymaz",
@@ -641,7 +806,7 @@
    }
   ],
   "name": "TÜRKLER GELİYOR",
-  "stars": 50,
+  "stars": 57,
   "tag": "#2RG9CC0JV"
  },
  "start": "20261217T100948.000Z",

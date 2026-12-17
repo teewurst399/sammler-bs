@@ -1154,6 +1154,28 @@
    "p": 70,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9J82JLUCR",
+   "ath": 17,
+   "d": "#YRGJLV9VC",
+   "dth": 16,
+   "dur": 180,
+   "o": 106,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UCLJ0UL9",
+   "ath": 19,
+   "d": "#LPR82UPPR",
+   "dth": 19,
+   "dur": 135,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1407,7 +1429,7 @@
  },
  "end": "20261217T164645.000Z",
  "opponent": {
-  "destruction": 88.8,
+  "destruction": 93.75,
   "members": [
    {
     "name": "@ishu",
@@ -1651,7 +1673,7 @@
    }
   ],
   "name": "Request / leave",
-  "stars": 106,
+  "stars": 111,
   "tag": "#2J99J2GJ"
  },
  "start": "20261216T164645.000Z",
