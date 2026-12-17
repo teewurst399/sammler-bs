@@ -835,11 +835,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YVLLURYC",
+   "ath": 18,
+   "d": "#G9YP9828",
+   "dth": 19,
+   "dur": 65,
+   "o": 77,
+   "p": 40,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QCQGVQJY0",
+   "ath": 18,
+   "d": "#8PL98CV8Q",
+   "dth": 15,
+   "dur": 89,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVLLURYC",
+   "ath": 18,
+   "d": "#P0U00U80J",
+   "dth": 19,
+   "dur": 60,
+   "o": 79,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8PPUCRVGQ",
+   "ath": 15,
+   "d": "#QGULPL8VQ",
+   "dth": 16,
+   "dur": 168,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGULPL8VQ",
+   "ath": 16,
+   "d": "#YQGGL20CC",
+   "dth": 19,
+   "dur": 128,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9J2LQPU9",
+   "ath": 18,
+   "d": "#QGL2RQ8JY",
+   "dth": 18,
+   "dur": 154,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U9V2QUUU",
+   "ath": 19,
+   "d": "#G89PUQP88",
+   "dth": 19,
+   "dur": 113,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YV909QGRJ",
+   "ath": 18,
+   "d": "#Q8GYCYVC8",
+   "dth": 18,
+   "dur": 103,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U9V2QUUU",
+   "ath": 19,
+   "d": "#2J29CVYQ2",
+   "dth": 19,
+   "dur": 118,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCU9QG22C",
+   "ath": 17,
+   "d": "#GLPGPLJ00",
+   "dth": 17,
+   "dur": 154,
+   "o": 86,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "RAJDON",
@@ -1083,12 +1193,12 @@
    }
   ],
   "name": "INDI SKY",
-  "stars": 117,
+  "stars": 120,
   "tag": "#9GUVUJ9J"
  },
  "end": "20261218T112519.000Z",
  "opponent": {
-  "destruction": 58.2,
+  "destruction": 67.925,
   "members": [
    {
     "name": "10thJanuary",
@@ -1332,7 +1442,7 @@
    }
   ],
   "name": "Team đầu búa",
-  "stars": 68,
+  "stars": 78,
   "tag": "#2QR9GP99Q"
  },
  "start": "20261217T112519.000Z",
