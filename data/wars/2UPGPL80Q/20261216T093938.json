@@ -131,11 +131,44 @@
    "p": 72,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#2P20CL20Y",
+   "ath": 19,
+   "d": "#9CPPC9VY8",
+   "dth": 19,
+   "dur": 157,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#88CU229VL",
+   "dth": 15,
+   "dur": 71,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#LU22Y8PQG",
+   "dth": 12,
+   "dur": 69,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 30.0,
   "members": [
    {
     "name": "Verwalter Rush",
@@ -199,7 +232,7 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2UPGPL80Q"
  },
  "end": "20261218T083938.000Z",
