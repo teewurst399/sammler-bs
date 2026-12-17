@@ -516,6 +516,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RV02U9R2",
+   "ath": 19,
+   "d": "#QRUU9QGU",
+   "dth": 19,
+   "dur": 175,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RV02U9R2",
+   "ath": 19,
+   "d": "#PVPJ0VUC",
+   "dth": 19,
+   "dur": 180,
+   "o": 49,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -769,7 +791,7 @@
  },
  "end": "20261217T204656.000Z",
  "opponent": {
-  "destruction": 61.65,
+  "destruction": 64.55,
   "members": [
    {
     "name": "[PP] PIT",
@@ -1013,7 +1035,7 @@
    }
   ],
   "name": "LES PP FURIEUX",
-  "stars": 72,
+  "stars": 75,
   "tag": "#2QQ8LRJUC"
  },
  "start": "20261216T204656.000Z",

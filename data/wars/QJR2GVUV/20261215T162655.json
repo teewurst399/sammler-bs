@@ -516,11 +516,99 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2P2UGV0CL",
+   "ath": 18,
+   "d": "#PL0QGVYP9",
+   "dth": 16,
+   "dur": 80,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P2UGV0CL",
+   "ath": 18,
+   "d": "#Q28Q28C0Q",
+   "dth": 17,
+   "dur": 73,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJYUYJQU8",
+   "ath": 18,
+   "d": "#2GYR99QGY",
+   "dth": 18,
+   "dur": 171,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GUGLJGJC",
+   "ath": 18,
+   "d": "#GLVJR90C8",
+   "dth": 14,
+   "dur": 76,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9R2LQRGP8",
+   "ath": 15,
+   "d": "#2PYU88PUY",
+   "dth": 13,
+   "dur": 94,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UPC88LRC",
+   "ath": 16,
+   "d": "#G8RQ0GU08",
+   "dth": 14,
+   "dur": 117,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GUGLJGJC",
+   "ath": 18,
+   "d": "#Q9J8GC028",
+   "dth": 12,
+   "dur": 57,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UPC88LRC",
+   "ath": 16,
+   "d": "#2UQY9U922",
+   "dth": 19,
+   "dur": 76,
+   "o": 55,
+   "p": 28,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 79.84,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Tʜᴏᴍᴀs Sʜᴇʟʙʏ",
@@ -674,12 +762,12 @@
    }
   ],
   "name": "#SUPER DAZZLERS",
-  "stars": 59,
+  "stars": 75,
   "tag": "#QJR2GVUV"
  },
  "end": "20261217T152655.000Z",
  "opponent": {
-  "destruction": 70.64,
+  "destruction": 74.64,
   "members": [
    {
     "name": "liero",
@@ -833,7 +921,7 @@
    }
   ],
   "name": "¥UNDER DOGZ¥",
-  "stars": 52,
+  "stars": 55,
   "tag": "#2YLJ2PU9C"
  },
  "start": "20261216T152655.000Z",
