@@ -1,8 +1,119 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G2JULVQUJ",
+   "ath": 19,
+   "d": "#L8RUP2ULR",
+   "dth": 19,
+   "dur": 146,
+   "o": 1,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9PY8V2",
+   "ath": 19,
+   "d": "#L8CU829Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 81,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGJ9P9VRJ",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 160,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#G2JULVQUJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99CV9VCUJ",
+   "ath": 19,
+   "d": "#28JPJCYUV",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28JPJCYUV",
+   "ath": 19,
+   "d": "#99CV9VCUJ",
+   "dth": 19,
+   "dur": 167,
+   "o": 6,
+   "p": 61,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CQQJUUQY",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RUP2ULR",
+   "ath": 19,
+   "d": "#CQQJUUQY",
+   "dth": 19,
+   "dur": 167,
+   "o": 8,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8CU829Q",
+   "ath": 19,
+   "d": "#J9PY8V2",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#LGJ9P9VRJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 82.2,
   "members": [
    {
     "name": "Warlord",
@@ -36,12 +147,12 @@
    }
   ],
   "name": "Horizon Esports",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2GY90QU9J"
  },
  "end": "20261217T195110.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 85.4,
   "members": [
    {
     "name": "○JOY○",
@@ -75,11 +186,11 @@
    }
   ],
   "name": "Horizon Stars",
-  "stars": 0,
+  "stars": 11,
   "tag": "#2J8R9Q0VR"
  },
  "start": "20261217T190610.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 5,
  "type": "krieg"
 }

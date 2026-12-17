@@ -1,0 +1,196 @@
+{
+ "attacks": [
+  {
+   "a": "#UCLPY09L",
+   "ath": 19,
+   "d": "#R9LRP8J2",
+   "dth": 19,
+   "dur": 148,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YYC90CL",
+   "ath": 19,
+   "d": "#98PC0JYY",
+   "dth": 19,
+   "dur": 164,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R9LRP8J2",
+   "ath": 19,
+   "d": "#UCLPY09L",
+   "dth": 19,
+   "dur": 159,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V20J9PJ9",
+   "ath": 19,
+   "d": "#89J0JUL9",
+   "dth": 19,
+   "dur": 131,
+   "o": 4,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2YGV29JGR",
+   "ath": 19,
+   "d": "#2CGLPRGQU",
+   "dth": 19,
+   "dur": 134,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CGLPRGQU",
+   "ath": 19,
+   "d": "#U0RC2QGV",
+   "dth": 19,
+   "dur": 128,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYRCJ2GR8",
+   "ath": 19,
+   "d": "#2YGV29JGR",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98PC0JYY",
+   "ath": 19,
+   "d": "#8YYC90CL",
+   "dth": 19,
+   "dur": 113,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U0RC2QGV",
+   "ath": 19,
+   "d": "#YYRCJ2GR8",
+   "dth": 19,
+   "dur": 168,
+   "o": 9,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#89J0JUL9",
+   "ath": 19,
+   "d": "#9V20J9PJ9",
+   "dth": 19,
+   "dur": 163,
+   "o": 10,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 94.6,
+  "members": [
+   {
+    "name": "RestaurantRosin",
+    "pos": 4,
+    "tag": "#UCLPY09L",
+    "th": 19
+   },
+   {
+    "name": "GodspeedBTW",
+    "pos": 5,
+    "tag": "#8YYC90CL",
+    "th": 19
+   },
+   {
+    "name": "♚Marcell♚",
+    "pos": 1,
+    "tag": "#U0RC2QGV",
+    "th": 19
+   },
+   {
+    "name": "ZEN Akaza",
+    "pos": 2,
+    "tag": "#9V20J9PJ9",
+    "th": 19
+   },
+   {
+    "name": "Robbie",
+    "pos": 3,
+    "tag": "#2YGV29JGR",
+    "th": 19
+   }
+  ],
+  "name": "Endzone Event",
+  "stars": 13,
+  "tag": "#2LUUV9UUP"
+ },
+ "end": "20261217T053003.000Z",
+ "opponent": {
+  "destruction": 91.8,
+  "members": [
+   {
+    "name": "Thor",
+    "pos": 2,
+    "tag": "#R9LRP8J2",
+    "th": 19
+   },
+   {
+    "name": "shokzy",
+    "pos": 1,
+    "tag": "#2CGLPRGQU",
+    "th": 19
+   },
+   {
+    "name": "EZ⚡️Savi⚡️",
+    "pos": 4,
+    "tag": "#98PC0JYY",
+    "th": 19
+   },
+   {
+    "name": "Göttergatte",
+    "pos": 3,
+    "tag": "#89J0JUL9",
+    "th": 19
+   },
+   {
+    "name": "EZ⚡Monger⚡",
+    "pos": 5,
+    "tag": "#YYRCJ2GR8",
+    "th": 19
+   }
+  ],
+  "name": "Team Gammazone",
+  "stars": 13,
+  "tag": "#2UQRJ2V88"
+ },
+ "start": "20261216T173003.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}

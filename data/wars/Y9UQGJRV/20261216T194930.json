@@ -65,11 +65,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YV8LQQU9Y",
+   "ath": 16,
+   "d": "#2RPCYLG92",
+   "dth": 16,
+   "dur": 118,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV8LQQU9Y",
+   "ath": 16,
+   "d": "#89LCVR2J8",
+   "dth": 17,
+   "dur": 139,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28LL2L02P",
+   "ath": 19,
+   "d": "#8VPP0VY89",
+   "dth": 19,
+   "dur": 123,
+   "o": 9,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28LL2L02P",
+   "ath": 19,
+   "d": "#YR90QPVCQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9L209JRC",
+   "ath": 19,
+   "d": "#Y922VJ2VL",
+   "dth": 19,
+   "dur": 169,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 33.5,
   "members": [
    {
     "name": "jasonpang1001",
@@ -193,12 +248,12 @@
    }
   ],
   "name": "ALTINGEN ;)",
-  "stars": 12,
+  "stars": 20,
   "tag": "#Y9UQGJRV"
  },
  "end": "20261218T184930.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "tibast",
@@ -322,7 +377,7 @@
    }
   ],
   "name": "AwaKen Clan",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2J888CCR0"
  },
  "start": "20261217T184930.000Z",

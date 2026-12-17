@@ -54,11 +54,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GLCJP0GJ",
+   "ath": 18,
+   "d": "#Y9PQVGJ9",
+   "dth": 17,
+   "dur": 137,
+   "o": 6,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GLCJP0GJ",
+   "ath": 18,
+   "d": "#9JCLQ0GCQ",
+   "dth": 19,
+   "dur": 75,
+   "o": 7,
+   "p": 47,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JY28VL8",
+   "ath": 18,
+   "d": "#2R08RPGLC",
+   "dth": 18,
+   "dur": 86,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JY28VL8",
+   "ath": 18,
+   "d": "#2GLCJP0GJ",
+   "dth": 18,
+   "dur": 110,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "ItsDevon",
@@ -122,12 +166,12 @@
    }
   ],
   "name": "Nirvana",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2ULUCYUUP"
  },
  "end": "20261218T190030.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 43.7,
   "members": [
    {
     "name": "Pitbull",
@@ -191,7 +235,7 @@
    }
   ],
   "name": "MarihuanaKranea",
-  "stars": 9,
+  "stars": 11,
   "tag": "#22PGCR9PG"
  },
  "start": "20261217T190030.000Z",

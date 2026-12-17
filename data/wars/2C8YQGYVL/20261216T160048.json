@@ -527,11 +527,33 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2LJ9PV0LP",
+   "ath": 19,
+   "d": "#YY89LPJJ2",
+   "dth": 19,
+   "dur": 140,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LJ9PV0LP",
+   "ath": 19,
+   "d": "#GR2JYC0JY",
+   "dth": 19,
+   "dur": 165,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.37143,
+  "destruction": 80.542854,
   "members": [
    {
     "name": "Legomaster63",
@@ -745,7 +767,7 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 80,
+  "stars": 85,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261218T150048.000Z",

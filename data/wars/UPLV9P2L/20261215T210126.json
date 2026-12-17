@@ -626,6 +626,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P88LU9UP8",
+   "ath": 19,
+   "d": "#PY9CC00JC",
+   "dth": 14,
+   "dur": 76,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9GYVQ92U",
+   "ath": 8,
+   "d": "#RJ892990",
+   "dth": 19,
+   "dur": 80,
+   "o": 59,
+   "p": 18,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#VGQ2JYL2",
+   "ath": 18,
+   "d": "#980CV9QLL",
+   "dth": 14,
+   "dur": 63,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9GYVQ92U",
+   "ath": 8,
+   "d": "#U2RC9U0Q",
+   "dth": 19,
+   "dur": 89,
+   "o": 61,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y2VY8LVP",
+   "ath": 19,
+   "d": "#22R0QGU89",
+   "dth": 18,
+   "dur": 97,
+   "o": 62,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -789,7 +844,7 @@
  },
  "end": "20261217T200126.000Z",
  "opponent": {
-  "destruction": 69.68,
+  "destruction": 81.0,
   "members": [
    {
     "name": "F4bio05",
@@ -943,7 +998,7 @@
    }
   ],
   "name": "German Dream",
-  "stars": 50,
+  "stars": 58,
   "tag": "#9Q0GC0G9"
  },
  "start": "20261216T200126.000Z",

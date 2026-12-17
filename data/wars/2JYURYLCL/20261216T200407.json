@@ -21,6 +21,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LU92YQP8L",
+   "ath": 19,
+   "d": "#GV2GJLRVG",
+   "dth": 19,
+   "dur": 131,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVCVVVP9L",
+   "ath": 19,
+   "d": "#LCY2C20YR",
+   "dth": 16,
+   "dur": 138,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -64,7 +86,7 @@
  },
  "end": "20261218T190407.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "pits is back mf",
@@ -98,7 +120,7 @@
    }
   ],
   "name": "ΕΛΛΗΝΕΣ",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2YYC2JVCJ"
  },
  "start": "20261217T190407.000Z",
