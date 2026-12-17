@@ -142,6 +142,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LYCUJLU2",
+   "ath": 16,
+   "d": "#2PG9C2P0Q",
+   "dth": 16,
+   "dur": 180,
+   "o": 14,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYCUJLU2",
+   "ath": 16,
+   "d": "#QY80YL99U",
+   "dth": 17,
+   "dur": 114,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UPRGQGC2",
+   "ath": 17,
+   "d": "#GG8JRRYV",
+   "dth": 17,
+   "dur": 115,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UPRGQGC2",
+   "ath": 17,
+   "d": "#2PG9C2P0Q",
+   "dth": 16,
+   "dur": 87,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -215,7 +259,7 @@
  },
  "end": "20261217T191545.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 30.0,
   "members": [
    {
     "name": "⚡️ AhmaD ⚡️",
@@ -279,7 +323,7 @@
    }
   ],
   "name": "درع الجزيرة",
-  "stars": 0,
+  "stars": 9,
   "tag": "#CY0QPR92"
  },
  "start": "20261216T191545.000Z",
