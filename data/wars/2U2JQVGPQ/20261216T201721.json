@@ -307,11 +307,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YLUGQRU00",
+   "ath": 19,
+   "d": "#GPJQ8U9R",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R22C22L9",
+   "ath": 19,
+   "d": "#Y2VYR00GJ",
+   "dth": 19,
+   "dur": 108,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9UPURR2P",
+   "ath": 19,
+   "d": "#Q0QCUUUQ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 31,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L9UPURR2P",
+   "ath": 19,
+   "d": "#P2V20VRPY",
+   "dth": 19,
+   "dur": 180,
+   "o": 32,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYQ8RPY2Y",
+   "ath": 19,
+   "d": "#R9PCUY89",
+   "dth": 19,
+   "dur": 180,
+   "o": 33,
+   "p": 15,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RLQJ8QR0",
+   "ath": 19,
+   "d": "#R9PCUY89",
+   "dth": 19,
+   "dur": 180,
+   "o": 34,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P0JUQYVJ",
+   "ath": 19,
+   "d": "#L0QQJGUV8",
+   "dth": 19,
+   "dur": 180,
+   "o": 35,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90Q8Q8JYG",
+   "ath": 19,
+   "d": "#V2UQJ92P",
+   "dth": 19,
+   "dur": 124,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90Q8Q8JYG",
+   "ath": 19,
+   "d": "#2P0JUQYVJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 28.88889,
+  "destruction": 39.377777,
   "members": [
    {
     "name": "justin",
@@ -585,12 +684,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 39,
+  "stars": 52,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261218T191721.000Z",
  "opponent": {
-  "destruction": 29.066668,
+  "destruction": 32.644444,
   "members": [
    {
     "name": "shervin",
@@ -864,7 +963,7 @@
    }
   ],
   "name": "PERSIAN EMPIRE",
-  "stars": 34,
+  "stars": 38,
   "tag": "#9PJ98GPU"
  },
  "start": "20261217T191721.000Z",

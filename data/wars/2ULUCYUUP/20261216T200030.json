@@ -109,11 +109,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28000RG9",
+   "ath": 17,
+   "d": "#909C80UCV",
+   "dth": 11,
+   "dur": 64,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "ItsDevon",
@@ -177,7 +188,7 @@
    }
   ],
   "name": "Nirvana",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2ULUCYUUP"
  },
  "end": "20261218T190030.000Z",
