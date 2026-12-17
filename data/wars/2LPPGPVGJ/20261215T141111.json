@@ -395,11 +395,22 @@
    "p": 73,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GUPG2JUC",
+   "ath": 18,
+   "d": "#P8Y09CVR",
+   "dth": 18,
+   "dur": 143,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.733334,
+  "destruction": 57.4,
   "members": [
    {
     "name": "Leo",
@@ -493,7 +504,7 @@
    }
   ],
   "name": "Intim im Team",
-  "stars": 20,
+  "stars": 23,
   "tag": "#2LPPGPVGJ"
  },
  "end": "20261217T131111.000Z",
@@ -596,7 +607,7 @@
   "tag": "#2QQV8QU98"
  },
  "start": "20261216T131111.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
