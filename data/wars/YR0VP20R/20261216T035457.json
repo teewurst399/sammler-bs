@@ -87,11 +87,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GGQYG8G2U",
+   "ath": 15,
+   "d": "#GJ8J9VYR0",
+   "dth": 16,
+   "dur": 79,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J08LYUL0",
+   "ath": 18,
+   "d": "#YP82LLQV8",
+   "dth": 18,
+   "dur": 107,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L9GU9YVQ",
+   "ath": 19,
+   "d": "#Q9P0PUC9V",
+   "dth": 19,
+   "dur": 96,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QRV8ULC0",
+   "ath": 18,
+   "d": "#GUUGC9RGL",
+   "dth": 18,
+   "dur": 120,
+   "o": 12,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99VCYC9PU",
+   "ath": 19,
+   "d": "#22JQ8CLC",
+   "dth": 19,
+   "dur": 96,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99VCYC9PU",
+   "ath": 19,
+   "d": "#88QCVLL88",
+   "dth": 19,
+   "dur": 106,
+   "o": 14,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGQQ0GPCP",
+   "ath": 17,
+   "d": "#Y98YVVUYU",
+   "dth": 18,
+   "dur": 121,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YVYY8QPVU",
+   "ath": 17,
+   "d": "#8800880VL",
+   "dth": 18,
+   "dur": 98,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVYY8QPVU",
+   "ath": 17,
+   "d": "#GRUJ8ULG9",
+   "dth": 19,
+   "dur": 104,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q00JPVGJC",
+   "ath": 18,
+   "d": "#GGQYG8G2U",
+   "dth": 15,
+   "dur": 100,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q00JPVGJC",
+   "ath": 18,
+   "d": "#GUUGP0QJC",
+   "dth": 18,
+   "dur": 101,
+   "o": 19,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GJL9V29Y8",
+   "ath": 14,
+   "d": "#QCG90V0C2",
+   "dth": 18,
+   "dur": 130,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJL9V29Y8",
+   "ath": 14,
+   "d": "#GURCQ0Y2G",
+   "dth": 16,
+   "dur": 165,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P2QCVJU",
+   "ath": 18,
+   "d": "#RJ8G8JVR",
+   "dth": 18,
+   "dur": 152,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 14.8,
+  "destruction": 29.175,
   "members": [
    {
     "name": "Alfred",
@@ -335,12 +489,12 @@
    }
   ],
   "name": "GOLDEN MYANMAR",
-  "stars": 17,
+  "stars": 33,
   "tag": "#YR0VP20R"
  },
  "end": "20261218T025457.000Z",
  "opponent": {
-  "destruction": 5.0,
+  "destruction": 24.775,
   "members": [
    {
     "name": "OhmyhtetThiri",
@@ -584,7 +738,7 @@
    }
   ],
   "name": "SUPREME WARRIOR",
-  "stars": 6,
+  "stars": 28,
   "tag": "#2JU0LP22L"
  },
  "start": "20261217T025457.000Z",
