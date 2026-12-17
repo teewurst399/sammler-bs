@@ -582,11 +582,143 @@
    "p": 87,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#UUV2R80",
+   "ath": 19,
+   "d": "#YGL8JCJUV",
+   "dth": 19,
+   "dur": 158,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UUV2R80",
+   "ath": 19,
+   "d": "#88CC0CY9L",
+   "dth": 19,
+   "dur": 146,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G20RYP820",
+   "ath": 19,
+   "d": "#22LGJGQL2",
+   "dth": 19,
+   "dur": 135,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G20RYP820",
+   "ath": 19,
+   "d": "#8PC20YPVP",
+   "dth": 19,
+   "dur": 152,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2992J2280",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 180,
+   "o": 58,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9ULL8C2RY",
+   "ath": 19,
+   "d": "#G9YGCC228",
+   "dth": 19,
+   "dur": 150,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L9Q8VUCQ",
+   "ath": 19,
+   "d": "#YRRCCQLR8",
+   "dth": 19,
+   "dur": 166,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYGYJCPCU",
+   "ath": 19,
+   "d": "#Q9G2JL0U",
+   "dth": 19,
+   "dur": 168,
+   "o": 61,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2992J2280",
+   "ath": 19,
+   "d": "#UUV2R80",
+   "dth": 19,
+   "dur": 136,
+   "o": 62,
+   "p": 79,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L9Q8VUCQ",
+   "ath": 19,
+   "d": "#GYPJPGR00",
+   "dth": 19,
+   "dur": 96,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2RUYUGC",
+   "ath": 19,
+   "d": "#2992J2280",
+   "dth": 19,
+   "dur": 125,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2RUYUGC",
+   "ath": 19,
+   "d": "#2LVLGPVYU",
+   "dth": 19,
+   "dur": 99,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.0,
+  "destruction": 65.0,
   "members": [
    {
     "name": "WB Teewurst",
@@ -830,12 +962,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 60,
+  "stars": 78,
   "tag": "#2LCGGC22L"
  },
  "end": "20261217T204656.000Z",
  "opponent": {
-  "destruction": 66.725,
+  "destruction": 80.575,
   "members": [
    {
     "name": "[PP] PIT",
@@ -1079,7 +1211,7 @@
    }
   ],
   "name": "LES PP FURIEUX",
-  "stars": 77,
+  "stars": 91,
   "tag": "#2QQ8LRJUC"
  },
  "start": "20261216T204656.000Z",

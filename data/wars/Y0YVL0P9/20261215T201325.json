@@ -428,11 +428,44 @@
    "p": 94,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PL0LRGPGU",
+   "ath": 19,
+   "d": "#YURGUC2L",
+   "dth": 19,
+   "dur": 167,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PL0LRGPGU",
+   "ath": 19,
+   "d": "#2Q08U8CPL",
+   "dth": 18,
+   "dur": 131,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U2PCPQG",
+   "ath": 19,
+   "d": "#LPYJLUU0Y",
+   "dth": 19,
+   "dur": 134,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.35,
+  "destruction": 100.0,
   "members": [
    {
     "name": "lars",
@@ -556,12 +589,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 56,
+  "stars": 60,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261217T191325.000Z",
  "opponent": {
-  "destruction": 58.25,
+  "destruction": 58.55,
   "members": [
    {
     "name": "supermatteo28",
@@ -685,7 +718,7 @@
    }
   ],
   "name": "Sword of Dawn",
-  "stars": 31,
+  "stars": 32,
   "tag": "#2GYU2L9UR"
  },
  "start": "20261216T191325.000Z",
