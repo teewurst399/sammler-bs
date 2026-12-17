@@ -659,11 +659,44 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QQPJYQRU2",
+   "ath": 19,
+   "d": "#P08YU0QJ",
+   "dth": 18,
+   "dur": 160,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGYJ89GV9",
+   "ath": 19,
+   "d": "#JGLPCPJ2",
+   "dth": 19,
+   "dur": 146,
+   "o": 62,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQPJYQRU2",
+   "ath": 19,
+   "d": "#QGPRRYV9P",
+   "dth": 18,
+   "dur": 125,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.0,
+  "destruction": 91.42857,
   "members": [
    {
     "name": "Legomaster63",
@@ -877,12 +910,12 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 94,
+  "stars": 96,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261218T150048.000Z",
  "opponent": {
-  "destruction": 50.857143,
+  "destruction": 53.657143,
   "members": [
    {
     "name": "REYES",
@@ -1096,7 +1129,7 @@
    }
   ],
   "name": "MIRAY NIKI",
-  "stars": 51,
+  "stars": 53,
   "tag": "#20YL0PQQP"
  },
  "start": "20261217T150048.000Z",

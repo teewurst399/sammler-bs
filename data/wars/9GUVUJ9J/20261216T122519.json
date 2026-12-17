@@ -1055,6 +1055,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9R0VGJ9Y",
+   "ath": 18,
+   "d": "#LLQVGPUJY",
+   "dth": 19,
+   "dur": 94,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CVUQPVC8",
+   "ath": 19,
+   "d": "#YVLLURYC",
+   "dth": 18,
+   "dur": 129,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1308,7 +1330,7 @@
  },
  "end": "20261218T112519.000Z",
  "opponent": {
-  "destruction": 79.4,
+  "destruction": 83.125,
   "members": [
    {
     "name": "10thJanuary",
@@ -1552,7 +1574,7 @@
    }
   ],
   "name": "Team đầu búa",
-  "stars": 89,
+  "stars": 93,
   "tag": "#2QR9GP99Q"
  },
  "start": "20261217T112519.000Z",

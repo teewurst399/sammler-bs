@@ -164,11 +164,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#RP8CCPGGG",
+   "dth": 11,
+   "dur": 64,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#RPYP28R2U",
+   "dth": 13,
+   "dur": 60,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P20CL20Y",
+   "ath": 19,
+   "d": "#GL9PPQQY9",
+   "dth": 18,
+   "dur": 128,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#QJ0CP8J2Q",
+   "dth": 13,
+   "dur": 61,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#GRJ2LV80U",
+   "dth": 12,
+   "dur": 70,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#R0C8VVUPP",
+   "dth": 12,
+   "dur": 66,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#RP0C0Y000",
+   "dth": 11,
+   "dur": 63,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Verwalter Rush",
@@ -232,7 +309,7 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 9,
+  "stars": 30,
   "tag": "#2UPGPL80Q"
  },
  "end": "20261218T083938.000Z",
