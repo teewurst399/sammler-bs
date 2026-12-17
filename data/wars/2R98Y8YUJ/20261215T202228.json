@@ -1000,6 +1000,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CQRJY9LJ",
+   "ath": 19,
+   "d": "#8UPR8L009",
+   "dth": 19,
+   "dur": 180,
+   "o": 92,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C00UYRYP",
+   "ath": 19,
+   "d": "#PPYR8VC2R",
+   "dth": 19,
+   "dur": 125,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1283,7 +1305,7 @@
  },
  "end": "20261217T192228.000Z",
  "opponent": {
-  "destruction": 92.37778,
+  "destruction": 94.68889,
   "members": [
    {
     "name": "Salih",
@@ -1557,7 +1579,7 @@
    }
   ],
   "name": "Hoher Geheimrat",
-  "stars": 120,
+  "stars": 123,
   "tag": "#2PP2GYRGL"
  },
  "start": "20261216T192228.000Z",

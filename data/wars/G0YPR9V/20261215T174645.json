@@ -1022,6 +1022,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YGURU9RGL",
+   "ath": 19,
+   "d": "#PULY2YQY8",
+   "dth": 19,
+   "dur": 121,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR20JLYJR",
+   "ath": 19,
+   "d": "#9UCLJ0UL9",
+   "dth": 19,
+   "dur": 25,
+   "o": 95,
+   "p": 41,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PR20JLYJR",
+   "ath": 19,
+   "d": "#Y9GG09RU9",
+   "dth": 19,
+   "dur": 20,
+   "o": 96,
+   "p": 24,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1275,7 +1308,7 @@
  },
  "end": "20261217T164645.000Z",
  "opponent": {
-  "destruction": 79.55,
+  "destruction": 82.05,
   "members": [
    {
     "name": "@ishu",
@@ -1519,7 +1552,7 @@
    }
   ],
   "name": "Request / leave",
-  "stars": 95,
+  "stars": 98,
   "tag": "#2J99J2GJ"
  },
  "start": "20261216T164645.000Z",

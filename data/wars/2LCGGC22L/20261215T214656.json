@@ -846,6 +846,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#200VGVY8L",
+   "ath": 19,
+   "d": "#R2Q8UU9U",
+   "dth": 19,
+   "dur": 146,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#200VGVY8L",
+   "ath": 19,
+   "d": "#9V00PRGU",
+   "dth": 19,
+   "dur": 180,
+   "o": 79,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JJLPRJ0P",
+   "ath": 19,
+   "d": "#PG0JJ9U",
+   "dth": 19,
+   "dur": 151,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JJLPRJ0P",
+   "ath": 19,
+   "d": "#PVPJ0VUC",
+   "dth": 19,
+   "dur": 152,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1099,7 +1143,7 @@
  },
  "end": "20261217T204656.000Z",
  "opponent": {
-  "destruction": 95.25,
+  "destruction": 94.975,
   "members": [
    {
     "name": "[PP] PIT",
@@ -1343,7 +1387,7 @@
    }
   ],
   "name": "LES PP FURIEUX",
-  "stars": 106,
+  "stars": 110,
   "tag": "#2QQ8LRJUC"
  },
  "start": "20261216T204656.000Z",
