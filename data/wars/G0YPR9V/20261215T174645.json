@@ -1176,6 +1176,127 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YG0GQGCC0",
+   "ath": 19,
+   "d": "#GRR08G99P",
+   "dth": 19,
+   "dur": 150,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8UY8929",
+   "ath": 17,
+   "d": "#YRGJLV9VC",
+   "dth": 16,
+   "dur": 118,
+   "o": 109,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL0CUVGQQ",
+   "ath": 19,
+   "d": "#PR20JLYJR",
+   "dth": 19,
+   "dur": 141,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL0CUVGQQ",
+   "ath": 19,
+   "d": "#YRGJLV9VC",
+   "dth": 16,
+   "dur": 144,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UCLJ0UL9",
+   "ath": 19,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 112,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2QRQLLV2",
+   "ath": 19,
+   "d": "#9UCLJ0UL9",
+   "dth": 19,
+   "dur": 92,
+   "o": 113,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L2QRQLLV2",
+   "ath": 19,
+   "d": "#Y9GG09RU9",
+   "dth": 19,
+   "dur": 51,
+   "o": 114,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QGGJVVU0V",
+   "ath": 18,
+   "d": "#R2L09JY8",
+   "dth": 14,
+   "dur": 101,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGGJVVU0V",
+   "ath": 18,
+   "d": "#LRUR8CLL2",
+   "dth": 14,
+   "dur": 80,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCC8002Q9",
+   "ath": 19,
+   "d": "#L9UJPUCRY",
+   "dth": 18,
+   "dur": 104,
+   "o": 117,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YCC8002Q9",
+   "ath": 19,
+   "d": "#QGGJVVU0V",
+   "dth": 18,
+   "dur": 2,
+   "o": 118,
+   "p": 5,
+   "s": 0,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1429,7 +1550,7 @@
  },
  "end": "20261217T164645.000Z",
  "opponent": {
-  "destruction": 93.75,
+  "destruction": 100.0,
   "members": [
    {
     "name": "@ishu",
@@ -1673,7 +1794,7 @@
    }
   ],
   "name": "Request / leave",
-  "stars": 111,
+  "stars": 120,
   "tag": "#2J99J2GJ"
  },
  "start": "20261216T164645.000Z",

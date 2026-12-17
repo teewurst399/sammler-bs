@@ -527,11 +527,66 @@
    "p": 49,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#LCG8UUQC",
+   "ath": 19,
+   "d": "#LP00RY2PC",
+   "dth": 19,
+   "dur": 78,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCG8UUQC",
+   "ath": 19,
+   "d": "#PL2008Q2V",
+   "dth": 19,
+   "dur": 92,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8VY8Q80",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 180,
+   "o": 51,
+   "p": 94,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VY8Q80",
+   "ath": 19,
+   "d": "#29JC90YRP",
+   "dth": 19,
+   "dur": 138,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#2JYVP280G",
+   "dth": 19,
+   "dur": 110,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.7,
+  "destruction": 73.333336,
   "members": [
    {
     "name": "Eliwood",
@@ -715,12 +770,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 61,
+  "stars": 66,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261217T192200.000Z",
  "opponent": {
-  "destruction": 71.03333,
+  "destruction": 74.36667,
   "members": [
    {
     "name": "NINJA IV",
@@ -904,7 +959,7 @@
    }
   ],
   "name": "THE LEGEND",
-  "stars": 61,
+  "stars": 64,
   "tag": "#2QRQUYUV2"
  },
  "start": "20261216T192200.000Z",

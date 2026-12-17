@@ -351,6 +351,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R08UP9GCL",
+   "ath": 14,
+   "d": "#LUG28PC0J",
+   "dth": 14,
+   "dur": 143,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R08UP9GCL",
+   "ath": 14,
+   "d": "#G9JCVU2LU",
+   "dth": 16,
+   "dur": 179,
+   "o": 34,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R29GGR8QY",
+   "ath": 13,
+   "d": "#YGJ09L2PC",
+   "dth": 13,
+   "dur": 119,
+   "o": 35,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R29GGR8QY",
+   "ath": 13,
+   "d": "#R2RPQCYV9",
+   "dth": 13,
+   "dur": 123,
+   "o": 36,
+   "p": 79,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJGRLGU0R",
+   "ath": 13,
+   "d": "#QVYUYG00Q",
+   "dth": 12,
+   "dur": 135,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJGRLGU0R",
+   "ath": 13,
+   "d": "#GJ982JPLJ",
+   "dth": 13,
+   "dur": 142,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -604,7 +670,7 @@
  },
  "end": "20261218T115209.000Z",
  "opponent": {
-  "destruction": 16.7,
+  "destruction": 30.625,
   "members": [
    {
     "name": "KingYagix III",
@@ -848,7 +914,7 @@
    }
   ],
   "name": "GOENKA",
-  "stars": 18,
+  "stars": 32,
   "tag": "#2R0PLGY8R"
  },
  "start": "20261217T115209.000Z",

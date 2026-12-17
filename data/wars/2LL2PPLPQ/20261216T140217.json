@@ -76,11 +76,77 @@
    "p": 78,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#9VQCQLQ9G",
+   "ath": 12,
+   "d": "#GUYG88GYY",
+   "dth": 12,
+   "dur": 180,
+   "o": 8,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUYG88GYY",
+   "ath": 12,
+   "d": "#GL8J0LQLP",
+   "dth": 11,
+   "dur": 75,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUYG88GYY",
+   "ath": 12,
+   "d": "#YCJG8YPY9",
+   "dth": 11,
+   "dur": 79,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VQCQLQ9G",
+   "ath": 12,
+   "d": "#8QQCJR2R0",
+   "dth": 12,
+   "dur": 164,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR0QPJJQ2",
+   "ath": 19,
+   "d": "#PYYPPYJ0",
+   "dth": 19,
+   "dur": 147,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GURJ0GL02",
+   "ath": 19,
+   "d": "#GUY98CG28",
+   "dth": 18,
+   "dur": 94,
+   "o": 13,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 23.4,
+  "destruction": 36.733334,
   "members": [
    {
     "name": "0815 Nico",
@@ -174,12 +240,12 @@
    }
   ],
   "name": "Deutsche Wölfe",
-  "stars": 10,
+  "stars": 16,
   "tag": "#2LL2PPLPQ"
  },
  "end": "20261218T130217.000Z",
  "opponent": {
-  "destruction": 14.6,
+  "destruction": 29.133333,
   "members": [
    {
     "name": "SH1FT3R",
@@ -273,7 +339,7 @@
    }
   ],
   "name": "Morgan",
-  "stars": 4,
+  "stars": 12,
   "tag": "#2QPCLL0LR"
  },
  "start": "20261217T130217.000Z",
