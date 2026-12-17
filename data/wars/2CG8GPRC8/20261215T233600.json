@@ -285,11 +285,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PJJYP882",
+   "ath": 19,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 138,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJJYP882",
+   "ath": 19,
+   "d": "#J8YCGPCL",
+   "dth": 19,
+   "dur": 163,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYRGQV80C",
+   "ath": 18,
+   "d": "#2GJP8RLL",
+   "dth": 18,
+   "dur": 180,
+   "o": 29,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 21.166666,
+  "destruction": 24.166666,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -473,12 +506,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 18,
+  "stars": 20,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261217T223600.000Z",
  "opponent": {
-  "destruction": 49.733334,
+  "destruction": 53.333332,
   "members": [
    {
     "name": "Willis",
@@ -662,7 +695,7 @@
    }
   ],
   "name": "Matrix",
-  "stars": 44,
+  "stars": 48,
   "tag": "#2PPPLRVUU"
  },
  "start": "20261216T223600.000Z",

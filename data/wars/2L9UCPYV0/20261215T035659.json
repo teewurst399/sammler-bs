@@ -450,11 +450,66 @@
    "p": 65,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GJPVGU0CY",
+   "ath": 14,
+   "d": "#9P9Q8C8UP",
+   "dth": 18,
+   "dur": 72,
+   "o": 42,
+   "p": 67,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8J8PCG0",
+   "ath": 19,
+   "d": "#PG0U2GCQG",
+   "dth": 19,
+   "dur": 137,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJPVGU0CY",
+   "ath": 14,
+   "d": "#GG8J8PCG0",
+   "dth": 19,
+   "dur": 42,
+   "o": 44,
+   "p": 31,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8J8PCG0",
+   "ath": 19,
+   "d": "#GY9CQQCYU",
+   "dth": 19,
+   "dur": 99,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GVR8VUPU",
+   "ath": 10,
+   "d": "#GJPVGU0CY",
+   "dth": 14,
+   "dur": 43,
+   "o": 46,
+   "p": 14,
+   "s": 0,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.2,
+  "destruction": 95.8,
   "members": [
    {
     "name": "Fader",
@@ -548,7 +603,7 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 38,
+  "stars": 42,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261217T025659.000Z",
@@ -651,7 +706,7 @@
   "tag": "#CUUGUY8V"
  },
  "start": "20261216T025659.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
