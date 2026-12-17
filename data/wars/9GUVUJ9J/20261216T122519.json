@@ -1,8 +1,262 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2QJ2R0R00",
+   "ath": 19,
+   "d": "#G89PUQP88",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#G2VLVCRJC",
+   "dth": 19,
+   "dur": 111,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q92RJ0QC",
+   "ath": 19,
+   "d": "#2J29CVYQ2",
+   "dth": 19,
+   "dur": 140,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QJ2R0R00",
+   "ath": 19,
+   "d": "#G9YP9828",
+   "dth": 19,
+   "dur": 159,
+   "o": 4,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LPP929JV",
+   "ath": 18,
+   "d": "#L2YGLURY",
+   "dth": 18,
+   "dur": 106,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q92RJ0QC",
+   "ath": 19,
+   "d": "#P0U00U80J",
+   "dth": 19,
+   "dur": 165,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PCV9J00",
+   "ath": 19,
+   "d": "#2U9V2QUUU",
+   "dth": 19,
+   "dur": 116,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPP929JV",
+   "ath": 18,
+   "d": "#CPP89JL0",
+   "dth": 19,
+   "dur": 126,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCP2LLR2L",
+   "ath": 18,
+   "d": "#QYYCYJVGC",
+   "dth": 18,
+   "dur": 116,
+   "o": 9,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCP2LLR2L",
+   "ath": 18,
+   "d": "#G89Q8V29Y",
+   "dth": 18,
+   "dur": 122,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UQ22JCVG",
+   "ath": 17,
+   "d": "#GCJLPCJ92",
+   "dth": 18,
+   "dur": 130,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRGVGCJY0",
+   "ath": 18,
+   "d": "#GP9RVGJ98",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YGV8JJJJJ",
+   "ath": 19,
+   "d": "#8UU8VP0VJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CQLYGVV9",
+   "ath": 19,
+   "d": "#G9YP9828",
+   "dth": 19,
+   "dur": 154,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G89Q8V29Y",
+   "ath": 18,
+   "d": "#LV0829J98",
+   "dth": 19,
+   "dur": 110,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRGVGCJY0",
+   "ath": 18,
+   "d": "#Q2JJCCCLJ",
+   "dth": 19,
+   "dur": 171,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQ22JCVG",
+   "ath": 17,
+   "d": "#G2QV8V8CQ",
+   "dth": 19,
+   "dur": 90,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQLYGVV9",
+   "ath": 19,
+   "d": "#GP9RVGJ98",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YGV8JJJJJ",
+   "ath": 19,
+   "d": "#LG2P0U9L0",
+   "dth": 19,
+   "dur": 94,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLPGPLJ00",
+   "ath": 17,
+   "d": "#L98CGQV28",
+   "dth": 18,
+   "dur": 146,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YJ2LV02",
+   "ath": 17,
+   "d": "#GVV92RJGC",
+   "dth": 19,
+   "dur": 88,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJCV08YVC",
+   "ath": 19,
+   "d": "#GP9RVGJ98",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P8YJ2LV02",
+   "ath": 17,
+   "d": "#QQQP8V22R",
+   "dth": 18,
+   "dur": 105,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 37.45,
   "members": [
    {
     "name": "RAJDON",
@@ -246,12 +500,12 @@
    }
   ],
   "name": "INDI SKY",
-  "stars": 0,
+  "stars": 44,
   "tag": "#9GUVUJ9J"
  },
  "end": "20261218T112519.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.3,
   "members": [
    {
     "name": "10thJanuary",
@@ -495,7 +749,7 @@
    }
   ],
   "name": "Team đầu búa",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2QR9GP99Q"
  },
  "start": "20261217T112519.000Z",

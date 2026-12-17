@@ -978,11 +978,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#82QPV9UQ8",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 180,
+   "o": 90,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9R980C2U",
+   "ath": 19,
+   "d": "#UGG9PJLV",
+   "dth": 19,
+   "dur": 116,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20QGPRQYP",
+   "ath": 19,
+   "d": "#Q9G2JL0U",
+   "dth": 19,
+   "dur": 175,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ0909GCP",
+   "ath": 19,
+   "d": "#LL2UYUVCV",
+   "dth": 19,
+   "dur": 128,
+   "o": 93,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20QGPRQYP",
+   "ath": 19,
+   "d": "#9V00PRGU",
+   "dth": 19,
+   "dur": 131,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 78.35,
+  "destruction": 80.85,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1226,12 +1281,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 90,
+  "stars": 93,
   "tag": "#2LCGGC22L"
  },
  "end": "20261217T204656.000Z",
  "opponent": {
-  "destruction": 97.875,
+  "destruction": 99.05,
   "members": [
    {
     "name": "[PP] PIT",
@@ -1475,7 +1530,7 @@
    }
   ],
   "name": "LES PP FURIEUX",
-  "stars": 116,
+  "stars": 118,
   "tag": "#2QQ8LRJUC"
  },
  "start": "20261216T204656.000Z",
