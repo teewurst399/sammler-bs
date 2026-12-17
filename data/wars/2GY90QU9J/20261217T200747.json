@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#PPY9V2PVC",
+   "ath": 19,
+   "d": "#28JPJCYUV",
+   "dth": 19,
+   "dur": 140,
+   "o": 1,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9PY8V2",
+   "ath": 19,
+   "d": "#8RPYLGV2V",
+   "dth": 19,
+   "dur": 150,
+   "o": 2,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9LLGRQV2Q",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#9LLGRQV2Q",
+   "dth": 19,
+   "dur": 164,
+   "o": 4,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LCY8CLGJP",
+   "ath": 19,
+   "d": "#L8RUP2ULR",
+   "dth": 19,
+   "dur": 160,
+   "o": 5,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28JPJCYUV",
+   "ath": 19,
+   "d": "#LCY8CLGJP",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2QLGQVL0",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 165,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8RUP2ULR",
+   "ath": 19,
+   "d": "#Q2QLGQVL0",
+   "dth": 19,
+   "dur": 166,
+   "o": 8,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RPYLGV2V",
+   "ath": 19,
+   "d": "#J9PY8V2",
+   "dth": 19,
+   "dur": 167,
+   "o": 9,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 70.2,
+  "members": [
+   {
+    "name": "Warlord",
+    "pos": 5,
+    "tag": "#28JPJCYUV",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 3,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "HZN N0AH",
+    "pos": 2,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "99% ツ Marvin",
+    "pos": 1,
+    "tag": "#J9PY8V2",
+    "th": 19
+   },
+   {
+    "name": "LOST★stefan",
+    "pos": 4,
+    "tag": "#L8RUP2ULR",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 7,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261217T205747.000Z",
+ "opponent": {
+  "destruction": 89.2,
+  "members": [
+   {
+    "name": "NASSIM",
+    "pos": 4,
+    "tag": "#8RPYLGV2V",
+    "th": 19
+   },
+   {
+    "name": "Mohamed Nasr",
+    "pos": 2,
+    "tag": "#9LLGRQV2Q",
+    "th": 19
+   },
+   {
+    "name": "SL♣️ShaLaanϟ516",
+    "pos": 5,
+    "tag": "#LCY8CLGJP",
+    "th": 19
+   },
+   {
+    "name": "『CT』๛عبــــــود",
+    "pos": 1,
+    "tag": "#PPY9V2PVC",
+    "th": 19
+   },
+   {
+    "name": "『E3』NOX .",
+    "pos": 3,
+    "tag": "#Q2QLGQVL0",
+    "th": 19
+   }
+  ],
+  "name": "SandRock",
+  "stars": 11,
+  "tag": "#2JYJQVPP0"
+ },
+ "start": "20261217T201247.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
