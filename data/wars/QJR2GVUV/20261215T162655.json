@@ -648,6 +648,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2UQY9U922",
+   "ath": 19,
+   "d": "#PRVJJJL9U",
+   "dth": 19,
+   "dur": 180,
+   "o": 60,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -811,7 +822,7 @@
  },
  "end": "20261217T152655.000Z",
  "opponent": {
-  "destruction": 86.0,
+  "destruction": 86.16,
   "members": [
    {
     "name": "liero",

@@ -758,11 +758,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#92LQPR92Q",
+   "ath": 12,
+   "d": "#QCLYUGPPG",
+   "dth": 12,
+   "dur": 146,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92LQPR92Q",
+   "ath": 12,
+   "d": "#QRY8PCGPV",
+   "dth": 13,
+   "dur": 107,
+   "o": 71,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 77.74286,
+  "destruction": 78.62857,
   "members": [
    {
     "name": "Florian#2",
@@ -976,7 +998,7 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 79,
+  "stars": 81,
   "tag": "#PLYCV080"
  },
  "end": "20261217T165614.000Z",

@@ -912,6 +912,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GJJ8UC2JV",
+   "ath": 17,
+   "d": "#9PYVVY8U9",
+   "dth": 15,
+   "dur": 105,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L2LCJCPJ",
+   "ath": 19,
+   "d": "#LPRUGRGQL",
+   "dth": 19,
+   "dur": 72,
+   "o": 85,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8L2LCJCPJ",
+   "ath": 19,
+   "d": "#8JVLCJQP",
+   "dth": 19,
+   "dur": 97,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U8YU0VCP",
+   "ath": 19,
+   "d": "#GYJ2U80L",
+   "dth": 19,
+   "dur": 102,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U8YU0VCP",
+   "ath": 19,
+   "d": "#LR9QRRCY9",
+   "dth": 19,
+   "dur": 85,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1105,7 +1160,7 @@
  },
  "end": "20261217T141721.000Z",
  "opponent": {
-  "destruction": 99.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Ku Quân Pro 2",
@@ -1289,7 +1344,7 @@
    }
   ],
   "name": "Buồi family",
-  "stars": 89,
+  "stars": 90,
   "tag": "#2Y2QCYR22"
  },
  "start": "20261216T141721.000Z",

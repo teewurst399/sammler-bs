@@ -912,11 +912,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y8GCY8Q9",
+   "ath": 19,
+   "d": "#2QC9L9LY",
+   "dth": 19,
+   "dur": 147,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYPQVPQGY",
+   "ath": 19,
+   "d": "#Y8GCY8Q9",
+   "dth": 19,
+   "dur": 116,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYPQVPQGY",
+   "ath": 19,
+   "d": "#YVV8Y8UP",
+   "dth": 19,
+   "dur": 113,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 69.77778,
+  "destruction": 72.0,
   "members": [
    {
     "name": "Sinan |",
@@ -1190,12 +1223,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 93,
+  "stars": 96,
   "tag": "#Y898LCJ0"
  },
  "end": "20261217T201058.000Z",
  "opponent": {
-  "destruction": 92.4,
+  "destruction": 94.888885,
   "members": [
    {
     "name": "man danger",
@@ -1469,7 +1502,7 @@
    }
   ],
   "name": "BLACK TIGERS",
-  "stars": 117,
+  "stars": 121,
   "tag": "#9GCVCVG8"
  },
  "start": "20261216T201058.000Z",

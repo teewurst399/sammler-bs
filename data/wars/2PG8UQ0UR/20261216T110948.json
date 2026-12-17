@@ -87,11 +87,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9P0Q9R920",
+   "ath": 19,
+   "d": "#2PCP8J2UV",
+   "dth": 19,
+   "dur": 168,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCP8J2UV",
+   "ath": 19,
+   "d": "#9CQPRCR9J",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 63,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GC92PJQYJ",
+   "ath": 17,
+   "d": "#GLVC9LJYQ",
+   "dth": 17,
+   "dur": 84,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC92PJQYJ",
+   "ath": 17,
+   "d": "#Q9UV2LGVJ",
+   "dth": 18,
+   "dur": 133,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.0,
+  "destruction": 32.15,
   "members": [
    {
     "name": "the transporter",
@@ -215,12 +259,12 @@
    }
   ],
   "name": "Clashgötter",
-  "stars": 11,
+  "stars": 19,
   "tag": "#2PG8UQ0UR"
  },
  "end": "20261218T100948.000Z",
  "opponent": {
-  "destruction": 18.7,
+  "destruction": 23.7,
   "members": [
    {
     "name": "berkaymaz",
@@ -344,7 +388,7 @@
    }
   ],
   "name": "TÜRKLER GELİYOR",
-  "stars": 10,
+  "stars": 13,
   "tag": "#2RG9CC0JV"
  },
  "start": "20261217T100948.000Z",
