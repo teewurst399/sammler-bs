@@ -1077,6 +1077,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9QYQPG90Q",
+   "ath": 19,
+   "d": "#90PL2JQY0",
+   "dth": 19,
+   "dur": 143,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PP0VJLQQ",
+   "ath": 19,
+   "d": "#9QPPLCUCQ",
+   "dth": 19,
+   "dur": 21,
+   "o": 100,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8PP0VJLQQ",
+   "ath": 19,
+   "d": "#U82GU89R",
+   "dth": 19,
+   "dur": 26,
+   "o": 101,
+   "p": 24,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8LR2UPPP9",
+   "ath": 18,
+   "d": "#20JLGY0YG",
+   "dth": 19,
+   "dur": 132,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYL9JPYP9",
+   "ath": 19,
+   "d": "#9QPPLCUCQ",
+   "dth": 19,
+   "dur": 24,
+   "o": 103,
+   "p": 24,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#90PL2JQY0",
+   "ath": 19,
+   "d": "#9QYQPG90Q",
+   "dth": 19,
+   "dur": 157,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LR2UPPP9",
+   "ath": 18,
+   "d": "#9QPPLCUCQ",
+   "dth": 19,
+   "dur": 143,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90PL2JQY0",
+   "ath": 19,
+   "d": "#P82JUCYCJ",
+   "dth": 19,
+   "dur": 115,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1300,7 +1388,7 @@
  },
  "end": "20261218T150048.000Z",
  "opponent": {
-  "destruction": 92.942856,
+  "destruction": 93.2,
   "members": [
    {
     "name": "REYES",
@@ -1514,7 +1602,7 @@
    }
   ],
   "name": "MIRAY NIKI",
-  "stars": 93,
+  "stars": 95,
   "tag": "#20YL0PQQP"
  },
  "start": "20261217T150048.000Z",
