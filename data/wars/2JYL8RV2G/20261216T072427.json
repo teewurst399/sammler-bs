@@ -637,6 +637,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QPU9L2GGL",
+   "ath": 19,
+   "d": "#29ULCC2P9",
+   "dth": 18,
+   "dur": 119,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8CUUPLRU",
+   "ath": 17,
+   "d": "#PR9P9CYJV",
+   "dth": 19,
+   "dur": 31,
+   "o": 60,
+   "p": 26,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPU9L2GGL",
+   "ath": 19,
+   "d": "#GGV2PCLPV",
+   "dth": 19,
+   "dur": 125,
+   "o": 61,
+   "p": 50,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPYRL8R9L",
+   "ath": 18,
+   "d": "#GGV2PCLPV",
+   "dth": 19,
+   "dur": 169,
+   "o": 62,
+   "p": 49,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPYRL8R9L",
+   "ath": 18,
+   "d": "#PR9P9CYJV",
+   "dth": 19,
+   "dur": 103,
+   "o": 63,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVG9Q0PCP",
+   "ath": 18,
+   "d": "#GGV2PCLPV",
+   "dth": 19,
+   "dur": 154,
+   "o": 64,
+   "p": 51,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVG9Q0PCP",
+   "ath": 18,
+   "d": "#PR9P9CYJV",
+   "dth": 19,
+   "dur": 180,
+   "o": 65,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -770,7 +847,7 @@
  },
  "end": "20261218T062427.000Z",
  "opponent": {
-  "destruction": 95.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Oogway4",
@@ -894,7 +971,7 @@
    }
   ],
   "name": "Casual &Skilled",
-  "stars": 57,
+  "stars": 60,
   "tag": "#2RLU02QUG"
  },
  "start": "20261217T062427.000Z",
