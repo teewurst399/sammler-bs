@@ -1275,6 +1275,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2P9V2GQVQ",
+   "ath": 19,
+   "d": "#L0QQJGUV8",
+   "dth": 19,
+   "dur": 180,
+   "o": 117,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P9V2GQVQ",
+   "ath": 19,
+   "d": "#90Q8Q8JYG",
+   "dth": 19,
+   "dur": 180,
+   "o": 118,
+   "p": 17,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YRQQUYQV",
+   "ath": 19,
+   "d": "#98LGJ0JYL",
+   "dth": 19,
+   "dur": 134,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YRQQUYQV",
+   "ath": 19,
+   "d": "#GLVR0PYPQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 120,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RLQJ8QR0",
+   "ath": 19,
+   "d": "#L0QQJGUV8",
+   "dth": 19,
+   "dur": 157,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1558,7 +1613,7 @@
  },
  "end": "20261218T191721.000Z",
  "opponent": {
-  "destruction": 96.0,
+  "destruction": 99.2,
   "members": [
    {
     "name": "shervin",
@@ -1832,7 +1887,7 @@
    }
   ],
   "name": "PERSIAN EMPIRE",
-  "stars": 126,
+  "stars": 131,
   "tag": "#9PJ98GPU"
  },
  "start": "20261217T191721.000Z",

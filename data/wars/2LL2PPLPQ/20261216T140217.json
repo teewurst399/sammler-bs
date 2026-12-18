@@ -296,11 +296,77 @@
    "p": 61,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#GUY98CG28",
+   "ath": 18,
+   "d": "#G200VUY0",
+   "dth": 17,
+   "dur": 142,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUY98CG28",
+   "ath": 18,
+   "d": "#CGLG9L2Q",
+   "dth": 18,
+   "dur": 116,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9VYJ8J8V",
+   "ath": 16,
+   "d": "#Q80LUJ8GG",
+   "dth": 14,
+   "dur": 143,
+   "o": 30,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GCLJLPLJ8",
+   "ath": 19,
+   "d": "#QR0QPJJQ2",
+   "dth": 19,
+   "dur": 128,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9VYJ8J8V",
+   "ath": 16,
+   "d": "#G0PPVG090",
+   "dth": 13,
+   "dur": 159,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCLJLPLJ8",
+   "ath": 19,
+   "d": "#Q80LUJ8GG",
+   "dth": 14,
+   "dur": 104,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.933334,
+  "destruction": 99.86667,
   "members": [
    {
     "name": "0815 Nico",
@@ -394,7 +460,7 @@
    }
   ],
   "name": "Deutsche Wölfe",
-  "stars": 33,
+  "stars": 44,
   "tag": "#2LL2PPLPQ"
  },
  "end": "20261218T130217.000Z",
@@ -497,7 +563,7 @@
   "tag": "#2QPCLL0LR"
  },
  "start": "20261217T130217.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
