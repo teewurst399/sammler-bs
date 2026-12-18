@@ -285,11 +285,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9029C9UY8",
+   "ath": 18,
+   "d": "#GC9JLCY9J",
+   "dth": 19,
+   "dur": 71,
+   "o": 27,
+   "p": 61,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 55.6,
+  "destruction": 59.666668,
   "members": [
    {
     "name": "rachid",
@@ -383,7 +394,7 @@
    }
   ],
   "name": "Die Visionäre",
-  "stars": 23,
+  "stars": 25,
   "tag": "#2UPPCYJUC"
  },
  "end": "20261218T181139.000Z",
