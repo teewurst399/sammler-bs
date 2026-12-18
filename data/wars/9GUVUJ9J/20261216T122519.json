@@ -1275,6 +1275,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GCJLPCJ92",
+   "ath": 18,
+   "d": "#PJ9J8J0GQ",
+   "dth": 18,
+   "dur": 96,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8ULUR22C",
+   "ath": 18,
+   "d": "#GQY2Y2RJV",
+   "dth": 18,
+   "dur": 97,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCJLPCJ92",
+   "ath": 18,
+   "d": "#2GJUPV2UL",
+   "dth": 17,
+   "dur": 86,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0U00U80J",
+   "ath": 19,
+   "d": "#GLPGPLJ00",
+   "dth": 17,
+   "dur": 84,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCJCLQR8Q",
+   "ath": 19,
+   "d": "#P8YJ2LV02",
+   "dth": 17,
+   "dur": 151,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCJCLQR8Q",
+   "ath": 19,
+   "d": "#VPG29UQV",
+   "dth": 15,
+   "dur": 138,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LV0829J98",
+   "ath": 19,
+   "d": "#2U9V2QUUU",
+   "dth": 19,
+   "dur": 8,
+   "o": 123,
+   "p": 4,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1528,7 +1605,7 @@
  },
  "end": "20261218T112519.000Z",
  "opponent": {
-  "destruction": 93.325,
+  "destruction": 100.0,
   "members": [
    {
     "name": "10thJanuary",
@@ -1772,7 +1849,7 @@
    }
   ],
   "name": "Team đầu búa",
-  "stars": 109,
+  "stars": 120,
   "tag": "#2QR9GP99Q"
  },
  "start": "20261217T112519.000Z",
