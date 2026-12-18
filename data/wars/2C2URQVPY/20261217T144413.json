@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#29J8CJQPU",
+   "ath": 14,
+   "d": "#PYP9LJULP",
+   "dth": 14,
+   "dur": 80,
+   "o": 1,
+   "p": 42,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#29J8CJQPU",
+   "ath": 14,
+   "d": "#YYJ2JC20R",
+   "dth": 14,
+   "dur": 66,
+   "o": 2,
+   "p": 64,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22CCQV888",
+   "ath": 14,
+   "d": "#G2CLLVRP9",
+   "dth": 14,
+   "dur": 148,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 7.0666666,
   "members": [
    {
     "name": "jolo❤️",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "ReloadingBill",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2C2URQVPY"
  },
  "end": "20261219T134413.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.6666665,
   "members": [
    {
     "name": "os caras",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "RISE TEAM",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2C8V208YP"
  },
  "start": "20261218T134413.000Z",

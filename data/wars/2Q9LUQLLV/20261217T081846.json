@@ -439,6 +439,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PUC9YUQCU",
+   "ath": 17,
+   "d": "#2PR0RYQL2",
+   "dth": 17,
+   "dur": 111,
+   "o": 41,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PL9PCGUV",
+   "ath": 17,
+   "d": "#JYP0PUYL",
+   "dth": 17,
+   "dur": 125,
+   "o": 42,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PL9PCGUV",
+   "ath": 17,
+   "d": "#GG2GQJVPR",
+   "dth": 17,
+   "dur": 124,
+   "o": 43,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -632,7 +665,7 @@
  },
  "end": "20261219T071846.000Z",
  "opponent": {
-  "destruction": 57.4,
+  "destruction": 65.0,
   "members": [
    {
     "name": "COC BOSS NAYEEM",
@@ -816,7 +849,7 @@
    }
   ],
   "name": "CC2 Echelon",
-  "stars": 49,
+  "stars": 55,
   "tag": "#8L20G29U"
  },
  "start": "20261218T071846.000Z",
