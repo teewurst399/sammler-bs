@@ -384,11 +384,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YCJ828Y0J",
+   "ath": 19,
+   "d": "#YQY0R0UVU",
+   "dth": 19,
+   "dur": 98,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL2Q2RYL",
+   "ath": 19,
+   "d": "#2PV20G90",
+   "dth": 19,
+   "dur": 106,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCJ828Y0J",
+   "ath": 19,
+   "d": "#L2P8UVUR0",
+   "dth": 19,
+   "dur": 109,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2JGRYY89",
+   "ath": 19,
+   "d": "#QCJYRJCL",
+   "dth": 19,
+   "dur": 180,
+   "o": 39,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL2Q2RYL",
+   "ath": 19,
+   "d": "#YCJ828Y0J",
+   "dth": 19,
+   "dur": 147,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YQ0RLR8G",
+   "ath": 18,
+   "d": "#QJUGU8JGY",
+   "dth": 17,
+   "dur": 144,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 84.5,
+  "destruction": 95.0,
   "members": [
    {
     "name": "MoroceanDragon",
@@ -512,12 +578,12 @@
    }
   ],
   "name": "The Silent Paws",
-  "stars": 49,
+  "stars": 57,
   "tag": "#2JRLQ8L8Y"
  },
  "end": "20261218T180940.000Z",
  "opponent": {
-  "destruction": 72.15,
+  "destruction": 83.15,
   "members": [
    {
     "name": "Mini sway",
@@ -641,7 +707,7 @@
    }
   ],
   "name": "#Spellbound#",
-  "stars": 41,
+  "stars": 48,
   "tag": "#2GRJ8VPJP"
  },
  "start": "20261217T180940.000Z",
