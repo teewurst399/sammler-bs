@@ -593,6 +593,61 @@
    "p": 72,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2R0RYVV",
+   "ath": 19,
+   "d": "#2YLLUVCG8",
+   "dth": 19,
+   "dur": 106,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8V2QP89L",
+   "ath": 18,
+   "d": "#QCJYRJCL",
+   "dth": 19,
+   "dur": 134,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YLLUVCG8",
+   "ath": 19,
+   "d": "#Q99V8L2GY",
+   "dth": 19,
+   "dur": 90,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RCCGLGQR",
+   "ath": 19,
+   "d": "#2YLLUVCG8",
+   "dth": 19,
+   "dur": 25,
+   "o": 58,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9RCCGLGQR",
+   "ath": 19,
+   "d": "#9JQQ2V9JV",
+   "dth": 19,
+   "dur": 26,
+   "o": 59,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -726,7 +781,7 @@
  },
  "end": "20261218T180940.000Z",
  "opponent": {
-  "destruction": 99.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Mini sway",
@@ -850,11 +905,11 @@
    }
   ],
   "name": "#Spellbound#",
-  "stars": 58,
+  "stars": 60,
   "tag": "#2GRJ8VPJP"
  },
  "start": "20261217T180940.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

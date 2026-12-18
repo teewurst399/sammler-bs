@@ -681,11 +681,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8JL8LCVUG",
+   "ath": 18,
+   "d": "#G9LYC0VYL",
+   "dth": 17,
+   "dur": 116,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GG2GQJVPR",
+   "ath": 17,
+   "d": "#G9QU2RQGL",
+   "dth": 17,
+   "dur": 81,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 84.333336,
+  "destruction": 88.0,
   "members": [
    {
     "name": "Ball_Wizard",
@@ -869,7 +891,7 @@
    }
   ],
   "name": "Gnadenlos",
-  "stars": 71,
+  "stars": 76,
   "tag": "#2Q9LUQLLV"
  },
  "end": "20261219T071846.000Z",

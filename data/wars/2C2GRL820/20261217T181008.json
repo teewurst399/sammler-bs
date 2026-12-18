@@ -1,8 +1,141 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P29VUG009",
+   "ath": 19,
+   "d": "#YQGUG2Y2L",
+   "dth": 19,
+   "dur": 118,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P29VUG009",
+   "ath": 19,
+   "d": "#P9JPJPRQR",
+   "dth": 19,
+   "dur": 120,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQQ2LQ8PG",
+   "ath": 19,
+   "d": "#80PJPPYRQ",
+   "dth": 19,
+   "dur": 108,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YVGLPQ90Y",
+   "ath": 19,
+   "d": "#J00GJGYC",
+   "dth": 19,
+   "dur": 167,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P2VRJ8LQ",
+   "ath": 19,
+   "d": "#9VGJJ9RPU",
+   "dth": 19,
+   "dur": 127,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2R2Q8YVL",
+   "ath": 19,
+   "d": "#QRRQV8CJ8",
+   "dth": 19,
+   "dur": 155,
+   "o": 6,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20URUC0VR",
+   "ath": 19,
+   "d": "#2QYULGY08",
+   "dth": 19,
+   "dur": 119,
+   "o": 7,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20URUC0VR",
+   "ath": 19,
+   "d": "#YU20P2QQJ",
+   "dth": 19,
+   "dur": 137,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PYCRC8LYC",
+   "ath": 19,
+   "d": "#20URUC0VR",
+   "dth": 19,
+   "dur": 148,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80PJPPYRQ",
+   "ath": 19,
+   "d": "#2UC8J9GVV",
+   "dth": 19,
+   "dur": 161,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQGUG2Y2L",
+   "ath": 19,
+   "d": "#YVGLPQ90Y",
+   "dth": 19,
+   "dur": 142,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PYCRC8LYC",
+   "ath": 19,
+   "d": "#29V2902CU",
+   "dth": 19,
+   "dur": 148,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 25.166666,
   "members": [
    {
     "name": "Tebo ♛ ᴹᵃˣ",
@@ -186,12 +319,12 @@
    }
   ],
   "name": "Max",
-  "stars": 0,
+  "stars": 22,
   "tag": "#2C2GRL820"
  },
  "end": "20261219T171008.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "☆♡SAFFAヅ♡☆",
@@ -375,7 +508,7 @@
    }
   ],
   "name": "✌كلان المحبه✌",
-  "stars": 0,
+  "stars": 12,
   "tag": "#U2RQGJ80"
  },
  "start": "20261218T171008.000Z",
