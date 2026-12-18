@@ -142,11 +142,187 @@
    "p": 66,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#JUUQ8CQU",
+   "ath": 19,
+   "d": "#9Y0GYUVUU",
+   "dth": 19,
+   "dur": 103,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9R8YY2CRR",
+   "ath": 19,
+   "d": "#8P200JGJ8",
+   "dth": 19,
+   "dur": 112,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL0LRGPGU",
+   "ath": 19,
+   "d": "#9R8YY2CRR",
+   "dth": 19,
+   "dur": 167,
+   "o": 16,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9R8YY2CRR",
+   "ath": 19,
+   "d": "#R8RQ8RGQ",
+   "dth": 19,
+   "dur": 117,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL0LRGPGU",
+   "ath": 19,
+   "d": "#88QLC20CL",
+   "dth": 19,
+   "dur": 142,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88QLC20CL",
+   "ath": 19,
+   "d": "#VQ9P90VR",
+   "dth": 19,
+   "dur": 127,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JUUQ8CQU",
+   "ath": 19,
+   "d": "#2C9J2LJ82",
+   "dth": 19,
+   "dur": 92,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88QLC20CL",
+   "ath": 19,
+   "d": "#2802GLC0",
+   "dth": 19,
+   "dur": 122,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9UYPVUQ2",
+   "ath": 19,
+   "d": "#Y2VRGJL9C",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P0LVYYPY2",
+   "ath": 19,
+   "d": "#QJL8CCVR8",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P0LVYYPY2",
+   "ath": 19,
+   "d": "#9R8YY2CRR",
+   "dth": 19,
+   "dur": 140,
+   "o": 24,
+   "p": 91,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8P200JGJ8",
+   "ath": 19,
+   "d": "#QC2J8GGVG",
+   "dth": 19,
+   "dur": 160,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LGUC8ULQ",
+   "ath": 19,
+   "d": "#9UJJQJLU8",
+   "dth": 18,
+   "dur": 180,
+   "o": 26,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8P200JGJ8",
+   "ath": 19,
+   "d": "#9R8YY2CRR",
+   "dth": 19,
+   "dur": 104,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9UYPVUQ2",
+   "ath": 19,
+   "d": "#2U98VUJJ2",
+   "dth": 19,
+   "dur": 137,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#992Y8922Q",
+   "ath": 19,
+   "d": "#YV80RCGRP",
+   "dth": 19,
+   "dur": 172,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 14.76,
+  "destruction": 46.8,
   "members": [
    {
     "name": "Bizzy",
@@ -300,12 +476,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 8,
+  "stars": 32,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261219T185926.000Z",
  "opponent": {
-  "destruction": 23.4,
+  "destruction": 42.56,
   "members": [
    {
     "name": "Artas",
@@ -459,7 +635,7 @@
    }
   ],
   "name": "Lietuva",
-  "stars": 14,
+  "stars": 28,
   "tag": "#9GGJQQC2"
  },
  "start": "20261218T185926.000Z",

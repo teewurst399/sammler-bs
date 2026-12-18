@@ -252,6 +252,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G2CJUGPGL",
+   "ath": 19,
+   "d": "#GCYCCQR8P",
+   "dth": 19,
+   "dur": 114,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -475,7 +486,7 @@
  },
  "end": "20261219T165352.000Z",
  "opponent": {
-  "destruction": 56.0,
+  "destruction": 56.485714,
   "members": [
    {
     "name": "Pants",
@@ -689,7 +700,7 @@
    }
   ],
   "name": "8-Bit Different",
-  "stars": 57,
+  "stars": 58,
   "tag": "#28V9L99CR"
  },
  "start": "20261218T165352.000Z",

@@ -175,11 +175,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P299RCR8P",
+   "ath": 19,
+   "d": "#RQYPP8V8",
+   "dth": 19,
+   "dur": 119,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCY0VYR8V",
+   "ath": 19,
+   "d": "#82Y0YY2L",
+   "dth": 19,
+   "dur": 147,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JLQQPGPQ",
+   "ath": 19,
+   "d": "#P299RCR8P",
+   "dth": 19,
+   "dur": 158,
+   "o": 19,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCY0VYR8V",
+   "ath": 19,
+   "d": "#P299RCR8P",
+   "dth": 19,
+   "dur": 147,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JLQQPGPQ",
+   "ath": 19,
+   "d": "#8L8PJ980",
+   "dth": 19,
+   "dur": 142,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRQ02YPQ",
+   "ath": 19,
+   "d": "#V8UYC99L",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRQ02YPQ",
+   "ath": 19,
+   "d": "#9VJVGQCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8099PGJ2",
+   "ath": 19,
+   "d": "#V8UYC99L",
+   "dth": 19,
+   "dur": 160,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RP9QL0GJ",
+   "ath": 19,
+   "d": "#22Y0QRYJ0",
+   "dth": 19,
+   "dur": 147,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RP9QL0GJ",
+   "ath": 19,
+   "d": "#PLLLQR2VP",
+   "dth": 19,
+   "dur": 155,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 14.833333,
+  "destruction": 18.166666,
   "members": [
    {
     "name": "nick",
@@ -363,12 +473,12 @@
    }
   ],
   "name": "Intaglio Elite",
-  "stars": 11,
+  "stars": 14,
   "tag": "#2PRPVGLPL"
  },
  "end": "20261219T190209.000Z",
  "opponent": {
-  "destruction": 36.333332,
+  "destruction": 59.466667,
   "members": [
    {
     "name": "Clasher",
@@ -552,7 +662,7 @@
    }
   ],
   "name": "EliteWarriors",
-  "stars": 30,
+  "stars": 50,
   "tag": "#UQLQ9C8C"
  },
  "start": "20261218T190209.000Z",

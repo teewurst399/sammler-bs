@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#CRRULYJL",
+   "ath": 19,
+   "d": "#Q0PUJRQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#88LUR8JGV",
+   "ath": 19,
+   "d": "#L2UVLG0V",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#80U0QV2RU",
+   "ath": 19,
+   "d": "#88LUR8JGV",
+   "dth": 19,
+   "dur": 157,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82UVUYP0J",
+   "ath": 19,
+   "d": "#2LY80882U",
+   "dth": 19,
+   "dur": 173,
+   "o": 4,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PUPGPGLG0",
+   "ath": 19,
+   "d": "#8JU8YGJJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JU8YGJJY",
+   "ath": 19,
+   "d": "#CRRULYJL",
+   "dth": 19,
+   "dur": 169,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2UVLG0V",
+   "ath": 19,
+   "d": "#22UUU0VCR",
+   "dth": 19,
+   "dur": 134,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0PUJRQ9",
+   "ath": 19,
+   "d": "#PUPGPGLG0",
+   "dth": 19,
+   "dur": 168,
+   "o": 8,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2LY80882U",
+   "ath": 19,
+   "d": "#82UVUYP0J",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 74.2,
+  "members": [
+   {
+    "name": "LUX Paul",
+    "pos": 1,
+    "tag": "#8JU8YGJJY",
+    "th": 19
+   },
+   {
+    "name": "LUX Vlad",
+    "pos": 4,
+    "tag": "#88LUR8JGV",
+    "th": 19
+   },
+   {
+    "name": "Black Fire",
+    "pos": 3,
+    "tag": "#Q0PUJRQ9",
+    "th": 19
+   },
+   {
+    "name": "LUX Elias",
+    "pos": 2,
+    "tag": "#82UVUYP0J",
+    "th": 19
+   },
+   {
+    "name": "LUX Phryski",
+    "pos": 5,
+    "tag": "#22UUU0VCR",
+    "th": 19
+   }
+  ],
+  "name": "LuxA Esports",
+  "stars": 9,
+  "tag": "#2QQ8P2QUR"
+ },
+ "end": "20261218T205048.000Z",
+ "opponent": {
+  "destruction": 96.4,
+  "members": [
+   {
+    "name": "LP⚜️Kraketx",
+    "pos": 3,
+    "tag": "#PUPGPGLG0",
+    "th": 19
+   },
+   {
+    "name": "TW Pred",
+    "pos": 1,
+    "tag": "#L2UVLG0V",
+    "th": 19
+   },
+   {
+    "name": "AM Tommy",
+    "pos": 4,
+    "tag": "#2LY80882U",
+    "th": 19
+   },
+   {
+    "name": "SSE Checco",
+    "pos": 5,
+    "tag": "#CRRULYJL",
+    "th": 19
+   },
+   {
+    "name": "VM Jack™️",
+    "pos": 2,
+    "tag": "#80U0QV2RU",
+    "th": 19
+   }
+  ],
+  "name": "Team Diablo",
+  "stars": 12,
+  "tag": "#2Y9V8CYU9"
+ },
+ "start": "20261218T200548.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
