@@ -32,11 +32,77 @@
    "p": 77,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#G2JY29U",
+   "ath": 19,
+   "d": "#9GGJ9V8GV",
+   "dth": 19,
+   "dur": 143,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2JY29U",
+   "ath": 19,
+   "d": "#YPGGUY9UV",
+   "dth": 19,
+   "dur": 171,
+   "o": 5,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PLYR8QCGR",
+   "ath": 18,
+   "d": "#JC0P0Y9V",
+   "dth": 18,
+   "dur": 112,
+   "o": 6,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#29RLYLJ29",
+   "ath": 18,
+   "d": "#8GULYPQRR",
+   "dth": 18,
+   "dur": 159,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JC0P0Y9V",
+   "ath": 18,
+   "d": "#Y80PV0CYU",
+   "dth": 18,
+   "dur": 157,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQJJ8Q9",
+   "ath": 19,
+   "d": "#GJ28R9RJJ",
+   "dth": 19,
+   "dur": 157,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 6.8285713,
+  "destruction": 15.114285,
   "members": [
    {
     "name": "Barbier",
@@ -250,12 +316,12 @@
    }
   ],
   "name": "Asterstein",
-  "stars": 6,
+  "stars": 14,
   "tag": "#2J0C920UC"
  },
  "end": "20261219T134532.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 5.714286,
   "members": [
    {
     "name": "Sulam V3",
@@ -469,7 +535,7 @@
    }
   ],
   "name": "Keong Mas",
-  "stars": 0,
+  "stars": 6,
   "tag": "#R9GR2RR"
  },
  "start": "20261218T134532.000Z",

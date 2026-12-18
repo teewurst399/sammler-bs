@@ -472,11 +472,99 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QY2JJGPPR",
+   "ath": 16,
+   "d": "#QR2QRUR0V",
+   "dth": 15,
+   "dur": 158,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY8Y0VRCJ",
+   "ath": 18,
+   "d": "#QVLCJG9VL",
+   "dth": 18,
+   "dur": 157,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY8Y0VRCJ",
+   "ath": 18,
+   "d": "#9J8CYJPYJ",
+   "dth": 17,
+   "dur": 161,
+   "o": 46,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LVY88RQCL",
+   "ath": 19,
+   "d": "#Q9GCV0G0Y",
+   "dth": 18,
+   "dur": 158,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVY88RQCL",
+   "ath": 19,
+   "d": "#9YL09RGQG",
+   "dth": 17,
+   "dur": 129,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L02Y98GCG",
+   "ath": 19,
+   "d": "#LRL0UJ8VU",
+   "dth": 18,
+   "dur": 114,
+   "o": 49,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PR0RYQL2",
+   "ath": 17,
+   "d": "#8PL9PCGUV",
+   "dth": 17,
+   "dur": 134,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YL09RGQG",
+   "ath": 17,
+   "d": "#GJC88G9QV",
+   "dth": 17,
+   "dur": 171,
+   "o": 51,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 64.333336,
+  "destruction": 84.13333,
   "members": [
    {
     "name": "Ball_Wizard",
@@ -660,12 +748,12 @@
    }
   ],
   "name": "Gnadenlos",
-  "stars": 53,
+  "stars": 70,
   "tag": "#2Q9LUQLLV"
  },
  "end": "20261219T071846.000Z",
  "opponent": {
-  "destruction": 65.0,
+  "destruction": 70.333336,
   "members": [
    {
     "name": "COC BOSS NAYEEM",
@@ -849,7 +937,7 @@
    }
   ],
   "name": "CC2 Echelon",
-  "stars": 55,
+  "stars": 59,
   "tag": "#8L20G29U"
  },
  "start": "20261218T071846.000Z",

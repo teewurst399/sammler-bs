@@ -483,11 +483,198 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LC0LPQP28",
+   "ath": 19,
+   "d": "#QJPQ2L9R8",
+   "dth": 19,
+   "dur": 155,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P82GULJ0R",
+   "ath": 19,
+   "d": "#LC0LPQP28",
+   "dth": 19,
+   "dur": 141,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLYGRJYGL",
+   "ath": 19,
+   "d": "#292PVLJ9R",
+   "dth": 19,
+   "dur": 149,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ0LV80L0",
+   "ath": 19,
+   "d": "#9GGLJGPGU",
+   "dth": 19,
+   "dur": 121,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88YJYGLC2",
+   "ath": 19,
+   "d": "#8J8980QUL",
+   "dth": 19,
+   "dur": 167,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G99JV22VU",
+   "ath": 19,
+   "d": "#QGCGRPYPY",
+   "dth": 19,
+   "dur": 180,
+   "o": 50,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ0LV80L0",
+   "ath": 19,
+   "d": "#88YJYGLC2",
+   "dth": 19,
+   "dur": 162,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88YJYGLC2",
+   "ath": 19,
+   "d": "#G99JV22VU",
+   "dth": 19,
+   "dur": 123,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRQJ0C8C0",
+   "ath": 19,
+   "d": "#2G0P0LP9V",
+   "dth": 19,
+   "dur": 150,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G99JV22VU",
+   "ath": 19,
+   "d": "#Y9RUU2Q2V",
+   "dth": 19,
+   "dur": 155,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJG28299L",
+   "ath": 19,
+   "d": "#G90P0LL2V",
+   "dth": 18,
+   "dur": 166,
+   "o": 55,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLYGRJYGL",
+   "ath": 19,
+   "d": "#QGCGRPYPY",
+   "dth": 19,
+   "dur": 159,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJG28299L",
+   "ath": 19,
+   "d": "#Y9P09VJL9",
+   "dth": 18,
+   "dur": 129,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRQJ0C8C0",
+   "ath": 19,
+   "d": "#92LJYJLY2",
+   "dth": 19,
+   "dur": 144,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9RUU2Q2V",
+   "ath": 19,
+   "d": "#2U0PVYCUL",
+   "dth": 19,
+   "dur": 148,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9RUU2Q2V",
+   "ath": 19,
+   "d": "#G9P9PUG00",
+   "dth": 19,
+   "dur": 115,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY8Q002QY",
+   "ath": 19,
+   "d": "#Y0QCGQVLG",
+   "dth": 19,
+   "dur": 137,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 55.0,
+  "destruction": 70.0,
   "members": [
    {
     "name": "Yaha",
@@ -731,12 +918,12 @@
    }
   ],
   "name": "WORLD's KING",
-  "stars": 66,
+  "stars": 84,
   "tag": "#LUY2RVP8"
  },
  "end": "20261219T122044.000Z",
  "opponent": {
-  "destruction": 50.0,
+  "destruction": 74.875,
   "members": [
    {
     "name": "vivek",
@@ -980,7 +1167,7 @@
    }
   ],
   "name": "星光之下",
-  "stars": 60,
+  "stars": 89,
   "tag": "#2G0J9Q0Y0"
  },
  "start": "20261218T122044.000Z",
