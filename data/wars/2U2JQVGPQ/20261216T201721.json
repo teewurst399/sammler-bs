@@ -824,11 +824,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9LLULQGGC",
+   "ath": 19,
+   "d": "#YY82Y0QV8",
+   "dth": 19,
+   "dur": 121,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#280VJQ9UQ",
+   "ath": 19,
+   "d": "#GQUGQ8J9Q",
+   "dth": 19,
+   "dur": 138,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#280VJQ9UQ",
+   "ath": 19,
+   "d": "#22P89PJL",
+   "dth": 19,
+   "dur": 118,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 74.8,
+  "destruction": 81.46667,
   "members": [
    {
     "name": "justin",
@@ -1102,7 +1135,7 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 99,
+  "stars": 108,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261218T191721.000Z",
