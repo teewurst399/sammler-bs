@@ -252,11 +252,88 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#V20LG2LV",
+   "ath": 19,
+   "d": "#Y9CJC9Q08",
+   "dth": 19,
+   "dur": 129,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGQ0C2CCQ",
+   "ath": 19,
+   "d": "#LR2LY9ULQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 96,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#V20LG2LV",
+   "ath": 19,
+   "d": "#GLP2VPPC0",
+   "dth": 19,
+   "dur": 117,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGQ0C2CCQ",
+   "ath": 19,
+   "d": "#9UPR20Q0Q",
+   "dth": 18,
+   "dur": 123,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CVRC8U80",
+   "ath": 19,
+   "d": "#QCQRGUCQL",
+   "dth": 19,
+   "dur": 151,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CVRC8U80",
+   "ath": 19,
+   "d": "#LGQ0C2CCQ",
+   "dth": 19,
+   "dur": 111,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28VVQJLQG",
+   "ath": 19,
+   "d": "#PGJYJYY90",
+   "dth": 19,
+   "dur": 157,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 16.5,
+  "destruction": 26.5,
   "members": [
    {
     "name": "Blockstar 01",
@@ -440,12 +517,12 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 13,
+  "stars": 21,
   "tag": "#2LV0V8J99"
  },
  "end": "20261219T121347.000Z",
  "opponent": {
-  "destruction": 50.566666,
+  "destruction": 60.566666,
   "members": [
    {
     "name": "mợ sáu",
@@ -629,7 +706,7 @@
    }
   ],
   "name": "clan TIỀN GIANG",
-  "stars": 39,
+  "stars": 48,
   "tag": "#9VGVCGVV"
  },
  "start": "20261218T121347.000Z",

@@ -571,6 +571,127 @@
    "p": 62,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#20JUY8Q2V",
+   "ath": 18,
+   "d": "#Q9LP2P892",
+   "dth": 17,
+   "dur": 159,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2YQGRPGP",
+   "ath": 18,
+   "d": "#28L0GQG20",
+   "dth": 17,
+   "dur": 167,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2YQGRPGP",
+   "ath": 18,
+   "d": "#GPJLP2QJ",
+   "dth": 15,
+   "dur": 154,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR90QPVCQ",
+   "ath": 19,
+   "d": "#9LGLUC2QP",
+   "dth": 19,
+   "dur": 125,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRRC282QC",
+   "ath": 13,
+   "d": "#GUJGU8QYQ",
+   "dth": 13,
+   "dur": 178,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR90QPVCQ",
+   "ath": 19,
+   "d": "#28LL2L02P",
+   "dth": 19,
+   "dur": 15,
+   "o": 58,
+   "p": 56,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LGLUC2QP",
+   "ath": 19,
+   "d": "#YR90QPVCQ",
+   "dth": 19,
+   "dur": 40,
+   "o": 59,
+   "p": 25,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9LGLUC2QP",
+   "ath": 19,
+   "d": "#8VPP0VY89",
+   "dth": 19,
+   "dur": 4,
+   "o": 60,
+   "p": 6,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#20JUY8Q2V",
+   "ath": 18,
+   "d": "#28LL2L02P",
+   "dth": 19,
+   "dur": 167,
+   "o": 61,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#220JR8CG2",
+   "ath": 18,
+   "d": "#28LL2L02P",
+   "dth": 19,
+   "dur": 39,
+   "o": 62,
+   "p": 71,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#220JR8CG2",
+   "ath": 18,
+   "d": "#2LP2VU8R",
+   "dth": 19,
+   "dur": 33,
+   "o": 63,
+   "p": 63,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -704,7 +825,7 @@
  },
  "end": "20261218T184930.000Z",
  "opponent": {
-  "destruction": 89.35,
+  "destruction": 100.0,
   "members": [
    {
     "name": "tibast",
@@ -828,11 +949,11 @@
    }
   ],
   "name": "AwaKen Clan",
-  "stars": 50,
+  "stars": 60,
   "tag": "#2J888CCR0"
  },
  "start": "20261217T184930.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

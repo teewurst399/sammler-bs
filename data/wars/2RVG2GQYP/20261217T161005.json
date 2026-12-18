@@ -230,11 +230,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GGPLR0PYL",
+   "ath": 17,
+   "d": "#9GG29P0QJ",
+   "dth": 16,
+   "dur": 100,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQL2G9C9",
+   "ath": 19,
+   "d": "#PQU2LVLLQ",
+   "dth": 19,
+   "dur": 170,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QJVJJV20",
+   "ath": 18,
+   "d": "#LU9LLCGP",
+   "dth": 18,
+   "dur": 107,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U2PVPCP2",
+   "ath": 19,
+   "d": "#PL922RP0",
+   "dth": 19,
+   "dur": 103,
+   "o": 25,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20V9UUV22",
+   "ath": 18,
+   "d": "#PL922RP0",
+   "dth": 19,
+   "dur": 133,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QJVJJV20",
+   "ath": 18,
+   "d": "#2JC0VLLVG",
+   "dth": 18,
+   "dur": 83,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.0,
+  "destruction": 55.0,
   "members": [
    {
     "name": "sämi42",
@@ -358,12 +424,12 @@
    }
   ],
   "name": "Die Republik",
-  "stars": 30,
+  "stars": 33,
   "tag": "#2RVG2GQYP"
  },
  "end": "20261219T151005.000Z",
  "opponent": {
-  "destruction": 47.35,
+  "destruction": 63.9,
   "members": [
    {
     "name": "Михаил",
@@ -487,7 +553,7 @@
    }
   ],
   "name": "18+",
-  "stars": 28,
+  "stars": 38,
   "tag": "#8GCG0CUP"
  },
  "start": "20261218T151005.000Z",
