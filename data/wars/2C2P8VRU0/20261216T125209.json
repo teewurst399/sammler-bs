@@ -978,6 +978,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GCL009LGP",
+   "ath": 13,
+   "d": "#R2RPQCYV9",
+   "dth": 13,
+   "dur": 180,
+   "o": 90,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCL009LGP",
+   "ath": 13,
+   "d": "#GG8GJVGQU",
+   "dth": 13,
+   "dur": 101,
+   "o": 91,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1231,7 +1253,7 @@
  },
  "end": "20261218T115209.000Z",
  "opponent": {
-  "destruction": 93.8,
+  "destruction": 93.7,
   "members": [
    {
     "name": "KingYagix III",
@@ -1475,7 +1497,7 @@
    }
   ],
   "name": "GOENKA",
-  "stars": 103,
+  "stars": 105,
   "tag": "#2R0PLGY8R"
  },
  "start": "20261217T115209.000Z",
