@@ -285,11 +285,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8L8PJ980",
+   "ath": 19,
+   "d": "#QCGPJ0LY",
+   "dth": 19,
+   "dur": 115,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L8PJ980",
+   "ath": 19,
+   "d": "#LRRVCJP9R",
+   "dth": 19,
+   "dur": 102,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82Y0YY2L",
+   "ath": 19,
+   "d": "#PLGQRVJQ2",
+   "dth": 19,
+   "dur": 121,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82Y0YY2L",
+   "ath": 19,
+   "d": "#QCY0VYR8V",
+   "dth": 19,
+   "dur": 180,
+   "o": 30,
+   "p": 63,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L8099PGJ2",
+   "ath": 19,
+   "d": "#9VJVGQCG",
+   "dth": 19,
+   "dur": 180,
+   "o": 31,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q090C0Y0U",
+   "ath": 19,
+   "d": "#QRLLQRJYQ",
+   "dth": 19,
+   "dur": 168,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q090C0Y0U",
+   "ath": 19,
+   "d": "#C2GQP9UV",
+   "dth": 19,
+   "dur": 153,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLUC82YY",
+   "ath": 19,
+   "d": "#LVGGYUU8",
+   "dth": 19,
+   "dur": 147,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLUC82YY",
+   "ath": 19,
+   "d": "#QGP0QGG08",
+   "dth": 19,
+   "dur": 140,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 18.166666,
+  "destruction": 43.6,
   "members": [
    {
     "name": "nick",
@@ -473,12 +572,12 @@
    }
   ],
   "name": "Intaglio Elite",
-  "stars": 14,
+  "stars": 36,
   "tag": "#2PRPVGLPL"
  },
  "end": "20261219T190209.000Z",
  "opponent": {
-  "destruction": 59.466667,
+  "destruction": 59.6,
   "members": [
    {
     "name": "Clasher",

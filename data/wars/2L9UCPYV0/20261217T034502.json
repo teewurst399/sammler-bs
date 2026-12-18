@@ -186,11 +186,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9P9Q8C8UP",
+   "ath": 18,
+   "d": "#GQ8JUVRV",
+   "dth": 19,
+   "dur": 145,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P880VPUVG",
+   "ath": 19,
+   "d": "#2G8U2Y2JJ",
+   "dth": 19,
+   "dur": 173,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G8U2Y2JJ",
+   "ath": 19,
+   "d": "#9P9Q8C8UP",
+   "dth": 18,
+   "dur": 114,
+   "o": 20,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P880VPUVG",
+   "ath": 19,
+   "d": "#8VY9QYCLQ",
+   "dth": 19,
+   "dur": 156,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#282VJQV2R",
+   "ath": 17,
+   "d": "#2P2GGCVGR",
+   "dth": 17,
+   "dur": 101,
+   "o": 22,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#282VJQV2R",
+   "ath": 17,
+   "d": "#9GQ2QV9L9",
+   "dth": 16,
+   "dur": 108,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPLG8R8J",
+   "ath": 16,
+   "d": "#GQUVVG88L",
+   "dth": 16,
+   "dur": 80,
+   "o": 24,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Vader",
@@ -254,12 +331,12 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 25,
+  "stars": 30,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261219T024502.000Z",
  "opponent": {
-  "destruction": 37.4,
+  "destruction": 69.5,
   "members": [
    {
     "name": "♥️عيون الغرامs",
@@ -323,7 +400,7 @@
    }
   ],
   "name": "كلان الابطال",
-  "stars": 10,
+  "stars": 19,
   "tag": "#Y99PY0GV"
  },
  "start": "20261218T024502.000Z",

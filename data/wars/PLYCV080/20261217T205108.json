@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G8GVV2JVR",
+   "ath": 14,
+   "d": "#R0GJ0L08Y",
+   "dth": 14,
+   "dur": 86,
+   "o": 1,
+   "p": 48,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -191,7 +203,7 @@
  },
  "end": "20261219T195108.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 1.6,
   "members": [
    {
     "name": "WT PIXX¹",
@@ -375,7 +387,7 @@
    }
   ],
   "name": "سَـحاب ☁️",
-  "stars": 0,
+  "stars": 1,
   "tag": "#2RCULC2JY"
  },
  "start": "20261218T195108.000Z",
