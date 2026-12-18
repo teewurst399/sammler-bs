@@ -153,6 +153,105 @@
    "p": 79,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Y0GYVJGU0",
+   "ath": 19,
+   "d": "#2CQQ20JV",
+   "dth": 19,
+   "dur": 167,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0GYVJGU0",
+   "ath": 19,
+   "d": "#GJQYYUR8V",
+   "dth": 19,
+   "dur": 137,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9U09VRP2",
+   "ath": 19,
+   "d": "#G20C208LP",
+   "dth": 19,
+   "dur": 101,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVURLRJL",
+   "ath": 19,
+   "d": "#222L9V0C",
+   "dth": 19,
+   "dur": 100,
+   "o": 18,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#988890GRQ",
+   "ath": 19,
+   "d": "#9CYVUGGL2",
+   "dth": 19,
+   "dur": 137,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82CU88892",
+   "ath": 19,
+   "d": "#PGRLLPQ09",
+   "dth": 19,
+   "dur": 158,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#988890GRQ",
+   "ath": 19,
+   "d": "#222L9V0C",
+   "dth": 19,
+   "dur": 149,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U2PYLL22",
+   "ath": 19,
+   "d": "#CV9LC02",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U2PYLL22",
+   "ath": 19,
+   "d": "#L9JL2P8LL",
+   "dth": 19,
+   "dur": 159,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -376,7 +475,7 @@
  },
  "end": "20261219T165352.000Z",
  "opponent": {
-  "destruction": 33.2,
+  "destruction": 56.0,
   "members": [
    {
     "name": "Pants",
@@ -590,7 +689,7 @@
    }
   ],
   "name": "8-Bit Different",
-  "stars": 34,
+  "stars": 57,
   "tag": "#28V9L99CR"
  },
  "start": "20261218T165352.000Z",

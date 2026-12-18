@@ -296,11 +296,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#88VPUCGVJ",
+   "ath": 17,
+   "d": "#QPPPGC0Q9",
+   "dth": 15,
+   "dur": 120,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQL2G9C9",
+   "ath": 19,
+   "d": "#GPYJPJLYC",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 55.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "sämi42",
@@ -424,12 +446,12 @@
    }
   ],
   "name": "Die Republik",
-  "stars": 33,
+  "stars": 36,
   "tag": "#2RVG2GQYP"
  },
  "end": "20261219T151005.000Z",
  "opponent": {
-  "destruction": 63.9,
+  "destruction": 68.55,
   "members": [
    {
     "name": "Михаил",
@@ -553,7 +575,7 @@
    }
   ],
   "name": "18+",
-  "stars": 38,
+  "stars": 40,
   "tag": "#8GCG0CUP"
  },
  "start": "20261218T151005.000Z",

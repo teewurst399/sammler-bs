@@ -417,6 +417,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G8R9VP9R",
+   "ath": 17,
+   "d": "#QP8CV2VUQ",
+   "dth": 17,
+   "dur": 88,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8R9VP9R",
+   "ath": 17,
+   "d": "#GR2Q0G2UQ",
+   "dth": 18,
+   "dur": 106,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -610,7 +632,7 @@
  },
  "end": "20261219T132208.000Z",
  "opponent": {
-  "destruction": 28.1,
+  "destruction": 31.533333,
   "members": [
    {
     "name": "vincent",
@@ -794,7 +816,7 @@
    }
   ],
   "name": "emperor warrior",
-  "stars": 22,
+  "stars": 27,
   "tag": "#Q29R0P89"
  },
  "start": "20261218T132208.000Z",
