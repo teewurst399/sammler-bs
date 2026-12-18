@@ -98,11 +98,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8GYP2RQG2",
+   "ath": 17,
+   "d": "#89CQRR20G",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8U9LUC90",
+   "ath": 16,
+   "d": "#8UL8CV8YR",
+   "dth": 13,
+   "dur": 80,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8U9LUC90",
+   "ath": 16,
+   "d": "#9R2LQRGP8",
+   "dth": 15,
+   "dur": 112,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GYP2RQG2",
+   "ath": 17,
+   "d": "#JLCPPY9V",
+   "dth": 19,
+   "dur": 140,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJLRVPV98",
+   "ath": 19,
+   "d": "#GJ8G028GV",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YJLRVPV98",
+   "ath": 19,
+   "d": "#YLGU9Y0VP",
+   "dth": 19,
+   "dur": 110,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU2LPLP2C",
+   "ath": 19,
+   "d": "#2P09VLJV0",
+   "dth": 19,
+   "dur": 129,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YU2LPLP2C",
+   "ath": 19,
+   "d": "#GJ8G028GV",
+   "dth": 19,
+   "dur": 143,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JULR02CR",
+   "ath": 17,
+   "d": "#9R8RL9VCJ",
+   "dth": 18,
+   "dur": 143,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JULR02CR",
+   "ath": 17,
+   "d": "#9CJLUGC02",
+   "dth": 18,
+   "dur": 136,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 16.666666,
   "members": [
    {
     "name": "Tʜᴏᴍᴀs Sʜᴇʟʙʏ",
@@ -286,12 +396,12 @@
    }
   ],
   "name": "#SUPER DAZZLERS",
-  "stars": 0,
+  "stars": 15,
   "tag": "#QJR2GVUV"
  },
  "end": "20261219T144718.000Z",
  "opponent": {
-  "destruction": 22.933332,
+  "destruction": 32.933334,
   "members": [
    {
     "name": "BoedaL 378",
@@ -475,7 +585,7 @@
    }
   ],
   "name": "BoedaL_378",
-  "stars": 20,
+  "stars": 29,
   "tag": "#8Q9VC8UG"
  },
  "start": "20261218T144718.000Z",

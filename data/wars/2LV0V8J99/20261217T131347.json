@@ -197,11 +197,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YCJ9LUUQC",
+   "ath": 19,
+   "d": "#Y9CJC9Q08",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YCJ9LUUQC",
+   "ath": 19,
+   "d": "#8JUV9YRJ",
+   "dth": 19,
+   "dur": 157,
+   "o": 20,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 16.5,
   "members": [
    {
     "name": "Blockstar 01",
@@ -385,7 +407,7 @@
    }
   ],
   "name": "NAIGLORD",
-  "stars": 9,
+  "stars": 13,
   "tag": "#2LV0V8J99"
  },
  "end": "20261219T121347.000Z",
