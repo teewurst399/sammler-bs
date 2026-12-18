@@ -1055,6 +1055,28 @@
    "p": 91,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#9YQV2YGCQ",
+   "ath": 19,
+   "d": "#P2R0VPPC8",
+   "dth": 19,
+   "dur": 170,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YQV2YGCQ",
+   "ath": 19,
+   "d": "#Y2VJ8RRYY",
+   "dth": 19,
+   "dur": 131,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1278,7 +1300,7 @@
  },
  "end": "20261218T150048.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 92.942856,
   "members": [
    {
     "name": "REYES",
@@ -1492,7 +1514,7 @@
    }
   ],
   "name": "MIRAY NIKI",
-  "stars": 89,
+  "stars": 93,
   "tag": "#20YL0PQQP"
  },
  "start": "20261217T150048.000Z",

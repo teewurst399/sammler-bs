@@ -1033,11 +1033,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9RJQJ89VJ",
+   "ath": 19,
+   "d": "#Q0QCUUUQ0",
+   "dth": 19,
+   "dur": 103,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RJQJ89VJ",
+   "ath": 19,
+   "d": "#JRYRPJQJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 96,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2JQ28J2JL",
+   "ath": 19,
+   "d": "#9RJQJ89VJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LJ9GJQ",
+   "ath": 19,
+   "d": "#YLJ8UPRV",
+   "dth": 19,
+   "dur": 124,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LJ9GJQ",
+   "ath": 19,
+   "d": "#UJYJJPJC",
+   "dth": 19,
+   "dur": 170,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.577774,
+  "destruction": 100.0,
   "members": [
    {
     "name": "justin",
@@ -1311,12 +1366,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261218T191721.000Z",
  "opponent": {
-  "destruction": 76.68889,
+  "destruction": 79.22222,
   "members": [
    {
     "name": "shervin",
@@ -1590,7 +1645,7 @@
    }
   ],
   "name": "PERSIAN EMPIRE",
-  "stars": 94,
+  "stars": 100,
   "tag": "#9PJ98GPU"
  },
  "start": "20261217T191721.000Z",
