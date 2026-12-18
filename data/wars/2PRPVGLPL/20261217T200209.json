@@ -384,11 +384,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#VVCCUGPG",
+   "ath": 19,
+   "d": "#Q9R8GLR9",
+   "dth": 19,
+   "dur": 161,
+   "o": 36,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VVCCUGPG",
+   "ath": 19,
+   "d": "#9RP9QL0GJ",
+   "dth": 19,
+   "dur": 148,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20YGJ8QL0",
+   "ath": 19,
+   "d": "#9LRLL208",
+   "dth": 19,
+   "dur": 174,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9LP0UCJV",
+   "ath": 19,
+   "d": "#G898P2LQ",
+   "dth": 19,
+   "dur": 113,
+   "o": 39,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G9LP0UCJV",
+   "ath": 19,
+   "d": "#YPLCGPQ9R",
+   "dth": 19,
+   "dur": 146,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 43.6,
+  "destruction": 56.366665,
   "members": [
    {
     "name": "nick",
@@ -572,12 +627,12 @@
    }
   ],
   "name": "Intaglio Elite",
-  "stars": 36,
+  "stars": 46,
   "tag": "#2PRPVGLPL"
  },
  "end": "20261219T190209.000Z",
  "opponent": {
-  "destruction": 59.6,
+  "destruction": 62.933334,
   "members": [
    {
     "name": "Clasher",
@@ -761,7 +816,7 @@
    }
   ],
   "name": "EliteWarriors",
-  "stars": 50,
+  "stars": 53,
   "tag": "#UQLQ9C8C"
  },
  "start": "20261218T190209.000Z",

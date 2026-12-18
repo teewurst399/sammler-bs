@@ -131,11 +131,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0VJ0PY0",
+   "ath": 16,
+   "d": "#R0JRCPPPV",
+   "dth": 16,
+   "dur": 162,
+   "o": 13,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9088VPRJ",
+   "ath": 17,
+   "d": "#9J8Y8LQC2",
+   "dth": 16,
+   "dur": 85,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0JRCPPPV",
+   "ath": 16,
+   "d": "#GJYPJQPVQ",
+   "dth": 16,
+   "dur": 164,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQYLUJ2LG",
+   "ath": 13,
+   "d": "#9VLR92RGV",
+   "dth": 15,
+   "dur": 131,
+   "o": 16,
+   "p": 57,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9V8QPP9R",
+   "ath": 19,
+   "d": "#9VRVCCPLJ",
+   "dth": 18,
+   "dur": 132,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRU89J02",
+   "ath": 18,
+   "d": "#QV08L0GGL",
+   "dth": 18,
+   "dur": 159,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QG0UQV8Q2",
+   "ath": 17,
+   "d": "#GL8U0908L",
+   "dth": 16,
+   "dur": 158,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 67.85,
   "members": [
    {
     "name": "mercyy",
@@ -259,12 +336,12 @@
    }
   ],
   "name": "DUNE",
-  "stars": 24,
+  "stars": 41,
   "tag": "#2RRV92JL0"
  },
  "end": "20261219T171905.000Z",
  "opponent": {
-  "destruction": 17.55,
+  "destruction": 22.15,
   "members": [
    {
     "name": "Dark",
@@ -388,7 +465,7 @@
    }
   ],
   "name": "The shadows",
-  "stars": 9,
+  "stars": 11,
   "tag": "#2G909V9CR"
  },
  "start": "20261218T171905.000Z",
