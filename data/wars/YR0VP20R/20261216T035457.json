@@ -1187,6 +1187,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R28QGU29C",
+   "ath": 18,
+   "d": "#2J08LYUL0",
+   "dth": 18,
+   "dur": 127,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUUGC9RGL",
+   "ath": 18,
+   "d": "#P9VYL8PLQ",
+   "dth": 18,
+   "dur": 119,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUUGC9RGL",
+   "ath": 18,
+   "d": "#R9JP9VV9R",
+   "dth": 9,
+   "dur": 31,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR2QLRC8J",
+   "ath": 18,
+   "d": "#GUUGP0QJC",
+   "dth": 18,
+   "dur": 101,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1440,7 +1484,7 @@
  },
  "end": "20261218T025457.000Z",
  "opponent": {
-  "destruction": 99.275,
+  "destruction": 100.0,
   "members": [
    {
     "name": "OhmyhtetThiri",
@@ -1684,7 +1728,7 @@
    }
   ],
   "name": "SUPREME WARRIOR",
-  "stars": 118,
+  "stars": 120,
   "tag": "#2JU0LP22L"
  },
  "start": "20261217T025457.000Z",
