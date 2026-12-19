@@ -351,6 +351,28 @@
    "p": 87,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#G0LU8UC00",
+   "ath": 14,
+   "d": "#LUG28PC0J",
+   "dth": 14,
+   "dur": 162,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0LU8UC00",
+   "ath": 14,
+   "d": "#G9JCVU2LU",
+   "dth": 16,
+   "dur": 97,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -604,7 +626,7 @@
  },
  "end": "20261220T120729.000Z",
  "opponent": {
-  "destruction": 5.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "goku ss4",
@@ -848,7 +870,7 @@
    }
   ],
   "name": "BLACK PINK",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2LJRUJUVV"
  },
  "start": "20261219T120729.000Z",

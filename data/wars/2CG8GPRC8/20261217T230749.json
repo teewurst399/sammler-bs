@@ -769,6 +769,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#J00Y0Y29",
+   "ath": 19,
+   "d": "#J8YCGPCL",
+   "dth": 19,
+   "dur": 131,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J00Y0Y29",
+   "ath": 19,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 139,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -962,7 +984,7 @@
  },
  "end": "20261219T220749.000Z",
  "opponent": {
-  "destruction": 98.96667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "RUSTEM",
@@ -1146,7 +1168,7 @@
    }
   ],
   "name": "Destroyer",
-  "stars": 89,
+  "stars": 90,
   "tag": "#2QQGRJJC2"
  },
  "start": "20261218T220749.000Z",
