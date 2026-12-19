@@ -912,6 +912,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9J88U9JQV",
+   "ath": 18,
+   "d": "#82QP90Q9",
+   "dth": 17,
+   "dur": 82,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J88U9JQV",
+   "ath": 18,
+   "d": "#208YJULQ",
+   "dth": 18,
+   "dur": 58,
+   "o": 85,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1105,7 +1127,7 @@
  },
  "end": "20261220T005940.000Z",
  "opponent": {
-  "destruction": 78.9,
+  "destruction": 82.23333,
   "members": [
    {
     "name": "FC HOOLIGAN 81",
@@ -1289,7 +1311,7 @@
    }
   ],
   "name": "Камчатка",
-  "stars": 67,
+  "stars": 70,
   "tag": "#Y2QY2098"
  },
  "start": "20261219T005940.000Z",

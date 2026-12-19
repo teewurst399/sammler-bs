@@ -340,11 +340,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PGV89CYYG",
+   "ath": 18,
+   "d": "#9UCJPUUR2",
+   "dth": 18,
+   "dur": 132,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGV89CYYG",
+   "ath": 18,
+   "d": "#YL2G9LYUR",
+   "dth": 18,
+   "dur": 105,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JLUGQYUY",
+   "ath": 19,
+   "d": "#Q8CYY29C2",
+   "dth": 19,
+   "dur": 161,
+   "o": 34,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCJPUUR2",
+   "ath": 18,
+   "d": "#R9LRGU9G",
+   "dth": 19,
+   "dur": 103,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 44.975,
   "members": [
    {
     "name": "Legomaster63",
@@ -588,12 +632,12 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 48,
+  "stars": 53,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261220T153559.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 35.0,
   "members": [
    {
     "name": "Codean",
@@ -837,7 +881,7 @@
    }
   ],
   "name": "War Hunters",
-  "stars": 36,
+  "stars": 42,
   "tag": "#P8L9RCYP"
  },
  "start": "20261219T153559.000Z",

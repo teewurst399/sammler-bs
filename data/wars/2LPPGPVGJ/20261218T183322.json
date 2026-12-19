@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8R0CQ8LR8",
+   "ath": 19,
+   "d": "#R9L2JG8G",
+   "dth": 19,
+   "dur": 121,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R0CQ8LR8",
+   "ath": 19,
+   "d": "#YYQ0RULYY",
+   "dth": 18,
+   "dur": 149,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9VUYR2GU",
+   "ath": 19,
+   "d": "#QVPG9VCV0",
+   "dth": 19,
+   "dur": 125,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 6.6666665,
   "members": [
    {
     "name": "Terminator",
@@ -96,12 +130,12 @@
    }
   ],
   "name": "Intim im Team",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2LPPGPVGJ"
  },
  "end": "20261220T173322.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "chen",
@@ -195,7 +229,7 @@
    }
   ],
   "name": "道友征星海",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2G2GLGQQL"
  },
  "start": "20261219T173322.000Z",
