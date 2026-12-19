@@ -1011,11 +1011,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YL0G2R0L",
+   "ath": 18,
+   "d": "#V8GV2J99",
+   "dth": 19,
+   "dur": 178,
+   "o": 93,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YL0G2R0L",
+   "ath": 18,
+   "d": "#LUV2V0G8G",
+   "dth": 17,
+   "dur": 91,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#908RL829Y",
+   "ath": 18,
+   "d": "#V8GV2J99",
+   "dth": 19,
+   "dur": 143,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.88571,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MoKawa",
@@ -1229,7 +1262,7 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 103,
+  "stars": 105,
   "tag": "#G0YPR9V"
  },
  "end": "20261219T162252.000Z",

@@ -945,6 +945,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2YCPJ08YG",
+   "ath": 19,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 117,
+   "o": 87,
+   "p": 58,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YCPJ08YG",
+   "ath": 19,
+   "d": "#8LUP20UC9",
+   "dth": 19,
+   "dur": 121,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L2YJ28UP",
+   "ath": 19,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 172,
+   "o": 89,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L2YJ28UP",
+   "ath": 19,
+   "d": "#8Y828GC0R",
+   "dth": 19,
+   "dur": 146,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LUVVVVG",
+   "ath": 19,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 87,
+   "o": 91,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QJRPC02Y",
+   "ath": 18,
+   "d": "#2U8YU0VCP",
+   "dth": 19,
+   "dur": 90,
+   "o": 92,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV8G2Q80",
+   "ath": 18,
+   "d": "#9VR9C0LGV",
+   "dth": 19,
+   "dur": 97,
+   "o": 93,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJC09JYQ0",
+   "ath": 18,
+   "d": "#9VR9C0LGV",
+   "dth": 19,
+   "dur": 105,
+   "o": 94,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP8CV2VUQ",
+   "ath": 17,
+   "d": "#G8RPCRLV2",
+   "dth": 16,
+   "dur": 122,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP8CV2VUQ",
+   "ath": 17,
+   "d": "#L8QJVJC88",
+   "dth": 16,
+   "dur": 180,
+   "o": 96,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1138,7 +1248,7 @@
  },
  "end": "20261219T132208.000Z",
  "opponent": {
-  "destruction": 93.933334,
+  "destruction": 98.4,
   "members": [
    {
     "name": "vincent",
@@ -1322,11 +1432,11 @@
    }
   ],
   "name": "emperor warrior",
-  "stars": 82,
+  "stars": 86,
   "tag": "#Q29R0P89"
  },
  "start": "20261218T132208.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

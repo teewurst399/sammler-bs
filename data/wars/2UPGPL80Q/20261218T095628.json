@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#P0JYJQC9Q",
+   "ath": 16,
+   "d": "#PJ2YU9QQ",
+   "dth": 15,
+   "dur": 103,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -71,7 +83,7 @@
  },
  "end": "20261220T085628.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "Lara❤️kaka",
@@ -135,7 +147,7 @@
    }
   ],
   "name": "DESERT FALCONS",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QQ9LRLUJ"
  },
  "start": "20261219T085628.000Z",

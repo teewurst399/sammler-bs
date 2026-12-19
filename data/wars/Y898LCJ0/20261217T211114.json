@@ -1330,6 +1330,127 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R80JJ902",
+   "ath": 19,
+   "d": "#9UVPU8CUG",
+   "dth": 19,
+   "dur": 180,
+   "o": 122,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#888R2LQ8C",
+   "dth": 19,
+   "dur": 10,
+   "o": 123,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2V00CYVQP",
+   "ath": 19,
+   "d": "#PL8RG82PG",
+   "dth": 19,
+   "dur": 20,
+   "o": 124,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8VV8JYVJP",
+   "ath": 19,
+   "d": "#UVQPUJP9",
+   "dth": 19,
+   "dur": 49,
+   "o": 125,
+   "p": 25,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8VV8JYVJP",
+   "ath": 19,
+   "d": "#PL8RG82PG",
+   "dth": 19,
+   "dur": 37,
+   "o": 126,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8JQ90UJJQ",
+   "ath": 19,
+   "d": "#9UVPU8CUG",
+   "dth": 19,
+   "dur": 89,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RPGPC0J",
+   "ath": 18,
+   "d": "#GRG9QPJ2R",
+   "dth": 8,
+   "dur": 47,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RV20802R",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 125,
+   "o": 129,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CRV9PG2",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 130,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98Y80PGPU",
+   "ath": 19,
+   "d": "#P00RLV9Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 131,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98Y80PGPU",
+   "ath": 19,
+   "d": "#LYPLRGLQ",
+   "dth": 19,
+   "dur": 167,
+   "o": 132,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1613,7 +1734,7 @@
  },
  "end": "20261219T201114.000Z",
  "opponent": {
-  "destruction": 97.68889,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Albythebest",
@@ -1887,7 +2008,7 @@
    }
   ],
   "name": "i Leggendari",
-  "stars": 131,
+  "stars": 135,
   "tag": "#GR22VGGV"
  },
  "start": "20261218T201114.000Z",
