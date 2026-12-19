@@ -1099,6 +1099,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2U0V8RU8J",
+   "ath": 19,
+   "d": "#Q222JG28",
+   "dth": 17,
+   "dur": 84,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U0V8RU8J",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 94,
+   "o": 102,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCQUQQYYR",
+   "ath": 17,
+   "d": "#LGJ2PLV92",
+   "dth": 17,
+   "dur": 129,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCQUQQYYR",
+   "ath": 17,
+   "d": "#QQ9R29PU8",
+   "dth": 17,
+   "dur": 141,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1292,7 +1336,7 @@
  },
  "end": "20261219T185138.000Z",
  "opponent": {
-  "destruction": 99.53333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "\"ReLaXx\"",
@@ -1476,11 +1520,11 @@
    }
   ],
   "name": "România",
-  "stars": 89,
+  "stars": 90,
   "tag": "#28LLRVVV9"
  },
  "start": "20261218T185138.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }
