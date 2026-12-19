@@ -692,6 +692,61 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q9G8YU28R",
+   "ath": 19,
+   "d": "#V2P890U",
+   "dth": 19,
+   "dur": 4,
+   "o": 64,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9G8YU28R",
+   "ath": 19,
+   "d": "#YCYCRYJ0U",
+   "dth": 19,
+   "dur": 44,
+   "o": 65,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q0RCYJ8PR",
+   "ath": 17,
+   "d": "#YQQL2PPCG",
+   "dth": 17,
+   "dur": 85,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0RCYJ8PR",
+   "ath": 17,
+   "d": "#8L0UY0GL2",
+   "dth": 17,
+   "dur": 109,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2990C0Q9",
+   "ath": 17,
+   "d": "#LPLLR28UJ",
+   "dth": 18,
+   "dur": 107,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -885,7 +940,7 @@
  },
  "end": "20261219T132208.000Z",
  "opponent": {
-  "destruction": 66.1,
+  "destruction": 73.63333,
   "members": [
    {
     "name": "vincent",
@@ -1069,7 +1124,7 @@
    }
   ],
   "name": "emperor warrior",
-  "stars": 58,
+  "stars": 65,
   "tag": "#Q29R0P89"
  },
  "start": "20261218T132208.000Z",
