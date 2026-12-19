@@ -197,11 +197,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G2922JR0R",
+   "ath": 19,
+   "d": "#GRUYQCQRV",
+   "dth": 19,
+   "dur": 91,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2922JR0R",
+   "ath": 19,
+   "d": "#GL9C08U9Q",
+   "dth": 19,
+   "dur": 100,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLRJLRC2C",
+   "ath": 17,
+   "d": "#GLLY2P2RP",
+   "dth": 15,
+   "dur": 135,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 34.25,
+  "destruction": 44.25,
   "members": [
    {
     "name": "beastraider",
@@ -325,12 +358,12 @@
    }
   ],
   "name": "Golden Vanguard",
-  "stars": 20,
+  "stars": 26,
   "tag": "#2J9LJC0VJ"
  },
  "end": "20261219T175135.000Z",
  "opponent": {
-  "destruction": 46.95,
+  "destruction": 51.95,
   "members": [
    {
     "name": "Рахат 2",
@@ -454,7 +487,7 @@
    }
   ],
   "name": "Bayramaly",
-  "stars": 28,
+  "stars": 31,
   "tag": "#2LP8082LL"
  },
  "start": "20261218T175135.000Z",

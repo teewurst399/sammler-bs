@@ -428,6 +428,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#8CPLR9VU0",
+   "ath": 19,
+   "d": "#GC020RGP9",
+   "dth": 19,
+   "dur": 153,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CPLR9VU0",
+   "ath": 19,
+   "d": "#GPYJPJLYC",
+   "dth": 19,
+   "dur": 98,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Y8V2VVG",
+   "ath": 19,
+   "d": "#QC09LLVQL",
+   "dth": 18,
+   "dur": 89,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Y8V2VVG",
+   "ath": 19,
+   "d": "#90P08QU02",
+   "dth": 18,
+   "dur": 92,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -561,7 +605,7 @@
  },
  "end": "20261219T151005.000Z",
  "opponent": {
-  "destruction": 68.55,
+  "destruction": 80.0,
   "members": [
    {
     "name": "Михаил",
@@ -685,7 +729,7 @@
    }
   ],
   "name": "18+",
-  "stars": 40,
+  "stars": 48,
   "tag": "#8GCG0CUP"
  },
  "start": "20261218T151005.000Z",

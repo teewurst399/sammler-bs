@@ -461,6 +461,39 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QVR9Q9R9Y",
+   "ath": 19,
+   "d": "#Q92RVGLG9",
+   "dth": 18,
+   "dur": 148,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVV8LQU8P",
+   "ath": 16,
+   "d": "#Q8Y0LQVRG",
+   "dth": 16,
+   "dur": 68,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVV8LQU8P",
+   "ath": 16,
+   "d": "#QUJJYCUQP",
+   "dth": 16,
+   "dur": 73,
+   "o": 45,
+   "p": 65,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -594,7 +627,7 @@
  },
  "end": "20261219T155955.000Z",
  "opponent": {
-  "destruction": 70.0,
+  "destruction": 83.25,
   "members": [
    {
     "name": "tanayrockk",
@@ -718,7 +751,7 @@
    }
   ],
   "name": "FEVI QUICK",
-  "stars": 36,
+  "stars": 43,
   "tag": "#2YU999LYQ"
  },
  "start": "20261218T155955.000Z",

@@ -43,6 +43,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QU08CG9VV",
+   "ath": 15,
+   "d": "#GCCRUV8RY",
+   "dth": 15,
+   "dur": 173,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -146,7 +157,7 @@
  },
  "end": "20261219T192325.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.6666665,
   "members": [
    {
     "name": "shaho",
@@ -240,7 +251,7 @@
    }
   ],
   "name": "بچه های توحید",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2QPV8G2RL"
  },
  "start": "20261218T192325.000Z",
