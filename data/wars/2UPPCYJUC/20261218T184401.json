@@ -98,11 +98,55 @@
    "p": 86,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9QYL8CLP",
+   "ath": 14,
+   "d": "#Y0Q2PPRR9",
+   "dth": 14,
+   "dur": 102,
+   "o": 10,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LCVGCR8CQ",
+   "ath": 14,
+   "d": "#R0GVPJ8V0",
+   "dth": 15,
+   "dur": 141,
+   "o": 11,
+   "p": 96,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9VCPYQJY8",
+   "ath": 13,
+   "d": "#LPJRLQRRR",
+   "dth": 13,
+   "dur": 107,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJL0V2CC0",
+   "ath": 13,
+   "d": "#G0YJCU9VY",
+   "dth": 13,
+   "dur": 133,
+   "o": 13,
+   "p": 73,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 12.65,
+  "destruction": 25.05,
   "members": [
    {
     "name": "rachid",
@@ -226,12 +270,12 @@
    }
   ],
   "name": "Die Visionäre",
-  "stars": 6,
+  "stars": 10,
   "tag": "#2UPPCYJUC"
  },
  "end": "20261220T174401.000Z",
  "opponent": {
-  "destruction": 24.8,
+  "destruction": 26.1,
   "members": [
    {
     "name": "<[KROHUN]>",
@@ -355,7 +399,7 @@
    }
   ],
   "name": "™ THE ONE ™",
-  "stars": 12,
+  "stars": 14,
   "tag": "#2CY2JGG2P"
  },
  "start": "20261219T174401.000Z",
