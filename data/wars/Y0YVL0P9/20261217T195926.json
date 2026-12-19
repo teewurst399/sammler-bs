@@ -725,11 +725,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2U98VUJJ2",
+   "ath": 19,
+   "d": "#20R9JLRYL",
+   "dth": 19,
+   "dur": 114,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PP28UC90",
+   "ath": 19,
+   "d": "#LPYJLUU0Y",
+   "dth": 19,
+   "dur": 153,
+   "o": 68,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PP28UC90",
+   "ath": 19,
+   "d": "#9UJJQJLU8",
+   "dth": 18,
+   "dur": 152,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8RQ8RGQ",
+   "ath": 19,
+   "d": "#8LGUC8ULQ",
+   "dth": 19,
+   "dur": 105,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R8RQ8RGQ",
+   "ath": 19,
+   "d": "#2PU89LY9J",
+   "dth": 19,
+   "dur": 99,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYULGLGGG",
+   "ath": 19,
+   "d": "#8RPLUUJGV",
+   "dth": 19,
+   "dur": 113,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.56,
+  "destruction": 99.96,
   "members": [
    {
     "name": "Bizzy",
@@ -883,12 +949,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 67,
+  "stars": 74,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261219T185926.000Z",
  "opponent": {
-  "destruction": 89.48,
+  "destruction": 92.32,
   "members": [
    {
     "name": "Artas",
@@ -1042,7 +1108,7 @@
    }
   ],
   "name": "Lietuva",
-  "stars": 63,
+  "stars": 66,
   "tag": "#9GGJQQC2"
  },
  "start": "20261218T185926.000Z",

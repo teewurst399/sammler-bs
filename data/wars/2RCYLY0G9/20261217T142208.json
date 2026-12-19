@@ -879,6 +879,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2UGPCG922",
+   "ath": 18,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 143,
+   "o": 81,
+   "p": 78,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UGPCG922",
+   "ath": 18,
+   "d": "#2U8YU0VCP",
+   "dth": 19,
+   "dur": 180,
+   "o": 82,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1072,7 +1094,7 @@
  },
  "end": "20261219T132208.000Z",
  "opponent": {
-  "destruction": 87.333336,
+  "destruction": 88.166664,
   "members": [
    {
     "name": "vincent",

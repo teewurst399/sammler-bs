@@ -131,11 +131,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JGUPPJG",
+   "ath": 18,
+   "d": "#P9PLU2R2U",
+   "dth": 18,
+   "dur": 107,
+   "o": 13,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JGUPPJG",
+   "ath": 18,
+   "d": "#PG298UVC2",
+   "dth": 18,
+   "dur": 87,
+   "o": 14,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGV2PCLPV",
+   "ath": 19,
+   "d": "#2RUL0RR0",
+   "dth": 19,
+   "dur": 174,
+   "o": 15,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGV2PCLPV",
+   "ath": 19,
+   "d": "#QY29Q2URR",
+   "dth": 19,
+   "dur": 136,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GU2LPQVJ2",
+   "ath": 19,
+   "d": "#2RUL0RR0",
+   "dth": 19,
+   "dur": 103,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.56,
+  "destruction": 23.6,
   "members": [
    {
     "name": "NIGHT FURY",
@@ -289,12 +344,12 @@
    }
   ],
   "name": "INDIAN ATTACKER",
-  "stars": 13,
+  "stars": 17,
   "tag": "#2JYL8RV2G"
  },
  "end": "20261220T093230.000Z",
  "opponent": {
-  "destruction": 17.88,
+  "destruction": 22.8,
   "members": [
    {
     "name": "kra",
@@ -448,7 +503,7 @@
    }
   ],
   "name": "Smurfs Society",
-  "stars": 10,
+  "stars": 14,
   "tag": "#2PVQP999L"
  },
  "start": "20261219T093230.000Z",

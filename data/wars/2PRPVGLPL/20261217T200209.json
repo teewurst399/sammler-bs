@@ -890,6 +890,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#22Y0QRYJ0",
+   "ath": 19,
+   "d": "#L8099PGJ2",
+   "dth": 19,
+   "dur": 145,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22Y0QRYJ0",
+   "ath": 19,
+   "d": "#QV0YJGGU8",
+   "dth": 19,
+   "dur": 120,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9R8GLR9",
+   "ath": 19,
+   "d": "#G9LP0UCJV",
+   "dth": 19,
+   "dur": 123,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV0YJGGU8",
+   "ath": 19,
+   "d": "#J29LYCVG",
+   "dth": 19,
+   "dur": 143,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1083,7 +1127,7 @@
  },
  "end": "20261219T190209.000Z",
  "opponent": {
-  "destruction": 92.333336,
+  "destruction": 96.23333,
   "members": [
    {
     "name": "Clasher",
@@ -1267,7 +1311,7 @@
    }
   ],
   "name": "EliteWarriors",
-  "stars": 79,
+  "stars": 84,
   "tag": "#UQLQ9C8C"
  },
  "start": "20261218T190209.000Z",
