@@ -659,6 +659,28 @@
    "p": 97,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#G9UCY20G",
+   "ath": 19,
+   "d": "#28YRUG0R2",
+   "dth": 18,
+   "dur": 142,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9UCY20G",
+   "ath": 19,
+   "d": "#GGPLR0PYL",
+   "dth": 17,
+   "dur": 153,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -792,7 +814,7 @@
  },
  "end": "20261219T151005.000Z",
  "opponent": {
-  "destruction": 96.85,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Михаил",
@@ -916,11 +938,11 @@
    }
   ],
   "name": "18+",
-  "stars": 57,
+  "stars": 60,
   "tag": "#8GCG0CUP"
  },
  "start": "20261218T151005.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

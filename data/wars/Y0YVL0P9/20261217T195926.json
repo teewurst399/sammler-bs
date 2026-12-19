@@ -879,6 +879,28 @@
    "p": 90,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QRQP9G9PC",
+   "ath": 19,
+   "d": "#LPYJLUU0Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 81,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRQP9G9PC",
+   "ath": 19,
+   "d": "#PUL0UGYLQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 82,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1042,7 +1064,7 @@
  },
  "end": "20261219T185926.000Z",
  "opponent": {
-  "destruction": 96.4,
+  "destruction": 96.92,
   "members": [
    {
     "name": "Artas",
