@@ -142,11 +142,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L0QPVCV89",
+   "ath": 18,
+   "d": "#GQ8UVRU9U",
+   "dth": 18,
+   "dur": 88,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0QPVCV89",
+   "ath": 18,
+   "d": "#GP8Q9PYJL",
+   "dth": 18,
+   "dur": 101,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 11.44,
+  "destruction": 19.44,
   "members": [
    {
     "name": "Killer",
@@ -300,7 +322,7 @@
    }
   ],
   "name": "avengers",
-  "stars": 7,
+  "stars": 13,
   "tag": "#2RUV9CP98"
  },
  "end": "20261220T184041.000Z",

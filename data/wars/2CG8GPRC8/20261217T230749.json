@@ -934,11 +934,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G9QGQG0JL",
+   "ath": 19,
+   "d": "#P8JPC2J0J",
+   "dth": 19,
+   "dur": 140,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9QGQG0JL",
+   "ath": 19,
+   "d": "#2GUU8CGRG",
+   "dth": 19,
+   "dur": 5,
+   "o": 87,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LRU29QRV0",
+   "ath": 19,
+   "d": "#PG2G8YQVV",
+   "dth": 18,
+   "dur": 125,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ8PPGUC",
+   "ath": 19,
+   "d": "#2GUU8CGRG",
+   "dth": 19,
+   "dur": 13,
+   "o": 89,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ8PPGUC",
+   "ath": 19,
+   "d": "#Y2PJ0920Y",
+   "dth": 19,
+   "dur": 30,
+   "o": 90,
+   "p": 22,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RCGCUGRG",
+   "ath": 18,
+   "d": "#2GUU8CGRG",
+   "dth": 19,
+   "dur": 30,
+   "o": 91,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.833336,
+  "destruction": 100.0,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -1122,7 +1188,7 @@
    }
   ],
   "name": "Ashen",
-  "stars": 89,
+  "stars": 90,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261219T220749.000Z",
