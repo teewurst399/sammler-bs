@@ -1,0 +1,440 @@
+{
+ "attacks": [
+  {
+   "a": "#82Q29JUQ9",
+   "ath": 19,
+   "d": "#P0UR9YQ2R",
+   "dth": 19,
+   "dur": 85,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8G28P09JV",
+   "ath": 15,
+   "d": "#Q0R9RYYL0",
+   "dth": 15,
+   "dur": 79,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L82CGPQP",
+   "ath": 14,
+   "d": "#YJ9CYQ99Q",
+   "dth": 12,
+   "dur": 101,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQR8Q2YUV",
+   "ath": 16,
+   "d": "#Q08CLPUJV",
+   "dth": 15,
+   "dur": 142,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R282PVC",
+   "ath": 15,
+   "d": "#LU0LPU009",
+   "dth": 14,
+   "dur": 95,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRVG9P808",
+   "ath": 14,
+   "d": "#GQUG0UV9C",
+   "dth": 14,
+   "dur": 76,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRUYYV89U",
+   "ath": 17,
+   "d": "#9R0L8R2PY",
+   "dth": 19,
+   "dur": 92,
+   "o": 7,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0YP2VCJU",
+   "ath": 15,
+   "d": "#802V9JLQU",
+   "dth": 13,
+   "dur": 79,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCCY0UCGP",
+   "ath": 16,
+   "d": "#LCJPLUPVC",
+   "dth": 15,
+   "dur": 76,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82U0L2RL",
+   "ath": 13,
+   "d": "#Q2URGLQUC",
+   "dth": 12,
+   "dur": 59,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GGLVVJU",
+   "ath": 17,
+   "d": "#LC8GC9PQL",
+   "dth": 19,
+   "dur": 108,
+   "o": 11,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJRYQQR2U",
+   "ath": 17,
+   "d": "#820LPQLQ8",
+   "dth": 15,
+   "dur": 90,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0UR9YQ2R",
+   "ath": 19,
+   "d": "#LQP0U90UJ",
+   "dth": 18,
+   "dur": 137,
+   "o": 13,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQP0U90UJ",
+   "ath": 18,
+   "d": "#L9P89LP9Q",
+   "dth": 19,
+   "dur": 145,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGURPQ29U",
+   "ath": 15,
+   "d": "#R2JQRQ92Q",
+   "dth": 16,
+   "dur": 52,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJVC00YGG",
+   "ath": 18,
+   "d": "#LCGYJ0QYP",
+   "dth": 19,
+   "dur": 141,
+   "o": 16,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9P89LP9Q",
+   "ath": 19,
+   "d": "#LRUYYV89U",
+   "dth": 17,
+   "dur": 109,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCGYJ0QYP",
+   "ath": 19,
+   "d": "#YJVC00YGG",
+   "dth": 18,
+   "dur": 80,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC8GC9PQL",
+   "ath": 19,
+   "d": "#LJRYQQR2U",
+   "dth": 17,
+   "dur": 91,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9R0L8R2PY",
+   "ath": 19,
+   "d": "#8GGLVVJU",
+   "dth": 17,
+   "dur": 80,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R2JQRQ92Q",
+   "ath": 16,
+   "d": "#LCCY0UCGP",
+   "dth": 16,
+   "dur": 62,
+   "o": 21,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": null,
+ "clan": {
+  "destruction": 37.86666666666667,
+  "members": [
+   {
+    "name": "Mazha®ul",
+    "pos": 2,
+    "tag": "#L9P89LP9Q",
+    "th": 19
+   },
+   {
+    "name": "wark . king",
+    "pos": 6,
+    "tag": "#820LPQLQ8",
+    "th": 15
+   },
+   {
+    "name": "N@FI",
+    "pos": 12,
+    "tag": "#802V9JLQU",
+    "th": 13
+   },
+   {
+    "name": "mazharul smh",
+    "pos": 11,
+    "tag": "#R2JQRQ92Q",
+    "th": 16
+   },
+   {
+    "name": "mazharul_islam",
+    "pos": 1,
+    "tag": "#P0UR9YQ2R",
+    "th": 19
+   },
+   {
+    "name": "Rifat Ahmed",
+    "pos": 9,
+    "tag": "#LU0LPU009",
+    "th": 14
+   },
+   {
+    "name": "mazharul_2",
+    "pos": 4,
+    "tag": "#LCGYJ0QYP",
+    "th": 19
+   },
+   {
+    "name": "Wark. King 4",
+    "pos": 8,
+    "tag": "#Q08CLPUJV",
+    "th": 15
+   },
+   {
+    "name": "Wark.king3",
+    "pos": 10,
+    "tag": "#Q0R9RYYL0",
+    "th": 15
+   },
+   {
+    "name": "Official_R_v",
+    "pos": 14,
+    "tag": "#YJ9CYQ99Q",
+    "th": 12
+   },
+   {
+    "name": "mirza",
+    "pos": 15,
+    "tag": "#Q2URGLQUC",
+    "th": 12
+   },
+   {
+    "name": "Tanha",
+    "pos": 13,
+    "tag": "#GQUG0UV9C",
+    "th": 14
+   },
+   {
+    "name": "mazharul_3",
+    "pos": 3,
+    "tag": "#LC8GC9PQL",
+    "th": 19
+   },
+   {
+    "name": "wark.king2",
+    "pos": 7,
+    "tag": "#LCJPLUPVC",
+    "th": 15
+   },
+   {
+    "name": "KING MIRZA",
+    "pos": 5,
+    "tag": "#9R0L8R2PY",
+    "th": 19
+   }
+  ],
+  "name": "BANGLADESH WC",
+  "stars": 16,
+  "tag": "#QGVUCCPC"
+ },
+ "end": "20261208T180838.000Z",
+ "opponent": {
+  "destruction": 96.8,
+  "members": [
+   {
+    "name": "❤reza khan❤;)",
+    "pos": 1,
+    "tag": "#82Q29JUQ9",
+    "th": 19
+   },
+   {
+    "name": "Ali",
+    "pos": 3,
+    "tag": "#LJRYQQR2U",
+    "th": 17
+   },
+   {
+    "name": "*# NO LOVE #*",
+    "pos": 2,
+    "tag": "#LQP0U90UJ",
+    "th": 18
+   },
+   {
+    "name": "shah~koorosh",
+    "pos": 7,
+    "tag": "#LCCY0UCGP",
+    "th": 16
+   },
+   {
+    "name": "Amir Sam",
+    "pos": 11,
+    "tag": "#QGURPQ29U",
+    "th": 15
+   },
+   {
+    "name": "KING ARIYAN",
+    "pos": 10,
+    "tag": "#8G28P09JV",
+    "th": 15
+   },
+   {
+    "name": "✌♡MAHDI.N♡✌",
+    "pos": 4,
+    "tag": "#YJVC00YGG",
+    "th": 18
+   },
+   {
+    "name": "#SHAH#M#",
+    "pos": 12,
+    "tag": "#L0YP2VCJU",
+    "th": 15
+   },
+   {
+    "name": "B E H Z A D",
+    "pos": 8,
+    "tag": "#LQR8Q2YUV",
+    "th": 16
+   },
+   {
+    "name": "اسیرعشق",
+    "pos": 6,
+    "tag": "#8GGLVVJU",
+    "th": 17
+   },
+   {
+    "name": "AMIR BARBAR",
+    "pos": 15,
+    "tag": "#8L82CGPQP",
+    "th": 14
+   },
+   {
+    "name": "M E H D I",
+    "pos": 5,
+    "tag": "#LRUYYV89U",
+    "th": 17
+   },
+   {
+    "name": "Ali",
+    "pos": 9,
+    "tag": "#2R282PVC",
+    "th": 15
+   },
+   {
+    "name": "MITEN",
+    "pos": 16,
+    "tag": "#82U0L2RL",
+    "th": 13
+   },
+   {
+    "name": "Hamid Reza89",
+    "pos": 13,
+    "tag": "#YRVG9P808",
+    "th": 14
+   }
+  ],
+  "name": "♡KING & QOEEN♡",
+  "stars": 41,
+  "tag": "#28L02JQ9R"
+ },
+ "round": 6,
+ "season": "2026-12-01",
+ "start": "20261207T173618.000Z",
+ "state": "warEnded",
+ "teamSize": 15,
+ "type": "cwl",
+ "warTag": "#8RVG2V8UP"
+}
