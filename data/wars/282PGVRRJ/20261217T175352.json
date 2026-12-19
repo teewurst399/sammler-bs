@@ -549,11 +549,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#CV9LC02",
+   "ath": 19,
+   "d": "#GYVVCRUCL",
+   "dth": 19,
+   "dur": 110,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CV9LC02",
+   "ath": 19,
+   "d": "#R2LRPYVU",
+   "dth": 19,
+   "dur": 158,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 39.714287,
+  "destruction": 45.42857,
   "members": [
    {
     "name": "#BS# T,",
@@ -767,7 +789,7 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 41,
+  "stars": 47,
   "tag": "#282PGVRRJ"
  },
  "end": "20261219T165352.000Z",
