@@ -362,11 +362,209 @@
    "p": 34,
    "s": 0,
    "side": "gegner"
+  },
+  {
+   "a": "#G9UQ8C9YU",
+   "ath": 9,
+   "d": "#R9PPPGR8U",
+   "dth": 9,
+   "dur": 87,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9UQ8C9YU",
+   "ath": 9,
+   "d": "#QL0Q0CU8R",
+   "dth": 9,
+   "dur": 65,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G22QQLUYV",
+   "ath": 11,
+   "d": "#LV02P28Q8",
+   "dth": 11,
+   "dur": 142,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2URCYYRRQ",
+   "ath": 15,
+   "d": "#GG9PV09VR",
+   "dth": 13,
+   "dur": 106,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G22QQLUYV",
+   "ath": 11,
+   "d": "#8UPRC8QUC",
+   "dth": 12,
+   "dur": 100,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2URCYYRRQ",
+   "ath": 15,
+   "d": "#8Q9U220U0",
+   "dth": 14,
+   "dur": 111,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR9V0UQV0",
+   "ath": 14,
+   "d": "#R9PCR9929",
+   "dth": 14,
+   "dur": 125,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR9V0UQV0",
+   "ath": 14,
+   "d": "#22VQCR2PY",
+   "dth": 10,
+   "dur": 60,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8LCQP0VJ",
+   "ath": 13,
+   "d": "#GL9UVL9Q9",
+   "dth": 10,
+   "dur": 66,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8LCQP0VJ",
+   "ath": 13,
+   "d": "#RPP0PPPP",
+   "dth": 10,
+   "dur": 61,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP2LP98VG",
+   "ath": 12,
+   "d": "#Q928C9CL0",
+   "dth": 9,
+   "dur": 68,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP2LP98VG",
+   "ath": 12,
+   "d": "#G9UQ8C9YU",
+   "dth": 9,
+   "dur": 69,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9U0UPY9C",
+   "ath": 16,
+   "d": "#R0RQRJP08",
+   "dth": 9,
+   "dur": 91,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9U0UPY9C",
+   "ath": 16,
+   "d": "#L290CLLRY",
+   "dth": 9,
+   "dur": 71,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0QUQG8PU",
+   "ath": 12,
+   "d": "#GP2LP98VG",
+   "dth": 12,
+   "dur": 84,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UPRC8QUC",
+   "ath": 12,
+   "d": "#R808UYYQY",
+   "dth": 9,
+   "dur": 72,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UPRC8QUC",
+   "ath": 12,
+   "d": "#R9UYJJC2Q",
+   "dth": 9,
+   "dur": 58,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0QUQG8PU",
+   "ath": 12,
+   "d": "#GYPCRG89G",
+   "dth": 14,
+   "dur": 122,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.333332,
+  "destruction": 53.333332,
   "members": [
    {
     "name": "Florian#2",
@@ -550,12 +748,12 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 30,
+  "stars": 48,
   "tag": "#PLYCV080"
  },
  "end": "20261219T195108.000Z",
  "opponent": {
-  "destruction": 66.26667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "WT PIXX¹",
@@ -739,7 +937,7 @@
    }
   ],
   "name": "سَـحاب ☁️",
-  "stars": 57,
+  "stars": 90,
   "tag": "#2RCULC2JY"
  },
  "start": "20261218T195108.000Z",

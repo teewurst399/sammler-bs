@@ -868,6 +868,116 @@
    "p": 83,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PQV0LGGLQ",
+   "ath": 19,
+   "d": "#Q8URC8Y",
+   "dth": 15,
+   "dur": 84,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQV0LGGLQ",
+   "ath": 19,
+   "d": "#R2L09JY8",
+   "dth": 14,
+   "dur": 72,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0CV9QQG0",
+   "ath": 19,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 58,
+   "o": 82,
+   "p": 20,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV2UQ0GYR",
+   "ath": 19,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 167,
+   "o": 83,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PV2UQ0GYR",
+   "ath": 19,
+   "d": "#8JGY0YR99",
+   "dth": 19,
+   "dur": 180,
+   "o": 84,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYUR8208R",
+   "ath": 18,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 26,
+   "o": 85,
+   "p": 37,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYUR8208R",
+   "ath": 18,
+   "d": "#8JGY0YR99",
+   "dth": 19,
+   "dur": 17,
+   "o": 86,
+   "p": 17,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQYR898CV",
+   "ath": 18,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 131,
+   "o": 87,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ2JVJ8RJ",
+   "ath": 18,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 20,
+   "o": 88,
+   "p": 29,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJ2JVJ8RJ",
+   "ath": 18,
+   "d": "#8JGY0YR99",
+   "dth": 19,
+   "dur": 22,
+   "o": 89,
+   "p": 21,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1091,7 +1201,7 @@
  },
  "end": "20261219T162252.000Z",
  "opponent": {
-  "destruction": 94.28571,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Pijush Rock",
@@ -1305,7 +1415,7 @@
    }
   ],
   "name": "CLAN WARRIOR",
-  "stars": 99,
+  "stars": 105,
   "tag": "#22UPP22GC"
  },
  "start": "20261218T162252.000Z",

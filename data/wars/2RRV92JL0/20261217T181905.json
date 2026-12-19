@@ -373,6 +373,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GQYLUJ2LG",
+   "ath": 13,
+   "d": "#GL0Q2U98L",
+   "dth": 15,
+   "dur": 67,
+   "o": 35,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QYVVRY2PV",
+   "ath": 16,
+   "d": "#GQYLUJ2LG",
+   "dth": 13,
+   "dur": 102,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYVVRY2PV",
+   "ath": 16,
+   "d": "#YP0RL99L0",
+   "dth": 16,
+   "dur": 116,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -506,7 +539,7 @@
  },
  "end": "20261219T171905.000Z",
  "opponent": {
-  "destruction": 36.6,
+  "destruction": 46.6,
   "members": [
    {
     "name": "Dark",
@@ -630,7 +663,7 @@
    }
   ],
   "name": "The shadows",
-  "stars": 21,
+  "stars": 27,
   "tag": "#2G909V9CR"
  },
  "start": "20261218T171905.000Z",

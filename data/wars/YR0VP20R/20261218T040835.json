@@ -703,11 +703,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QRC2G8P0Q",
+   "ath": 17,
+   "d": "#2R0LVLPPV",
+   "dth": 14,
+   "dur": 79,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YURL2QVJJ",
+   "ath": 19,
+   "d": "#GR2QLRC8J",
+   "dth": 18,
+   "dur": 120,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.68889,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Alfred",
@@ -981,12 +1003,12 @@
    }
   ],
   "name": "GOLDEN MYANMAR",
-  "stars": 134,
+  "stars": 135,
   "tag": "#YR0VP20R"
  },
  "end": "20261220T030835.000Z",
  "opponent": {
-  "destruction": 34.933334,
+  "destruction": 37.155556,
   "members": [
    {
     "name": "Sir UwU",
@@ -1260,7 +1282,7 @@
    }
   ],
   "name": "Warriors United",
-  "stars": 43,
+  "stars": 46,
   "tag": "#2YRVY8YCP"
  },
  "start": "20261219T030835.000Z",
