@@ -1440,6 +1440,50 @@
    "p": 86,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#LG8UURJGP",
+   "ath": 19,
+   "d": "#QC9QJQRPY",
+   "dth": 19,
+   "dur": 161,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYCVVUCC",
+   "ath": 18,
+   "d": "#GY8P90UQY",
+   "dth": 19,
+   "dur": 98,
+   "o": 133,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CLUJPC",
+   "ath": 19,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 23,
+   "o": 134,
+   "p": 20,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CLUJPC",
+   "ath": 19,
+   "d": "#LR0RLGUR0",
+   "dth": 19,
+   "dur": 20,
+   "o": 135,
+   "p": 29,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1723,7 +1767,7 @@
  },
  "end": "20261219T180854.000Z",
  "opponent": {
-  "destruction": 99.68889,
+  "destruction": 100.0,
   "members": [
    {
     "name": "DaRk AnGel",
@@ -1997,7 +2041,7 @@
    }
   ],
   "name": "Generation X",
-  "stars": 133,
+  "stars": 135,
   "tag": "#2J9LRRYQG"
  },
  "start": "20261218T180854.000Z",

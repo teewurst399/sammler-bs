@@ -626,6 +626,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GCYP0GR90",
+   "ath": 18,
+   "d": "#G8LY9Y90V",
+   "dth": 18,
+   "dur": 156,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28P08CY92",
+   "ath": 18,
+   "d": "#2YLU0RR8U",
+   "dth": 18,
+   "dur": 123,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRUCQ00C8",
+   "ath": 18,
+   "d": "#GQPRJ0QCC",
+   "dth": 13,
+   "dur": 65,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LU9U2CVR",
+   "ath": 19,
+   "d": "#J8YCGPCL",
+   "dth": 19,
+   "dur": 123,
+   "o": 61,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -819,7 +863,7 @@
  },
  "end": "20261219T220749.000Z",
  "opponent": {
-  "destruction": 83.26667,
+  "destruction": 95.566666,
   "members": [
    {
     "name": "RUSTEM",
@@ -1003,7 +1047,7 @@
    }
   ],
   "name": "Destroyer",
-  "stars": 74,
+  "stars": 85,
   "tag": "#2QQGRJJC2"
  },
  "start": "20261218T220749.000Z",
