@@ -1473,6 +1473,28 @@
    "p": 0,
    "s": 0,
    "side": "clan"
+  },
+  {
+   "a": "#R09L0GC8L",
+   "ath": 18,
+   "d": "#YRGVR8J2",
+   "dth": 19,
+   "dur": 10,
+   "o": 135,
+   "p": 5,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R09L0GC8L",
+   "ath": 18,
+   "d": "#2080C9J2G",
+   "dth": 19,
+   "dur": 16,
+   "o": 136,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1974,7 +1996,7 @@
   "tag": "#2G0J9Q0Y0"
  },
  "start": "20261218T122044.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

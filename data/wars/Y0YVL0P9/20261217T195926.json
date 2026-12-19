@@ -791,11 +791,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LYULGLGGG",
+   "ath": 19,
+   "d": "#29QC229Q8",
+   "dth": 19,
+   "dur": 138,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y2VRGJL9C",
+   "ath": 19,
+   "d": "#9J80P0RP",
+   "dth": 19,
+   "dur": 139,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.96,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Bizzy",
@@ -949,12 +971,12 @@
    }
   ],
   "name": "Principality",
-  "stars": 74,
+  "stars": 75,
   "tag": "#Y0YVL0P9"
  },
  "end": "20261219T185926.000Z",
  "opponent": {
-  "destruction": 92.32,
+  "destruction": 93.36,
   "members": [
    {
     "name": "Artas",
@@ -1108,7 +1130,7 @@
    }
   ],
   "name": "Lietuva",
-  "stars": 66,
+  "stars": 67,
   "tag": "#9GGJQQC2"
  },
  "start": "20261218T185926.000Z",

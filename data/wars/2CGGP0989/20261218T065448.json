@@ -10,6 +10,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GV90LYV8V",
+   "ath": 13,
+   "d": "#R9GC9R0QJ",
+   "dth": 13,
+   "dur": 139,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV90LYV8V",
+   "ath": 13,
+   "d": "#GJCG0L8VR",
+   "dth": 13,
+   "dur": 146,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -83,7 +105,7 @@
  },
  "end": "20261220T055448.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Everton",
@@ -147,7 +169,7 @@
    }
   ],
   "name": "Legião do Vault",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2JVL0CQYR"
  },
  "start": "20261219T055448.000Z",

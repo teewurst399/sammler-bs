@@ -934,6 +934,127 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QV0YJGGU8",
+   "ath": 19,
+   "d": "#9VLG2QV9Y",
+   "dth": 19,
+   "dur": 121,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9R8GLR9",
+   "ath": 19,
+   "d": "#2ULRL8V2R",
+   "dth": 19,
+   "dur": 160,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8QQURR2Y",
+   "ath": 19,
+   "d": "#CVQY0LQJ",
+   "dth": 18,
+   "dur": 180,
+   "o": 88,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8QQURR2Y",
+   "ath": 19,
+   "d": "#8U0PQY29",
+   "dth": 19,
+   "dur": 158,
+   "o": 89,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UCG0PVVJ",
+   "ath": 19,
+   "d": "#8LCGP9R90",
+   "dth": 19,
+   "dur": 160,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UCG0PVVJ",
+   "ath": 19,
+   "d": "#L8099PGJ2",
+   "dth": 19,
+   "dur": 151,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G898P2LQ",
+   "ath": 19,
+   "d": "#8U0PQY29",
+   "dth": 19,
+   "dur": 147,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G898P2LQ",
+   "ath": 19,
+   "d": "#CVQY0LQJ",
+   "dth": 18,
+   "dur": 123,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLU9VQVP",
+   "ath": 19,
+   "d": "#QYG2Y8V",
+   "dth": 17,
+   "dur": 99,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPLCGPQ9R",
+   "ath": 19,
+   "d": "#82Y0YY2L",
+   "dth": 19,
+   "dur": 142,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLU9VQVP",
+   "ath": 19,
+   "d": "#CVQY0LQJ",
+   "dth": 18,
+   "dur": 88,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1127,7 +1248,7 @@
  },
  "end": "20261219T190209.000Z",
  "opponent": {
-  "destruction": 96.23333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Clasher",
@@ -1311,7 +1432,7 @@
    }
   ],
   "name": "EliteWarriors",
-  "stars": 84,
+  "stars": 90,
   "tag": "#UQLQ9C8C"
  },
  "start": "20261218T190209.000Z",
