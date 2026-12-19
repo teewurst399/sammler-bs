@@ -142,6 +142,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GP909PPL",
+   "ath": 19,
+   "d": "#VLPPJ8CC",
+   "dth": 17,
+   "dur": 114,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -215,7 +226,7 @@
  },
  "end": "20261219T192315.000Z",
  "opponent": {
-  "destruction": 50.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "iman united",
@@ -279,7 +290,7 @@
    }
   ],
   "name": "Norbert",
-  "stars": 15,
+  "stars": 18,
   "tag": "#2Q0YL22GG"
  },
  "start": "20261218T192315.000Z",

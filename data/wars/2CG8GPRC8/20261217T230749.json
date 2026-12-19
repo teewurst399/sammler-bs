@@ -384,11 +384,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#Y2QY92PRC",
+   "ath": 17,
+   "d": "#RQL02JY2",
+   "dth": 18,
+   "dur": 114,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YV00VJUJV",
+   "ath": 15,
+   "d": "#QV9VQLJ0P",
+   "dth": 17,
+   "dur": 180,
+   "o": 37,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R0C2U9QPR",
+   "ath": 15,
+   "d": "#YV00VJUJV",
+   "dth": 15,
+   "dur": 104,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G92QGRGPQ",
+   "ath": 18,
+   "d": "#GRYVYPCG8",
+   "dth": 18,
+   "dur": 109,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 65.26667,
+  "destruction": 68.36667,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -572,12 +616,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 56,
+  "stars": 59,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261219T220749.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 46.666668,
   "members": [
    {
     "name": "RUSTEM",
@@ -761,7 +805,7 @@
    }
   ],
   "name": "Destroyer",
-  "stars": 36,
+  "stars": 42,
   "tag": "#2QQGRJJC2"
  },
  "start": "20261218T220749.000Z",

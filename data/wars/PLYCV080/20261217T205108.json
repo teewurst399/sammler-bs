@@ -285,6 +285,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QV220YPV9",
+   "ath": 14,
+   "d": "#G22QQLUYV",
+   "dth": 11,
+   "dur": 45,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV220YPV9",
+   "ath": 14,
+   "d": "#LQQG2YP8Q",
+   "dth": 10,
+   "dur": 80,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -478,7 +500,7 @@
  },
  "end": "20261219T195108.000Z",
  "opponent": {
-  "destruction": 50.0,
+  "destruction": 56.666668,
   "members": [
    {
     "name": "WT PIXX¹",
@@ -662,7 +684,7 @@
    }
   ],
   "name": "سَـحاب ☁️",
-  "stars": 45,
+  "stars": 51,
   "tag": "#2RCULC2JY"
  },
  "start": "20261218T195108.000Z",
