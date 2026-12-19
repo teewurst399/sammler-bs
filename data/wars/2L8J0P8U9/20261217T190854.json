@@ -1187,11 +1187,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LVVL9Y900",
+   "ath": 19,
+   "d": "#LGULL2LPY",
+   "dth": 19,
+   "dur": 124,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPRYP0RGJ",
+   "ath": 19,
+   "d": "#2RQP0LLCP",
+   "dth": 19,
+   "dur": 163,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.17778,
+  "destruction": 99.44444,
   "members": [
    {
     "name": "Murod",
@@ -1465,12 +1487,12 @@
    }
   ],
   "name": "UZBEKISTAN",
-  "stars": 130,
+  "stars": 131,
   "tag": "#2L8J0P8U9"
  },
  "end": "20261219T180854.000Z",
  "opponent": {
-  "destruction": 73.26667,
+  "destruction": 75.48889,
   "members": [
    {
     "name": "DaRk AnGel",
@@ -1744,7 +1766,7 @@
    }
   ],
   "name": "Generation X",
-  "stars": 97,
+  "stars": 100,
   "tag": "#2J9LRRYQG"
  },
  "start": "20261218T180854.000Z",
