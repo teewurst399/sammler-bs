@@ -230,11 +230,55 @@
    "p": 89,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#20YYCG08",
+   "ath": 16,
+   "d": "#QVLPYPL0U",
+   "dth": 18,
+   "dur": 134,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCUVVJVP2",
+   "ath": 15,
+   "d": "#QURCP20GR",
+   "dth": 18,
+   "dur": 169,
+   "o": 23,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#20YYCG08",
+   "ath": 16,
+   "d": "#QURCP20GR",
+   "dth": 18,
+   "dur": 174,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCUVVJVP2",
+   "ath": 15,
+   "d": "#2L0GQV8VR",
+   "dth": 19,
+   "dur": 134,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.26667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Dei",
@@ -328,7 +372,7 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 41,
+  "stars": 45,
   "tag": "#2GLY98C9U"
  },
  "end": "20261219T192325.000Z",
