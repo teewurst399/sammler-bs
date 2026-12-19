@@ -978,11 +978,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LRJU9YJY9",
+   "ath": 19,
+   "d": "#82882PULR",
+   "dth": 19,
+   "dur": 77,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89JLCV8RR",
+   "ath": 19,
+   "d": "#P92GYUGL8",
+   "dth": 19,
+   "dur": 133,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9R8Q9VUYY",
+   "ath": 19,
+   "d": "#9VYGUPUJ8",
+   "dth": 19,
+   "dur": 165,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJJJ08YGV",
+   "ath": 18,
+   "d": "#8QPC002Y2",
+   "dth": 19,
+   "dur": 3,
+   "o": 93,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LJJJ08YGV",
+   "ath": 18,
+   "d": "#PUP9JYVY8",
+   "dth": 19,
+   "dur": 3,
+   "o": 94,
+   "p": 17,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.3,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Lordina Emma",
@@ -1166,7 +1221,7 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 87,
+  "stars": 90,
   "tag": "#2YLQYC29R"
  },
  "end": "20261219T175408.000Z",
@@ -1359,7 +1414,7 @@
   "tag": "#RCGVQ2LG"
  },
  "start": "20261218T175408.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

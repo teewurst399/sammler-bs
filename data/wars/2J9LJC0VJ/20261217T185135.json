@@ -439,6 +439,17 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GGL9QVVLU",
+   "ath": 16,
+   "d": "#P9UUU0GPV",
+   "dth": 13,
+   "dur": 99,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -572,7 +583,7 @@
  },
  "end": "20261219T175135.000Z",
  "opponent": {
-  "destruction": 71.3,
+  "destruction": 72.2,
   "members": [
    {
     "name": "Рахат 2",
@@ -696,11 +707,11 @@
    }
   ],
   "name": "Bayramaly",
-  "stars": 41,
+  "stars": 42,
   "tag": "#2LP8082LL"
  },
  "start": "20261218T175135.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }
