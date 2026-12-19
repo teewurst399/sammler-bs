@@ -450,6 +450,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QCJRVLCP",
+   "ath": 19,
+   "d": "#2QJCPL8GR",
+   "dth": 19,
+   "dur": 158,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCJRVLCP",
+   "ath": 19,
+   "d": "#QCL0GJVV0",
+   "dth": 19,
+   "dur": 125,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -733,7 +755,7 @@
  },
  "end": "20261220T211900.000Z",
  "opponent": {
-  "destruction": 35.0,
+  "destruction": 39.444443,
   "members": [
    {
     "name": "Heisenberg",
@@ -1007,7 +1029,7 @@
    }
   ],
   "name": "I BOMBER",
-  "stars": 46,
+  "stars": 52,
   "tag": "#2QVR22QG9"
  },
  "start": "20261219T211900.000Z",

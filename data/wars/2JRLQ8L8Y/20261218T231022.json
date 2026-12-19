@@ -43,11 +43,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LL0Y0CPUG",
+   "ath": 19,
+   "d": "#QCJYRJCL",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PV20G90",
+   "ath": 19,
+   "d": "#9JJ9LVJU2",
+   "dth": 19,
+   "dur": 111,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 15.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "MoroceanDragon",
@@ -171,12 +193,12 @@
    }
   ],
   "name": "The Silent Paws",
-  "stars": 9,
+  "stars": 12,
   "tag": "#2JRLQ8L8Y"
  },
  "end": "20261220T221022.000Z",
  "opponent": {
-  "destruction": 4.8,
+  "destruction": 9.25,
   "members": [
    {
     "name": "minh béo",
@@ -300,7 +322,7 @@
    }
   ],
   "name": "fc pho ban",
-  "stars": 1,
+  "stars": 3,
   "tag": "#L9UU0YY0"
  },
  "start": "20261219T221022.000Z",
