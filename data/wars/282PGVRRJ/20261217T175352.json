@@ -626,11 +626,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9U09VRP2",
+   "ath": 19,
+   "d": "#LRGP88CL",
+   "dth": 19,
+   "dur": 84,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVVPU0U8L",
+   "ath": 19,
+   "d": "#P9PRCRL9V",
+   "dth": 19,
+   "dur": 116,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9JL2P8LL",
+   "ath": 19,
+   "d": "#YV0Q8C0RQ",
+   "dth": 19,
+   "dur": 152,
+   "o": 60,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L9JL2P8LL",
+   "ath": 19,
+   "d": "#J9VL0RVG",
+   "dth": 19,
+   "dur": 166,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 56.857143,
+  "destruction": 59.771427,
   "members": [
    {
     "name": "#BS# T,",
@@ -844,12 +888,12 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 59,
+  "stars": 62,
   "tag": "#282PGVRRJ"
  },
  "end": "20261219T165352.000Z",
  "opponent": {
-  "destruction": 88.57143,
+  "destruction": 94.28571,
   "members": [
    {
     "name": "Pants",
@@ -1063,7 +1107,7 @@
    }
   ],
   "name": "8-Bit Different",
-  "stars": 93,
+  "stars": 99,
   "tag": "#28V9L99CR"
  },
  "start": "20261218T165352.000Z",
