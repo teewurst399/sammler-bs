@@ -109,11 +109,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#VGVC8YLY",
+   "ath": 19,
+   "d": "#GPJQ8U9R",
+   "dth": 19,
+   "dur": 152,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#280VJQ9UQ",
+   "ath": 19,
+   "d": "#C8QUJ0PJ",
+   "dth": 19,
+   "dur": 104,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#280VJQ9UQ",
+   "ath": 19,
+   "d": "#G09G9C0YL",
+   "dth": 19,
+   "dur": 102,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22J280JCP",
+   "ath": 19,
+   "d": "#89CRR2PJV",
+   "dth": 19,
+   "dur": 133,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q9PVGCRL",
+   "ath": 19,
+   "d": "#GLVR0PYPQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 15,
+   "p": 58,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#22J280JCP",
+   "ath": 19,
+   "d": "#Q28Q2GP29",
+   "dth": 19,
+   "dur": 156,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q9PVGCRL",
+   "ath": 19,
+   "d": "#PPY9LLQQR",
+   "dth": 19,
+   "dur": 93,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9UPURR2P",
+   "ath": 19,
+   "d": "#8092CPQ8",
+   "dth": 19,
+   "dur": 110,
+   "o": 18,
+   "p": 85,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#V90P08PG",
+   "ath": 19,
+   "d": "#8Y8JQLVC",
+   "dth": 19,
+   "dur": 137,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89CRR2PJV",
+   "ath": 19,
+   "d": "#R9PCUY89",
+   "dth": 19,
+   "dur": 98,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V90P08PG",
+   "ath": 19,
+   "d": "#8092CPQ8",
+   "dth": 19,
+   "dur": 159,
+   "o": 21,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#89CRR2PJV",
+   "ath": 19,
+   "d": "#GQCVLPGYP",
+   "dth": 19,
+   "dur": 105,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 4.4444447,
+  "destruction": 17.333334,
   "members": [
    {
     "name": "Destructo",
@@ -387,12 +519,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 6,
+  "stars": 23,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261220T211830.000Z",
  "opponent": {
-  "destruction": 15.066667,
+  "destruction": 25.244444,
   "members": [
    {
     "name": "batman",
@@ -666,7 +798,7 @@
    }
   ],
   "name": "Valhalla",
-  "stars": 19,
+  "stars": 32,
   "tag": "#28G9YGQ29"
  },
  "start": "20261219T211830.000Z",
