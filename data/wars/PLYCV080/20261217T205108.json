@@ -307,11 +307,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RPP0PPPP",
+   "ath": 10,
+   "d": "#GG9YVLY9C",
+   "dth": 9,
+   "dur": 79,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RPQQ9GJVJ",
+   "ath": 7,
+   "d": "#R9UYJJC2Q",
+   "dth": 9,
+   "dur": 180,
+   "o": 30,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.0,
+  "destruction": 33.333332,
   "members": [
    {
     "name": "Florian#2",
@@ -495,12 +517,12 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 27,
+  "stars": 30,
   "tag": "#PLYCV080"
  },
  "end": "20261219T195108.000Z",
  "opponent": {
-  "destruction": 56.666668,
+  "destruction": 59.6,
   "members": [
    {
     "name": "WT PIXX¹",
@@ -684,7 +706,7 @@
    }
   ],
   "name": "سَـحاب ☁️",
-  "stars": 51,
+  "stars": 53,
   "tag": "#2RCULC2JY"
  },
  "start": "20261218T195108.000Z",

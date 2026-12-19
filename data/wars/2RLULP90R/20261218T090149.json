@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GJVCGL99G",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 144,
+   "o": 1,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YQRCUPUV",
+   "ath": 19,
+   "d": "#LVQYJCCUU",
+   "dth": 19,
+   "dur": 144,
+   "o": 2,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJVCGL99G",
+   "ath": 19,
+   "d": "#U02QVYCJ",
+   "dth": 19,
+   "dur": 160,
+   "o": 3,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YQRCUPUV",
+   "ath": 19,
+   "d": "#Q82UJJUGG",
+   "dth": 19,
+   "dur": 156,
+   "o": 4,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPYLVG09V",
+   "ath": 15,
+   "d": "#GC2CLUJ0U",
+   "dth": 12,
+   "dur": 73,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8L0J8UPV",
+   "ath": 19,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 162,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPYLVG09V",
+   "ath": 15,
+   "d": "#LU2Q29Q2P",
+   "dth": 19,
+   "dur": 136,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJPPQUCYL",
+   "ath": 15,
+   "d": "#QC8RGYRP0",
+   "dth": 18,
+   "dur": 74,
+   "o": 8,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 5.6666665,
   "members": [
    {
     "name": "Grand Champion",
@@ -96,12 +185,12 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2RLULP90R"
  },
  "end": "20261220T080149.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 35.933334,
   "members": [
    {
     "name": "dobaominhan",
@@ -195,7 +284,7 @@
    }
   ],
   "name": "clan ko bỏ war",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2Q00V8GLL"
  },
  "start": "20261219T080149.000Z",

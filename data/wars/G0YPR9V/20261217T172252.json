@@ -802,11 +802,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#89VGP8QR9",
+   "ath": 18,
+   "d": "#8P20P09P8",
+   "dth": 15,
+   "dur": 103,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYP2Q0GL",
+   "ath": 19,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 130,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CY9JYC09",
+   "ath": 19,
+   "d": "#QULYCV8CL",
+   "dth": 17,
+   "dur": 122,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYP2Q0GL",
+   "ath": 19,
+   "d": "#8JGY0YR99",
+   "dth": 19,
+   "dur": 38,
+   "o": 77,
+   "p": 35,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CY9JYC09",
+   "ath": 19,
+   "d": "#LUV2V0G8G",
+   "dth": 17,
+   "dur": 104,
+   "o": 78,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.02857,
+  "destruction": 99.88571,
   "members": [
    {
     "name": "MoKawa",
@@ -1020,12 +1075,12 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 100,
+  "stars": 103,
   "tag": "#G0YPR9V"
  },
  "end": "20261219T162252.000Z",
  "opponent": {
-  "destruction": 91.42857,
+  "destruction": 94.28571,
   "members": [
    {
     "name": "Pijush Rock",
@@ -1239,7 +1294,7 @@
    }
   ],
   "name": "CLAN WARRIOR",
-  "stars": 96,
+  "stars": 99,
   "tag": "#22UPP22GC"
  },
  "start": "20261218T162252.000Z",

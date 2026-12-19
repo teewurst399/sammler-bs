@@ -307,11 +307,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2CJYY2LU",
+   "ath": 17,
+   "d": "#9R0JJ2GC8",
+   "dth": 16,
+   "dur": 150,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L82CU9U80",
+   "ath": 17,
+   "d": "#LUP0Q0C9C",
+   "dth": 16,
+   "dur": 82,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L82CU9U80",
+   "ath": 17,
+   "d": "#Q09UUQYLJ",
+   "dth": 16,
+   "dur": 73,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QRUGYY8P",
+   "ath": 16,
+   "d": "#P0VJ0PY0",
+   "dth": 16,
+   "dur": 138,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90CG9QG2L",
+   "ath": 17,
+   "d": "#GL0Q2U98L",
+   "dth": 15,
+   "dur": 162,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#90CG9QG2L",
+   "ath": 17,
+   "d": "#9VLR92RGV",
+   "dth": 15,
+   "dur": 158,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "mercyy",
@@ -435,7 +501,7 @@
    }
   ],
   "name": "DUNE",
-  "stars": 48,
+  "stars": 60,
   "tag": "#2RRV92JL0"
  },
  "end": "20261219T171905.000Z",
