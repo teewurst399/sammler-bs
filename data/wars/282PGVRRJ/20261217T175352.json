@@ -670,6 +670,72 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R2LRPYVU",
+   "ath": 19,
+   "d": "#LRGP88CL",
+   "dth": 19,
+   "dur": 82,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCP2UYVQC",
+   "ath": 19,
+   "d": "#8YJCVJQ9P",
+   "dth": 8,
+   "dur": 35,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCP2UYVQC",
+   "ath": 19,
+   "d": "#GYQYLY98J",
+   "dth": 8,
+   "dur": 19,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJUCQG90",
+   "ath": 19,
+   "d": "#2V2U22R2",
+   "dth": 19,
+   "dur": 132,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJUCQG90",
+   "ath": 19,
+   "d": "#P8YLJCPV",
+   "dth": 19,
+   "dur": 127,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVV2992C0",
+   "ath": 19,
+   "d": "#2V2U22R2",
+   "dth": 19,
+   "dur": 110,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -893,7 +959,7 @@
  },
  "end": "20261219T165352.000Z",
  "opponent": {
-  "destruction": 94.28571,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Pants",
@@ -1107,7 +1173,7 @@
    }
   ],
   "name": "8-Bit Different",
-  "stars": 99,
+  "stars": 105,
   "tag": "#28V9L99CR"
  },
  "start": "20261218T165352.000Z",
