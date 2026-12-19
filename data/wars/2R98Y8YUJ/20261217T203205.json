@@ -1000,11 +1000,55 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#RQ2CGRVY",
+   "ath": 19,
+   "d": "#2Q9JR2QG",
+   "dth": 19,
+   "dur": 147,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQ2CGRVY",
+   "ath": 19,
+   "d": "#QRVVYPC9",
+   "dth": 19,
+   "dur": 150,
+   "o": 93,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0UQRGJQ",
+   "ath": 19,
+   "d": "#82GGQPU0C",
+   "dth": 19,
+   "dur": 156,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0UQRGJQ",
+   "ath": 19,
+   "d": "#L98J8LJ92",
+   "dth": 19,
+   "dur": 122,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.0,
+  "destruction": 99.7,
   "members": [
    {
     "name": "Marius",
@@ -1248,7 +1292,7 @@
    }
   ],
   "name": "Get Buttered!",
-  "stars": 108,
+  "stars": 119,
   "tag": "#2R98Y8YUJ"
  },
  "end": "20261219T193205.000Z",

@@ -54,11 +54,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QY80YL99U",
+   "ath": 17,
+   "d": "#QURCP20GR",
+   "dth": 18,
+   "dur": 180,
+   "o": 6,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QUP99UL0L",
+   "ath": 15,
+   "d": "#9RQG298YU",
+   "dth": 15,
+   "dur": 130,
+   "o": 7,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.666666,
+  "destruction": 33.266666,
   "members": [
    {
     "name": "Dei",
@@ -152,12 +174,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 12,
+  "stars": 14,
   "tag": "#2GLY98C9U"
  },
  "end": "20261219T192325.000Z",
  "opponent": {
-  "destruction": 6.6666665,
+  "destruction": 12.133333,
   "members": [
    {
     "name": "shaho",
@@ -251,7 +273,7 @@
    }
   ],
   "name": "بچه های توحید",
-  "stars": 3,
+  "stars": 4,
   "tag": "#2QPV8G2RL"
  },
  "start": "20261218T192325.000Z",
