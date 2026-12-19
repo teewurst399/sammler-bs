@@ -802,11 +802,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#U0VGVCQQ",
+   "ath": 18,
+   "d": "#989PR92CY",
+   "dth": 19,
+   "dur": 115,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J0R2CQ2G",
+   "ath": 18,
+   "d": "#229GUGVG9",
+   "dth": 18,
+   "dur": 160,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8GVUYP",
+   "ath": 19,
+   "d": "#LG2P0U9L0",
+   "dth": 19,
+   "dur": 155,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCR9U889J",
+   "ath": 18,
+   "d": "#YVLLURYC",
+   "dth": 18,
+   "dur": 180,
+   "o": 77,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQY2Y2RJV",
+   "ath": 18,
+   "d": "#9VJPJCV92",
+   "dth": 17,
+   "dur": 100,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8J0R2CQ2G",
+   "ath": 18,
+   "d": "#YVLLURYC",
+   "dth": 18,
+   "dur": 131,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVVQUP0UG",
+   "ath": 19,
+   "d": "#QV8J8CGLL",
+   "dth": 19,
+   "dur": 124,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8GVUYP",
+   "ath": 19,
+   "d": "#2U9V2QUUU",
+   "dth": 19,
+   "dur": 180,
+   "o": 81,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVVQUP0UG",
+   "ath": 19,
+   "d": "#2U9V2QUUU",
+   "dth": 19,
+   "dur": 165,
+   "o": 82,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "RAJDON",
@@ -1050,12 +1149,12 @@
    }
   ],
   "name": "INDI SKY",
-  "stars": 117,
+  "stars": 120,
   "tag": "#9GUVUJ9J"
  },
  "end": "20261220T111949.000Z",
  "opponent": {
-  "destruction": 48.775,
+  "destruction": 59.0,
   "members": [
    {
     "name": "-S.T-",
@@ -1299,7 +1398,7 @@
    }
   ],
   "name": "YAKUZA",
-  "stars": 56,
+  "stars": 69,
   "tag": "#2GY0RJ2QG"
  },
  "start": "20261219T111949.000Z",

@@ -725,11 +725,110 @@
    "p": 75,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#JVCRQ200",
+   "ath": 19,
+   "d": "#PCPG9CVV2",
+   "dth": 19,
+   "dur": 180,
+   "o": 67,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#PCPG9CVV2",
+   "dth": 19,
+   "dur": 129,
+   "o": 68,
+   "p": 89,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GC0L2VP20",
+   "ath": 19,
+   "d": "#PCPG9CVV2",
+   "dth": 19,
+   "dur": 119,
+   "o": 69,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2G0L2LVCV",
+   "ath": 19,
+   "d": "#2RL08CP08",
+   "dth": 19,
+   "dur": 112,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0L2VP20",
+   "ath": 19,
+   "d": "#Q2JQVYCQY",
+   "dth": 15,
+   "dur": 100,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#UQCQYQY2",
+   "ath": 15,
+   "d": "#Q222JG28",
+   "dth": 17,
+   "dur": 161,
+   "o": 72,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#UQCQYQY2",
+   "dth": 15,
+   "dur": 105,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVQPV8R98",
+   "ath": 15,
+   "d": "#8G08VCGQR",
+   "dth": 14,
+   "dur": 76,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RL08CP08",
+   "ath": 19,
+   "d": "#PCPG9CVV2",
+   "dth": 19,
+   "dur": 91,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 89.433334,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Eliwood",
@@ -913,12 +1012,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 80,
+  "stars": 90,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261219T185138.000Z",
  "opponent": {
-  "destruction": 95.23333,
+  "destruction": 95.63333,
   "members": [
    {
     "name": "\"ReLaXx\"",
@@ -1102,7 +1201,7 @@
    }
   ],
   "name": "România",
-  "stars": 81,
+  "stars": 82,
   "tag": "#28LLRVVV9"
  },
  "start": "20261218T185138.000Z",
