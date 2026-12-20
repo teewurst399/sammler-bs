@@ -725,6 +725,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2RRUQQ0LC",
+   "ath": 19,
+   "d": "#GURVV2R9L",
+   "dth": 19,
+   "dur": 149,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RRUQQ0LC",
+   "ath": 19,
+   "d": "#G0L9Q8P0P",
+   "dth": 19,
+   "dur": 175,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -948,7 +970,7 @@
  },
  "end": "20261220T171306.000Z",
  "opponent": {
-  "destruction": 97.14286,
+  "destruction": 100.0,
   "members": [
    {
     "name": "VLR W4lts",
@@ -1162,7 +1184,7 @@
    }
   ],
   "name": "Valor",
-  "stars": 102,
+  "stars": 105,
   "tag": "#28V0C9YP0"
  },
  "start": "20261219T171306.000Z",
