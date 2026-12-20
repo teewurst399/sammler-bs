@@ -32,6 +32,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YQG2YG9J2",
+   "ath": 18,
+   "d": "#9VU8GPRVP",
+   "dth": 18,
+   "dur": 73,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQG2YG9J2",
+   "ath": 18,
+   "d": "#JLVC88GR",
+   "dth": 18,
+   "dur": 64,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GULRQCPL0",
+   "ath": 14,
+   "d": "#QP2YV9J00",
+   "dth": 16,
+   "dur": 57,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ8GP08P8",
+   "ath": 15,
+   "d": "#2888YYUVU",
+   "dth": 15,
+   "dur": 77,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L22QPJCGG",
+   "ath": 16,
+   "d": "#9LC8QLCJ2",
+   "dth": 16,
+   "dur": 133,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -225,7 +280,7 @@
  },
  "end": "20261221T112739.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 16.666666,
   "members": [
    {
     "name": "♡SHIVRAJ♡",
@@ -409,7 +464,7 @@
    }
   ],
   "name": "ALL COUNTRY BOY",
-  "stars": 0,
+  "stars": 15,
   "tag": "#VGV92P9J"
  },
  "start": "20261220T112739.000Z",

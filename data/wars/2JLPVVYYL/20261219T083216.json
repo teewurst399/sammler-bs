@@ -197,6 +197,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GLPG8CG88",
+   "ath": 15,
+   "d": "#G8R0UPJCC",
+   "dth": 15,
+   "dur": 98,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLPG8CG88",
+   "ath": 15,
+   "d": "#2V92CQLC",
+   "dth": 15,
+   "dur": 104,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP2GP2280",
+   "ath": 15,
+   "d": "#20YL9J900",
+   "dth": 15,
+   "dur": 83,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP2GP2280",
+   "ath": 15,
+   "d": "#QGLURVU22",
+   "dth": 15,
+   "dur": 105,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV9PUVYR2",
+   "ath": 15,
+   "d": "#PP22CQ0",
+   "dth": 15,
+   "dur": 86,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GV9PUVYR2",
+   "ath": 15,
+   "d": "#QCLRL8YRL",
+   "dth": 14,
+   "dur": 96,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QR8LLV8J",
+   "ath": 16,
+   "d": "#CVU9RVPP",
+   "dth": 17,
+   "dur": 84,
+   "o": 25,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -300,7 +377,7 @@
  },
  "end": "20261221T073216.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MelpoS",
@@ -394,7 +471,7 @@
    }
   ],
   "name": "PANCASILA",
-  "stars": 27,
+  "stars": 45,
   "tag": "#GR2CGYQ"
  },
  "start": "20261220T073216.000Z",

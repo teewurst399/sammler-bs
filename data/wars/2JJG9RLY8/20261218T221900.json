@@ -1286,6 +1286,83 @@
    "p": 91,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2GGCJJ8L",
+   "ath": 19,
+   "d": "#8YYQV2QGR",
+   "dth": 19,
+   "dur": 152,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVVU980L",
+   "ath": 19,
+   "d": "#G92YJQCP",
+   "dth": 19,
+   "dur": 141,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90JL8J8CC",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 15,
+   "o": 120,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#90JL8J8CC",
+   "ath": 19,
+   "d": "#99RPV9GVV",
+   "dth": 19,
+   "dur": 26,
+   "o": 121,
+   "p": 24,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVVU980L",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 51,
+   "o": 122,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R28CGVPG",
+   "ath": 19,
+   "d": "#PURQQVV8P",
+   "dth": 19,
+   "dur": 46,
+   "o": 123,
+   "p": 32,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R28CGVPG",
+   "ath": 19,
+   "d": "#RLGJJRYQ",
+   "dth": 19,
+   "dur": 17,
+   "o": 124,
+   "p": 11,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1569,7 +1646,7 @@
  },
  "end": "20261220T211900.000Z",
  "opponent": {
-  "destruction": 99.91111,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Heisenberg",
@@ -1843,7 +1920,7 @@
    }
   ],
   "name": "I BOMBER",
-  "stars": 133,
+  "stars": 135,
   "tag": "#2QVR22QG9"
  },
  "start": "20261219T211900.000Z",
