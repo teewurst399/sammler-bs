@@ -285,11 +285,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GY2YYRYGY",
+   "ath": 19,
+   "d": "#YVCCVUUVC",
+   "dth": 19,
+   "dur": 133,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8J29UP0CR",
+   "ath": 19,
+   "d": "#VVCCUGPG",
+   "dth": 19,
+   "dur": 122,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VCRY99P",
+   "ath": 19,
+   "d": "#8L8PJ980",
+   "dth": 19,
+   "dur": 116,
+   "o": 29,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JL0QU2UQ",
+   "ath": 19,
+   "d": "#QU9VVR8QJ",
+   "dth": 19,
+   "dur": 123,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J29UP0CR",
+   "ath": 19,
+   "d": "#V8UYC99L",
+   "dth": 19,
+   "dur": 113,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9LP0UCJV",
+   "ath": 19,
+   "d": "#82P2RPLU9",
+   "dth": 19,
+   "dur": 115,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9LP0UCJV",
+   "ath": 19,
+   "d": "#98G802GQQ",
+   "dth": 19,
+   "dur": 103,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.966667,
+  "destruction": 30.966667,
   "members": [
    {
     "name": "nick",
@@ -473,12 +550,12 @@
    }
   ],
   "name": "Intaglio Elite",
-  "stars": 18,
+  "stars": 27,
   "tag": "#2PRPVGLPL"
  },
  "end": "20261221T190100.000Z",
  "opponent": {
-  "destruction": 50.933334,
+  "destruction": 61.5,
   "members": [
    {
     "name": "Sezer",
@@ -662,7 +739,7 @@
    }
   ],
   "name": "KARA SANCAK",
-  "stars": 40,
+  "stars": 50,
   "tag": "#2RU29PGR0"
  },
  "start": "20261220T190100.000Z",

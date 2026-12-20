@@ -549,11 +549,22 @@
    "p": 49,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2C9GYVP9",
+   "ath": 19,
+   "d": "#G8GYQVP0",
+   "dth": 19,
+   "dur": 111,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 84.6,
+  "destruction": 85.26667,
   "members": [
    {
     "name": "fcb.162;6",
@@ -647,7 +658,7 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 35,
+  "stars": 36,
   "tag": "#29QVYCJCY"
  },
  "end": "20261220T214810.000Z",
@@ -750,7 +761,7 @@
   "tag": "#YUPJGL2R"
  },
  "start": "20261219T214810.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
