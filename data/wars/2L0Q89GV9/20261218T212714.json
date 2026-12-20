@@ -241,6 +241,127 @@
    "p": 77,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#82L28QYGP",
+   "ath": 19,
+   "d": "#PRVLJVRLC",
+   "dth": 19,
+   "dur": 174,
+   "o": 23,
+   "p": 65,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#20R82P0QR",
+   "ath": 19,
+   "d": "#8LURQ2CJ",
+   "dth": 19,
+   "dur": 157,
+   "o": 24,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#20R82P0QR",
+   "ath": 19,
+   "d": "#G9YV9PLGR",
+   "dth": 19,
+   "dur": 123,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LQ8JUC0P",
+   "ath": 19,
+   "d": "#8LURQ2CJ",
+   "dth": 19,
+   "dur": 156,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LQ8JUC0P",
+   "ath": 19,
+   "d": "#8R2CLY28",
+   "dth": 19,
+   "dur": 155,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRU28CUJ0",
+   "ath": 18,
+   "d": "#8J0JJL92",
+   "dth": 19,
+   "dur": 138,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRU28CUJ0",
+   "ath": 18,
+   "d": "#PRVLJVRLC",
+   "dth": 19,
+   "dur": 172,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P2PYQRQ",
+   "ath": 19,
+   "d": "#82YYCURUC",
+   "dth": 19,
+   "dur": 160,
+   "o": 30,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P2PYQRQ",
+   "ath": 19,
+   "d": "#2Y9C0U9P9",
+   "dth": 19,
+   "dur": 156,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUCUYCUQJ",
+   "ath": 19,
+   "d": "#LP0CL8GC",
+   "dth": 19,
+   "dur": 161,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P02Y09CQ",
+   "ath": 19,
+   "d": "#V8LRLYPC",
+   "dth": 19,
+   "dur": 180,
+   "o": 33,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -434,7 +555,7 @@
  },
  "end": "20261220T202714.000Z",
  "opponent": {
-  "destruction": 41.466667,
+  "destruction": 65.0,
   "members": [
    {
     "name": "haplo80",
@@ -618,7 +739,7 @@
    }
   ],
   "name": "Italian Reapers",
-  "stars": 34,
+  "stars": 55,
   "tag": "#2YUG2QC2J"
  },
  "start": "20261219T202714.000Z",

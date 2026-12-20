@@ -43,11 +43,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GLCJRPVL2",
+   "ath": 17,
+   "d": "#CVU9RVPP",
+   "dth": 17,
+   "dur": 118,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLCJRPVL2",
+   "ath": 17,
+   "d": "#QPURV2L9V",
+   "dth": 16,
+   "dur": 100,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPURV2L9V",
+   "ath": 16,
+   "d": "#GPP902GCR",
+   "dth": 16,
+   "dur": 134,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.666666,
+  "destruction": 33.333332,
   "members": [
    {
     "name": "Creative",
@@ -141,12 +174,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 12,
+  "stars": 15,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261221T073216.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "MelpoS",
@@ -240,7 +273,7 @@
    }
   ],
   "name": "PANCASILA",
-  "stars": 0,
+  "stars": 6,
   "tag": "#GR2CGYQ"
  },
  "start": "20261220T073216.000Z",
