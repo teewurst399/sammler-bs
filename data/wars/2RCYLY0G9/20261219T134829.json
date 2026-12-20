@@ -208,11 +208,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GCJ0JRYLQ",
+   "ath": 13,
+   "d": "#GP089GPLV",
+   "dth": 14,
+   "dur": 152,
+   "o": 20,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYPVGU8CJ",
+   "ath": 19,
+   "d": "#8L2LCJCPJ",
+   "dth": 19,
+   "dur": 100,
+   "o": 21,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9L9QGYL",
+   "ath": 19,
+   "d": "#QCGCP28JL",
+   "dth": 19,
+   "dur": 150,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GP8UVGGLJ",
+   "ath": 19,
+   "d": "#QUCJC0V2Q",
+   "dth": 19,
+   "dur": 107,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C9L9QGYL",
+   "ath": 19,
+   "d": "#8J8929J0",
+   "dth": 19,
+   "dur": 112,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GP8UVGGLJ",
+   "ath": 19,
+   "d": "#CVR8CPYL",
+   "dth": 19,
+   "dur": 89,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.0,
+  "destruction": 63.333332,
   "members": [
    {
     "name": "♠Donquixote D♠",
@@ -396,12 +462,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 45,
+  "stars": 57,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261221T124829.000Z",
  "opponent": {
-  "destruction": 11.666667,
+  "destruction": 16.666666,
   "members": [
    {
     "name": "jenks+33",
@@ -585,7 +651,7 @@
    }
   ],
   "name": "British Friends",
-  "stars": 9,
+  "stars": 13,
   "tag": "#QUQYG9PU"
  },
  "start": "20261220T124829.000Z",

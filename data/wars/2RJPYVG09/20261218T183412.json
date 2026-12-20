@@ -527,6 +527,39 @@
    "p": 50,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PJCGRP0C",
+   "ath": 15,
+   "d": "#LLJVVJYC9",
+   "dth": 15,
+   "dur": 136,
+   "o": 49,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8P2UULQC",
+   "ath": 16,
+   "d": "#LLJVVJYC9",
+   "dth": 15,
+   "dur": 138,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ9J0Q0PJ",
+   "ath": 16,
+   "d": "#YR9P9VJR",
+   "dth": 16,
+   "dur": 90,
+   "o": 51,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -630,7 +663,7 @@
  },
  "end": "20261220T173412.000Z",
  "opponent": {
-  "destruction": 91.4,
+  "destruction": 97.4,
   "members": [
    {
     "name": "ErZoGeuR",
@@ -724,7 +757,7 @@
    }
   ],
   "name": "VILLAGE suna",
-  "stars": 40,
+  "stars": 43,
   "tag": "#2JVCQPCCP"
  },
  "start": "20261219T173412.000Z",
