@@ -252,6 +252,83 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q8QLUPQL9",
+   "ath": 12,
+   "d": "#G820GGQGL",
+   "dth": 12,
+   "dur": 163,
+   "o": 24,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQR9VVC92",
+   "ath": 17,
+   "d": "#89LCVR2J8",
+   "dth": 17,
+   "dur": 111,
+   "o": 25,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8QLUPQL9",
+   "ath": 12,
+   "d": "#2JRYPQCV8",
+   "dth": 12,
+   "dur": 180,
+   "o": 26,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQR9VVC92",
+   "ath": 17,
+   "d": "#Q9LP2P892",
+   "dth": 17,
+   "dur": 167,
+   "o": 27,
+   "p": 80,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G9Q8UL88",
+   "ath": 16,
+   "d": "#G820GGQGL",
+   "dth": 12,
+   "dur": 80,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G9Q8UL88",
+   "ath": 16,
+   "d": "#2JRYPQCV8",
+   "dth": 12,
+   "dur": 80,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9JVVJCPC",
+   "ath": 19,
+   "d": "#R2GJ0QLR",
+   "dth": 18,
+   "dur": 144,
+   "o": 30,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -355,7 +432,7 @@
  },
  "end": "20261220T185332.000Z",
  "opponent": {
-  "destruction": 21.866667,
+  "destruction": 50.2,
   "members": [
    {
     "name": "Riesa17",
@@ -449,7 +526,7 @@
    }
   ],
   "name": "DIE 1 ORDNUNG",
-  "stars": 7,
+  "stars": 18,
   "tag": "#2Q88YJR"
  },
  "start": "20261219T185332.000Z",

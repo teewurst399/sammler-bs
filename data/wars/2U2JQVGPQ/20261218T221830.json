@@ -1066,11 +1066,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8GRVGC0P8",
+   "ath": 19,
+   "d": "#Y889PRQ8Q",
+   "dth": 19,
+   "dur": 145,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RJQJ89VJ",
+   "ath": 19,
+   "d": "#2VCUV992U",
+   "dth": 19,
+   "dur": 131,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YRL2RUCR",
+   "ath": 19,
+   "d": "#PP9JYGUY9",
+   "dth": 18,
+   "dur": 172,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YRL2RUCR",
+   "ath": 19,
+   "d": "#YV90080R0",
+   "dth": 18,
+   "dur": 121,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PG8YUP0RG",
+   "ath": 19,
+   "d": "#GPQQY9QJL",
+   "dth": 18,
+   "dur": 148,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV90080R0",
+   "ath": 18,
+   "d": "#9LCJ8YUVG",
+   "dth": 18,
+   "dur": 138,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PG8YUP0RG",
+   "ath": 19,
+   "d": "#2J80GCLCR",
+   "dth": 18,
+   "dur": 146,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV90080R0",
+   "ath": 18,
+   "d": "#2UVYLY0CJ",
+   "dth": 19,
+   "dur": 147,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGCQ2CLU2",
+   "ath": 19,
+   "d": "#QYL8YPPC",
+   "dth": 19,
+   "dur": 93,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.26667,
+  "destruction": 93.933334,
   "members": [
    {
     "name": "Destructo",
@@ -1344,12 +1443,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 116,
+  "stars": 125,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261220T211830.000Z",
  "opponent": {
-  "destruction": 97.46667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "batman",
@@ -1623,7 +1722,7 @@
    }
   ],
   "name": "Valhalla",
-  "stars": 127,
+  "stars": 135,
   "tag": "#28G9YGQ29"
  },
  "start": "20261219T211830.000Z",
