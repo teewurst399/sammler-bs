@@ -43,6 +43,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R0JJ2U8CJ",
+   "ath": 11,
+   "d": "#9P2RYPY9P",
+   "dth": 11,
+   "dur": 87,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0JJ2U8CJ",
+   "ath": 11,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 122,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RRRVVU22",
+   "ath": 15,
+   "d": "#928RJG8JQ",
+   "dth": 12,
+   "dur": 82,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RRRVVU22",
+   "ath": 15,
+   "d": "#LYL8VUP00",
+   "dth": 13,
+   "dur": 49,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82VVG9PP2",
+   "ath": 18,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 123,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -116,7 +171,7 @@
  },
  "end": "20261221T154334.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 90.0,
   "members": [
    {
     "name": "black shadow",
@@ -180,7 +235,7 @@
    }
   ],
   "name": "THE Honored One",
-  "stars": 12,
+  "stars": 27,
   "tag": "#2RYP89RJG"
  },
  "start": "20261220T154334.000Z",

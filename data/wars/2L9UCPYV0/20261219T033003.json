@@ -428,11 +428,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G0GLRRUVJ",
+   "ath": 9,
+   "d": "#GVJ29UJUR",
+   "dth": 13,
+   "dur": 79,
+   "o": 40,
+   "p": 85,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9PRRRRUU",
+   "ath": 15,
+   "d": "#R0R20Y9YC",
+   "dth": 16,
+   "dur": 48,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PRRRRUU",
+   "ath": 15,
+   "d": "#GVJ29UJUR",
+   "dth": 13,
+   "dur": 47,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 67.75,
+  "destruction": 77.75,
   "members": [
    {
     "name": "Jack the Riper",
@@ -556,7 +589,7 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 40,
+  "stars": 46,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261221T023003.000Z",
