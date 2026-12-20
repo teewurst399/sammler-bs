@@ -1330,11 +1330,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R9PCUY89",
+   "ath": 19,
+   "d": "#88RQUVGC0",
+   "dth": 19,
+   "dur": 126,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQYYYV9Y",
+   "ath": 19,
+   "d": "#QYL8YPPC",
+   "dth": 19,
+   "dur": 147,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.73333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Destructo",
@@ -1608,7 +1630,7 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261220T211830.000Z",
