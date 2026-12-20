@@ -725,6 +725,83 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QULRPL02G",
+   "ath": 19,
+   "d": "#YLJ8UPRV",
+   "dth": 19,
+   "dur": 107,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8092CPQ8",
+   "ath": 19,
+   "d": "#QPQ8RRPJJ",
+   "dth": 19,
+   "dur": 160,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QULRPL02G",
+   "ath": 19,
+   "d": "#9RJQJ89VJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YG9GRPCRP",
+   "ath": 19,
+   "d": "#GPQQY9QJL",
+   "dth": 18,
+   "dur": 180,
+   "o": 70,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YG8JU0JC",
+   "ath": 19,
+   "d": "#980JC892G",
+   "dth": 19,
+   "dur": 142,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20U2CRCCJ",
+   "ath": 19,
+   "d": "#UJYJJPJC",
+   "dth": 19,
+   "dur": 180,
+   "o": 72,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCYQU2Y2L",
+   "ath": 19,
+   "d": "#LL2LY8QQU",
+   "dth": 19,
+   "dur": 133,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1008,7 +1085,7 @@
  },
  "end": "20261220T211830.000Z",
  "opponent": {
-  "destruction": 60.866665,
+  "destruction": 72.62222,
   "members": [
    {
     "name": "batman",
@@ -1282,7 +1359,7 @@
    }
   ],
   "name": "Valhalla",
-  "stars": 76,
+  "stars": 92,
   "tag": "#28G9YGQ29"
  },
  "start": "20261219T211830.000Z",
