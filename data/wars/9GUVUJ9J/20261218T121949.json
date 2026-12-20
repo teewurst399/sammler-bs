@@ -1220,6 +1220,83 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9R2VJ9RQJ",
+   "ath": 19,
+   "d": "#2QJ2R0R00",
+   "dth": 19,
+   "dur": 142,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2V2CLCQ2P",
+   "ath": 19,
+   "d": "#GCPJCVV08",
+   "dth": 19,
+   "dur": 143,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R2VJ9RQJ",
+   "ath": 19,
+   "d": "#PJLJUJRPU",
+   "dth": 18,
+   "dur": 169,
+   "o": 114,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LLGP2GV8",
+   "ath": 19,
+   "d": "#PJLJUJRPU",
+   "dth": 18,
+   "dur": 149,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LLGP2GV8",
+   "ath": 19,
+   "d": "#80QPYYG02",
+   "dth": 18,
+   "dur": 131,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8RPU2J8Y",
+   "ath": 19,
+   "d": "#GQY2Y2RJV",
+   "dth": 18,
+   "dur": 143,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRQ0UYPGQ",
+   "ath": 18,
+   "d": "#8VUP2GVQ2",
+   "dth": 18,
+   "dur": 155,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1473,7 +1550,7 @@
  },
  "end": "20261220T111949.000Z",
  "opponent": {
-  "destruction": 95.9,
+  "destruction": 100.0,
   "members": [
    {
     "name": "-S.T-",
@@ -1717,7 +1794,7 @@
    }
   ],
   "name": "YAKUZA",
-  "stars": 112,
+  "stars": 120,
   "tag": "#2GY0RJ2QG"
  },
  "start": "20261219T111949.000Z",

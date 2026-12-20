@@ -384,11 +384,44 @@
    "p": 16,
    "s": 0,
    "side": "gegner"
+  },
+  {
+   "a": "#228VJ80C2",
+   "ath": 19,
+   "d": "#Y08UCJG9",
+   "dth": 19,
+   "dur": 105,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#228VJ80C2",
+   "ath": 19,
+   "d": "#28VPG2CCQ",
+   "dth": 19,
+   "dur": 98,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GP2C2CR9",
+   "ath": 18,
+   "d": "#GJJC0L9QR",
+   "dth": 13,
+   "dur": 114,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 57.6,
+  "destruction": 61.533333,
   "members": [
    {
     "name": "Apollo2244",
@@ -572,12 +605,12 @@
    }
   ],
   "name": "Loxley's Erben",
-  "stars": 49,
+  "stars": 54,
   "tag": "#8PQJ2J9G"
  },
  "end": "20261220T200054.000Z",
  "opponent": {
-  "destruction": 40.366665,
+  "destruction": 43.7,
   "members": [
    {
     "name": "GrosNono64",
@@ -761,7 +794,7 @@
    }
   ],
   "name": "OUTSKIRT",
-  "stars": 34,
+  "stars": 37,
   "tag": "#2GC8JUVGR"
  },
  "start": "20261219T200054.000Z",
