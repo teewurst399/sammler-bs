@@ -263,11 +263,66 @@
    "p": 75,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9C9UYUGQ8",
+   "ath": 18,
+   "d": "#QLYULCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 25,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#90YC9LUR",
+   "ath": 19,
+   "d": "#2L2JRGCLU",
+   "dth": 19,
+   "dur": 166,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9C9UYUGQ8",
+   "ath": 18,
+   "d": "#90YC9LUR",
+   "dth": 19,
+   "dur": 148,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22R0QGU89",
+   "ath": 18,
+   "d": "#8LURU0UGR",
+   "dth": 18,
+   "dur": 180,
+   "o": 28,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22R0QGU89",
+   "ath": 18,
+   "d": "#P2VQ0GQ2Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 25.457144,
+  "destruction": 33.514286,
   "members": [
    {
     "name": "Prince",
@@ -481,12 +536,12 @@
    }
   ],
   "name": "Fun Center",
-  "stars": 26,
+  "stars": 33,
   "tag": "#UPLV9P2L"
  },
  "end": "20261221T184022.000Z",
  "opponent": {
-  "destruction": 38.285713,
+  "destruction": 41.142857,
   "members": [
    {
     "name": "Eric",
@@ -700,7 +755,7 @@
    }
   ],
   "name": "CREW62",
-  "stars": 36,
+  "stars": 39,
   "tag": "#2PLQLPGLY"
  },
  "start": "20261220T184022.000Z",

@@ -1,0 +1,141 @@
+{
+ "attacks": [
+  {
+   "a": "#QVYGP8PCR",
+   "ath": 14,
+   "d": "#RYYU20JYL",
+   "dth": 10,
+   "dur": 48,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R9GQ282Q9",
+   "ath": 9,
+   "d": "#LC29LL2LQ",
+   "dth": 9,
+   "dur": 125,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R9GQ282Q9",
+   "ath": 9,
+   "d": "#R8R8JRQCY",
+   "dth": 9,
+   "dur": 69,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R090JCCG0",
+   "ath": 9,
+   "d": "#RL2YYLJLL",
+   "dth": 7,
+   "dur": 34,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVYGP8PCR",
+   "ath": 14,
+   "d": "#GRLVP9RCU",
+   "dth": 14,
+   "dur": 80,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "๛Johanna™",
+    "pos": 1,
+    "tag": "#QVYGP8PCR",
+    "th": 14
+   },
+   {
+    "name": "Benni2 Th9",
+    "pos": 3,
+    "tag": "#R090JCCG0",
+    "th": 9
+   },
+   {
+    "name": "Benni Th2",
+    "pos": 5,
+    "tag": "#R8R0GUQG9",
+    "th": 2
+   },
+   {
+    "name": "࿐ོBenni™",
+    "pos": 2,
+    "tag": "#QLRU0V2LR",
+    "th": 10
+   },
+   {
+    "name": "୯๛ＢＥＮＮＩツ",
+    "pos": 4,
+    "tag": "#R9GQ282Q9",
+    "th": 9
+   }
+  ],
+  "name": "fighter 클랜",
+  "stars": 15,
+  "tag": "#2ULYV8QCJ"
+ },
+ "end": "20261221T222751.000Z",
+ "opponent": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "ecki",
+    "pos": 4,
+    "tag": "#R8R8JRQCY",
+    "th": 9
+   },
+   {
+    "name": "moin meister",
+    "pos": 3,
+    "tag": "#LC29LL2LQ",
+    "th": 9
+   },
+   {
+    "name": "Junko",
+    "pos": 5,
+    "tag": "#RL2YYLJLL",
+    "th": 7
+   },
+   {
+    "name": "Po11",
+    "pos": 2,
+    "tag": "#RYYU20JYL",
+    "th": 10
+   },
+   {
+    "name": "Po zwo",
+    "pos": 1,
+    "tag": "#GRLVP9RCU",
+    "th": 14
+   }
+  ],
+  "name": "LuTUg",
+  "stars": 0,
+  "tag": "#2UL80VGQG"
+ },
+ "start": "20261220T222751.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

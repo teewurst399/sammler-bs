@@ -120,11 +120,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9GYQJJRPL",
+   "ath": 14,
+   "d": "#R0YVP8JY9",
+   "dth": 14,
+   "dur": 152,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GYQJJRPL",
+   "ath": 14,
+   "d": "#28G299UV9",
+   "dth": 14,
+   "dur": 139,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2G8R9G8G",
+   "ath": 15,
+   "d": "#9GYQJJRPL",
+   "dth": 14,
+   "dur": 68,
+   "o": 14,
+   "p": 61,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 53.333332,
   "members": [
    {
     "name": "till",
@@ -218,12 +251,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 18,
+  "stars": 24,
   "tag": "#2GLY98C9U"
  },
  "end": "20261221T192909.000Z",
  "opponent": {
-  "destruction": 31.866667,
+  "destruction": 35.933334,
   "members": [
    {
     "name": "amirali",
@@ -317,7 +350,7 @@
    }
   ],
   "name": "PERSPOLIS",
-  "stars": 14,
+  "stars": 15,
   "tag": "#29QVUUR82"
  },
  "start": "20261220T192909.000Z",

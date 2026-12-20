@@ -142,6 +142,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QGR2C02RP",
+   "ath": 19,
+   "d": "#PPP0QY9VR",
+   "dth": 19,
+   "dur": 159,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22282VCUJ",
+   "ath": 19,
+   "d": "#G2922JR0R",
+   "dth": 19,
+   "dur": 113,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22282VCUJ",
+   "ath": 19,
+   "d": "#2QPQ0Y9J",
+   "dth": 19,
+   "dur": 121,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -305,7 +338,7 @@
  },
  "end": "20261221T173927.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 52.0,
   "members": [
    {
     "name": "Bon Bon 15",
@@ -459,7 +492,7 @@
    }
   ],
   "name": "CENTRALIZED",
-  "stars": 30,
+  "stars": 39,
   "tag": "#Y9JCRJG9"
  },
  "start": "20261220T173927.000Z",

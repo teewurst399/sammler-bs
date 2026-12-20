@@ -98,11 +98,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G0G99P2CL",
+   "ath": 16,
+   "d": "#RYJVGCJG",
+   "dth": 17,
+   "dur": 180,
+   "o": 10,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RP0JL0L",
+   "ath": 17,
+   "d": "#C88P02G8",
+   "dth": 16,
+   "dur": 135,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PJPLG2L9",
+   "ath": 16,
+   "d": "#G09JU982C",
+   "dth": 15,
+   "dur": 104,
+   "o": 12,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#29RRY888G",
+   "ath": 16,
+   "d": "#GU28CQPG0",
+   "dth": 15,
+   "dur": 180,
+   "o": 13,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.9,
+  "destruction": 48.45,
   "members": [
    {
     "name": "Catler00",
@@ -226,12 +270,12 @@
    }
   ],
   "name": "DUNE",
-  "stars": 20,
+  "stars": 27,
   "tag": "#2RRV92JL0"
  },
  "end": "20261221T203147.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 14.95,
   "members": [
    {
     "name": "dirsy",
@@ -355,7 +399,7 @@
    }
   ],
   "name": "ULAR 04",
-  "stars": 6,
+  "stars": 8,
   "tag": "#2GU0VY8QG"
  },
  "start": "20261220T203147.000Z",
