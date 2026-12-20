@@ -1,8 +1,97 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#Y8Q2892GR",
+   "ath": 19,
+   "d": "#L2Y0J90G",
+   "dth": 19,
+   "dur": 144,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8Q2892GR",
+   "ath": 19,
+   "d": "#20JRPQQ89",
+   "dth": 19,
+   "dur": 102,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L2Y0J90G",
+   "ath": 19,
+   "d": "#QR29Q0GQP",
+   "dth": 19,
+   "dur": 109,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2Y0J90G",
+   "ath": 19,
+   "d": "#Y8Q2892GR",
+   "dth": 19,
+   "dur": 119,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8CGRUU99",
+   "ath": 12,
+   "d": "#P9UUU0GPV",
+   "dth": 13,
+   "dur": 114,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQGPRVP9Q",
+   "ath": 15,
+   "d": "#QURVVJQPJ",
+   "dth": 14,
+   "dur": 110,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2LYGRPCP",
+   "ath": 15,
+   "d": "#Y9YG0ULYC",
+   "dth": 14,
+   "dur": 76,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2LYGRPCP",
+   "ath": 15,
+   "d": "#Q8VU2L8RU",
+   "dth": 16,
+   "dur": 93,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 8.0,
   "members": [
    {
     "name": "beastraider",
@@ -156,12 +245,12 @@
    }
   ],
   "name": "Golden Vanguard",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2J9LJC0VJ"
  },
  "end": "20261221T173927.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 24.0,
   "members": [
    {
     "name": "Bon Bon 15",
@@ -315,7 +404,7 @@
    }
   ],
   "name": "CENTRALIZED",
-  "stars": 0,
+  "stars": 18,
   "tag": "#Y9JCRJG9"
  },
  "start": "20261220T173927.000Z",
