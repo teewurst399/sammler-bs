@@ -175,6 +175,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GPPVUGRL9",
+   "ath": 16,
+   "d": "#LLVPPCQ2G",
+   "dth": 16,
+   "dur": 91,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPPVUGRL9",
+   "ath": 16,
+   "d": "#QGGRCU8QP",
+   "dth": 16,
+   "dur": 91,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -278,7 +300,7 @@
  },
  "end": "20261221T073216.000Z",
  "opponent": {
-  "destruction": 46.666668,
+  "destruction": 60.0,
   "members": [
    {
     "name": "MelpoS",
@@ -372,7 +394,7 @@
    }
   ],
   "name": "PANCASILA",
-  "stars": 21,
+  "stars": 27,
   "tag": "#GR2CGYQ"
  },
  "start": "20261220T073216.000Z",

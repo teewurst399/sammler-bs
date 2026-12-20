@@ -230,11 +230,77 @@
    "p": 70,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#UGU9RGVU",
+   "ath": 19,
+   "d": "#Y82VYCVP0",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#V22PLUVP",
+   "ath": 19,
+   "d": "#2C9GYVP9",
+   "dth": 19,
+   "dur": 100,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UGU9RGVU",
+   "ath": 19,
+   "d": "#JL9PRRLY",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R998QLQ9",
+   "ath": 19,
+   "d": "#G80R2J8CL",
+   "dth": 19,
+   "dur": 162,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R998QLQ9",
+   "ath": 19,
+   "d": "#8L9VC2UC9",
+   "dth": 19,
+   "dur": 149,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RLR8QRPU",
+   "ath": 19,
+   "d": "#G8GYQVP0",
+   "dth": 19,
+   "dur": 170,
+   "o": 27,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 54.933334,
+  "destruction": 60.933334,
   "members": [
    {
     "name": "fcb.162;6",
@@ -328,12 +394,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 23,
+  "stars": 25,
   "tag": "#29QVYCJCY"
  },
  "end": "20261220T214810.000Z",
  "opponent": {
-  "destruction": 55.933334,
+  "destruction": 64.6,
   "members": [
    {
     "name": "Hunter PeteWolf",
@@ -427,7 +493,7 @@
    }
   ],
   "name": "UNITED CLAN",
-  "stars": 20,
+  "stars": 26,
   "tag": "#YUPJGL2R"
  },
  "start": "20261219T214810.000Z",

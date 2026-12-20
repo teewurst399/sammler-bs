@@ -1209,11 +1209,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L9L28V9R0",
+   "ath": 19,
+   "d": "#G92YJQCP",
+   "dth": 19,
+   "dur": 180,
+   "o": 111,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LVJPLCJ",
+   "ath": 19,
+   "d": "#8YYQV2QGR",
+   "dth": 19,
+   "dur": 180,
+   "o": 112,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJRQUJ22",
+   "ath": 19,
+   "d": "#CL0CYCGU",
+   "dth": 19,
+   "dur": 126,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJRQUJ22",
+   "ath": 19,
+   "d": "#L9L28V9R0",
+   "dth": 19,
+   "dur": 113,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J9PQ8QRJ",
+   "ath": 19,
+   "d": "#2PVR92UG",
+   "dth": 19,
+   "dur": 158,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J9PQ8QRJ",
+   "ath": 19,
+   "d": "#2YLUVU099",
+   "dth": 18,
+   "dur": 92,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GGCJJ8L",
+   "ath": 19,
+   "d": "#G92YJQCP",
+   "dth": 19,
+   "dur": 180,
+   "o": 117,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "DΔツLion",
@@ -1487,12 +1564,12 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 132,
+  "stars": 135,
   "tag": "#2JJG9RLY8"
  },
  "end": "20261220T211900.000Z",
  "opponent": {
-  "destruction": 99.86667,
+  "destruction": 99.91111,
   "members": [
    {
     "name": "Heisenberg",

@@ -483,6 +483,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#80VR89LYQ",
+   "ath": 19,
+   "d": "#8YU9VPUYY",
+   "dth": 19,
+   "dur": 115,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -676,7 +687,7 @@
  },
  "end": "20261220T202714.000Z",
  "opponent": {
-  "destruction": 76.4,
+  "destruction": 76.666664,
   "members": [
    {
     "name": "haplo80",
@@ -860,7 +871,7 @@
    }
   ],
   "name": "Italian Reapers",
-  "stars": 68,
+  "stars": 69,
   "tag": "#2YUG2QC2J"
  },
  "start": "20261219T202714.000Z",
