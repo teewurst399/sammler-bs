@@ -516,6 +516,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#80L89RCUC",
+   "ath": 19,
+   "d": "#8U8CCCQ8P",
+   "dth": 19,
+   "dur": 129,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PLCJL00",
+   "ath": 18,
+   "d": "#JQL0PYJR",
+   "dth": 19,
+   "dur": 160,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80L89RCUC",
+   "ath": 19,
+   "d": "#GLLYC8V8U",
+   "dth": 19,
+   "dur": 145,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PLCJL00",
+   "ath": 18,
+   "d": "#Y2VJ8RRYY",
+   "dth": 19,
+   "dur": 171,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGVYYRL2L",
+   "ath": 19,
+   "d": "#2LJ9PV0LP",
+   "dth": 19,
+   "dur": 146,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -769,7 +824,7 @@
  },
  "end": "20261220T153559.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 52.5,
   "members": [
    {
     "name": "Codean",
@@ -1013,7 +1068,7 @@
    }
   ],
   "name": "War Hunters",
-  "stars": 48,
+  "stars": 63,
   "tag": "#P8L9RCYP"
  },
  "start": "20261219T153559.000Z",

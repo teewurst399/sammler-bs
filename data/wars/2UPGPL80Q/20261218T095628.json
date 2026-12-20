@@ -109,11 +109,121 @@
    "p": 58,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2P20CL20Y",
+   "ath": 19,
+   "d": "#YRQYC8GJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#9PV9RQ88",
+   "dth": 13,
+   "dur": 67,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#C9VQVGJ0",
+   "dth": 12,
+   "dur": 61,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#QQVGJLRVY",
+   "dth": 13,
+   "dur": 60,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#GL08VVP2L",
+   "dth": 12,
+   "dur": 45,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCRJ8L0YC",
+   "ath": 18,
+   "d": "#LPP89PRRG",
+   "dth": 13,
+   "dur": 71,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#L0GLQ828",
+   "dth": 13,
+   "dur": 56,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#8JJGRV8YU",
+   "dth": 9,
+   "dur": 45,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P20CL20Y",
+   "ath": 19,
+   "d": "#P0JYJQC9Q",
+   "dth": 16,
+   "dur": 36,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#2Q8RQPYP2",
+   "dth": 12,
+   "dur": 55,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Verwalter Rush",
@@ -177,7 +287,7 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 0,
+  "stars": 30,
   "tag": "#2UPGPL80Q"
  },
  "end": "20261220T085628.000Z",
