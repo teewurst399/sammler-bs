@@ -208,11 +208,44 @@
    "p": 76,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#GU9Y0VQGU",
+   "ath": 13,
+   "d": "#GVCQ80RUG",
+   "dth": 12,
+   "dur": 92,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GU9Y0VQGU",
+   "ath": 13,
+   "d": "#Y9PU8CJU0",
+   "dth": 11,
+   "dur": 68,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GU2C8LCYG",
+   "ath": 11,
+   "d": "#R08Q02J29",
+   "dth": 9,
+   "dur": 56,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 70.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ZP OMEGA▼",
@@ -276,7 +309,7 @@
    }
   ],
   "name": "FRIENDLY CLAN",
-  "stars": 21,
+  "stars": 30,
   "tag": "#2CGGP0989"
  },
  "end": "20261220T055448.000Z",

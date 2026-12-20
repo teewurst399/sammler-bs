@@ -417,6 +417,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9GP2C2CR9",
+   "ath": 18,
+   "d": "#LPU9QYGPJ",
+   "dth": 17,
+   "dur": 180,
+   "o": 39,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0YGLUL",
+   "ath": 19,
+   "d": "#GQ8CP8JL8",
+   "dth": 19,
+   "dur": 121,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0YGLUL",
+   "ath": 19,
+   "d": "#VLGLLC0R",
+   "dth": 19,
+   "dur": 109,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -610,7 +643,7 @@
  },
  "end": "20261220T200054.000Z",
  "opponent": {
-  "destruction": 43.7,
+  "destruction": 52.933334,
   "members": [
    {
     "name": "GrosNono64",
@@ -794,7 +827,7 @@
    }
   ],
   "name": "OUTSKIRT",
-  "stars": 37,
+  "stars": 45,
   "tag": "#2GC8JUVGR"
  },
  "start": "20261219T200054.000Z",

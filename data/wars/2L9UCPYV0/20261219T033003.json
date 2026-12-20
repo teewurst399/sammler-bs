@@ -43,11 +43,187 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28GYQCRGG",
+   "ath": 19,
+   "d": "#R0LLUVGY0",
+   "dth": 19,
+   "dur": 157,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28GYQCRGG",
+   "ath": 19,
+   "d": "#P880VPUVG",
+   "dth": 19,
+   "dur": 141,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LCLCG9GQ",
+   "ath": 19,
+   "d": "#GG8J8PCG0",
+   "dth": 19,
+   "dur": 162,
+   "o": 7,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LCLCG9GQ",
+   "ath": 19,
+   "d": "#8PPGP0P9",
+   "dth": 19,
+   "dur": 146,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UG0LQL2G",
+   "ath": 19,
+   "d": "#Y92RR8QPY",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UG0LQL2G",
+   "ath": 19,
+   "d": "#GG8J8PCG0",
+   "dth": 19,
+   "dur": 127,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RP0JUU8C9",
+   "ath": 16,
+   "d": "#2GVR8VUPU",
+   "dth": 10,
+   "dur": 62,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RP0JUU8C9",
+   "ath": 16,
+   "d": "#YG80LCVY9",
+   "dth": 11,
+   "dur": 83,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0GLRRUVJ",
+   "ath": 9,
+   "d": "#RYCJV90YR",
+   "dth": 3,
+   "dur": 15,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJVRRUQCU",
+   "ath": 17,
+   "d": "#Y92RR8QPY",
+   "dth": 19,
+   "dur": 155,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJVRRUQCU",
+   "ath": 17,
+   "d": "#9P9Q8C8UP",
+   "dth": 18,
+   "dur": 169,
+   "o": 15,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UQ9L28Y0",
+   "ath": 19,
+   "d": "#2P2GGCVGR",
+   "dth": 17,
+   "dur": 140,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V28J82VJ",
+   "ath": 19,
+   "d": "#9P9Q8C8UP",
+   "dth": 18,
+   "dur": 124,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UQ9L28Y0",
+   "ath": 19,
+   "d": "#9GQ2QV9L9",
+   "dth": 16,
+   "dur": 127,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V28J82VJ",
+   "ath": 19,
+   "d": "#8U82QYY0Y",
+   "dth": 19,
+   "dur": 146,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GQ2QV9L9",
+   "ath": 16,
+   "d": "#PY8CGJCG0",
+   "dth": 16,
+   "dur": 110,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 30.0,
   "members": [
    {
     "name": "Jack the Riper",
@@ -171,12 +347,12 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 12,
+  "stars": 18,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261221T023003.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 55.0,
   "members": [
    {
     "name": "om",
@@ -300,7 +476,7 @@
    }
   ],
   "name": "REQUEST & LEAVE",
-  "stars": 0,
+  "stars": 33,
   "tag": "#2RV9R8PU2"
  },
  "start": "20261220T023003.000Z",
