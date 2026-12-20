@@ -362,11 +362,33 @@
    "p": 98,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P02Y09CQ",
+   "ath": 19,
+   "d": "#U9VYVYCV",
+   "dth": 19,
+   "dur": 163,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRULCRUQ",
+   "ath": 19,
+   "d": "#22GVLULUV",
+   "dth": 19,
+   "dur": 127,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.666666,
+  "destruction": 30.0,
   "members": [
    {
     "name": "༺࿈Probl࿈༻",
@@ -550,12 +572,12 @@
    }
   ],
   "name": "99%OneStarFail",
-  "stars": 24,
+  "stars": 27,
   "tag": "#2L0Q89GV9"
  },
  "end": "20261220T202714.000Z",
  "opponent": {
-  "destruction": 65.0,
+  "destruction": 68.333336,
   "members": [
    {
     "name": "haplo80",
@@ -739,7 +761,7 @@
    }
   ],
   "name": "Italian Reapers",
-  "stars": 55,
+  "stars": 58,
   "tag": "#2YUG2QC2J"
  },
  "start": "20261219T202714.000Z",

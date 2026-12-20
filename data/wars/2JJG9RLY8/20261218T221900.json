@@ -1011,11 +1011,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#888J02YR8",
+   "ath": 19,
+   "d": "#9C0U298RP",
+   "dth": 19,
+   "dur": 149,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#888J02YR8",
+   "ath": 19,
+   "d": "#8QRU99C9J",
+   "dth": 19,
+   "dur": 169,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LGUVC02G",
+   "ath": 19,
+   "d": "#8LY9QL980",
+   "dth": 19,
+   "dur": 119,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV2QC9GQ2",
+   "ath": 19,
+   "d": "#RCR8CJ9J",
+   "dth": 19,
+   "dur": 172,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR022GGG",
+   "ath": 19,
+   "d": "#L9R88CU9",
+   "dth": 19,
+   "dur": 116,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR022GGG",
+   "ath": 19,
+   "d": "#QUJQU9RVJ",
+   "dth": 19,
+   "dur": 111,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV2QC9GQ2",
+   "ath": 19,
+   "d": "#G92YJQCP",
+   "dth": 19,
+   "dur": 154,
+   "o": 99,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRLQJLRU",
+   "ath": 19,
+   "d": "#QCJRVLCP",
+   "dth": 19,
+   "dur": 104,
+   "o": 100,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PRLQJLRU",
+   "ath": 19,
+   "d": "#C80UJRGP",
+   "dth": 19,
+   "dur": 134,
+   "o": 101,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YU9CP9JU0",
+   "ath": 19,
+   "d": "#QCJRVLCP",
+   "dth": 19,
+   "dur": 162,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.44444,
+  "destruction": 93.577774,
   "members": [
    {
     "name": "DΔツLion",
@@ -1289,12 +1399,12 @@
    }
   ],
   "name": "Dark Angel",
-  "stars": 122,
+  "stars": 124,
   "tag": "#2JJG9RLY8"
  },
  "end": "20261220T211900.000Z",
  "opponent": {
-  "destruction": 79.35555,
+  "destruction": 93.08889,
   "members": [
    {
     "name": "Heisenberg",
@@ -1568,7 +1678,7 @@
    }
   ],
   "name": "I BOMBER",
-  "stars": 105,
+  "stars": 123,
   "tag": "#2QVR22QG9"
  },
  "start": "20261219T211900.000Z",

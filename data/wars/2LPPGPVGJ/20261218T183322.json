@@ -153,11 +153,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YYQ0RULYY",
+   "ath": 18,
+   "d": "#GGV2RGPVC",
+   "dth": 18,
+   "dur": 151,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVGCYRG0U",
+   "ath": 17,
+   "d": "#G209VRL0G",
+   "dth": 17,
+   "dur": 153,
+   "o": 16,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 24.666666,
+  "destruction": 37.666668,
   "members": [
    {
     "name": "Terminator",
@@ -251,7 +273,7 @@
    }
   ],
   "name": "Intim im Team",
-  "stars": 7,
+  "stars": 12,
   "tag": "#2LPPGPVGJ"
  },
  "end": "20261220T173322.000Z",
