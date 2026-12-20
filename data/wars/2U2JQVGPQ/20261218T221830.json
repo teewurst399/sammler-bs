@@ -670,11 +670,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#980JC892G",
+   "ath": 19,
+   "d": "#280CJRY0",
+   "dth": 19,
+   "dur": 180,
+   "o": 62,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8GQ222JR",
+   "ath": 19,
+   "d": "#8P8880UG",
+   "dth": 19,
+   "dur": 151,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8GQ222JR",
+   "ath": 19,
+   "d": "#22QJJ28QY",
+   "dth": 19,
+   "dur": 145,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q92P8GV2C",
+   "ath": 19,
+   "d": "#GU0Q9V98C",
+   "dth": 19,
+   "dur": 128,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYL8YPPC",
+   "ath": 19,
+   "d": "#Q92P8GV2C",
+   "dth": 19,
+   "dur": 132,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.977776,
+  "destruction": 73.333336,
   "members": [
    {
     "name": "Destructo",
@@ -948,12 +1003,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 92,
+  "stars": 97,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261220T211830.000Z",
  "opponent": {
-  "destruction": 54.2,
+  "destruction": 60.866665,
   "members": [
    {
     "name": "batman",
@@ -1227,7 +1282,7 @@
    }
   ],
   "name": "Valhalla",
-  "stars": 67,
+  "stars": 76,
   "tag": "#28G9YGQ29"
  },
  "start": "20261219T211830.000Z",
