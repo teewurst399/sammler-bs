@@ -219,6 +219,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GVJ29UJUR",
+   "ath": 13,
+   "d": "#G0GLRRUVJ",
+   "dth": 9,
+   "dur": 71,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVJ29UJUR",
+   "ath": 13,
+   "d": "#LUCJ229UG",
+   "dth": 10,
+   "dur": 65,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YUG228Y2",
+   "ath": 19,
+   "d": "#GQUVVG88L",
+   "dth": 16,
+   "dur": 103,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YUG228Y2",
+   "ath": 19,
+   "d": "#9PRRRRUU",
+   "dth": 15,
+   "dur": 132,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0PQVQRQU",
+   "ath": 14,
+   "d": "#PY8J0PGRQ",
+   "dth": 14,
+   "dur": 147,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -352,7 +407,7 @@
  },
  "end": "20261221T023003.000Z",
  "opponent": {
-  "destruction": 55.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "om",
@@ -476,7 +531,7 @@
    }
   ],
   "name": "REQUEST & LEAVE",
-  "stars": 33,
+  "stars": 48,
   "tag": "#2RV9R8PU2"
  },
  "start": "20261220T023003.000Z",
