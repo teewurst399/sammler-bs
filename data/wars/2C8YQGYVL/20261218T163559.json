@@ -1099,11 +1099,77 @@
    "p": 6,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#8U8CCCQ8P",
+   "ath": 19,
+   "d": "#PGV89CYYG",
+   "dth": 18,
+   "dur": 138,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8U8CCCQ8P",
+   "ath": 19,
+   "d": "#Q0YPQJJ8L",
+   "dth": 19,
+   "dur": 17,
+   "o": 102,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R9LRGU9G",
+   "ath": 19,
+   "d": "#8GJLCPQJJ",
+   "dth": 19,
+   "dur": 166,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9LRGU9G",
+   "ath": 19,
+   "d": "#QLGUV0UVQ",
+   "dth": 19,
+   "dur": 143,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CC8C9LVY",
+   "ath": 19,
+   "d": "#Q0YPQJJ8L",
+   "dth": 19,
+   "dur": 8,
+   "o": 105,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8CC8C9LVY",
+   "ath": 19,
+   "d": "#80L89RCUC",
+   "dth": 19,
+   "dur": 18,
+   "o": 106,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Legomaster63",
@@ -1347,7 +1413,7 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 117,
+  "stars": 120,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261220T153559.000Z",
