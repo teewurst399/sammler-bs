@@ -681,6 +681,61 @@
    "p": 79,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9PRGY92V2",
+   "ath": 19,
+   "d": "#2UUPGCG89",
+   "dth": 19,
+   "dur": 100,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PRGY92V2",
+   "ath": 19,
+   "d": "#8Y9PYPYYU",
+   "dth": 18,
+   "dur": 180,
+   "o": 64,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#888UY8QP8",
+   "ath": 18,
+   "d": "#29ULCC2P9",
+   "dth": 18,
+   "dur": 162,
+   "o": 65,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90G8PG2JJ",
+   "ath": 19,
+   "d": "#L98VPY20",
+   "dth": 19,
+   "dur": 21,
+   "o": 66,
+   "p": 57,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#90G8PG2JJ",
+   "ath": 19,
+   "d": "#2RUL0RR0",
+   "dth": 19,
+   "dur": 25,
+   "o": 67,
+   "p": 62,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -844,7 +899,7 @@
  },
  "end": "20261220T093230.000Z",
  "opponent": {
-  "destruction": 63.56,
+  "destruction": 73.76,
   "members": [
    {
     "name": "kra",
@@ -998,7 +1053,7 @@
    }
   ],
   "name": "Smurfs Society",
-  "stars": 45,
+  "stars": 51,
   "tag": "#2PVQP999L"
  },
  "start": "20261219T093230.000Z",
