@@ -65,11 +65,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L9R9QVP2J",
+   "ath": 17,
+   "d": "#2VP02RLGR",
+   "dth": 18,
+   "dur": 112,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9R9QVP2J",
+   "ath": 17,
+   "d": "#889R20VCU",
+   "dth": 18,
+   "dur": 116,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JRYVJYJY",
+   "ath": 18,
+   "d": "#L9R9QVP2J",
+   "dth": 17,
+   "dur": 119,
+   "o": 9,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 11.6,
+  "destruction": 24.933332,
   "members": [
    {
     "name": "Luis",
@@ -163,12 +196,12 @@
    }
   ],
   "name": "Run Hut Run",
-  "stars": 5,
+  "stars": 11,
   "tag": "#PYCCYV8P"
  },
  "end": "20261220T205551.000Z",
  "opponent": {
-  "destruction": 24.8,
+  "destruction": 29.266666,
   "members": [
    {
     "name": "costa",
@@ -262,7 +295,7 @@
    }
   ],
   "name": "Tem Academy",
-  "stars": 11,
+  "stars": 13,
   "tag": "#2YJG9C8GQ"
  },
  "start": "20261219T205551.000Z",
