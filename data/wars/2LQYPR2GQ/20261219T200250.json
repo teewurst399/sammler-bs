@@ -164,6 +164,116 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#9QVYY8JJ0",
+   "ath": 18,
+   "d": "#GYRLV0JCV",
+   "dth": 19,
+   "dur": 150,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0RYJRU8G",
+   "ath": 18,
+   "d": "#2RL08CP08",
+   "dth": 19,
+   "dur": 149,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0RYJRU8G",
+   "ath": 18,
+   "d": "#8RQUG2GU",
+   "dth": 19,
+   "dur": 136,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GLJLQQP8",
+   "ath": 19,
+   "d": "#PJU2UQ0P",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GLJLQQP8",
+   "ath": 19,
+   "d": "#GC0L2VP20",
+   "dth": 19,
+   "dur": 87,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82LJQ2980",
+   "ath": 19,
+   "d": "#29JC90YRP",
+   "dth": 19,
+   "dur": 137,
+   "o": 21,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q90RCC8Y",
+   "ath": 18,
+   "d": "#29JC90YRP",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q90RCC8Y",
+   "ath": 18,
+   "d": "#PJU2UQ0P",
+   "dth": 19,
+   "dur": 116,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GC0L0PC",
+   "ath": 18,
+   "d": "#29JC90YRP",
+   "dth": 19,
+   "dur": 99,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GC0L0PC",
+   "ath": 18,
+   "d": "#9PPLRGC",
+   "dth": 19,
+   "dur": 162,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -357,7 +467,7 @@
  },
  "end": "20261221T190250.000Z",
  "opponent": {
-  "destruction": 16.433332,
+  "destruction": 39.766666,
   "members": [
    {
     "name": "Ecko'1897",
@@ -541,7 +651,7 @@
    }
   ],
   "name": "nginden joss",
-  "stars": 14,
+  "stars": 35,
   "tag": "#QVU9JJC"
  },
  "start": "20261220T190250.000Z",
