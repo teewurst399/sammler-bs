@@ -329,11 +329,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P9PV0R0U",
+   "ath": 16,
+   "d": "#8889GQ928",
+   "dth": 16,
+   "dur": 125,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 86.666664,
   "members": [
    {
     "name": "Creative",
@@ -427,7 +438,7 @@
    }
   ],
   "name": "German Classic",
-  "stars": 36,
+  "stars": 39,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261221T073216.000Z",

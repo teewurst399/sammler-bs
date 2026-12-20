@@ -351,11 +351,77 @@
    "p": 72,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PQV8VRUYC",
+   "ath": 18,
+   "d": "#LUR9YYGQC",
+   "dth": 18,
+   "dur": 180,
+   "o": 33,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQV8VRUYC",
+   "ath": 18,
+   "d": "#J29QC8P",
+   "dth": 17,
+   "dur": 120,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9RLV0PC",
+   "ath": 18,
+   "d": "#8GU02298",
+   "dth": 19,
+   "dur": 74,
+   "o": 35,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9RLV0PC",
+   "ath": 18,
+   "d": "#2VP02RLGR",
+   "dth": 18,
+   "dur": 56,
+   "o": 36,
+   "p": 55,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#889R20VCU",
+   "ath": 18,
+   "d": "#G209YJQ9C",
+   "dth": 18,
+   "dur": 103,
+   "o": 37,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#889R20VCU",
+   "ath": 18,
+   "d": "#Q9R988JJU",
+   "dth": 18,
+   "dur": 110,
+   "o": 38,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.53333,
+  "destruction": 97.73333,
   "members": [
    {
     "name": "Luis",
@@ -449,7 +515,7 @@
    }
   ],
   "name": "Run Hut Run",
-  "stars": 41,
+  "stars": 42,
   "tag": "#PYCCYV8P"
  },
  "end": "20261220T205551.000Z",

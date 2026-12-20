@@ -98,11 +98,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#90YC9LUR",
+   "ath": 19,
+   "d": "#2J9JQCJU",
+   "dth": 19,
+   "dur": 103,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YURP2QCP",
+   "ath": 19,
+   "d": "#QLYULCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 11,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2U9R8V2P2",
+   "ath": 19,
+   "d": "#9RRPU299R",
+   "dth": 19,
+   "dur": 165,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YURP2QCP",
+   "ath": 19,
+   "d": "#8VYJGJ9U9",
+   "dth": 19,
+   "dur": 123,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29Y0PULY",
+   "ath": 16,
+   "d": "#9JL9P8Q2G",
+   "dth": 16,
+   "dur": 151,
+   "o": 14,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRJ9GJY2C",
+   "ath": 16,
+   "d": "#QQU89V2GG",
+   "dth": 15,
+   "dur": 142,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29Y0PULY",
+   "ath": 16,
+   "d": "#GRJ9GJY2C",
+   "dth": 16,
+   "dur": 150,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRJ9GJY2C",
+   "ath": 16,
+   "d": "#289JJLUGG",
+   "dth": 16,
+   "dur": 148,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.714286,
+  "destruction": 19.742857,
   "members": [
    {
     "name": "Prince",
@@ -316,12 +404,12 @@
    }
   ],
   "name": "Fun Center",
-  "stars": 6,
+  "stars": 20,
   "tag": "#UPLV9P2L"
  },
  "end": "20261221T184022.000Z",
  "opponent": {
-  "destruction": 19.37143,
+  "destruction": 27.571428,
   "members": [
    {
     "name": "Eric",
@@ -535,7 +623,7 @@
    }
   ],
   "name": "CREW62",
-  "stars": 17,
+  "stars": 25,
   "tag": "#2PLQLPGLY"
  },
  "start": "20261220T184022.000Z",
