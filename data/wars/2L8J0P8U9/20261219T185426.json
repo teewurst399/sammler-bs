@@ -1077,6 +1077,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9LCC0CQL",
+   "ath": 19,
+   "d": "#G09UP2GVP",
+   "dth": 19,
+   "dur": 180,
+   "o": 99,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UU8PPYG8",
+   "ath": 18,
+   "d": "#QG9R9V8UY",
+   "dth": 18,
+   "dur": 175,
+   "o": 100,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UR899GCL",
+   "ath": 19,
+   "d": "#QUG2UQCL",
+   "dth": 19,
+   "dur": 180,
+   "o": 101,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UR899GCL",
+   "ath": 19,
+   "d": "#2P2R8GQV8",
+   "dth": 19,
+   "dur": 180,
+   "o": 102,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1390,7 +1434,7 @@
  },
  "end": "20261221T175426.000Z",
  "opponent": {
-  "destruction": 72.02,
+  "destruction": 74.4,
   "members": [
    {
     "name": "yash10",
@@ -1694,7 +1738,7 @@
    }
   ],
   "name": "GUJARAT FORCE",
-  "stars": 101,
+  "stars": 104,
   "tag": "#R0PGJPR"
  },
  "start": "20261220T175426.000Z",
