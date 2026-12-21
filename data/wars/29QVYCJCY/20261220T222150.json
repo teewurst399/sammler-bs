@@ -1,8 +1,53 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QCR9J0VPP",
+   "ath": 16,
+   "d": "#QLJYULJRV",
+   "dth": 19,
+   "dur": 130,
+   "o": 1,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPVRQCCLG",
+   "ath": 19,
+   "d": "#2RPLPYVU",
+   "dth": 19,
+   "dur": 85,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QYJUJ8QPY",
+   "ath": 19,
+   "d": "#Y82VYCVP0",
+   "dth": 19,
+   "dur": 98,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UVJLUG8Y",
+   "ath": 19,
+   "d": "#LRURQGYCP",
+   "dth": 19,
+   "dur": 116,
+   "o": 4,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 9.2,
   "members": [
    {
     "name": "Henrik",
@@ -126,12 +171,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 0,
+  "stars": 5,
   "tag": "#29QVYCJCY"
  },
  "end": "20261222T222150.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 8.8,
   "members": [
    {
     "name": "cedi",
@@ -255,7 +300,7 @@
    }
   ],
   "name": "Schwarze Elite2",
-  "stars": 0,
+  "stars": 5,
   "tag": "#2G9JJCQUY"
  },
  "start": "20261221T222150.000Z",

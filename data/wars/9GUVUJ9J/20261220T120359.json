@@ -890,11 +890,66 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QV8J8CGLL",
+   "ath": 19,
+   "d": "#Q9CP09V98",
+   "dth": 18,
+   "dur": 99,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV8J8CGLL",
+   "ath": 19,
+   "d": "#2P8U8PR9Q",
+   "dth": 19,
+   "dur": 113,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ89GJY0G",
+   "ath": 19,
+   "d": "#992RP9CUY",
+   "dth": 18,
+   "dur": 97,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ89GJY0G",
+   "ath": 19,
+   "d": "#QGCLLPLQU",
+   "dth": 18,
+   "dur": 86,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YQP2822L",
+   "ath": 19,
+   "d": "#LPP929JV",
+   "dth": 18,
+   "dur": 162,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 92.275,
+  "destruction": 100.0,
   "members": [
    {
     "name": "RAJDON",
@@ -1138,12 +1193,12 @@
    }
   ],
   "name": "INDI SKY",
-  "stars": 110,
+  "stars": 120,
   "tag": "#9GUVUJ9J"
  },
  "end": "20261222T110359.000Z",
  "opponent": {
-  "destruction": 78.525,
+  "destruction": 81.025,
   "members": [
    {
     "name": "sape name",
@@ -1387,7 +1442,7 @@
    }
   ],
   "name": "My Clan",
-  "stars": 80,
+  "stars": 83,
   "tag": "#28LJVQP2P"
  },
  "start": "20261221T110359.000Z",

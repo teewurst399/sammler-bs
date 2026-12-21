@@ -813,6 +813,28 @@
    "p": 60,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#YPRQURVV",
+   "ath": 17,
+   "d": "#PRPGGG0JJ",
+   "dth": 17,
+   "dur": 72,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPRQURVV",
+   "ath": 17,
+   "d": "#22CYP9CVR",
+   "dth": 19,
+   "dur": 97,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1126,7 +1148,7 @@
  },
  "end": "20261222T030257.000Z",
  "opponent": {
-  "destruction": 66.0,
+  "destruction": 70.0,
   "members": [
    {
     "name": "mike",
@@ -1430,7 +1452,7 @@
    }
   ],
   "name": "CLAN HUNTERS",
-  "stars": 99,
+  "stars": 105,
   "tag": "#QJQ9PP2L"
  },
  "start": "20261221T030257.000Z",

@@ -98,6 +98,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LVVP0988C",
+   "ath": 19,
+   "d": "#9YCLYPQ89",
+   "dth": 19,
+   "dur": 152,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPRY9CGL0",
+   "ath": 17,
+   "d": "#9PC889C2R",
+   "dth": 16,
+   "dur": 92,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RVJYY82Q",
+   "ath": 19,
+   "d": "#JLUGQYUY",
+   "dth": 19,
+   "dur": 164,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPRY9CGL0",
+   "ath": 17,
+   "d": "#P2J2GQQPJ",
+   "dth": 15,
+   "dur": 73,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RVJYY82Q",
+   "ath": 19,
+   "d": "#8PP0VJLQQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -351,7 +406,7 @@
  },
  "end": "20261222T212311.000Z",
  "opponent": {
-  "destruction": 12.5,
+  "destruction": 25.0,
   "members": [
    {
     "name": "king",
@@ -595,7 +650,7 @@
    }
   ],
   "name": "Gods and Kings",
-  "stars": 15,
+  "stars": 30,
   "tag": "#9VVY0GCP"
  },
  "start": "20261221T212311.000Z",

@@ -1,5 +1,17 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8PV0200L",
+   "ath": 19,
+   "d": "#82QRUJ88",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -101,7 +113,7 @@
  },
  "end": "20261222T222205.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.5333333,
   "members": [
    {
     "name": "Worst Raid NA",
@@ -195,7 +207,7 @@
    }
   ],
   "name": "ARAM CHAMPIONS",
-  "stars": 0,
+  "stars": 2,
   "tag": "#2GRULQCV0"
  },
  "start": "20261221T222205.000Z",
