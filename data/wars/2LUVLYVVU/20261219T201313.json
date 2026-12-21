@@ -1440,6 +1440,61 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2JCV0UUP8",
+   "ath": 19,
+   "d": "#UQ898R8Q",
+   "dth": 18,
+   "dur": 139,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LCCP9Q0L",
+   "ath": 19,
+   "d": "#GJ8CYCPUC",
+   "dth": 19,
+   "dur": 156,
+   "o": 133,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JCV0UUP8",
+   "ath": 19,
+   "d": "#2U2PQRULP",
+   "dth": 19,
+   "dur": 180,
+   "o": 134,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LU0YG2QJ",
+   "ath": 19,
+   "d": "#YJ0CVCUU0",
+   "dth": 19,
+   "dur": 169,
+   "o": 135,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV0GLYCPJ",
+   "ath": 19,
+   "d": "#YJ0CVCUU0",
+   "dth": 19,
+   "dur": 127,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1723,7 +1778,7 @@
  },
  "end": "20261221T191313.000Z",
  "opponent": {
-  "destruction": 98.46667,
+  "destruction": 98.577774,
   "members": [
    {
     "name": "BioWarrior",
@@ -1997,7 +2052,7 @@
    }
   ],
   "name": "frideu",
-  "stars": 131,
+  "stars": 132,
   "tag": "#JQGVVG2U"
  },
  "start": "20261220T191313.000Z",

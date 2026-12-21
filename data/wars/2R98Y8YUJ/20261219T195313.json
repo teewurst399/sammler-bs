@@ -1374,6 +1374,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#JYCRJC0P",
+   "ath": 19,
+   "d": "#89L8LCV8Y",
+   "dth": 19,
+   "dur": 125,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JYCRJC0P",
+   "ath": 19,
+   "d": "#LQ2CLJVP",
+   "dth": 19,
+   "dur": 21,
+   "o": 127,
+   "p": 13,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29U2PGPV0",
+   "ath": 19,
+   "d": "#LQ2CLJVP",
+   "dth": 19,
+   "dur": 20,
+   "o": 128,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#29U2PGPV0",
+   "ath": 19,
+   "d": "#GYJQLYLU2",
+   "dth": 19,
+   "dur": 8,
+   "o": 129,
+   "p": 3,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1657,7 +1701,7 @@
  },
  "end": "20261221T185313.000Z",
  "opponent": {
-  "destruction": 99.933334,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Mr.White",
@@ -1931,7 +1975,7 @@
    }
   ],
   "name": "Polish Power",
-  "stars": 134,
+  "stars": 135,
   "tag": "#2V8P0Q8"
  },
  "start": "20261220T185313.000Z",

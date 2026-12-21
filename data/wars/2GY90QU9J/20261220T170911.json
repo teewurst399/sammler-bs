@@ -1,0 +1,94 @@
+{
+ "attacks": [
+  {
+   "a": "#CQGPQVVL",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#P2900VULL",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LPJVPJQCL",
+   "ath": 19,
+   "d": "#CQGPQVVL",
+   "dth": 19,
+   "dur": 173,
+   "o": 3,
+   "p": 70,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P2900VULL",
+   "ath": 19,
+   "d": "#LPJVPJQCL",
+   "dth": 19,
+   "dur": 163,
+   "o": 4,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 71.5,
+  "members": [
+   {
+    "name": "HZN N0AH",
+    "pos": 1,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "Höllenzwerg",
+    "pos": 2,
+    "tag": "#LPJVPJQCL",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 3,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261220T172911.000Z",
+ "opponent": {
+  "destruction": 96.5,
+  "members": [
+   {
+    "name": "CB7 Warman",
+    "pos": 1,
+    "tag": "#P2900VULL",
+    "th": 19
+   },
+   {
+    "name": "Aurexis",
+    "pos": 2,
+    "tag": "#CQGPQVVL",
+    "th": 19
+   }
+  ],
+  "name": "TTP Esports",
+  "stars": 4,
+  "tag": "#2GR2GCVCR"
+ },
+ "start": "20261220T171411.000Z",
+ "state": "warEnded",
+ "teamSize": 2,
+ "type": "krieg"
+}

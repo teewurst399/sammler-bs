@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#8Q2VQGPCR",
+   "ath": 18,
+   "d": "#GV2GJLRVG",
+   "dth": 19,
+   "dur": 85,
+   "o": 1,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q2VQGPCR",
+   "ath": 18,
+   "d": "#LCY2C20YR",
+   "dth": 16,
+   "dur": 48,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -41,7 +64,7 @@
  },
  "end": "20261222T143704.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 38.0,
   "members": [
    {
     "name": "Notorious",
@@ -75,7 +98,7 @@
    }
   ],
   "name": "S.W.I.M.M.I.N.G",
-  "stars": 0,
+  "stars": 5,
   "tag": "#VVYQ92J"
  },
  "start": "20261221T143704.000Z",

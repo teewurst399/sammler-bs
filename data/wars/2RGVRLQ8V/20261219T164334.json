@@ -219,11 +219,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P2L20G80C",
+   "ath": 13,
+   "d": "#Q90VV92JU",
+   "dth": 13,
+   "dur": 112,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR88LQG02",
+   "ath": 13,
+   "d": "#9GC0PCYRJ",
+   "dth": 12,
+   "dur": 77,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYL8VUP00",
+   "ath": 13,
+   "d": "#R2GRQLJQP",
+   "dth": 12,
+   "dur": 65,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8VPUQL0P",
+   "ath": 13,
+   "d": "#R0JJ2U8CJ",
+   "dth": 11,
+   "dur": 72,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9VCUJQL0",
+   "ath": 18,
+   "d": "#82VVG9PP2",
+   "dth": 18,
+   "dur": 5,
+   "o": 25,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P2L20G80C",
+   "ath": 13,
+   "d": "#8JV2C9U0J",
+   "dth": 13,
+   "dur": 87,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0YPP8YG",
+   "ath": 16,
+   "d": "#82VVG9PP2",
+   "dth": 18,
+   "dur": 6,
+   "o": 27,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9VCUJQL0",
+   "ath": 18,
+   "d": "#8RRRVVU22",
+   "dth": 15,
+   "dur": 11,
+   "o": 28,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 50.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Alter\"RUSHER\" 1",
@@ -287,7 +375,7 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 15,
+  "stars": 30,
   "tag": "#2RGVRLQ8V"
  },
  "end": "20261221T154334.000Z",

@@ -989,6 +989,83 @@
    "p": 42,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#PU0YVLQYV",
+   "ath": 19,
+   "d": "#2J08LYUL0",
+   "dth": 18,
+   "dur": 168,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU0YVLQYV",
+   "ath": 19,
+   "d": "#9P2QCVJU",
+   "dth": 18,
+   "dur": 165,
+   "o": 92,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY2RJGRGL",
+   "ath": 18,
+   "d": "#9QRV8ULC0",
+   "dth": 18,
+   "dur": 110,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQRG82GRJ",
+   "ath": 19,
+   "d": "#LRRQCR9V2",
+   "dth": 19,
+   "dur": 166,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQRG82GRJ",
+   "ath": 19,
+   "d": "#LVLQPVQ8J",
+   "dth": 19,
+   "dur": 128,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22228VP9P",
+   "ath": 18,
+   "d": "#9P2QCVJU",
+   "dth": 18,
+   "dur": 120,
+   "o": 96,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY2RJGRGL",
+   "ath": 18,
+   "d": "#9P2QCVJU",
+   "dth": 18,
+   "dur": 180,
+   "o": 97,
+   "p": 99,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1242,7 +1319,7 @@
  },
  "end": "20261222T024317.000Z",
  "opponent": {
-  "destruction": 75.0,
+  "destruction": 87.075,
   "members": [
    {
     "name": "MZ LOFI MUSIC",
@@ -1486,7 +1563,7 @@
    }
   ],
   "name": "REQ N GO",
-  "stars": 90,
+  "stars": 104,
   "tag": "#2QGGJLUJ8"
  },
  "start": "20261221T024317.000Z",
