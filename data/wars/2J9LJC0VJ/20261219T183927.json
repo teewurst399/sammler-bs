@@ -197,11 +197,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QQ2LCVG2C",
+   "ath": 16,
+   "d": "#28Q0CLC9P",
+   "dth": 16,
+   "dur": 85,
+   "o": 19,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2922JR0R",
+   "ath": 19,
+   "d": "#JC0P98QP",
+   "dth": 19,
+   "dur": 140,
+   "o": 20,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GVGGVV0JQ",
+   "ath": 16,
+   "d": "#PC9J0R9RQ",
+   "dth": 15,
+   "dur": 81,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8VVR20PR",
+   "ath": 17,
+   "d": "#GLJVL2RQR",
+   "dth": 18,
+   "dur": 109,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVGGVV0JQ",
+   "ath": 16,
+   "d": "#GLLY2P2RP",
+   "dth": 15,
+   "dur": 115,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8VVR20PR",
+   "ath": 17,
+   "d": "#QCP8JR9Q",
+   "dth": 15,
+   "dur": 114,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2922JR0R",
+   "ath": 19,
+   "d": "#RGVGUP8L",
+   "dth": 19,
+   "dur": 133,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 8.0,
+  "destruction": 26.4,
   "members": [
    {
     "name": "beastraider",
@@ -355,12 +432,12 @@
    }
   ],
   "name": "Golden Vanguard",
-  "stars": 6,
+  "stars": 18,
   "tag": "#2J9LJC0VJ"
  },
  "end": "20261221T173927.000Z",
  "opponent": {
-  "destruction": 60.0,
+  "destruction": 68.0,
   "members": [
    {
     "name": "Bon Bon 15",
@@ -514,7 +591,7 @@
    }
   ],
   "name": "CENTRALIZED",
-  "stars": 45,
+  "stars": 51,
   "tag": "#Y9JCRJG9"
  },
  "start": "20261220T173927.000Z",

@@ -219,6 +219,50 @@
    "p": 60,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#P09QCVP2",
+   "ath": 19,
+   "d": "#82CCQ8PRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P0VU009G",
+   "ath": 18,
+   "d": "#Q92RVGLG9",
+   "dth": 18,
+   "dur": 103,
+   "o": 22,
+   "p": 88,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L9VRLU08",
+   "ath": 19,
+   "d": "#PR98J999R",
+   "dth": 19,
+   "dur": 121,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L9VRLU08",
+   "ath": 19,
+   "d": "#29L8UL2CQ",
+   "dth": 19,
+   "dur": 135,
+   "o": 24,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -322,7 +366,7 @@
  },
  "end": "20261221T154318.000Z",
  "opponent": {
-  "destruction": 25.933332,
+  "destruction": 38.8,
   "members": [
    {
     "name": "sandip",
@@ -416,7 +460,7 @@
    }
   ],
   "name": "ATMA GROUP",
-  "stars": 8,
+  "stars": 13,
   "tag": "#G20YPUJ0"
  },
  "start": "20261220T154318.000Z",
