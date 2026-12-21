@@ -1319,6 +1319,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20LCQQ9LY",
+   "ath": 19,
+   "d": "#20CQ9YGY",
+   "dth": 19,
+   "dur": 24,
+   "o": 121,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#20LCQQ9LY",
+   "ath": 19,
+   "d": "#2QU8G0Q9",
+   "dth": 19,
+   "dur": 12,
+   "o": 122,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L8JGU88J",
+   "ath": 19,
+   "d": "#G0V9PL2P",
+   "dth": 19,
+   "dur": 115,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89RPYQ9Q",
+   "ath": 19,
+   "d": "#2JURVPRC",
+   "dth": 19,
+   "dur": 84,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89RPYQ9Q",
+   "ath": 19,
+   "d": "#2G0UQRGJQ",
+   "dth": 19,
+   "dur": 101,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1602,7 +1657,7 @@
  },
  "end": "20261221T185313.000Z",
  "opponent": {
-  "destruction": 99.37778,
+  "destruction": 99.933334,
   "members": [
    {
     "name": "Mr.White",
@@ -1876,7 +1931,7 @@
    }
   ],
   "name": "Polish Power",
-  "stars": 131,
+  "stars": 134,
   "tag": "#2V8P0Q8"
  },
  "start": "20261220T185313.000Z",

@@ -164,6 +164,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R0J0U28UL",
+   "ath": 15,
+   "d": "#QJQ9LJUPP",
+   "dth": 13,
+   "dur": 133,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0J0U28UL",
+   "ath": 15,
+   "d": "#LJPPQUCYL",
+   "dth": 15,
+   "dur": 151,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -267,7 +289,7 @@
  },
  "end": "20261222T071933.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "bigboy5",
@@ -361,7 +383,7 @@
    }
   ],
   "name": "BIGBOY CLAN",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2LVPLYQ9Q"
  },
  "start": "20261221T071933.000Z",

@@ -692,6 +692,116 @@
    "p": 97,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#29LPGU0CU",
+   "ath": 18,
+   "d": "#8GRVL8VU9",
+   "dth": 18,
+   "dur": 157,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8RP0RV0C",
+   "ath": 18,
+   "d": "#L2QUCJL2V",
+   "dth": 18,
+   "dur": 147,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90QU9GJQP",
+   "ath": 19,
+   "d": "#88GJJQL0",
+   "dth": 19,
+   "dur": 180,
+   "o": 66,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#29LPGU0CU",
+   "ath": 18,
+   "d": "#YGYY2LU80",
+   "dth": 18,
+   "dur": 178,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90QU9GJQP",
+   "ath": 19,
+   "d": "#LCG8UUQC",
+   "dth": 19,
+   "dur": 154,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22RP2C9GU",
+   "ath": 19,
+   "d": "#88GJJQL0",
+   "dth": 19,
+   "dur": 115,
+   "o": 69,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22808VL2",
+   "ath": 19,
+   "d": "#C8QU99UJ",
+   "dth": 19,
+   "dur": 60,
+   "o": 70,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JG2P2G80",
+   "ath": 18,
+   "d": "#88GJJQL0",
+   "dth": 19,
+   "dur": 148,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22RP2C9GU",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 25,
+   "o": 72,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#22808VL2",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 26,
+   "o": 73,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -885,7 +995,7 @@
  },
  "end": "20261221T190250.000Z",
  "opponent": {
-  "destruction": 99.63333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Ecko'1897",
@@ -1069,7 +1179,7 @@
    }
   ],
   "name": "nginden joss",
-  "stars": 85,
+  "stars": 90,
   "tag": "#QVU9JJC"
  },
  "start": "20261220T190250.000Z",

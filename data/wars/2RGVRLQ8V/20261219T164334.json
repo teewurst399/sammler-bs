@@ -164,11 +164,66 @@
    "p": 54,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#82VVG9PP2",
+   "dth": 18,
+   "dur": 145,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0YPP8YG",
+   "ath": 16,
+   "d": "#8RRRVVU22",
+   "dth": 15,
+   "dur": 113,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYL8VUP00",
+   "ath": 13,
+   "d": "#YY028UQRJ",
+   "dth": 13,
+   "dur": 95,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8VPUQL0P",
+   "ath": 13,
+   "d": "#GGYLJJ0VQ",
+   "dth": 13,
+   "dur": 104,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#2GVVUJPGY",
+   "dth": 14,
+   "dur": 36,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 50.0,
   "members": [
    {
     "name": "Alter\"RUSHER\" 1",
@@ -232,7 +287,7 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 0,
+  "stars": 15,
   "tag": "#2RGVRLQ8V"
  },
  "end": "20261221T154334.000Z",
