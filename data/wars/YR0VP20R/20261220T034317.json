@@ -714,11 +714,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LUPGQYG28",
+   "ath": 18,
+   "d": "#PL889Q9R0",
+   "dth": 19,
+   "dur": 170,
+   "o": 66,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRC2G8P0Q",
+   "ath": 17,
+   "d": "#PY0LVJUPU",
+   "dth": 16,
+   "dur": 97,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRC2G8P0Q",
+   "ath": 17,
+   "d": "#Y99V82QQV",
+   "dth": 16,
+   "dur": 97,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.225,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Alfred",
@@ -962,7 +995,7 @@
    }
   ],
   "name": "GOLDEN MYANMAR",
-  "stars": 118,
+  "stars": 120,
   "tag": "#YR0VP20R"
  },
  "end": "20261222T024317.000Z",

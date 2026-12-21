@@ -824,6 +824,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PR20JLYJR",
+   "ath": 19,
+   "d": "#929CJ0C9V",
+   "dth": 19,
+   "dur": 12,
+   "o": 76,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PR20JLYJR",
+   "ath": 19,
+   "d": "#QPLGPPJVL",
+   "dth": 19,
+   "dur": 33,
+   "o": 77,
+   "p": 38,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QQ999VGGJ",
+   "ath": 19,
+   "d": "#LPR82UPPR",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1047,7 +1080,7 @@
  },
  "end": "20261221T160701.000Z",
  "opponent": {
-  "destruction": 77.314285,
+  "destruction": 79.85714,
   "members": [
    {
     "name": "有名氏",
@@ -1261,7 +1294,7 @@
    }
   ],
   "name": "晚风",
-  "stars": 77,
+  "stars": 79,
   "tag": "#9980J99"
  },
  "start": "20261220T160701.000Z",
