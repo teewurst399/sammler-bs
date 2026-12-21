@@ -1,8 +1,42 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#9VYVPYP0R",
+   "ath": 19,
+   "d": "#Q09VQ8UJ",
+   "dth": 19,
+   "dur": 158,
+   "o": 1,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJUUPPVVQ",
+   "ath": 18,
+   "d": "#20GQ89L0Q",
+   "dth": 19,
+   "dur": 127,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q09VQ8UJ",
+   "ath": 19,
+   "d": "#9VYVPYP0R",
+   "dth": 19,
+   "dur": 122,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.3,
   "members": [
    {
     "name": "crazy clasher",
@@ -66,12 +100,12 @@
    }
   ],
   "name": "Pappenheimer",
-  "stars": 0,
+  "stars": 5,
   "tag": "#PQQ9RJU"
  },
  "end": "20261222T112118.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "hatake kakashi",
@@ -135,7 +169,7 @@
    }
   ],
   "name": "Predator Skw",
-  "stars": 0,
+  "stars": 3,
   "tag": "#9UJC8898"
  },
  "start": "20261221T112118.000Z",

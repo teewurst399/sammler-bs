@@ -153,11 +153,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8JCVGC2L",
+   "ath": 19,
+   "d": "#QVCPPQ0L2",
+   "dth": 19,
+   "dur": 119,
+   "o": 15,
+   "p": 80,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VPQCPLRG",
+   "ath": 19,
+   "d": "#QVCPPQ0L2",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LURCJYCR",
+   "ath": 19,
+   "d": "#QVCPPQ0L2",
+   "dth": 19,
+   "dur": 180,
+   "o": 17,
+   "p": 96,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VPQCPLRG",
+   "ath": 19,
+   "d": "#Y2C880Y8Q",
+   "dth": 19,
+   "dur": 142,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LURCJYCR",
+   "ath": 19,
+   "d": "#990V0UVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPL9P8C08",
+   "ath": 18,
+   "d": "#990V0UVJ",
+   "dth": 19,
+   "dur": 144,
+   "o": 20,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPL9P8C08",
+   "ath": 18,
+   "d": "#QVCPPQ0L2",
+   "dth": 19,
+   "dur": 169,
+   "o": 21,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPVCYYYU9",
+   "ath": 18,
+   "d": "#990V0UVJ",
+   "dth": 19,
+   "dur": 173,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V8GLJUP",
+   "ath": 19,
+   "d": "#20CC9Y8JC",
+   "dth": 19,
+   "dur": 97,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPVCYYYU9",
+   "ath": 18,
+   "d": "#QVCPPQ0L2",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 16.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Jason",
@@ -311,12 +421,12 @@
    }
   ],
   "name": "Sus Spaghetti",
-  "stars": 12,
+  "stars": 15,
   "tag": "#2GG299RP2"
  },
  "end": "20261222T101401.000Z",
  "opponent": {
-  "destruction": 27.68,
+  "destruction": 35.92,
   "members": [
    {
     "name": "༄༂༺♥VIỆT༒NAM♥༻༂",
@@ -470,7 +580,7 @@
    }
   ],
   "name": "Rồng Đại Việt",
-  "stars": 19,
+  "stars": 26,
   "tag": "#LJ208YGG"
  },
  "start": "20261221T101401.000Z",
