@@ -351,11 +351,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GRQUPCUC",
+   "ath": 19,
+   "d": "#P0CLCQPRP",
+   "dth": 16,
+   "dur": 108,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LPR20U2G",
+   "ath": 17,
+   "d": "#GRQUPCUC",
+   "dth": 19,
+   "dur": 180,
+   "o": 34,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9LPR20U2G",
+   "ath": 17,
+   "d": "#22VJLCU92",
+   "dth": 18,
+   "dur": 180,
+   "o": 35,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GRQUPCUC",
+   "ath": 19,
+   "d": "#8Q9U220U0",
+   "dth": 14,
+   "dur": 73,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPP0PPPP",
+   "ath": 10,
+   "d": "#GJVYYJ08L",
+   "dth": 10,
+   "dur": 97,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RPP0PPPP",
+   "ath": 10,
+   "d": "#R2PLJRJUG",
+   "dth": 10,
+   "dur": 101,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 6.6666665,
+  "destruction": 18.5,
   "members": [
    {
     "name": "Florian#2",
@@ -539,12 +605,12 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 6,
+  "stars": 16,
   "tag": "#PLYCV080"
  },
  "end": "20261221T202311.000Z",
  "opponent": {
-  "destruction": 96.03333,
+  "destruction": 96.666664,
   "members": [
    {
     "name": "<GRO.Parazit>™",
@@ -728,7 +794,7 @@
    }
   ],
   "name": "ГРОДНО 17",
-  "stars": 85,
+  "stars": 87,
   "tag": "#GPGQRUPQ"
  },
  "start": "20261220T202311.000Z",

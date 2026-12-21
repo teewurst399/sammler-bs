@@ -912,6 +912,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P2UGGUU9L",
+   "ath": 19,
+   "d": "#2RP2JG98C",
+   "dth": 19,
+   "dur": 122,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C880LLQ8",
+   "ath": 19,
+   "d": "#92PR0RYG8",
+   "dth": 19,
+   "dur": 133,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2UGGUU9L",
+   "ath": 19,
+   "d": "#20CQ9YGY",
+   "dth": 19,
+   "dur": 144,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C880LLQ8",
+   "ath": 19,
+   "d": "#89JRPJGC2",
+   "dth": 19,
+   "dur": 180,
+   "o": 87,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR29UC9Y",
+   "ath": 19,
+   "d": "#28PL0QLYL",
+   "dth": 19,
+   "dur": 178,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR29UC9Y",
+   "ath": 19,
+   "d": "#PPLYUJLR",
+   "dth": 19,
+   "dur": 155,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PRGP8VU",
+   "ath": 19,
+   "d": "#2RP2JG98C",
+   "dth": 19,
+   "dur": 139,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PRGP8VU",
+   "ath": 19,
+   "d": "#20CQ9YGY",
+   "dth": 19,
+   "dur": 127,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GG9LLLQQ",
+   "ath": 19,
+   "d": "#CC222QVG",
+   "dth": 19,
+   "dur": 103,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GG9LLLQQ",
+   "ath": 19,
+   "d": "#PQQY80RLC",
+   "dth": 19,
+   "dur": 130,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1195,7 +1305,7 @@
  },
  "end": "20261221T185313.000Z",
  "opponent": {
-  "destruction": 62.88889,
+  "destruction": 72.04444,
   "members": [
    {
     "name": "Mr.White",
@@ -1469,7 +1579,7 @@
    }
   ],
   "name": "Polish Power",
-  "stars": 80,
+  "stars": 93,
   "tag": "#2V8P0Q8"
  },
  "start": "20261220T185313.000Z",
