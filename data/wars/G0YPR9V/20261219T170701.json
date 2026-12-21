@@ -626,11 +626,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#R88080808",
+   "ath": 16,
+   "d": "#YRGJLV9VC",
+   "dth": 16,
+   "dur": 162,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R88080808",
+   "ath": 16,
+   "d": "#LRCPR09Q9",
+   "dth": 17,
+   "dur": 172,
+   "o": 59,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLC8UP29C",
+   "ath": 19,
+   "d": "#R2GVPL9GG",
+   "dth": 19,
+   "dur": 141,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 76.48572,
+  "destruction": 79.34286,
   "members": [
    {
     "name": "MoKawa",
@@ -844,12 +877,12 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 80,
+  "stars": 83,
   "tag": "#G0YPR9V"
  },
  "end": "20261221T160701.000Z",
  "opponent": {
-  "destruction": 65.171425,
+  "destruction": 68.171425,
   "members": [
    {
     "name": "有名氏",
@@ -1063,7 +1096,7 @@
    }
   ],
   "name": "晚风",
-  "stars": 63,
+  "stars": 66,
   "tag": "#9980J99"
  },
  "start": "20261220T160701.000Z",

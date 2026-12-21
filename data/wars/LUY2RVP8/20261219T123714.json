@@ -1154,6 +1154,39 @@
    "p": 64,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#9GGLJGPGU",
+   "ath": 19,
+   "d": "#882U0L088",
+   "dth": 19,
+   "dur": 18,
+   "o": 106,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QPULQUCLU",
+   "ath": 19,
+   "d": "#QRL0YV0LR",
+   "dth": 19,
+   "dur": 180,
+   "o": 107,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GGLJGPGU",
+   "ath": 19,
+   "d": "#8UUJ2YGCC",
+   "dth": 19,
+   "dur": 60,
+   "o": 108,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1407,7 +1440,7 @@
  },
  "end": "20261221T113714.000Z",
  "opponent": {
-  "destruction": 73.225,
+  "destruction": 74.45,
   "members": [
    {
     "name": "DEDE",
