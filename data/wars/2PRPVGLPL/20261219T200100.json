@@ -1055,6 +1055,61 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#80J20RYG",
+   "ath": 19,
+   "d": "#2ULRL8V2R",
+   "dth": 19,
+   "dur": 137,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80J20RYG",
+   "ath": 19,
+   "d": "#8U0PQY29",
+   "dth": 19,
+   "dur": 174,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR8R029J",
+   "ath": 19,
+   "d": "#9VLG2QV9Y",
+   "dth": 19,
+   "dur": 125,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0C0GU980",
+   "ath": 19,
+   "d": "#YVCCVUUVC",
+   "dth": 19,
+   "dur": 117,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YR8R029J",
+   "ath": 19,
+   "d": "#CVQY0LQJ",
+   "dth": 18,
+   "dur": 125,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1248,7 +1303,7 @@
  },
  "end": "20261221T190100.000Z",
  "opponent": {
-  "destruction": 98.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Sezer",
@@ -1432,7 +1487,7 @@
    }
   ],
   "name": "KARA SANCAK",
-  "stars": 86,
+  "stars": 90,
   "tag": "#2RU29PGR0"
  },
  "start": "20261220T190100.000Z",

@@ -1528,6 +1528,149 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PGG8CRPC",
+   "ath": 19,
+   "d": "#QYPQQJYPC",
+   "dth": 18,
+   "dur": 110,
+   "o": 140,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGG8CRPC",
+   "ath": 19,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 79,
+   "o": 141,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CYV2PR2V",
+   "ath": 17,
+   "d": "#Q99VQC0LP",
+   "dth": 18,
+   "dur": 115,
+   "o": 142,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90RY8UC",
+   "ath": 19,
+   "d": "#G09UP2GVP",
+   "dth": 19,
+   "dur": 170,
+   "o": 143,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90RY8UC",
+   "ath": 19,
+   "d": "#Q99VQC0LP",
+   "dth": 18,
+   "dur": 159,
+   "o": 144,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJJPJVQV",
+   "ath": 18,
+   "d": "#QYPQQJYPC",
+   "dth": 18,
+   "dur": 142,
+   "o": 145,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJJPJVQV",
+   "ath": 18,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 140,
+   "o": 146,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VYP2CJL2",
+   "ath": 18,
+   "d": "#QCYL2UQ2C",
+   "dth": 19,
+   "dur": 11,
+   "o": 147,
+   "p": 6,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#28G9PVYPY",
+   "ath": 19,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 18,
+   "o": 148,
+   "p": 57,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#28G9PVYPY",
+   "ath": 19,
+   "d": "#LR0RLGUR0",
+   "dth": 19,
+   "dur": 23,
+   "o": 149,
+   "p": 55,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#VYP2CJL2",
+   "ath": 18,
+   "d": "#LCCGGYCL2",
+   "dth": 19,
+   "dur": 7,
+   "o": 150,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8VY8YR",
+   "ath": 19,
+   "d": "#LQ9LR89QG",
+   "dth": 19,
+   "dur": 18,
+   "o": 151,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR8VY8YR",
+   "ath": 19,
+   "d": "#LR0RLGUR0",
+   "dth": 19,
+   "dur": 17,
+   "o": 152,
+   "p": 51,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1841,7 +1984,7 @@
  },
  "end": "20261221T175426.000Z",
  "opponent": {
-  "destruction": 97.86,
+  "destruction": 100.0,
   "members": [
    {
     "name": "yash10",
@@ -2145,7 +2288,7 @@
    }
   ],
   "name": "GUJARAT FORCE",
-  "stars": 145,
+  "stars": 150,
   "tag": "#R0PGJPR"
  },
  "start": "20261220T175426.000Z",

@@ -109,6 +109,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G0QQU2QJY",
+   "ath": 15,
+   "d": "#G98PCRC9U",
+   "dth": 17,
+   "dur": 80,
+   "o": 11,
+   "p": 42,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRQQ800V2",
+   "ath": 15,
+   "d": "#G98PCRC9U",
+   "dth": 17,
+   "dur": 104,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRQQ800V2",
+   "ath": 15,
+   "d": "#Q2LL0CRYR",
+   "dth": 18,
+   "dur": 121,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -182,7 +215,7 @@
  },
  "end": "20261222T112118.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 40.0,
   "members": [
    {
     "name": "hatake kakashi",
@@ -246,7 +279,7 @@
    }
   ],
   "name": "Predator Skw",
-  "stars": 6,
+  "stars": 12,
   "tag": "#9UJC8898"
  },
  "start": "20261221T112118.000Z",

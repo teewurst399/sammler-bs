@@ -1,0 +1,174 @@
+{
+ "attacks": [
+  {
+   "a": "#G90C980J0",
+   "ath": 14,
+   "d": "#QYLLVV0CJ",
+   "dth": 15,
+   "dur": 87,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G90C980J0",
+   "ath": 14,
+   "d": "#GLU8YUUQ2",
+   "dth": 18,
+   "dur": 101,
+   "o": 2,
+   "p": 67,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9C09C2UGY",
+   "ath": 19,
+   "d": "#G90C980J0",
+   "dth": 14,
+   "dur": 98,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJRRU9YP",
+   "ath": 19,
+   "d": "#YGYLCU2R2",
+   "dth": 19,
+   "dur": 132,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9C09C2UGY",
+   "ath": 19,
+   "d": "#2CRC8GVL",
+   "dth": 18,
+   "dur": 90,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJRRU9YP",
+   "ath": 19,
+   "d": "#8J9UVCRLR",
+   "dth": 19,
+   "dur": 81,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CRC8GVL",
+   "ath": 18,
+   "d": "#9C09C2UGY",
+   "dth": 19,
+   "dur": 74,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CRC8GVL",
+   "ath": 18,
+   "d": "#GLU8YUUQ2",
+   "dth": 18,
+   "dur": 82,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "ExoOne",
+    "pos": 3,
+    "tag": "#2CRC8GVL",
+    "th": 18
+   },
+   {
+    "name": "BOT",
+    "pos": 1,
+    "tag": "#9UJRRU9YP",
+    "th": 19
+   },
+   {
+    "name": "toni72",
+    "pos": 2,
+    "tag": "#22RC9PURC",
+    "th": 19
+   },
+   {
+    "name": "Brain Bug",
+    "pos": 4,
+    "tag": "#L8VRQGC2",
+    "th": 19
+   },
+   {
+    "name": "JstErkan",
+    "pos": 5,
+    "tag": "#G90C980J0",
+    "th": 14
+   }
+  ],
+  "name": "Sanofi Aventis",
+  "stars": 15,
+  "tag": "#2CYU9QQLP"
+ },
+ "end": "20261222T155644.000Z",
+ "opponent": {
+  "destruction": 40.0,
+  "members": [
+   {
+    "name": "Alauddin",
+    "pos": 5,
+    "tag": "#QYLLVV0CJ",
+    "th": 15
+   },
+   {
+    "name": "jubayer",
+    "pos": 1,
+    "tag": "#YGYLCU2R2",
+    "th": 19
+   },
+   {
+    "name": "DOGAN ALP",
+    "pos": 4,
+    "tag": "#9C09C2UGY",
+    "th": 19
+   },
+   {
+    "name": "MDRAFIQULISLAM",
+    "pos": 2,
+    "tag": "#8J9UVCRLR",
+    "th": 19
+   },
+   {
+    "name": "Abdullah Al Mam",
+    "pos": 3,
+    "tag": "#GLU8YUUQ2",
+    "th": 18
+   }
+  ],
+  "name": "FRIENDS COC",
+  "stars": 6,
+  "tag": "#2QVJ0P9QU"
+ },
+ "start": "20261221T155644.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
