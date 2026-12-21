@@ -428,6 +428,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#99C0RV2LL",
+   "ath": 18,
+   "d": "#9L8UGU2L8",
+   "dth": 16,
+   "dur": 110,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99C0RV2LL",
+   "ath": 18,
+   "d": "#R29JR2LLQ",
+   "dth": 15,
+   "dur": 94,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0VRVYUQQ",
+   "ath": 14,
+   "d": "#GQJ9CL0Q8",
+   "dth": 14,
+   "dur": 117,
+   "o": 42,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -531,7 +564,7 @@
  },
  "end": "20261222T053432.000Z",
  "opponent": {
-  "destruction": 95.46667,
+  "destruction": 99.2,
   "members": [
    {
     "name": "boos",
@@ -625,7 +658,7 @@
    }
   ],
   "name": "TereBhaiKaClan",
-  "stars": 42,
+  "stars": 44,
   "tag": "#2J9YLLGLP"
  },
  "start": "20261221T053432.000Z",

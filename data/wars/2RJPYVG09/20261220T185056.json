@@ -109,11 +109,110 @@
    "p": 34,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Q9CQCR99Q",
+   "ath": 18,
+   "d": "#80U9RCJJ0",
+   "dth": 18,
+   "dur": 108,
+   "o": 11,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GLYVJGQUR",
+   "ath": 19,
+   "d": "#GJQ8PP9YY",
+   "dth": 18,
+   "dur": 133,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYJ8QG2QG",
+   "ath": 18,
+   "d": "#80U9RCJJ0",
+   "dth": 18,
+   "dur": 153,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJQ8PP9YY",
+   "ath": 18,
+   "d": "#GLYVJGQUR",
+   "dth": 19,
+   "dur": 154,
+   "o": 14,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJQ8PP9YY",
+   "ath": 18,
+   "d": "#GYJ8QG2QG",
+   "dth": 18,
+   "dur": 124,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CG80CY8U",
+   "ath": 19,
+   "d": "#Q9CQCR99Q",
+   "dth": 18,
+   "dur": 92,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PVQJUQ2Y",
+   "ath": 17,
+   "d": "#LP099GJ89",
+   "dth": 17,
+   "dur": 112,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CG80CY8U",
+   "ath": 19,
+   "d": "#2PVQJUQ2Y",
+   "dth": 17,
+   "dur": 128,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR9P9VJR",
+   "ath": 16,
+   "d": "#YQPRJJP02",
+   "dth": 17,
+   "dur": 117,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.6,
+  "destruction": 57.266666,
   "members": [
    {
     "name": "SETG",
@@ -207,12 +306,12 @@
    }
   ],
   "name": "Nova Empire",
-  "stars": 13,
+  "stars": 25,
   "tag": "#2RJPYVG09"
  },
  "end": "20261222T175056.000Z",
  "opponent": {
-  "destruction": 24.333334,
+  "destruction": 49.2,
   "members": [
    {
     "name": "Şamil",
@@ -306,7 +405,7 @@
    }
   ],
   "name": "ODLAR YURDU",
-  "stars": 10,
+  "stars": 21,
   "tag": "#2R99LQY9V"
  },
  "start": "20261221T175056.000Z",

@@ -505,6 +505,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#C88P02G8",
+   "ath": 16,
+   "d": "#G8UUJL9JY",
+   "dth": 16,
+   "dur": 130,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8088QYCG2",
+   "ath": 19,
+   "d": "#9V8QPP9R",
+   "dth": 19,
+   "dur": 113,
+   "o": 48,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#90CG9QG2L",
+   "ath": 17,
+   "d": "#G0G99P2CL",
+   "dth": 16,
+   "dur": 180,
+   "o": 49,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#90CG9QG2L",
+   "ath": 17,
+   "d": "#LYUJY9RQP",
+   "dth": 16,
+   "dur": 140,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9V8QPP9R",
+   "ath": 19,
+   "d": "#892L2UC0L",
+   "dth": 18,
+   "dur": 150,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -638,7 +693,7 @@
  },
  "end": "20261221T203147.000Z",
  "opponent": {
-  "destruction": 62.0,
+  "destruction": 70.2,
   "members": [
    {
     "name": "dirsy",
@@ -762,7 +817,7 @@
    }
   ],
   "name": "ULAR 04",
-  "stars": 30,
+  "stars": 35,
   "tag": "#2GU0VY8QG"
  },
  "start": "20261220T203147.000Z",
