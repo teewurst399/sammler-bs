@@ -1,5 +1,28 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GJCPU9CCC",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYQ8G8YLG",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 1,
  "clan": {
   "destruction": 0.0,
@@ -41,7 +64,7 @@
  },
  "end": "20261221T200547.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 26.2,
   "members": [
    {
     "name": "™RE⚡NΛMΛN",
@@ -75,7 +98,7 @@
    }
   ],
   "name": "™️RE⚡DD Esport",
-  "stars": 0,
+  "stars": 4,
   "tag": "#2RJJY9R9L"
  },
  "start": "20261221T160547.000Z",

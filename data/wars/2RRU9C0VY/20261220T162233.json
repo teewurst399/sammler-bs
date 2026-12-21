@@ -87,11 +87,55 @@
    "p": 72,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#J898L8P2",
+   "ath": 19,
+   "d": "#LGQQP0R99",
+   "dth": 19,
+   "dur": 174,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8G0VQJR8",
+   "ath": 15,
+   "d": "#QQR9LGGVP",
+   "dth": 15,
+   "dur": 138,
+   "o": 10,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8G0VQJR8",
+   "ath": 15,
+   "d": "#G8LL08CUV",
+   "dth": 16,
+   "dur": 140,
+   "o": 11,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J898L8P2",
+   "ath": 19,
+   "d": "#GU8U02U8Q",
+   "dth": 19,
+   "dur": 166,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 15.0,
+  "destruction": 19.48,
   "members": [
    {
     "name": "NISH",
@@ -245,12 +289,12 @@
    }
   ],
   "name": "SRI LANKA",
-  "stars": 10,
+  "stars": 14,
   "tag": "#2RRU9C0VY"
  },
  "end": "20261222T152233.000Z",
  "opponent": {
-  "destruction": 13.76,
+  "destruction": 17.88,
   "members": [
    {
     "name": "FAYAS KILLER",
@@ -404,7 +448,7 @@
    }
   ],
   "name": "SHadow HuNteR's",
-  "stars": 7,
+  "stars": 10,
   "tag": "#2JPV8U00P"
  },
  "start": "20261221T152233.000Z",
