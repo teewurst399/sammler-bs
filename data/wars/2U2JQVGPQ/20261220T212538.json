@@ -21,11 +21,209 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#VL298C80",
+   "ath": 19,
+   "d": "#22QJJ28QY",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VUYQRPQR",
+   "ath": 19,
+   "d": "#VPPQJULG",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL298C80",
+   "ath": 19,
+   "d": "#Y889PRQ8Q",
+   "dth": 19,
+   "dur": 127,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPR098P8",
+   "ath": 19,
+   "d": "#GPJQ8U9R",
+   "dth": 19,
+   "dur": 146,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0R0GCY",
+   "ath": 19,
+   "d": "#2UCJ82LPY",
+   "dth": 19,
+   "dur": 152,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90Q8Q8JYG",
+   "ath": 19,
+   "d": "#8LL2QPVGU",
+   "dth": 19,
+   "dur": 125,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPR098P8",
+   "ath": 19,
+   "d": "#GQCVLPGYP",
+   "dth": 19,
+   "dur": 120,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0R0GCY",
+   "ath": 19,
+   "d": "#R9PCUY89",
+   "dth": 19,
+   "dur": 125,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90Q8Q8JYG",
+   "ath": 19,
+   "d": "#VL298C80",
+   "dth": 19,
+   "dur": 147,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C8P9PL9P",
+   "ath": 19,
+   "d": "#UJYJJPJC",
+   "dth": 19,
+   "dur": 144,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C8P9PL9P",
+   "ath": 19,
+   "d": "#VPPQJULG",
+   "dth": 19,
+   "dur": 178,
+   "o": 13,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY8V29UJ0",
+   "ath": 19,
+   "d": "#VPPQJULG",
+   "dth": 19,
+   "dur": 150,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY8V29UJ0",
+   "ath": 19,
+   "d": "#PJ90YU9YP",
+   "dth": 19,
+   "dur": 95,
+   "o": 15,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QVY08C",
+   "ath": 19,
+   "d": "#PJ90YU9YP",
+   "dth": 19,
+   "dur": 112,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJG99Q928",
+   "ath": 19,
+   "d": "#8Q9V2LRL2",
+   "dth": 19,
+   "dur": 121,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QVY08C",
+   "ath": 19,
+   "d": "#9CJ922R28",
+   "dth": 19,
+   "dur": 147,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UY8P0PVP",
+   "ath": 19,
+   "d": "#288GCVPCQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J2U90YGP",
+   "ath": 19,
+   "d": "#QPQ8RRPJJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 4.4444447,
   "members": [
    {
     "name": "Destructo",
@@ -299,12 +497,12 @@
    }
   ],
   "name": "Real Talk",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2U2JQVGPQ"
  },
  "end": "20261222T202538.000Z",
  "opponent": {
-  "destruction": 4.4444447,
+  "destruction": 33.0,
   "members": [
    {
     "name": "•ᴛʜᴇ ꜱᴛʀᴀɴɢᴇʀ•",
@@ -578,7 +776,7 @@
    }
   ],
   "name": "Dark.Masters",
-  "stars": 6,
+  "stars": 43,
   "tag": "#P9V9VUR"
  },
  "start": "20261221T202538.000Z",

@@ -890,6 +890,105 @@
    "p": 89,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#2VLP08Y",
+   "ath": 19,
+   "d": "#8YQ29GYQ2",
+   "dth": 19,
+   "dur": 180,
+   "o": 82,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y20CJVGQ",
+   "ath": 18,
+   "d": "#CUQLC2G0",
+   "dth": 17,
+   "dur": 134,
+   "o": 83,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LL9809GQ",
+   "ath": 19,
+   "d": "#9QQ2Y99PY",
+   "dth": 18,
+   "dur": 131,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUVQPRG2V",
+   "ath": 19,
+   "d": "#G9QGQG0JL",
+   "dth": 19,
+   "dur": 167,
+   "o": 85,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YQ29GYQ2",
+   "ath": 19,
+   "d": "#2YCL9J09U",
+   "dth": 19,
+   "dur": 150,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8QYY0L0L",
+   "ath": 19,
+   "d": "#2GYVLRUQ9",
+   "dth": 19,
+   "dur": 147,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUVQPRG2V",
+   "ath": 19,
+   "d": "#9RJPCQ20R",
+   "dth": 19,
+   "dur": 146,
+   "o": 88,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YQ29GYQ2",
+   "ath": 19,
+   "d": "#G9QGQG0JL",
+   "dth": 19,
+   "dur": 158,
+   "o": 89,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8QYY0L0L",
+   "ath": 19,
+   "d": "#G9QGQG0JL",
+   "dth": 19,
+   "dur": 125,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1083,7 +1182,7 @@
  },
  "end": "20261221T220011.000Z",
  "opponent": {
-  "destruction": 81.833336,
+  "destruction": 93.0,
   "members": [
    {
     "name": "Puniche",
@@ -1267,7 +1366,7 @@
    }
   ],
   "name": "FRIENDS OF WAR",
-  "stars": 70,
+  "stars": 81,
   "tag": "#2P0LCCPL8"
  },
  "start": "20261220T220011.000Z",

@@ -230,6 +230,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GR922C8QL",
+   "ath": 16,
+   "d": "#QQY8VCQVR",
+   "dth": 16,
+   "dur": 153,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR922C8QL",
+   "ath": 16,
+   "d": "#YR9P9VJR",
+   "dth": 16,
+   "dur": 166,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -333,7 +355,7 @@
  },
  "end": "20261222T175056.000Z",
  "opponent": {
-  "destruction": 49.2,
+  "destruction": 62.533333,
   "members": [
    {
     "name": "Şamil",
@@ -427,7 +449,7 @@
    }
   ],
   "name": "ODLAR YURDU",
-  "stars": 21,
+  "stars": 27,
   "tag": "#2R99LQY9V"
  },
  "start": "20261221T175056.000Z",

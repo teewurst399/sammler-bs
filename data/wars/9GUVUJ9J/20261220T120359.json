@@ -813,6 +813,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G9Q2YGQVG",
+   "ath": 18,
+   "d": "#YVLLURYC",
+   "dth": 18,
+   "dur": 125,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9Q2YGQVG",
+   "ath": 18,
+   "d": "#LYVYGCJ8V",
+   "dth": 18,
+   "dur": 180,
+   "o": 76,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1066,7 +1088,7 @@
  },
  "end": "20261222T110359.000Z",
  "opponent": {
-  "destruction": 64.025,
+  "destruction": 68.95,
   "members": [
    {
     "name": "sape name",
@@ -1310,7 +1332,7 @@
    }
   ],
   "name": "My Clan",
-  "stars": 65,
+  "stars": 70,
   "tag": "#28LJVQP2P"
  },
  "start": "20261221T110359.000Z",
