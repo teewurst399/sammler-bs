@@ -1099,6 +1099,127 @@
    "p": 99,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YR9P8VP0P",
+   "ath": 19,
+   "d": "#Y8UUY2QY",
+   "dth": 19,
+   "dur": 148,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VY8CL2VV",
+   "ath": 19,
+   "d": "#9C8GU8R0",
+   "dth": 19,
+   "dur": 125,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RJRV20CC",
+   "ath": 19,
+   "d": "#20CQ9YGY",
+   "dth": 19,
+   "dur": 60,
+   "o": 103,
+   "p": 50,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VY8CL2VV",
+   "ath": 19,
+   "d": "#RCUJR0PJ",
+   "dth": 19,
+   "dur": 130,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82URQU89Q",
+   "ath": 19,
+   "d": "#2QP8PV2CG",
+   "dth": 19,
+   "dur": 96,
+   "o": 105,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8Y2L90C",
+   "ath": 19,
+   "d": "#2Y9VUY02L",
+   "dth": 19,
+   "dur": 122,
+   "o": 106,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#82URQU89Q",
+   "ath": 19,
+   "d": "#G0L9R082",
+   "dth": 19,
+   "dur": 119,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R88CJQPP",
+   "ath": 19,
+   "d": "#JQRU0C9C",
+   "dth": 19,
+   "dur": 149,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20CQ9YGY",
+   "ath": 19,
+   "d": "#2Y9VUY02L",
+   "dth": 19,
+   "dur": 143,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8R88CJQPP",
+   "ath": 19,
+   "d": "#RJRV20CC",
+   "dth": 19,
+   "dur": 117,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUYP0LR8C",
+   "ath": 19,
+   "d": "#209JPGGV9",
+   "dth": 19,
+   "dur": 147,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1382,7 +1503,7 @@
  },
  "end": "20261221T185313.000Z",
  "opponent": {
-  "destruction": 81.28889,
+  "destruction": 94.666664,
   "members": [
    {
     "name": "Mr.White",
@@ -1656,7 +1777,7 @@
    }
   ],
   "name": "Polish Power",
-  "stars": 105,
+  "stars": 125,
   "tag": "#2V8P0Q8"
  },
  "start": "20261220T185313.000Z",
