@@ -835,6 +835,61 @@
    "p": 66,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#YP9G2GVV",
+   "ath": 19,
+   "d": "#J8YCGPCL",
+   "dth": 19,
+   "dur": 125,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YP9G2GVV",
+   "ath": 19,
+   "d": "#G9QGQG0JL",
+   "dth": 19,
+   "dur": 175,
+   "o": 78,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#JR9Y0LLJ",
+   "ath": 18,
+   "d": "#2QQ9UPRUY",
+   "dth": 17,
+   "dur": 130,
+   "o": 79,
+   "p": 98,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y20CJVGQ",
+   "ath": 18,
+   "d": "#2QQ9UPRUY",
+   "dth": 17,
+   "dur": 83,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VLP08Y",
+   "ath": 19,
+   "d": "#28Y9YVQ",
+   "dth": 19,
+   "dur": 95,
+   "o": 81,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1028,7 +1083,7 @@
  },
  "end": "20261221T220011.000Z",
  "opponent": {
-  "destruction": 75.5,
+  "destruction": 81.833336,
   "members": [
    {
     "name": "Puniche",
@@ -1212,7 +1267,7 @@
    }
   ],
   "name": "FRIENDS OF WAR",
-  "stars": 65,
+  "stars": 70,
   "tag": "#2P0LCCPL8"
  },
  "start": "20261220T220011.000Z",

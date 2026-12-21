@@ -175,11 +175,66 @@
    "p": 75,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GCGU0JCUR",
+   "ath": 16,
+   "d": "#G0QQU2QJY",
+   "dth": 15,
+   "dur": 140,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8JRUJPV9",
+   "ath": 19,
+   "d": "#VPQ29U8Y",
+   "dth": 19,
+   "dur": 116,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VYVPYP0R",
+   "ath": 19,
+   "d": "#Q8Y8QV0Y2",
+   "dth": 18,
+   "dur": 128,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8JRUJPV9",
+   "ath": 19,
+   "d": "#Q09VQ8UJ",
+   "dth": 19,
+   "dur": 125,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGU0JCUR",
+   "ath": 16,
+   "d": "#GRQQ800V2",
+   "dth": 15,
+   "dur": 161,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 69.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "crazy clasher",
@@ -243,7 +298,7 @@
    }
   ],
   "name": "Pappenheimer",
-  "stars": 19,
+  "stars": 30,
   "tag": "#PQQ9RJU"
  },
  "end": "20261222T112118.000Z",

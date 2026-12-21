@@ -857,11 +857,66 @@
    "p": 88,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#P0CLCQPRP",
+   "ath": 16,
+   "d": "#Y8PGJJPGL",
+   "dth": 15,
+   "dur": 132,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0CLCQPRP",
+   "ath": 16,
+   "d": "#22GPULR9C",
+   "dth": 17,
+   "dur": 146,
+   "o": 80,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R0GJ0L08Y",
+   "ath": 15,
+   "d": "#P0GVJP0GU",
+   "dth": 15,
+   "dur": 107,
+   "o": 81,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R0GJ0L08Y",
+   "ath": 15,
+   "d": "#P82UVU00V",
+   "dth": 15,
+   "dur": 139,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Q9U220U0",
+   "ath": 14,
+   "d": "#P0GVJP0GU",
+   "dth": 15,
+   "dur": 148,
+   "o": 83,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.833336,
+  "destruction": 96.46667,
   "members": [
    {
     "name": "Florian#2",
@@ -1045,7 +1100,7 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 78,
+  "stars": 83,
   "tag": "#PLYCV080"
  },
  "end": "20261221T202311.000Z",
@@ -1238,7 +1293,7 @@
   "tag": "#GPGQRUPQ"
  },
  "start": "20261220T202311.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }
