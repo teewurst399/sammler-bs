@@ -417,6 +417,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P08QV90VR",
+   "ath": 14,
+   "d": "#PY9CC00JC",
+   "dth": 14,
+   "dur": 104,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P08QV90VR",
+   "ath": 14,
+   "d": "#20YVGYULL",
+   "dth": 14,
+   "dur": 99,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUYLRQLYV",
+   "ath": 16,
+   "d": "#8CPLCG22J",
+   "dth": 17,
+   "dur": 138,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUYLRQLYV",
+   "ath": 16,
+   "d": "#2PC82LVG0",
+   "dth": 17,
+   "dur": 115,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JR8YJ809",
+   "ath": 18,
+   "d": "#2VJ0VLRYU",
+   "dth": 18,
+   "dur": 147,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -640,7 +695,7 @@
  },
  "end": "20261221T184022.000Z",
  "opponent": {
-  "destruction": 49.2,
+  "destruction": 63.485714,
   "members": [
    {
     "name": "Eric",
@@ -854,7 +909,7 @@
    }
   ],
   "name": "CREW62",
-  "stars": 49,
+  "stars": 64,
   "tag": "#2PLQLPGLY"
  },
  "start": "20261220T184022.000Z",

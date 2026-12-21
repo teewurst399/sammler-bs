@@ -648,6 +648,50 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Q02P92VVL",
+   "ath": 19,
+   "d": "#QY9C0VJL2",
+   "dth": 19,
+   "dur": 131,
+   "o": 60,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0YU89V22",
+   "ath": 19,
+   "d": "#QP8CV2VUQ",
+   "dth": 17,
+   "dur": 108,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QP8CV2VUQ",
+   "ath": 17,
+   "d": "#GCJ0JRYLQ",
+   "dth": 13,
+   "dur": 83,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QP8CV2VUQ",
+   "ath": 17,
+   "d": "#Y828QQ0VP",
+   "dth": 15,
+   "dur": 124,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -841,7 +885,7 @@
  },
  "end": "20261221T124829.000Z",
  "opponent": {
-  "destruction": 65.2,
+  "destruction": 65.1,
   "members": [
    {
     "name": "jenks+33",
@@ -1025,7 +1069,7 @@
    }
   ],
   "name": "British Friends",
-  "stars": 54,
+  "stars": 56,
   "tag": "#QUQYG9PU"
  },
  "start": "20261220T124829.000Z",
