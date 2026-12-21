@@ -186,11 +186,22 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YQ0G9PCY9",
+   "ath": 19,
+   "d": "#GLYQY0JVR",
+   "dth": 17,
+   "dur": 112,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 84.7,
+  "destruction": 86.8,
   "members": [
    {
     "name": "jabardast",
@@ -254,7 +265,7 @@
    }
   ],
   "name": "Warriors 2.0",
-  "stars": 24,
+  "stars": 25,
   "tag": "#2RYQYYQ8Y"
  },
  "end": "20261221T183235.000Z",
@@ -327,7 +338,7 @@
   "tag": "#G8U0L299"
  },
  "start": "20261220T183235.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

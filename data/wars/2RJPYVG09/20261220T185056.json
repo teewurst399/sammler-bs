@@ -1,0 +1,316 @@
+{
+ "attacks": [
+  {
+   "a": "#Q2Y8GQ00Y",
+   "ath": 15,
+   "d": "#YL0V8LGL0",
+   "dth": 15,
+   "dur": 92,
+   "o": 1,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLYVJGQUR",
+   "ath": 19,
+   "d": "#CG80CY8U",
+   "dth": 19,
+   "dur": 130,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2Y8GQ00Y",
+   "ath": 15,
+   "d": "#QRRVYGQRV",
+   "dth": 13,
+   "dur": 93,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQPGU0LGU",
+   "ath": 15,
+   "d": "#GUPQQ29UC",
+   "dth": 15,
+   "dur": 157,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQY8VCQVR",
+   "ath": 16,
+   "d": "#P2PCR8U8",
+   "dth": 18,
+   "dur": 97,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9Q9GYQV9",
+   "ath": 15,
+   "d": "#Y2GJPCC0",
+   "dth": 15,
+   "dur": 122,
+   "o": 6,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYP9V9V82",
+   "ath": 15,
+   "d": "#GUQ0PLL9V",
+   "dth": 15,
+   "dur": 70,
+   "o": 7,
+   "p": 59,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9Q9GYQV9",
+   "ath": 15,
+   "d": "#LYP9V9V82",
+   "dth": 15,
+   "dur": 142,
+   "o": 8,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRRVYGQRV",
+   "ath": 13,
+   "d": "#GC0U8QV9U",
+   "dth": 15,
+   "dur": 107,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GC0U8QV9U",
+   "ath": 15,
+   "d": "#GQPGU0LGU",
+   "dth": 15,
+   "dur": 53,
+   "o": 10,
+   "p": 34,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 30.6,
+  "members": [
+   {
+    "name": "SETG",
+    "pos": 3,
+    "tag": "#Q9CQCR99Q",
+    "th": 18
+   },
+   {
+    "name": "Dragonfighter",
+    "pos": 9,
+    "tag": "#L08VPLUQL",
+    "th": 15
+   },
+   {
+    "name": "Potatoe",
+    "pos": 1,
+    "tag": "#GLYVJGQUR",
+    "th": 19
+   },
+   {
+    "name": "Dark",
+    "pos": 4,
+    "tag": "#2PVQJUQ2Y",
+    "th": 17
+   },
+   {
+    "name": "Ahmed",
+    "pos": 8,
+    "tag": "#9PCQQGLG",
+    "th": 16
+   },
+   {
+    "name": "PrinceLimo",
+    "pos": 15,
+    "tag": "#QRRVYGQRV",
+    "th": 13
+   },
+   {
+    "name": "Hazli Fuzli",
+    "pos": 2,
+    "tag": "#GYJ8QG2QG",
+    "th": 18
+   },
+   {
+    "name": "Doris Perner",
+    "pos": 7,
+    "tag": "#L8Y8GQUQR",
+    "th": 16
+   },
+   {
+    "name": "God of fire",
+    "pos": 12,
+    "tag": "#LYP9V9V82",
+    "th": 15
+   },
+   {
+    "name": "FreeshTill",
+    "pos": 10,
+    "tag": "#LUQ9C00G",
+    "th": 15
+   },
+   {
+    "name": "Pakistaner",
+    "pos": 13,
+    "tag": "#YL0V8LGL0",
+    "th": 15
+   },
+   {
+    "name": "Member18",
+    "pos": 14,
+    "tag": "#Y2GJPCC0",
+    "th": 15
+   },
+   {
+    "name": "MONSTER",
+    "pos": 6,
+    "tag": "#YR9P9VJR",
+    "th": 16
+   },
+   {
+    "name": "LordVoldemort",
+    "pos": 5,
+    "tag": "#QQY8VCQVR",
+    "th": 16
+   },
+   {
+    "name": "♠️STALEMATE♠️",
+    "pos": 11,
+    "tag": "#GQPGU0LGU",
+    "th": 15
+   }
+  ],
+  "name": "Nova Empire",
+  "stars": 13,
+  "tag": "#2RJPYVG09"
+ },
+ "end": "20261222T175056.000Z",
+ "opponent": {
+  "destruction": 24.333334,
+  "members": [
+   {
+    "name": "Şamil",
+    "pos": 14,
+    "tag": "#QPGRVGUQP",
+    "th": 15
+   },
+   {
+    "name": "Azad 1",
+    "pos": 8,
+    "tag": "#GR922C8QL",
+    "th": 16
+   },
+   {
+    "name": "Kadastroff",
+    "pos": 13,
+    "tag": "#9Q9GYQV9",
+    "th": 15
+   },
+   {
+    "name": "KUNDAKÇI",
+    "pos": 9,
+    "tag": "#Q2Y8GQ00Y",
+    "th": 15
+   },
+   {
+    "name": "İsmail 52",
+    "pos": 10,
+    "tag": "#GUR2G9JCG",
+    "th": 15
+   },
+   {
+    "name": "royal",
+    "pos": 5,
+    "tag": "#P2PCR8U8",
+    "th": 18
+   },
+   {
+    "name": "RAMO",
+    "pos": 12,
+    "tag": "#GUQ0PLL9V",
+    "th": 15
+   },
+   {
+    "name": "vaxa",
+    "pos": 1,
+    "tag": "#CG80CY8U",
+    "th": 19
+   },
+   {
+    "name": "Azad",
+    "pos": 2,
+    "tag": "#GJQ8PP9YY",
+    "th": 18
+   },
+   {
+    "name": "xperten",
+    "pos": 6,
+    "tag": "#YQPRJJP02",
+    "th": 17
+   },
+   {
+    "name": "volkan baba",
+    "pos": 11,
+    "tag": "#GUPQQ29UC",
+    "th": 15
+   },
+   {
+    "name": "ÖZKAN KİNG7",
+    "pos": 3,
+    "tag": "#80U9RCJJ0",
+    "th": 18
+   },
+   {
+    "name": "XanƏMİ",
+    "pos": 7,
+    "tag": "#2JYGQGUUJ",
+    "th": 17
+   },
+   {
+    "name": "Thor",
+    "pos": 15,
+    "tag": "#GC0U8QV9U",
+    "th": 15
+   },
+   {
+    "name": "MT58",
+    "pos": 4,
+    "tag": "#LP099GJ89",
+    "th": 17
+   }
+  ],
+  "name": "ODLAR YURDU",
+  "stars": 10,
+  "tag": "#2R99LQY9V"
+ },
+ "start": "20261221T175056.000Z",
+ "state": "inWar",
+ "teamSize": 15,
+ "type": "krieg"
+}

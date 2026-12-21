@@ -329,6 +329,105 @@
    "p": 54,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#P0VRVYUQQ",
+   "ath": 14,
+   "d": "#R0QJQC2J8",
+   "dth": 14,
+   "dur": 107,
+   "o": 31,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVLLQ9GP0",
+   "ath": 17,
+   "d": "#2UJ2RVY8L",
+   "dth": 16,
+   "dur": 120,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVLLQ9GP0",
+   "ath": 17,
+   "d": "#GVUPYYRR0",
+   "dth": 16,
+   "dur": 125,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0RC0VR8Q",
+   "ath": 19,
+   "d": "#Q2JLVJV0C",
+   "dth": 18,
+   "dur": 105,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0RC0VR8Q",
+   "ath": 19,
+   "d": "#2YRJ9P888",
+   "dth": 16,
+   "dur": 93,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2YLQYV8Q",
+   "ath": 16,
+   "d": "#9L8UGU2L8",
+   "dth": 16,
+   "dur": 81,
+   "o": 36,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2YLQYV8Q",
+   "ath": 16,
+   "d": "#R29JR2LLQ",
+   "dth": 15,
+   "dur": 105,
+   "o": 37,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ9GUVR82",
+   "ath": 16,
+   "d": "#GV0Q9UC9Q",
+   "dth": 15,
+   "dur": 87,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ9GUVR82",
+   "ath": 16,
+   "d": "#R0QJQC2J8",
+   "dth": 14,
+   "dur": 68,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -432,7 +531,7 @@
  },
  "end": "20261222T053432.000Z",
  "opponent": {
-  "destruction": 56.733334,
+  "destruction": 95.46667,
   "members": [
    {
     "name": "boos",
@@ -526,7 +625,7 @@
    }
   ],
   "name": "TereBhaiKaClan",
-  "stars": 23,
+  "stars": 42,
   "tag": "#2J9YLLGLP"
  },
  "start": "20261221T053432.000Z",
