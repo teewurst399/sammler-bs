@@ -1341,11 +1341,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9JYY88V2P",
+   "ath": 19,
+   "d": "#8YRQCQQ2V",
+   "dth": 19,
+   "dur": 102,
+   "o": 123,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JYY88V2P",
+   "ath": 19,
+   "d": "#QCUV9GG9G",
+   "dth": 19,
+   "dur": 113,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80JGV9PGV",
+   "ath": 19,
+   "d": "#Q9CVC8C02",
+   "dth": 19,
+   "dur": 142,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80JGV9PGV",
+   "ath": 19,
+   "d": "#UQ898R8Q",
+   "dth": 18,
+   "dur": 134,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.71111,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Caellum30",
@@ -1619,12 +1663,12 @@
    }
   ],
   "name": "Almost Divorced",
-  "stars": 133,
+  "stars": 135,
   "tag": "#2LUVLYVVU"
  },
  "end": "20261221T191313.000Z",
  "opponent": {
-  "destruction": 91.71111,
+  "destruction": 96.155556,
   "members": [
    {
     "name": "BioWarrior",
@@ -1898,7 +1942,7 @@
    }
   ],
   "name": "frideu",
-  "stars": 121,
+  "stars": 127,
   "tag": "#JQGVVG2U"
  },
  "start": "20261220T191313.000Z",

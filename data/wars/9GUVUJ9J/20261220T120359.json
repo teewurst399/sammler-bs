@@ -362,11 +362,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2Q92RJ0QC",
+   "ath": 19,
+   "d": "#2J92LCYQR",
+   "dth": 19,
+   "dur": 136,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYVYGCJ8V",
+   "ath": 18,
+   "d": "#9LU98U02",
+   "dth": 18,
+   "dur": 136,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYVYGCJ8V",
+   "ath": 18,
+   "d": "#LCCQVQUC0",
+   "dth": 18,
+   "dur": 144,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q92RJ0QC",
+   "ath": 19,
+   "d": "#992QPC2R2",
+   "dth": 19,
+   "dur": 180,
+   "o": 37,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#UQCLYV08",
+   "ath": 18,
+   "d": "#PJCV08YVC",
+   "dth": 19,
+   "dur": 169,
+   "o": 38,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UQCLYV08",
+   "ath": 18,
+   "d": "#989PR92CY",
+   "dth": 19,
+   "dur": 165,
+   "o": 39,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G9QPLLY0",
+   "ath": 18,
+   "d": "#GLPGPLJ00",
+   "dth": 17,
+   "dur": 115,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G9QPLLY0",
+   "ath": 18,
+   "d": "#229GUGVG9",
+   "dth": 18,
+   "dur": 96,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2RVU99UQ",
+   "ath": 18,
+   "d": "#L2Q002PPQ",
+   "dth": 18,
+   "dur": 152,
+   "o": 42,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2RVU99UQ",
+   "ath": 18,
+   "d": "#8QV0JYJUJ",
+   "dth": 18,
+   "dur": 122,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V8YUCQVU",
+   "ath": 19,
+   "d": "#20YCL0QRU",
+   "dth": 18,
+   "dur": 109,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P8U8PR9Q",
+   "ath": 19,
+   "d": "#PJ9J8J0GQ",
+   "dth": 18,
+   "dur": 121,
+   "o": 45,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2V8YUCQVU",
+   "ath": 19,
+   "d": "#8UVVLLJ8U",
+   "dth": 19,
+   "dur": 108,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQ22JCVG",
+   "ath": 17,
+   "d": "#GJPG0G92P",
+   "dth": 19,
+   "dur": 156,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQ22JCVG",
+   "ath": 17,
+   "d": "#GQ8C802CC",
+   "dth": 18,
+   "dur": 156,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 42.4,
+  "destruction": 64.4,
   "members": [
    {
     "name": "RAJDON",
@@ -610,12 +775,12 @@
    }
   ],
   "name": "INDI SKY",
-  "stars": 50,
+  "stars": 76,
   "tag": "#9GUVUJ9J"
  },
  "end": "20261222T110359.000Z",
  "opponent": {
-  "destruction": 31.1,
+  "destruction": 42.5,
   "members": [
    {
     "name": "sape name",
@@ -859,7 +1024,7 @@
    }
   ],
   "name": "My Clan",
-  "stars": 31,
+  "stars": 42,
   "tag": "#28LJVQP2P"
  },
  "start": "20261221T110359.000Z",

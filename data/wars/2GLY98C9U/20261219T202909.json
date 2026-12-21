@@ -373,6 +373,28 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LRJVCUU8C",
+   "ath": 17,
+   "d": "#QY80YL99U",
+   "dth": 17,
+   "dur": 75,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRJVCUU8C",
+   "ath": 17,
+   "d": "#GG8JRRYV",
+   "dth": 17,
+   "dur": 101,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -476,7 +498,7 @@
  },
  "end": "20261221T192909.000Z",
  "opponent": {
-  "destruction": 89.066666,
+  "destruction": 91.4,
   "members": [
    {
     "name": "amirali",
@@ -570,7 +592,7 @@
    }
   ],
   "name": "PERSPOLIS",
-  "stars": 37,
+  "stars": 40,
   "tag": "#29QVUUR82"
  },
  "start": "20261220T192909.000Z",

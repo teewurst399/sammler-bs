@@ -868,6 +868,127 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8CG99Q8QR",
+   "ath": 16,
+   "d": "#929CJ0C9V",
+   "dth": 19,
+   "dur": 10,
+   "o": 80,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8CG99Q8QR",
+   "ath": 16,
+   "d": "#QGUV8VRYG",
+   "dth": 19,
+   "dur": 24,
+   "o": 81,
+   "p": 22,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#929CJ0C9V",
+   "ath": 19,
+   "d": "#LPR82UPPR",
+   "dth": 19,
+   "dur": 93,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#929CJ0C9V",
+   "ath": 19,
+   "d": "#PR20JLYJR",
+   "dth": 19,
+   "dur": 120,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY8Y9RLQP",
+   "ath": 18,
+   "d": "#YL0G2R0L",
+   "dth": 18,
+   "dur": 152,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP0JV8QUV",
+   "ath": 19,
+   "d": "#QUJY2LLGY",
+   "dth": 19,
+   "dur": 172,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY8Y9RLQP",
+   "ath": 18,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 68,
+   "o": 86,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2R9UCYYL",
+   "ath": 16,
+   "d": "#R2L09JY8",
+   "dth": 14,
+   "dur": 74,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2R9UCYYL",
+   "ath": 16,
+   "d": "#8P20P09P8",
+   "dth": 15,
+   "dur": 102,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2UVQQGVU",
+   "ath": 19,
+   "d": "#LRCPR09Q9",
+   "dth": 17,
+   "dur": 151,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2UVQQGVU",
+   "ath": 19,
+   "d": "#908RL829Y",
+   "dth": 18,
+   "dur": 151,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1091,7 +1212,7 @@
  },
  "end": "20261221T160701.000Z",
  "opponent": {
-  "destruction": 82.71429,
+  "destruction": 95.171425,
   "members": [
    {
     "name": "有名氏",
@@ -1305,7 +1426,7 @@
    }
   ],
   "name": "晚风",
-  "stars": 82,
+  "stars": 98,
   "tag": "#9980J99"
  },
  "start": "20261220T160701.000Z",

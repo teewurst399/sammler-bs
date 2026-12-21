@@ -846,6 +846,127 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P0VPQV80G",
+   "ath": 18,
+   "d": "#LLJRURPRG",
+   "dth": 18,
+   "dur": 83,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVRR20GQ0",
+   "ath": 18,
+   "d": "#GRUJ8ULG9",
+   "dth": 19,
+   "dur": 74,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPYG20PV8",
+   "ath": 19,
+   "d": "#P9VYL8PLQ",
+   "dth": 19,
+   "dur": 99,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0GVGGQP8",
+   "ath": 19,
+   "d": "#9JJ9LY2Y2",
+   "dth": 19,
+   "dur": 93,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVRR20GQ0",
+   "ath": 18,
+   "d": "#LVYQGVPQ2",
+   "dth": 18,
+   "dur": 72,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0GVGGQP8",
+   "ath": 19,
+   "d": "#Q9P0PUC9V",
+   "dth": 19,
+   "dur": 89,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0VPQV80G",
+   "ath": 18,
+   "d": "#GGQQ0GPCP",
+   "dth": 17,
+   "dur": 67,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R089GLYG",
+   "ath": 19,
+   "d": "#G90LVGL9V",
+   "dth": 19,
+   "dur": 77,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R089GLYG",
+   "ath": 19,
+   "d": "#G22LGYU0G",
+   "dth": 19,
+   "dur": 98,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PY0LVJUPU",
+   "ath": 16,
+   "d": "#Q00JPVGJC",
+   "dth": 18,
+   "dur": 129,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PY0LVJUPU",
+   "ath": 16,
+   "d": "#98V8JUQGP",
+   "dth": 18,
+   "dur": 143,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1099,7 +1220,7 @@
  },
  "end": "20261222T024317.000Z",
  "opponent": {
-  "destruction": 52.075,
+  "destruction": 75.0,
   "members": [
    {
     "name": "MZ LOFI MUSIC",
@@ -1343,7 +1464,7 @@
    }
   ],
   "name": "REQ N GO",
-  "stars": 61,
+  "stars": 90,
   "tag": "#2QGGJLUJ8"
  },
  "start": "20261221T024317.000Z",

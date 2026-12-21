@@ -648,6 +648,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9QGQG20GP",
+   "ath": 18,
+   "d": "#8R9LCPR2V",
+   "dth": 18,
+   "dur": 134,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VPYCGLL0",
+   "ath": 18,
+   "d": "#JVJJGQJJ",
+   "dth": 18,
+   "dur": 145,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VPYCGLL0",
+   "ath": 18,
+   "d": "#8GRVL8VU9",
+   "dth": 18,
+   "dur": 176,
+   "o": 62,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QGQG20GP",
+   "ath": 18,
+   "d": "#8GRVL8VU9",
+   "dth": 18,
+   "dur": 178,
+   "o": 63,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -841,7 +885,7 @@
  },
  "end": "20261221T190250.000Z",
  "opponent": {
-  "destruction": 96.03333,
+  "destruction": 99.63333,
   "members": [
    {
     "name": "Ecko'1897",
@@ -1025,7 +1069,7 @@
    }
   ],
   "name": "nginden joss",
-  "stars": 81,
+  "stars": 85,
   "tag": "#QVU9JJC"
  },
  "start": "20261220T190250.000Z",
