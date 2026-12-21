@@ -285,11 +285,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2VJU0UR2V",
+   "ath": 15,
+   "d": "#P28GRLJRL",
+   "dth": 16,
+   "dur": 154,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VJU0UR2V",
+   "ath": 15,
+   "d": "#JR9Y0LLJ",
+   "dth": 18,
+   "dur": 154,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC02PVVPR",
+   "ath": 19,
+   "d": "#8YQ29GYQ2",
+   "dth": 19,
+   "dur": 131,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC02PVVPR",
+   "ath": 19,
+   "d": "#G8QYY0L0L",
+   "dth": 19,
+   "dur": 83,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLVJ80QRJ",
+   "ath": 17,
+   "d": "#28Y9YVQ",
+   "dth": 19,
+   "dur": 121,
+   "o": 31,
+   "p": 58,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLVJ80QRJ",
+   "ath": 17,
+   "d": "#UGYUURG9",
+   "dth": 18,
+   "dur": 151,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#209L2YVRR",
+   "ath": 16,
+   "d": "#G8LJVRQQ8",
+   "dth": 13,
+   "dur": 83,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#209L2YVRR",
+   "ath": 16,
+   "d": "#YV00VJUJV",
+   "dth": 15,
+   "dur": 92,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 58.3,
+  "destruction": 74.03333,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -473,12 +561,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 46,
+  "stars": 62,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261221T220011.000Z",
  "opponent": {
-  "destruction": 21.766666,
+  "destruction": 23.3,
   "members": [
    {
     "name": "Puniche",
@@ -662,7 +750,7 @@
    }
   ],
   "name": "FRIENDS OF WAR",
-  "stars": 17,
+  "stars": 20,
   "tag": "#2P0LCCPL8"
  },
  "start": "20261220T220011.000Z",

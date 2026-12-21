@@ -802,11 +802,33 @@
    "p": 2,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#CC222QVG",
+   "ath": 19,
+   "d": "#202JLVVC0",
+   "dth": 19,
+   "dur": 172,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CC222QVG",
+   "ath": 19,
+   "d": "#QCG299YC8",
+   "dth": 19,
+   "dur": 113,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Hunga Munga",
@@ -1080,7 +1102,7 @@
    }
   ],
   "name": "Get Buttered!",
-  "stars": 130,
+  "stars": 135,
   "tag": "#2R98Y8YUJ"
  },
  "end": "20261221T185313.000Z",

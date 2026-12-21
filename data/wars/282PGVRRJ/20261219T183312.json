@@ -846,11 +846,55 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G9P8P088U",
+   "ath": 19,
+   "d": "#PUCRGG2L",
+   "dth": 19,
+   "dur": 155,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9P8P088U",
+   "ath": 19,
+   "d": "#UL2R20LR",
+   "dth": 19,
+   "dur": 125,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VVQC822",
+   "ath": 19,
+   "d": "#2V2U22R2",
+   "dth": 19,
+   "dur": 180,
+   "o": 80,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28LU00QVQ",
+   "ath": 19,
+   "d": "#22GQYRUJQ",
+   "dth": 19,
+   "dur": 124,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 54.028572,
+  "destruction": 60.0,
   "members": [
    {
     "name": "#BS# T,",
@@ -1064,7 +1108,7 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 56,
+  "stars": 63,
   "tag": "#282PGVRRJ"
  },
  "end": "20261221T173312.000Z",
