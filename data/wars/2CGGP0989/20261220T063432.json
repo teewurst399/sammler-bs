@@ -472,11 +472,77 @@
    "p": 75,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#PLYRVPPGJ",
+   "ath": 19,
+   "d": "#GQJ9CL0Q8",
+   "dth": 14,
+   "dur": 116,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQGULQR09",
+   "ath": 14,
+   "d": "#R9GC9R0QJ",
+   "dth": 13,
+   "dur": 119,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQGULQR09",
+   "ath": 14,
+   "d": "#R2J8GYVLQ",
+   "dth": 13,
+   "dur": 127,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q2JLVJV0C",
+   "ath": 18,
+   "d": "#P0RC0VR8Q",
+   "dth": 19,
+   "dur": 124,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2JLVJV0C",
+   "ath": 18,
+   "d": "#PLYRVPPGJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 48,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GQJ9CL0Q8",
+   "ath": 14,
+   "d": "#99C0RV2LL",
+   "dth": 18,
+   "dur": 148,
+   "o": 49,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.26667,
+  "destruction": 95.26667,
   "members": [
    {
     "name": "DrEA",
@@ -570,12 +636,12 @@
    }
   ],
   "name": "FRIENDLY CLAN",
-  "stars": 42,
+  "stars": 43,
   "tag": "#2CGGP0989"
  },
  "end": "20261222T053432.000Z",
  "opponent": {
-  "destruction": 99.2,
+  "destruction": 100.0,
   "members": [
    {
     "name": "boos",
@@ -669,7 +735,7 @@
    }
   ],
   "name": "TereBhaiKaClan",
-  "stars": 44,
+  "stars": 45,
   "tag": "#2J9YLLGLP"
  },
  "start": "20261221T053432.000Z",

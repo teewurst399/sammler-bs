@@ -1,8 +1,108 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GG0QQRCV2",
+   "ath": 19,
+   "d": "#2LJ9PV0LP",
+   "dth": 19,
+   "dur": 144,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG0QQRCV2",
+   "ath": 19,
+   "d": "#GLLYC8V8U",
+   "dth": 19,
+   "dur": 178,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRV9L2YVJ",
+   "ath": 19,
+   "d": "#QCULJVVJP",
+   "dth": 19,
+   "dur": 168,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRV9L2YVJ",
+   "ath": 19,
+   "d": "#PLPC2PVR8",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#PLPC2PVR8",
+   "dth": 19,
+   "dur": 127,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YCLYPQ89",
+   "ath": 19,
+   "d": "#9UCL228C",
+   "dth": 19,
+   "dur": 90,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLPC2PVR8",
+   "ath": 19,
+   "d": "#8GJLCPQJJ",
+   "dth": 19,
+   "dur": 116,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVVP0988C",
+   "ath": 19,
+   "d": "#QLGUV0UVQ",
+   "dth": 19,
+   "dur": 138,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVUCGCJY",
+   "ath": 19,
+   "d": "#LRQ2RYCL0",
+   "dth": 19,
+   "dur": 169,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 7.5,
   "members": [
    {
     "name": "coffiee :)",
@@ -246,12 +346,12 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 0,
+  "stars": 9,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261222T212311.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 12.5,
   "members": [
    {
     "name": "king",
@@ -495,7 +595,7 @@
    }
   ],
   "name": "Gods and Kings",
-  "stars": 0,
+  "stars": 15,
   "tag": "#9VVY0GCP"
  },
  "start": "20261221T212311.000Z",
