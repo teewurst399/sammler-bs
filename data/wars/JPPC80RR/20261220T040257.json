@@ -1033,6 +1033,17 @@
    "p": 2,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#UJYUVYL8",
+   "ath": 19,
+   "d": "#P8Y9VCPUR",
+   "dth": 17,
+   "dur": 33,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1346,7 +1357,7 @@
  },
  "end": "20261222T030257.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 92.0,
   "members": [
    {
     "name": "mike",
@@ -1650,11 +1661,11 @@
    }
   ],
   "name": "CLAN HUNTERS",
-  "stars": 135,
+  "stars": 138,
   "tag": "#QJQ9PP2L"
  },
  "start": "20261221T030257.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 50,
  "type": "krieg"
 }

@@ -868,6 +868,61 @@
    "p": 90,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#20LY20P9G",
+   "ath": 19,
+   "d": "#8LY9QL980",
+   "dth": 19,
+   "dur": 105,
+   "o": 80,
+   "p": 75,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#20LY20P9G",
+   "ath": 19,
+   "d": "#L882UPRQG",
+   "dth": 19,
+   "dur": 99,
+   "o": 81,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L00UJ8GQL",
+   "ath": 19,
+   "d": "#G92YJQCP",
+   "dth": 19,
+   "dur": 150,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L00UJ8GQL",
+   "ath": 19,
+   "d": "#YCJ9UUJRG",
+   "dth": 19,
+   "dur": 161,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LQYUGL0L",
+   "ath": 19,
+   "d": "#L882UPRQG",
+   "dth": 19,
+   "dur": 121,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1151,7 +1206,7 @@
  },
  "end": "20261222T211238.000Z",
  "opponent": {
-  "destruction": 94.0,
+  "destruction": 96.46667,
   "members": [
    {
     "name": "DAVO 9 LARRY",
@@ -1425,7 +1480,7 @@
    }
   ],
   "name": "«Alpha»",
-  "stars": 120,
+  "stars": 124,
   "tag": "#UP00VCLC"
  },
  "start": "20261221T211238.000Z",

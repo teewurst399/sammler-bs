@@ -76,11 +76,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GG8J8PCG0",
+   "ath": 19,
+   "d": "#G0VR2LQ9R",
+   "dth": 19,
+   "dur": 157,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YG80LCVY9",
+   "ath": 11,
+   "d": "#GCGVCG8GU",
+   "dth": 11,
+   "dur": 96,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJCPY2CJ0",
+   "ath": 17,
+   "d": "#L0GPU0JPY",
+   "dth": 17,
+   "dur": 107,
+   "o": 10,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0GPU0JPY",
+   "ath": 17,
+   "d": "#QPGPGU829",
+   "dth": 19,
+   "dur": 117,
+   "o": 11,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LJCPY2CJ0",
+   "ath": 17,
+   "d": "#9GQ2QV9L9",
+   "dth": 16,
+   "dur": 108,
+   "o": 12,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPGPGU829",
+   "ath": 19,
+   "d": "#GCCJRJ2VC",
+   "dth": 18,
+   "dur": 116,
+   "o": 13,
+   "p": 79,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0GPU0JPY",
+   "ath": 17,
+   "d": "#GLRPCU8QV",
+   "dth": 16,
+   "dur": 128,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPGPGU829",
+   "ath": 19,
+   "d": "#2P2GGCVGR",
+   "dth": 17,
+   "dur": 180,
+   "o": 15,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 35.0,
+  "destruction": 54.0,
   "members": [
    {
     "name": "Jack the Riper",
@@ -204,12 +292,12 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 21,
+  "stars": 31,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261223T015555.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 16.25,
   "members": [
    {
     "name": "Tiger H1",
@@ -333,7 +421,7 @@
    }
   ],
   "name": "Merlito",
-  "stars": 0,
+  "stars": 7,
   "tag": "#2RJ22CG20"
  },
  "start": "20261222T015555.000Z",

@@ -307,11 +307,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PGUQL9JQ",
+   "ath": 19,
+   "d": "#Q0CRYR8YP",
+   "dth": 19,
+   "dur": 167,
+   "o": 29,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCULJVVJP",
+   "ath": 19,
+   "d": "#90PL2JQY0",
+   "dth": 19,
+   "dur": 126,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCULJVVJP",
+   "ath": 19,
+   "d": "#PRV9L2YVJ",
+   "dth": 19,
+   "dur": 138,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGUQL9JQ",
+   "ath": 19,
+   "d": "#PCRJJ880U",
+   "dth": 19,
+   "dur": 154,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GJLCPQJJ",
+   "ath": 19,
+   "d": "#PGUQL9JQ",
+   "dth": 19,
+   "dur": 128,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CLVR0L0",
+   "ath": 19,
+   "d": "#YQC2L82JP",
+   "dth": 19,
+   "dur": 122,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRQ2RYCL0",
+   "ath": 19,
+   "d": "#LVUCGCJY",
+   "dth": 19,
+   "dur": 105,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRQ2RYCL0",
+   "ath": 19,
+   "d": "#QGJP92CV2",
+   "dth": 19,
+   "dur": 89,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PLPC2PVR8",
+   "ath": 19,
+   "d": "#8U8CCCQ8P",
+   "dth": 19,
+   "dur": 138,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 25.0,
+  "destruction": 32.5,
   "members": [
    {
     "name": "coffiee :)",
@@ -555,12 +654,12 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 30,
+  "stars": 39,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261222T212311.000Z",
  "opponent": {
-  "destruction": 40.75,
+  "destruction": 53.5,
   "members": [
    {
     "name": "king",
@@ -804,7 +903,7 @@
    }
   ],
   "name": "Gods and Kings",
-  "stars": 49,
+  "stars": 64,
   "tag": "#9VVY0GCP"
  },
  "start": "20261221T212311.000Z",
