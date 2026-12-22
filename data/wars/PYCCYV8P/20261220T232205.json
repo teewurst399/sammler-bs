@@ -109,11 +109,44 @@
    "p": 77,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9R2PVV288",
+   "ath": 18,
+   "d": "#YJL2UPJCJ",
+   "dth": 18,
+   "dur": 92,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QYV2Y988",
+   "ath": 18,
+   "d": "#GU8G8R2LR",
+   "dth": 18,
+   "dur": 129,
+   "o": 12,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2QYV2Y988",
+   "ath": 18,
+   "d": "#GJRLPJ08R",
+   "dth": 18,
+   "dur": 157,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 18.466667,
+  "destruction": 36.733334,
   "members": [
    {
     "name": "Der HöllenHund",
@@ -207,7 +240,7 @@
    }
   ],
   "name": "Run Hut Run",
-  "stars": 8,
+  "stars": 16,
   "tag": "#PYCCYV8P"
  },
  "end": "20261222T222205.000Z",

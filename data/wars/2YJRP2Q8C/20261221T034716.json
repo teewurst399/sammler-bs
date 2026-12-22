@@ -175,11 +175,55 @@
    "p": 91,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#QVRRYC92C",
+   "ath": 18,
+   "d": "#PQRPRJRY2",
+   "dth": 18,
+   "dur": 156,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVRRYC92C",
+   "ath": 18,
+   "d": "#8GJLUCY0L",
+   "dth": 19,
+   "dur": 160,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LRRQY9VQ",
+   "ath": 18,
+   "d": "#PJC2G02QR",
+   "dth": 18,
+   "dur": 69,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LRRQY9VQ",
+   "ath": 18,
+   "d": "#99GPRGPCJ",
+   "dth": 18,
+   "dur": 147,
+   "o": 20,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 25.32,
+  "destruction": 38.56,
   "members": [
    {
     "name": "Benvan",
@@ -333,7 +377,7 @@
    }
   ],
   "name": "Clan 1",
-  "stars": 17,
+  "stars": 26,
   "tag": "#2YJRP2Q8C"
  },
  "end": "20261223T024716.000Z",

@@ -142,11 +142,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GPQGGRPLU",
+   "ath": 15,
+   "d": "#GUYYPPG9C",
+   "dth": 15,
+   "dur": 101,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPQGGRPLU",
+   "ath": 15,
+   "d": "#GJL2UQR8Y",
+   "dth": 15,
+   "dur": 116,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUQLCJYQ8",
+   "ath": 17,
+   "d": "#Y22JCJ289",
+   "dth": 18,
+   "dur": 178,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYCV90JRU",
+   "ath": 17,
+   "d": "#9GUG9L20Q",
+   "dth": 19,
+   "dur": 95,
+   "o": 17,
+   "p": 78,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GUG9L20Q",
+   "ath": 19,
+   "d": "#QYCV90JRU",
+   "dth": 17,
+   "dur": 160,
+   "o": 18,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 29.0,
+  "destruction": 32.7,
   "members": [
    {
     "name": "Fr.аманов",
@@ -270,12 +325,12 @@
    }
   ],
   "name": "КЫРГЫЗ КАГАН",
-  "stars": 16,
+  "stars": 18,
   "tag": "#UGQPLQ28"
  },
  "end": "20261223T054326.000Z",
  "opponent": {
-  "destruction": 23.65,
+  "destruction": 42.55,
   "members": [
    {
     "name": "_Spider-Man_05",
@@ -399,7 +454,7 @@
    }
   ],
   "name": "Maranao DieHard",
-  "stars": 14,
+  "stars": 24,
   "tag": "#9CPRCQUC"
  },
  "start": "20261222T054326.000Z",
