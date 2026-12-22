@@ -1,0 +1,174 @@
+{
+ "attacks": [
+  {
+   "a": "#8JJCCUJPG",
+   "ath": 19,
+   "d": "#GQCQGU0JR",
+   "dth": 19,
+   "dur": 62,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GQ0L0PY",
+   "ath": 19,
+   "d": "#9J229YUPQ",
+   "dth": 19,
+   "dur": 159,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GQ0L0PY",
+   "ath": 19,
+   "d": "#8JJCCUJPG",
+   "dth": 19,
+   "dur": 86,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY8ULPGPL",
+   "ath": 18,
+   "d": "#9LR82L8G8",
+   "dth": 16,
+   "dur": 139,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY8ULPGPL",
+   "ath": 18,
+   "d": "#GCLVPVJQY",
+   "dth": 16,
+   "dur": 96,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQV9RLQQ9",
+   "ath": 13,
+   "d": "#GQGRRG2CG",
+   "dth": 12,
+   "dur": 150,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQCQGU0JR",
+   "ath": 19,
+   "d": "#9J229YUPQ",
+   "dth": 19,
+   "dur": 14,
+   "o": 7,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GQCQGU0JR",
+   "ath": 19,
+   "d": "#8JJCCUJPG",
+   "dth": 19,
+   "dur": 23,
+   "o": 8,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "ivcarus",
+    "pos": 4,
+    "tag": "#QQV9RLQQ9",
+    "th": 13
+   },
+   {
+    "name": "iiicarus",
+    "pos": 5,
+    "tag": "#GCYJLRPCR",
+    "th": 5
+   },
+   {
+    "name": "Saul Goodman",
+    "pos": 2,
+    "tag": "#GQCQGU0JR",
+    "th": 19
+   },
+   {
+    "name": "feeder",
+    "pos": 3,
+    "tag": "#GY8ULPGPL",
+    "th": 18
+   },
+   {
+    "name": "icarus",
+    "pos": 1,
+    "tag": "#2GQ0L0PY",
+    "th": 19
+   }
+  ],
+  "name": "War in Vinland",
+  "stars": 15,
+  "tag": "#2C8QRPVCP"
+ },
+ "end": "20261222T230126.000Z",
+ "opponent": {
+  "destruction": 20.0,
+  "members": [
+   {
+    "name": "Alexis",
+    "pos": 4,
+    "tag": "#GCLVPVJQY",
+    "th": 16
+   },
+   {
+    "name": "Dark_King",
+    "pos": 5,
+    "tag": "#GQGRRG2CG",
+    "th": 12
+   },
+   {
+    "name": "Pancitohorneado",
+    "pos": 1,
+    "tag": "#9J229YUPQ",
+    "th": 19
+   },
+   {
+    "name": "B3rny",
+    "pos": 2,
+    "tag": "#8JJCCUJPG",
+    "th": 19
+   },
+   {
+    "name": "PEKA123",
+    "pos": 3,
+    "tag": "#9LR82L8G8",
+    "th": 16
+   }
+  ],
+  "name": "Latinos Nobles",
+  "stars": 3,
+  "tag": "#2QJCPGVJ9"
+ },
+ "start": "20261221T230126.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

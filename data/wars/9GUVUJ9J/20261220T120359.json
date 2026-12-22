@@ -1000,6 +1000,61 @@
    "p": 78,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#YY2RLGJCG",
+   "dth": 19,
+   "dur": 25,
+   "o": 92,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#9VC8GYJRG",
+   "dth": 19,
+   "dur": 19,
+   "o": 93,
+   "p": 4,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LUV0CUL2Y",
+   "ath": 18,
+   "d": "#QQQYR9CY9",
+   "dth": 18,
+   "dur": 35,
+   "o": 94,
+   "p": 16,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#YY2RLGJCG",
+   "dth": 19,
+   "dur": 69,
+   "o": 95,
+   "p": 57,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#9VC8GYJRG",
+   "dth": 19,
+   "dur": 110,
+   "o": 96,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1253,7 +1308,7 @@
  },
  "end": "20261222T110359.000Z",
  "opponent": {
-  "destruction": 87.625,
+  "destruction": 88.025,
   "members": [
    {
     "name": "sape name",

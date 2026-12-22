@@ -65,11 +65,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GPCQPUQ0Q",
+   "ath": 19,
+   "d": "#VYL20G8Q",
+   "dth": 19,
+   "dur": 143,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPCQPUQ0Q",
+   "ath": 19,
+   "d": "#RJR2RL02",
+   "dth": 19,
+   "dur": 129,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28CVLRLU",
+   "ath": 19,
+   "d": "#8Q2VQGPCR",
+   "dth": 18,
+   "dur": 94,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28CVLRLU",
+   "ath": 19,
+   "d": "#2LVUJLRVY",
+   "dth": 15,
+   "dur": 92,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 80.0,
   "members": [
    {
     "name": "WB Teewurst₃",
@@ -103,7 +147,7 @@
    }
   ],
   "name": "Würstchenbude",
-  "stars": 0,
+  "stars": 12,
   "tag": "#2JYURYLCL"
  },
  "end": "20261222T143704.000Z",

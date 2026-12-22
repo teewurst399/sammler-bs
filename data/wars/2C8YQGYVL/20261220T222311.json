@@ -153,11 +153,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PY2RU0L0G",
+   "ath": 19,
+   "d": "#GCPVP0YYP",
+   "dth": 19,
+   "dur": 126,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JLUGQYUY",
+   "ath": 19,
+   "d": "#8PRVJLRC",
+   "dth": 19,
+   "dur": 148,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PY2RU0L0G",
+   "ath": 19,
+   "d": "#90PL2JQY0",
+   "dth": 19,
+   "dur": 146,
+   "o": 17,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JLUGQYUY",
+   "ath": 19,
+   "d": "#LYC0VP",
+   "dth": 19,
+   "dur": 140,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#C2V82P90",
+   "ath": 19,
+   "d": "#GJ8UJQRCP",
+   "dth": 19,
+   "dur": 111,
+   "o": 19,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8P8Y0P0C",
+   "ath": 19,
+   "d": "#PC8L9VQ8J",
+   "dth": 19,
+   "dur": 103,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8P8Y0P0C",
+   "ath": 19,
+   "d": "#29RVLU02C",
+   "dth": 19,
+   "dur": 74,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UCG898R0",
+   "ath": 17,
+   "d": "#G0JYQPR0J",
+   "dth": 17,
+   "dur": 123,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UCG898R0",
+   "ath": 17,
+   "d": "#L9V9J2VR9",
+   "dth": 11,
+   "dur": 81,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 7.5,
+  "destruction": 17.5,
   "members": [
    {
     "name": "coffiee :)",
@@ -401,12 +500,12 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 9,
+  "stars": 21,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261222T212311.000Z",
  "opponent": {
-  "destruction": 25.0,
+  "destruction": 35.75,
   "members": [
    {
     "name": "king",
@@ -650,7 +749,7 @@
    }
   ],
   "name": "Gods and Kings",
-  "stars": 30,
+  "stars": 43,
   "tag": "#9VVY0GCP"
  },
  "start": "20261221T212311.000Z",
