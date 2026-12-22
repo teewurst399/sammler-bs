@@ -593,11 +593,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LPGRUPPR8",
+   "ath": 15,
+   "d": "#9PYVVY8U9",
+   "dth": 15,
+   "dur": 85,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR2Q0G2UQ",
+   "ath": 18,
+   "d": "#LPGRUPPR8",
+   "dth": 15,
+   "dur": 132,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR2Q0G2UQ",
+   "ath": 18,
+   "d": "#R29Y0Y2YQ",
+   "dth": 17,
+   "dur": 92,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 85.71429,
   "members": [
    {
     "name": "Shao Khan™",
@@ -811,12 +844,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 84,
+  "stars": 90,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261223T124922.000Z",
  "opponent": {
-  "destruction": 58.685715,
+  "destruction": 61.54286,
   "members": [
    {
     "name": "♡clementine♡",
@@ -1030,7 +1063,7 @@
    }
   ],
   "name": "\"PINOY TSAMBA\"",
-  "stars": 60,
+  "stars": 63,
   "tag": "#29RRYJV2G"
  },
  "start": "20261222T124922.000Z",

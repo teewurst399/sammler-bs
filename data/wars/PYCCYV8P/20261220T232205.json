@@ -263,11 +263,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#L9R9QVP2J",
+   "ath": 17,
+   "d": "#LRJVC9CGQ",
+   "dth": 18,
+   "dur": 123,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9R9QVP2J",
+   "ath": 17,
+   "d": "#QPUVGQVLP",
+   "dth": 18,
+   "dur": 33,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU9Y22JVP",
+   "ath": 18,
+   "d": "#QJURPQLYV",
+   "dth": 18,
+   "dur": 180,
+   "o": 27,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9RLV0PC",
+   "ath": 18,
+   "d": "#GGGYJGVGG",
+   "dth": 18,
+   "dur": 99,
+   "o": 28,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9RLV0PC",
+   "ath": 18,
+   "d": "#8PV0200L",
+   "dth": 19,
+   "dur": 69,
+   "o": 29,
+   "p": 52,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GJRLPJ08R",
+   "ath": 18,
+   "d": "#2QYV2Y988",
+   "dth": 18,
+   "dur": 113,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR2V2J9UG",
+   "ath": 18,
+   "d": "#GYCP2C0JR",
+   "dth": 18,
+   "dur": 118,
+   "o": 31,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GJRLPJ08R",
+   "ath": 18,
+   "d": "#Q9RLV0PC",
+   "dth": 18,
+   "dur": 120,
+   "o": 32,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR2V2J9UG",
+   "ath": 18,
+   "d": "#QJURPQLYV",
+   "dth": 18,
+   "dur": 112,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 69.73333,
+  "destruction": 96.2,
   "members": [
    {
     "name": "Der HöllenHund",
@@ -361,12 +460,12 @@
    }
   ],
   "name": "Run Hut Run",
-  "stars": 31,
+  "stars": 42,
   "tag": "#PYCCYV8P"
  },
  "end": "20261222T222205.000Z",
  "opponent": {
-  "destruction": 59.8,
+  "destruction": 67.666664,
   "members": [
    {
     "name": "Worst Raid NA",
@@ -460,7 +559,7 @@
    }
   ],
   "name": "ARAM CHAMPIONS",
-  "stars": 24,
+  "stars": 28,
   "tag": "#2GRULQCV0"
  },
  "start": "20261221T222205.000Z",
