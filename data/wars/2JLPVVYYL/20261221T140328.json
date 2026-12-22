@@ -21,11 +21,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#90G02UPGR",
+   "ath": 16,
+   "d": "#8CUJQ8JR",
+   "dth": 16,
+   "dur": 140,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGLURVU22",
+   "ath": 15,
+   "d": "#LQ8PU8YUG",
+   "dth": 15,
+   "dur": 141,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV82020GC",
+   "ath": 15,
+   "d": "#28QP2JVJL",
+   "dth": 15,
+   "dur": 180,
+   "o": 5,
+   "p": 89,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "Creative",
@@ -149,12 +182,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 3,
+  "stars": 6,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261223T130328.000Z",
  "opponent": {
-  "destruction": 5.0,
+  "destruction": 14.45,
   "members": [
    {
     "name": "ndyy syaputra w",
@@ -278,7 +311,7 @@
    }
   ],
   "name": "gak tau",
-  "stars": 3,
+  "stars": 7,
   "tag": "#2C9R8J0CR"
  },
  "start": "20261222T130328.000Z",
