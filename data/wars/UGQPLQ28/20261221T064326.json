@@ -395,6 +395,39 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9Q9JUG0Y",
+   "ath": 19,
+   "d": "#8GGJ82GYY",
+   "dth": 19,
+   "dur": 169,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88CG9909U",
+   "ath": 19,
+   "d": "#GCQ8R9C2G",
+   "dth": 17,
+   "dur": 147,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88CG9909U",
+   "ath": 19,
+   "d": "#YL8RGVR28",
+   "dth": 17,
+   "dur": 99,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -528,7 +561,7 @@
  },
  "end": "20261223T054326.000Z",
  "opponent": {
-  "destruction": 80.0,
+  "destruction": 95.0,
   "members": [
    {
     "name": "_Spider-Man_05",
@@ -652,7 +685,7 @@
    }
   ],
   "name": "Maranao DieHard",
-  "stars": 48,
+  "stars": 57,
   "tag": "#9CPRCQUC"
  },
  "start": "20261222T054326.000Z",

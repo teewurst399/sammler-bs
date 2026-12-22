@@ -549,11 +549,33 @@
    "p": 15,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#2QUG90PLJ",
+   "ath": 19,
+   "d": "#YQ0PJVR9V",
+   "dth": 19,
+   "dur": 140,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QUG90PLJ",
+   "ath": 19,
+   "d": "#22VV9J8PY",
+   "dth": 19,
+   "dur": 113,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 74.25,
+  "destruction": 84.25,
   "members": [
    {
     "name": "Napoleon I",
@@ -677,7 +699,7 @@
    }
   ],
   "name": "FIERY PHOENIX",
-  "stars": 43,
+  "stars": 49,
   "tag": "#88UUQ92P"
  },
  "end": "20261222T230104.000Z",

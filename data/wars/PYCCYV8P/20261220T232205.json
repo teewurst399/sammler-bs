@@ -186,11 +186,55 @@
    "p": 83,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#9GPQGQGR",
+   "ath": 18,
+   "d": "#82QRUJ88",
+   "dth": 19,
+   "dur": 146,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8229QPVV",
+   "ath": 19,
+   "d": "#CJ0JQRGU",
+   "dth": 18,
+   "dur": 171,
+   "o": 19,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G209YJQ9C",
+   "ath": 19,
+   "d": "#GYCP2C0JR",
+   "dth": 18,
+   "dur": 137,
+   "o": 20,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8229QPVV",
+   "ath": 19,
+   "d": "#YR2V2J9UG",
+   "dth": 18,
+   "dur": 152,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 55.6,
+  "destruction": 54.866665,
   "members": [
    {
     "name": "Der HöllenHund",
@@ -284,12 +328,12 @@
    }
   ],
   "name": "Run Hut Run",
-  "stars": 23,
+  "stars": 24,
   "tag": "#PYCCYV8P"
  },
  "end": "20261222T222205.000Z",
  "opponent": {
-  "destruction": 47.6,
+  "destruction": 59.8,
   "members": [
    {
     "name": "Worst Raid NA",
@@ -383,7 +427,7 @@
    }
   ],
   "name": "ARAM CHAMPIONS",
-  "stars": 18,
+  "stars": 24,
   "tag": "#2GRULQCV0"
  },
  "start": "20261221T222205.000Z",

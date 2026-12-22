@@ -362,11 +362,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q99YQLQYJ",
+   "ath": 12,
+   "d": "#QQ8JRLRCY",
+   "dth": 13,
+   "dur": 143,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q99YQLQYJ",
+   "ath": 12,
+   "d": "#GCUY2C99P",
+   "dth": 14,
+   "dur": 115,
+   "o": 35,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R0YLCPU2R",
+   "ath": 11,
+   "d": "#GCUY2C99P",
+   "dth": 14,
+   "dur": 54,
+   "o": 36,
+   "p": 44,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#R0YLCPU2R",
+   "ath": 11,
+   "d": "#GCGVCG8GU",
+   "dth": 11,
+   "dur": 66,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQJC9PCPL",
+   "ath": 16,
+   "d": "#YG80LCVY9",
+   "dth": 11,
+   "dur": 70,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0LLUVGY0",
+   "ath": 19,
+   "d": "#8CCL0QL8Y",
+   "dth": 19,
+   "dur": 130,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQJC9PCPL",
+   "ath": 16,
+   "d": "#R0YLCPU2R",
+   "dth": 11,
+   "dur": 69,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P9Q8C8UP",
+   "ath": 18,
+   "d": "#GR8GCQVRJ",
+   "dth": 17,
+   "dur": 102,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0LLUVGY0",
+   "ath": 19,
+   "d": "#QPGPGU829",
+   "dth": 19,
+   "dur": 98,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P9Q8C8UP",
+   "ath": 18,
+   "d": "#GQJVUQV29",
+   "dth": 18,
+   "dur": 108,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 73.25,
+  "destruction": 94.25,
   "members": [
    {
     "name": "Jack the Riper",
@@ -490,12 +600,12 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 41,
+  "stars": 55,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261223T015555.000Z",
  "opponent": {
-  "destruction": 71.55,
+  "destruction": 81.55,
   "members": [
    {
     "name": "Tiger H1",
@@ -619,7 +729,7 @@
    }
   ],
   "name": "Merlito",
-  "stars": 42,
+  "stars": 48,
   "tag": "#2RJ22CG20"
  },
  "start": "20261222T015555.000Z",
