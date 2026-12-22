@@ -747,11 +747,110 @@
    "p": 19,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#QY88QYQ9Y",
+   "ath": 19,
+   "d": "#PP8QC0R0V",
+   "dth": 19,
+   "dur": 114,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QY88QYQ9Y",
+   "ath": 19,
+   "d": "#20QU2G00L",
+   "dth": 19,
+   "dur": 180,
+   "o": 70,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLR8080P",
+   "ath": 19,
+   "d": "#QYGPVQJJY",
+   "dth": 19,
+   "dur": 151,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9Y08V22C",
+   "ath": 19,
+   "d": "#G8P0QUCUY",
+   "dth": 19,
+   "dur": 168,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QRYRG20V",
+   "ath": 19,
+   "d": "#G2CQUYU9Q",
+   "dth": 19,
+   "dur": 174,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUUVQL8RJ",
+   "ath": 18,
+   "d": "#20QU2G00L",
+   "dth": 19,
+   "dur": 138,
+   "o": 74,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLR8080P",
+   "ath": 19,
+   "d": "#20QU2G00L",
+   "dth": 19,
+   "dur": 152,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9Y08V22C",
+   "ath": 19,
+   "d": "#LGJ0208P8",
+   "dth": 19,
+   "dur": 153,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QRYRG20V",
+   "ath": 19,
+   "d": "#8CY0R2LCU",
+   "dth": 19,
+   "dur": 180,
+   "o": 77,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 89.12,
+  "destruction": 100.0,
   "members": [
    {
     "name": "NISH",
@@ -905,7 +1004,7 @@
    }
   ],
   "name": "SRI LANKA",
-  "stars": 66,
+  "stars": 75,
   "tag": "#2RRU9C0VY"
  },
  "end": "20261222T152233.000Z",
@@ -1068,7 +1167,7 @@
   "tag": "#2JPV8U00P"
  },
  "start": "20261221T152233.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

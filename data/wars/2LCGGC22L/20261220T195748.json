@@ -1044,11 +1044,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QL2LQCGR",
+   "ath": 19,
+   "d": "#QCLPCPLQ0",
+   "dth": 19,
+   "dur": 140,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8QP2JL8J",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 7,
+   "o": 97,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8QP2JL8J",
+   "ath": 19,
+   "d": "#G00RYCJG",
+   "dth": 19,
+   "dur": 5,
+   "o": 98,
+   "p": 15,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UVLYP2VG",
+   "ath": 19,
+   "d": "#G00RYCJG",
+   "dth": 19,
+   "dur": 5,
+   "o": 99,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UVLYP2VG",
+   "ath": 19,
+   "d": "#9P880J2P",
+   "dth": 19,
+   "dur": 7,
+   "o": 100,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.28571,
+  "destruction": 98.14286,
   "members": [
    {
     "name": "WB Teewurst",
@@ -1262,7 +1317,7 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 97,
+  "stars": 100,
   "tag": "#2LCGGC22L"
  },
  "end": "20261222T185748.000Z",
