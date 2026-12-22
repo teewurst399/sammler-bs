@@ -32,11 +32,176 @@
    "p": 2,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#GR0JVQ8Q8",
+   "ath": 13,
+   "d": "#PCGQQGPP0",
+   "dth": 14,
+   "dur": 114,
+   "o": 4,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR0JVQ8Q8",
+   "ath": 13,
+   "d": "#GCGGUP8GL",
+   "dth": 13,
+   "dur": 150,
+   "o": 5,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9J9CGG9Y9",
+   "ath": 19,
+   "d": "#R0P99VR89",
+   "dth": 19,
+   "dur": 124,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9J9CGG9Y9",
+   "ath": 19,
+   "d": "#22CPL8CP8",
+   "dth": 19,
+   "dur": 159,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGGUP8GL",
+   "ath": 13,
+   "d": "#GR0JVQ8Q8",
+   "dth": 13,
+   "dur": 152,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R2YGGUR0",
+   "ath": 19,
+   "d": "#28RGR800P",
+   "dth": 19,
+   "dur": 175,
+   "o": 9,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCGGUP8GL",
+   "ath": 13,
+   "d": "#8L0LLLQ0P",
+   "dth": 14,
+   "dur": 137,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JL9P8Q2G",
+   "ath": 16,
+   "d": "#8U9URQ2RJ",
+   "dth": 16,
+   "dur": 100,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JL9P8Q2G",
+   "ath": 16,
+   "d": "#8RQ0JR9QJ",
+   "dth": 16,
+   "dur": 101,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYQ8JJUPV",
+   "ath": 18,
+   "d": "#8ULU2YCU",
+   "dth": 18,
+   "dur": 92,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYQ8JJUPV",
+   "ath": 18,
+   "d": "#22R0QGU89",
+   "dth": 18,
+   "dur": 110,
+   "o": 14,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V2JL8GV2",
+   "ath": 19,
+   "d": "#2J9JQCJU",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8V2JL8GV2",
+   "ath": 19,
+   "d": "#JJRVR0QR",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 81,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL28YRVLU",
+   "ath": 19,
+   "d": "#2J9JQCJU",
+   "dth": 19,
+   "dur": 131,
+   "o": 17,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL28YRVLU",
+   "ath": 19,
+   "d": "#JYGLQ8U",
+   "dth": 18,
+   "dur": 155,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.7714286,
+  "destruction": 22.914286,
   "members": [
    {
     "name": "Prince",
@@ -250,12 +415,12 @@
    }
   ],
   "name": "Fun Center",
-  "stars": 7,
+  "stars": 25,
   "tag": "#UPLV9P2L"
  },
  "end": "20261223T180604.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.057142,
   "members": [
    {
     "name": "ÖĞRETMENBEY",
@@ -469,7 +634,7 @@
    }
   ],
   "name": "Delikanlılar",
-  "stars": 0,
+  "stars": 17,
   "tag": "#2GLYP89R2"
  },
  "start": "20261222T180604.000Z",

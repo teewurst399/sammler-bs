@@ -560,11 +560,110 @@
    "p": 51,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#P8VU89V0",
+   "ath": 19,
+   "d": "#PLPV0U2L9",
+   "dth": 17,
+   "dur": 180,
+   "o": 52,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P8VU89V0",
+   "ath": 19,
+   "d": "#YLP2QC9UG",
+   "dth": 19,
+   "dur": 129,
+   "o": 53,
+   "p": 60,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JL9PRRLY",
+   "ath": 19,
+   "d": "#QR8LVCVQU",
+   "dth": 16,
+   "dur": 180,
+   "o": 54,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8QJPLYLG",
+   "ath": 19,
+   "d": "#LRURQGYCP",
+   "dth": 19,
+   "dur": 109,
+   "o": 55,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RLR8QRPU",
+   "ath": 19,
+   "d": "#YLP2QC9UG",
+   "dth": 19,
+   "dur": 180,
+   "o": 56,
+   "p": 45,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8RLR8QRPU",
+   "ath": 19,
+   "d": "#QCR9J0VPP",
+   "dth": 16,
+   "dur": 130,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QR2Y2UC",
+   "ath": 19,
+   "d": "#L8GJUCQJV",
+   "dth": 19,
+   "dur": 43,
+   "o": 58,
+   "p": 27,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#88YCLJQQ0",
+   "ath": 19,
+   "d": "#YLP2QC9UG",
+   "dth": 19,
+   "dur": 160,
+   "o": 59,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QR8LVCVQU",
+   "ath": 16,
+   "d": "#JL9PRRLY",
+   "dth": 19,
+   "dur": 155,
+   "o": 60,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 83.6,
+  "destruction": 88.2,
   "members": [
    {
     "name": "Henrik",
@@ -688,7 +787,7 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 43,
+  "stars": 48,
   "tag": "#29QVYCJCY"
  },
  "end": "20261222T222150.000Z",
@@ -821,7 +920,7 @@
   "tag": "#2G9JJCQUY"
  },
  "start": "20261221T222150.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

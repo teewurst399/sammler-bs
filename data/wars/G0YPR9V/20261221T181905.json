@@ -417,11 +417,220 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#JR8QULJQ",
+   "ath": 19,
+   "d": "#CRVUQYYL",
+   "dth": 19,
+   "dur": 180,
+   "o": 39,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LPR82UPPR",
+   "ath": 19,
+   "d": "#CRVUQYYL",
+   "dth": 19,
+   "dur": 137,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VLP09LVU",
+   "ath": 18,
+   "d": "#220R9UQ8",
+   "dth": 19,
+   "dur": 114,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VLP09LVU",
+   "ath": 18,
+   "d": "#9CY9JYC09",
+   "dth": 19,
+   "dur": 122,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VVRQYRJJ",
+   "ath": 19,
+   "d": "#8JGY0YR99",
+   "dth": 19,
+   "dur": 145,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRPR8JPL",
+   "ath": 18,
+   "d": "#9VCV9YRVV",
+   "dth": 17,
+   "dur": 152,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CRPR8JPL",
+   "ath": 18,
+   "d": "#LRCPR09Q9",
+   "dth": 17,
+   "dur": 146,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J9QVV2PQ",
+   "ath": 19,
+   "d": "#98LVYYC8C",
+   "dth": 19,
+   "dur": 109,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8J9QVV2PQ",
+   "ath": 19,
+   "d": "#VGRQGVJC",
+   "dth": 19,
+   "dur": 107,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#989LRL0YY",
+   "ath": 19,
+   "d": "#29Q9YLVJL",
+   "dth": 19,
+   "dur": 101,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP0CGRC8L",
+   "ath": 19,
+   "d": "#9G8JL2GCC",
+   "dth": 19,
+   "dur": 92,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#989LRL0YY",
+   "ath": 19,
+   "d": "#9QU0UGC8",
+   "dth": 19,
+   "dur": 101,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP0CGRC8L",
+   "ath": 19,
+   "d": "#U902GRCJ",
+   "dth": 19,
+   "dur": 112,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VCV9YRVV",
+   "ath": 17,
+   "d": "#2JRGRUURL",
+   "dth": 18,
+   "dur": 109,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#988CQ9GGQ",
+   "ath": 18,
+   "d": "#2UV8V8LLU",
+   "dth": 18,
+   "dur": 180,
+   "o": 53,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#988CQ9GGQ",
+   "ath": 18,
+   "d": "#L2QRQLLV2",
+   "dth": 19,
+   "dur": 180,
+   "o": 54,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VCV9YRVV",
+   "ath": 17,
+   "d": "#988CQ9GGQ",
+   "dth": 18,
+   "dur": 114,
+   "o": 55,
+   "p": 69,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8P20P09P8",
+   "ath": 15,
+   "d": "#2PJCVQ900",
+   "dth": 16,
+   "dur": 180,
+   "o": 56,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8P20P09P8",
+   "ath": 15,
+   "d": "#G8PY99Q0",
+   "dth": 16,
+   "dur": 105,
+   "o": 57,
+   "p": 39,
+   "s": 0,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 15.15,
+  "destruction": 37.75,
   "members": [
    {
     "name": "MoKawa",
@@ -665,12 +874,12 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 16,
+  "stars": 41,
   "tag": "#G0YPR9V"
  },
  "end": "20261223T171905.000Z",
  "opponent": {
-  "destruction": 66.625,
+  "destruction": 81.075,
   "members": [
    {
     "name": "DEMON",
@@ -914,7 +1123,7 @@
    }
   ],
   "name": "KERALA",
-  "stars": 78,
+  "stars": 95,
   "tag": "#9QRUPRR8"
  },
  "start": "20261222T171905.000Z",

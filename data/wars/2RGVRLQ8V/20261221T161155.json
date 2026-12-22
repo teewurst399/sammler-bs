@@ -1,5 +1,116 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#G0CCUYGGL",
+   "ath": 19,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 96,
+   "o": 1,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPJRP00CJ",
+   "ath": 13,
+   "d": "#L8VPUQL0P",
+   "dth": 13,
+   "dur": 22,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RYYUQPUGV",
+   "ath": 13,
+   "d": "#928RJG8JQ",
+   "dth": 12,
+   "dur": 90,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2Y890GRY",
+   "ath": 13,
+   "d": "#P2L20G80C",
+   "dth": 13,
+   "dur": 51,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPJPC2GVR",
+   "ath": 13,
+   "d": "#QLUGCV8U",
+   "dth": 12,
+   "dur": 88,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPQV299JL",
+   "ath": 13,
+   "d": "#LYL8VUP00",
+   "dth": 13,
+   "dur": 13,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGV9QLL2Y",
+   "ath": 18,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 77,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0GQGLPYY",
+   "ath": 13,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 60,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGPV2PQR8",
+   "ath": 14,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 129,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGPV2PQR8",
+   "ath": 14,
+   "d": "#9P2RYPY9P",
+   "dth": 11,
+   "dur": 145,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -71,7 +182,7 @@
  },
  "end": "20261223T151155.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 96.1,
   "members": [
    {
     "name": "Chan",
@@ -135,7 +246,7 @@
    }
   ],
   "name": "Chan chan",
-  "stars": 0,
+  "stars": 29,
   "tag": "#2CJLJVLPP"
  },
  "start": "20261222T151155.000Z",

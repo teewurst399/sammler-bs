@@ -1,5 +1,61 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#LJCRRC9CQ",
+   "ath": 18,
+   "d": "#QRPCC2892",
+   "dth": 19,
+   "dur": 131,
+   "o": 1,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVP9GUQGU",
+   "ath": 19,
+   "d": "#28LGQPYCY",
+   "dth": 17,
+   "dur": 133,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2YUV20JP",
+   "ath": 12,
+   "d": "#LJC8VG2P8",
+   "dth": 19,
+   "dur": 60,
+   "o": 3,
+   "p": 44,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0G9G20LP",
+   "ath": 17,
+   "d": "#YQ0G9PCY9",
+   "dth": 19,
+   "dur": 122,
+   "o": 4,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0G9G20LP",
+   "ath": 17,
+   "d": "#GQYU2JRU9",
+   "dth": 18,
+   "dur": 167,
+   "o": 5,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
   "destruction": 0.0,
@@ -71,7 +127,7 @@
  },
  "end": "20261223T182655.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 34.3,
   "members": [
    {
     "name": "Kings City",
@@ -135,7 +191,7 @@
    }
   ],
   "name": "MERHAMETSIZLER",
-  "stars": 0,
+  "stars": 10,
   "tag": "#2CU9CPRRP"
  },
  "start": "20261222T182655.000Z",
