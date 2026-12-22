@@ -186,6 +186,28 @@
    "p": 81,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GP0JG8U8V",
+   "ath": 19,
+   "d": "#P880VPUVG",
+   "dth": 19,
+   "dur": 143,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP0JG8U8V",
+   "ath": 19,
+   "d": "#R0LLUVGY0",
+   "dth": 19,
+   "dur": 132,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -319,7 +341,7 @@
  },
  "end": "20261223T015555.000Z",
  "opponent": {
-  "destruction": 23.5,
+  "destruction": 33.5,
   "members": [
    {
     "name": "Tiger H1",
@@ -443,7 +465,7 @@
    }
   ],
   "name": "Merlito",
-  "stars": 11,
+  "stars": 17,
   "tag": "#2RJ22CG20"
  },
  "start": "20261222T015555.000Z",
