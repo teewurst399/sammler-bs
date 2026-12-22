@@ -109,6 +109,17 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#RJR2RL02",
+   "ath": 19,
+   "d": "#GV2GJLRVG",
+   "dth": 19,
+   "dur": 119,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -152,7 +163,7 @@
  },
  "end": "20261222T143704.000Z",
  "opponent": {
-  "destruction": 98.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Notorious",
@@ -186,7 +197,7 @@
    }
   ],
   "name": "S.W.I.M.M.I.N.G",
-  "stars": 14,
+  "stars": 15,
   "tag": "#VVYQ92J"
  },
  "start": "20261221T143704.000Z",

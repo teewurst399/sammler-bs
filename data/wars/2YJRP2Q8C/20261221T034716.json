@@ -10,11 +10,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#JY2J2LPU",
+   "ath": 19,
+   "d": "#PQ0PVRCJC",
+   "dth": 19,
+   "dur": 114,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JY2J2LPU",
+   "ath": 19,
+   "d": "#9UL9LC9RL",
+   "dth": 19,
+   "dur": 126,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QRR2Q2C9",
+   "ath": 18,
+   "d": "#99GPRGPCJ",
+   "dth": 18,
+   "dur": 149,
+   "o": 4,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2QRR2Q2C9",
+   "ath": 18,
+   "d": "#8RLVVULCV",
+   "dth": 19,
+   "dur": 127,
+   "o": 5,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 4.0,
+  "destruction": 9.2,
   "members": [
    {
     "name": "Benvan",
@@ -168,12 +212,12 @@
    }
   ],
   "name": "Clan 1",
-  "stars": 3,
+  "stars": 7,
   "tag": "#2YJRP2Q8C"
  },
  "end": "20261223T024716.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 8.0,
   "members": [
    {
     "name": "ayush",
@@ -327,7 +371,7 @@
    }
   ],
   "name": "WAR STRIKERS",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2GCPJJCRL"
  },
  "start": "20261222T024716.000Z",
