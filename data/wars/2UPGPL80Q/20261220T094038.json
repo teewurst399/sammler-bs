@@ -120,11 +120,132 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#GVGCRR9UR",
+   "dth": 16,
+   "dur": 59,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#YVQ0J0LCR",
+   "dth": 12,
+   "dur": 30,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#RP9GVY8J9",
+   "dth": 11,
+   "dur": 45,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#Q9RVVJ8QV",
+   "dth": 13,
+   "dur": 78,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P20CL20Y",
+   "ath": 19,
+   "d": "#LGU9J08JP",
+   "dth": 16,
+   "dur": 39,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#28YRJ20UR",
+   "dth": 13,
+   "dur": 61,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLG2CU8YV",
+   "ath": 15,
+   "d": "#R9GP2V8Y0",
+   "dth": 13,
+   "dur": 51,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCP089YR",
+   "ath": 13,
+   "d": "#R9GLP8CLP",
+   "dth": 9,
+   "dur": 39,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLPVRQV9U",
+   "ath": 13,
+   "d": "#R28GP99QV",
+   "dth": 11,
+   "dur": 70,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PCRJ8L0YC",
+   "ath": 18,
+   "d": "#8RQVRYYU0",
+   "dth": 19,
+   "dur": 20,
+   "o": 21,
+   "p": 22,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PCRJ8L0YC",
+   "ath": 18,
+   "d": "#LGU9J08JP",
+   "dth": 16,
+   "dur": 7,
+   "o": 22,
+   "p": 12,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Verwalter Rush",
@@ -188,7 +309,7 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 3,
+  "stars": 30,
   "tag": "#2UPGPL80Q"
  },
  "end": "20261222T084038.000Z",
