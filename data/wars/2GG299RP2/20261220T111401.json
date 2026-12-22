@@ -703,11 +703,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8YYP8Q89Q",
+   "ath": 19,
+   "d": "#QPVCYYYU9",
+   "dth": 18,
+   "dur": 90,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRGYQ982G",
+   "ath": 19,
+   "d": "#QPL9P8C08",
+   "dth": 18,
+   "dur": 105,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRGYQ982G",
+   "ath": 19,
+   "d": "#G0GLJVR2Y",
+   "dth": 19,
+   "dur": 21,
+   "o": 67,
+   "p": 22,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8YYP8Q89Q",
+   "ath": 19,
+   "d": "#LU0JLLCGV",
+   "dth": 18,
+   "dur": 142,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Jason",
@@ -861,7 +905,7 @@
    }
   ],
   "name": "Sus Spaghetti",
-  "stars": 66,
+  "stars": 75,
   "tag": "#2GG299RP2"
  },
  "end": "20261222T101401.000Z",

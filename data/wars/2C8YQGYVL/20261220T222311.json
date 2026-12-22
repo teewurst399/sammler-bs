@@ -252,11 +252,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PVYU299J8",
+   "ath": 19,
+   "d": "#GJRUPY98",
+   "dth": 19,
+   "dur": 75,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVYU299J8",
+   "ath": 19,
+   "d": "#2JLJJYLY",
+   "dth": 19,
+   "dur": 113,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGGGPYYC9",
+   "ath": 18,
+   "d": "#9GR0PL0GC",
+   "dth": 18,
+   "dur": 156,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GJLCPQJJ",
+   "ath": 19,
+   "d": "#RVJYY82Q",
+   "dth": 19,
+   "dur": 118,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CLVR0L0",
+   "ath": 19,
+   "d": "#2UVLJCCCJ",
+   "dth": 19,
+   "dur": 115,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 17.5,
+  "destruction": 25.0,
   "members": [
    {
     "name": "coffiee :)",
@@ -500,12 +555,12 @@
    }
   ],
   "name": "The Conquerors",
-  "stars": 21,
+  "stars": 30,
   "tag": "#2C8YQGYVL"
  },
  "end": "20261222T212311.000Z",
  "opponent": {
-  "destruction": 35.75,
+  "destruction": 40.75,
   "members": [
    {
     "name": "king",
@@ -749,7 +804,7 @@
    }
   ],
   "name": "Gods and Kings",
-  "stars": 43,
+  "stars": 49,
   "tag": "#9VVY0GCP"
  },
  "start": "20261221T212311.000Z",
