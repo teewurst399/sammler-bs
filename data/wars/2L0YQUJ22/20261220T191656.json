@@ -208,6 +208,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P80QY8P9Y",
+   "ath": 19,
+   "d": "#Y0GQY9YVY",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 58,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPV8GU9JR",
+   "ath": 16,
+   "d": "#GRU2YLGPP",
+   "dth": 9,
+   "dur": 59,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPV8GU9JR",
+   "ath": 16,
+   "d": "#Y2CVGYPLJ",
+   "dth": 18,
+   "dur": 76,
+   "o": 22,
+   "p": 54,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -311,7 +344,7 @@
  },
  "end": "20261222T181656.000Z",
  "opponent": {
-  "destruction": 49.866665,
+  "destruction": 64.0,
   "members": [
    {
     "name": "Xparzival",
@@ -405,7 +438,7 @@
    }
   ],
   "name": "ES SELAM",
-  "stars": 21,
+  "stars": 28,
   "tag": "#2Q9UVRV9J"
  },
  "start": "20261221T181656.000Z",
