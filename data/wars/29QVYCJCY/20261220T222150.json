@@ -527,11 +527,44 @@
    "p": 70,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2Q8JVLGYL",
+   "ath": 19,
+   "d": "#LRURQGYCP",
+   "dth": 19,
+   "dur": 174,
+   "o": 49,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LRURQGYCP",
+   "ath": 19,
+   "d": "#LPVRQCCLG",
+   "dth": 19,
+   "dur": 107,
+   "o": 50,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C9GYVP9",
+   "ath": 19,
+   "d": "#YLP2QC9UG",
+   "dth": 19,
+   "dur": 85,
+   "o": 51,
+   "p": 51,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 83.0,
+  "destruction": 83.6,
   "members": [
    {
     "name": "Henrik",
@@ -660,7 +693,7 @@
  },
  "end": "20261222T222150.000Z",
  "opponent": {
-  "destruction": 83.0,
+  "destruction": 83.1,
   "members": [
    {
     "name": "cedi",

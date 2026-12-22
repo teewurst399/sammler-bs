@@ -274,11 +274,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LCGP8U2JY",
+   "ath": 18,
+   "d": "#LR8RG8U9U",
+   "dth": 18,
+   "dur": 140,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCGP8U2JY",
+   "ath": 18,
+   "d": "#8Q8CJ9PCV",
+   "dth": 18,
+   "dur": 123,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 28.0,
+  "destruction": 36.0,
   "members": [
    {
     "name": "Devil Lord",
@@ -432,7 +454,7 @@
    }
   ],
   "name": "mahadev",
-  "stars": 21,
+  "stars": 27,
   "tag": "#2LCCYV8UL"
  },
  "end": "20261223T133949.000Z",
