@@ -593,11 +593,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#280PVL0G",
+   "ath": 19,
+   "d": "#Q9G2JL0U",
+   "dth": 19,
+   "dur": 159,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V9GQYUCJ",
+   "ath": 19,
+   "d": "#Y9UV29U09",
+   "dth": 19,
+   "dur": 142,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRJCJY098",
+   "ath": 19,
+   "d": "#8LJ088U0V",
+   "dth": 19,
+   "dur": 121,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VJ8YPJGC",
+   "ath": 19,
+   "d": "#9YU2QR9GV",
+   "dth": 19,
+   "dur": 114,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#280PVL0G",
+   "ath": 19,
+   "d": "#R2Q8UU9U",
+   "dth": 19,
+   "dur": 180,
+   "o": 59,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9UV29U09",
+   "ath": 19,
+   "d": "#G0G00Q9VL",
+   "dth": 19,
+   "dur": 108,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VPRY29RY",
+   "ath": 19,
+   "d": "#YVUUVCVG8",
+   "dth": 19,
+   "dur": 180,
+   "o": 61,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRJCJY098",
+   "ath": 19,
+   "d": "#GYPJPGR00",
+   "dth": 19,
+   "dur": 97,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VJ8YPJGC",
+   "ath": 19,
+   "d": "#G9YGCC228",
+   "dth": 19,
+   "dur": 119,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9UV29U09",
+   "ath": 19,
+   "d": "#2UJ8RRGUP",
+   "dth": 19,
+   "dur": 90,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GUUY0PGQ",
+   "ath": 19,
+   "d": "#QVYJ9C0U9",
+   "dth": 19,
+   "dur": 105,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GUUY0PGQ",
+   "ath": 19,
+   "d": "#GURVV2R9L",
+   "dth": 19,
+   "dur": 110,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20YVJUG0J",
+   "ath": 19,
+   "d": "#8UVLYP2VG",
+   "dth": 19,
+   "dur": 122,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2900VULL",
+   "ath": 19,
+   "d": "#YVUUVCVG8",
+   "dth": 19,
+   "dur": 112,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2900VULL",
+   "ath": 19,
+   "d": "#R2Q8UU9U",
+   "dth": 19,
+   "dur": 91,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 75.314285,
+  "destruction": 81.02857,
   "members": [
    {
     "name": "WB Teewurst",
@@ -811,12 +976,12 @@
    }
   ],
   "name": "Wurstbude",
-  "stars": 77,
+  "stars": 83,
   "tag": "#2LCGGC22L"
  },
  "end": "20261222T185748.000Z",
  "opponent": {
-  "destruction": 68.57143,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Krax mini",
@@ -1030,7 +1195,7 @@
    }
   ],
   "name": "espada",
-  "stars": 72,
+  "stars": 105,
   "tag": "#2GLL8JJLL"
  },
  "start": "20261221T185748.000Z",
