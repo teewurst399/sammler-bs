@@ -10,11 +10,110 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8CGP0YVVV",
+   "ath": 19,
+   "d": "#92LJYJLY2",
+   "dth": 19,
+   "dur": 143,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YRQLRC2Q",
+   "ath": 18,
+   "d": "#CYQ982VR",
+   "dth": 19,
+   "dur": 153,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YRQLRC2Q",
+   "ath": 18,
+   "d": "#8CJ2GVQ09",
+   "dth": 19,
+   "dur": 153,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#99R92QVJ",
+   "ath": 19,
+   "d": "#YQJGRR0P2",
+   "dth": 19,
+   "dur": 133,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYGGLUGGQ",
+   "ath": 16,
+   "d": "#QG8J92R89",
+   "dth": 17,
+   "dur": 111,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRQU02208",
+   "ath": 19,
+   "d": "#LCLPU22JQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GYGGLUGGQ",
+   "ath": 16,
+   "d": "#2QQGGYGUC",
+   "dth": 18,
+   "dur": 146,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYQGQCRRV",
+   "ath": 17,
+   "d": "#PPLJUYRC2",
+   "dth": 18,
+   "dur": 114,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GYQGQCRRV",
+   "ath": 17,
+   "d": "#9YYQYV0UR",
+   "dth": 18,
+   "dur": 121,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 17.375,
   "members": [
    {
     "name": "Yaha",
@@ -258,12 +357,12 @@
    }
   ],
   "name": "WORLD's KING",
-  "stars": 0,
+  "stars": 20,
   "tag": "#LUY2RVP8"
  },
  "end": "20261223T111824.000Z",
  "opponent": {
-  "destruction": 2.075,
+  "destruction": 7.075,
   "members": [
    {
     "name": "QUYET*TRAN*84",
@@ -507,7 +606,7 @@
    }
   ],
   "name": "Thái Bình ACE",
-  "stars": 2,
+  "stars": 8,
   "tag": "#229J092LP"
  },
  "start": "20261222T111824.000Z",
