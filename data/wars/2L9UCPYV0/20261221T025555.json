@@ -252,6 +252,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GCGVCG8GU",
+   "ath": 11,
+   "d": "#G0GLRRUVJ",
+   "dth": 9,
+   "dur": 94,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCGVCG8GU",
+   "ath": 11,
+   "d": "#LUCJ229UG",
+   "dth": 10,
+   "dur": 127,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPCQ0V8PJ",
+   "ath": 19,
+   "d": "#GG8J8PCG0",
+   "dth": 19,
+   "dur": 129,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPCQ0V8PJ",
+   "ath": 19,
+   "d": "#8PPGP0P9",
+   "dth": 19,
+   "dur": 117,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -385,7 +429,7 @@
  },
  "end": "20261223T015555.000Z",
  "opponent": {
-  "destruction": 33.5,
+  "destruction": 53.5,
   "members": [
    {
     "name": "Tiger H1",
@@ -509,7 +553,7 @@
    }
   ],
   "name": "Merlito",
-  "stars": 17,
+  "stars": 29,
   "tag": "#2RJ22CG20"
  },
  "start": "20261222T015555.000Z",

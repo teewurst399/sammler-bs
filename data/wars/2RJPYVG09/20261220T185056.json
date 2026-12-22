@@ -373,11 +373,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#P2PCR8U8",
+   "ath": 18,
+   "d": "#9PCQQGLG",
+   "dth": 16,
+   "dur": 101,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUQ9C00G",
+   "ath": 15,
+   "d": "#9Q9GYQV9",
+   "dth": 15,
+   "dur": 77,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8Y8GQUQR",
+   "ath": 16,
+   "d": "#QPGRVGUQP",
+   "dth": 15,
+   "dur": 131,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 86.666664,
+  "destruction": 100.0,
   "members": [
    {
     "name": "SETG",
@@ -471,12 +504,12 @@
    }
   ],
   "name": "Nova Empire",
-  "stars": 39,
+  "stars": 45,
   "tag": "#2RJPYVG09"
  },
  "end": "20261222T175056.000Z",
  "opponent": {
-  "destruction": 89.333336,
+  "destruction": 90.53333,
   "members": [
    {
     "name": "Şamil",
@@ -570,7 +603,7 @@
    }
   ],
   "name": "ODLAR YURDU",
-  "stars": 39,
+  "stars": 40,
   "tag": "#2R99LQY9V"
  },
  "start": "20261221T175056.000Z",

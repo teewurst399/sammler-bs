@@ -1,8 +1,64 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#YL2UUCCG8",
+   "ath": 19,
+   "d": "#8LV0LQU0",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YL2UUCCG8",
+   "ath": 19,
+   "d": "#PUYUVLU02",
+   "dth": 19,
+   "dur": 162,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGGJR9CU",
+   "ath": 17,
+   "d": "#R2QLLYU2",
+   "dth": 17,
+   "dur": 138,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUVVLC90Y",
+   "ath": 17,
+   "d": "#LPQJUCJYY",
+   "dth": 17,
+   "dur": 147,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GG2GQJVPR",
+   "ath": 17,
+   "d": "#V98JLR",
+   "dth": 17,
+   "dur": 84,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 14.228572,
   "members": [
    {
     "name": "Ball_Wizard",
@@ -216,7 +272,7 @@
    }
   ],
   "name": "Gnadenlos",
-  "stars": 0,
+  "stars": 14,
   "tag": "#2Q9LUQLLV"
  },
  "end": "20261223T084922.000Z",
