@@ -1,0 +1,415 @@
+{
+ "attacks": [
+  {
+   "a": "#G02UJQJ9P",
+   "ath": 19,
+   "d": "#G9G2Y808U",
+   "dth": 18,
+   "dur": 81,
+   "o": 1,
+   "p": 53,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G02UJQJ9P",
+   "ath": 19,
+   "d": "#GRPGGJR2V",
+   "dth": 17,
+   "dur": 156,
+   "o": 2,
+   "p": 68,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQP9JG9Q9",
+   "ath": 19,
+   "d": "#LJUC0GUUG",
+   "dth": 19,
+   "dur": 174,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQP9JG9Q9",
+   "ath": 19,
+   "d": "#G9G2Y808U",
+   "dth": 18,
+   "dur": 112,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JYJGJ9LV",
+   "ath": 16,
+   "d": "#2UGGJY2L2",
+   "dth": 19,
+   "dur": 145,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JYJGJ9LV",
+   "ath": 16,
+   "d": "#PCQJUL2QL",
+   "dth": 10,
+   "dur": 107,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCQYUVQ8P",
+   "ath": 18,
+   "d": "#G9YYQU00J",
+   "dth": 19,
+   "dur": 142,
+   "o": 7,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJUC0GUUG",
+   "ath": 19,
+   "d": "#QJQRQ98LJ",
+   "dth": 19,
+   "dur": 168,
+   "o": 8,
+   "p": 89,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LJUC0GUUG",
+   "ath": 19,
+   "d": "#P80QY8P9Y",
+   "dth": 19,
+   "dur": 158,
+   "o": 9,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QL9208YLJ",
+   "ath": 16,
+   "d": "#9JYJGJ9LV",
+   "dth": 16,
+   "dur": 82,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL9208YLJ",
+   "ath": 16,
+   "d": "#Y9G2LUR9",
+   "dth": 15,
+   "dur": 102,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q92JCUP8R",
+   "ath": 18,
+   "d": "#YPV0UCVP2",
+   "dth": 18,
+   "dur": 122,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q92JCUP8R",
+   "ath": 18,
+   "d": "#QCLRL2VLV",
+   "dth": 18,
+   "dur": 146,
+   "o": 13,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2UGGJY2L2",
+   "ath": 19,
+   "d": "#QCQYUVQ8P",
+   "dth": 18,
+   "dur": 133,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UGGJY2L2",
+   "ath": 19,
+   "d": "#GYVLJ0CPV",
+   "dth": 19,
+   "dur": 143,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9YYQU00J",
+   "ath": 19,
+   "d": "#G02UJQJ9P",
+   "dth": 19,
+   "dur": 107,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9YYQU00J",
+   "ath": 19,
+   "d": "#2LGLUVGJG",
+   "dth": 19,
+   "dur": 115,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQGC9GJC2",
+   "ath": 18,
+   "d": "#QL9208YLJ",
+   "dth": 16,
+   "dur": 104,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQGC9GJC2",
+   "ath": 18,
+   "d": "#Q92JCUP8R",
+   "dth": 18,
+   "dur": 145,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 63.666668,
+  "members": [
+   {
+    "name": "OP NIKUL 2",
+    "pos": 11,
+    "tag": "#Q92JCUP8R",
+    "th": 18
+   },
+   {
+    "name": "LORD PARTH",
+    "pos": 2,
+    "tag": "#9UGU8JLV0",
+    "th": 19
+   },
+   {
+    "name": "Dr. Bhuvanyu",
+    "pos": 7,
+    "tag": "#Y2CVGYPLJ",
+    "th": 18
+   },
+   {
+    "name": "LOGESH",
+    "pos": 1,
+    "tag": "#Y0GQY9YVY",
+    "th": 19
+   },
+   {
+    "name": "Born to win",
+    "pos": 4,
+    "tag": "#PG8LGJURC",
+    "th": 19
+   },
+   {
+    "name": "exo_baby",
+    "pos": 10,
+    "tag": "#GRPGGJR2V",
+    "th": 17
+   },
+   {
+    "name": "Little boy",
+    "pos": 8,
+    "tag": "#G9YYQU00J",
+    "th": 19
+   },
+   {
+    "name": "varun",
+    "pos": 14,
+    "tag": "#PCQJUL2QL",
+    "th": 10
+   },
+   {
+    "name": "Its Piyushi",
+    "pos": 6,
+    "tag": "#YVRJ9GQG2",
+    "th": 19
+   },
+   {
+    "name": "PIYUSH",
+    "pos": 5,
+    "tag": "#LJUC0GUUG",
+    "th": 19
+   },
+   {
+    "name": "OP NIKUL",
+    "pos": 12,
+    "tag": "#QL9208YLJ",
+    "th": 16
+   },
+   {
+    "name": "exo_bhavik",
+    "pos": 9,
+    "tag": "#G9G2Y808U",
+    "th": 18
+   },
+   {
+    "name": "Rj",
+    "pos": 13,
+    "tag": "#2UGGJY2L2",
+    "th": 19
+   },
+   {
+    "name": "Reborn",
+    "pos": 3,
+    "tag": "#PGJGU9LLP",
+    "th": 19
+   },
+   {
+    "name": "✨Dream killer✨",
+    "pos": 15,
+    "tag": "#GRU2YLGPP",
+    "th": 9
+   }
+  ],
+  "name": "Annoyed Power",
+  "stars": 26,
+  "tag": "#2L0YQUJ22"
+ },
+ "end": "20261222T181656.000Z",
+ "opponent": {
+  "destruction": 49.866665,
+  "members": [
+   {
+    "name": "Xparzival",
+    "pos": 13,
+    "tag": "#YPV8GU9JR",
+    "th": 16
+   },
+   {
+    "name": "WOLVERINE",
+    "pos": 7,
+    "tag": "#2LGLUVGJG",
+    "th": 19
+   },
+   {
+    "name": "Orhan",
+    "pos": 11,
+    "tag": "#YPV0UCVP2",
+    "th": 18
+   },
+   {
+    "name": "Akİf",
+    "pos": 1,
+    "tag": "#QJQRQ98LJ",
+    "th": 19
+   },
+   {
+    "name": "☆тнε вσσgεүмαη☆",
+    "pos": 2,
+    "tag": "#P80QY8P9Y",
+    "th": 19
+   },
+   {
+    "name": "82 KERKÜK",
+    "pos": 5,
+    "tag": "#PQP9JG9Q9",
+    "th": 19
+   },
+   {
+    "name": "Jupiter",
+    "pos": 8,
+    "tag": "#QCQYUVQ8P",
+    "th": 18
+   },
+   {
+    "name": "Melez Prens",
+    "pos": 4,
+    "tag": "#LUVY0LVLP",
+    "th": 19
+   },
+   {
+    "name": "NECAT AMCA",
+    "pos": 3,
+    "tag": "#QCQPPJ2YP",
+    "th": 19
+   },
+   {
+    "name": "~Mustafa DEMİR~",
+    "pos": 9,
+    "tag": "#G02UJQJ9P",
+    "th": 19
+   },
+   {
+    "name": "Yolcu",
+    "pos": 10,
+    "tag": "#QCLRL2VLV",
+    "th": 18
+   },
+   {
+    "name": "GreenElite",
+    "pos": 15,
+    "tag": "#Y9G2LUR9",
+    "th": 15
+   },
+   {
+    "name": "ebu",
+    "pos": 6,
+    "tag": "#GYVLJ0CPV",
+    "th": 19
+   },
+   {
+    "name": "elki",
+    "pos": 12,
+    "tag": "#GQGC9GJC2",
+    "th": 18
+   },
+   {
+    "name": "FREDD ÇAKMAKTAŞ",
+    "pos": 14,
+    "tag": "#9JYJGJ9LV",
+    "th": 16
+   }
+  ],
+  "name": "ES SELAM",
+  "stars": 21,
+  "tag": "#2Q9UVRV9J"
+ },
+ "start": "20261221T181656.000Z",
+ "state": "inWar",
+ "teamSize": 15,
+ "type": "krieg"
+}
