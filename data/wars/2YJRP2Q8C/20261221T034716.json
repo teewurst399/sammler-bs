@@ -98,11 +98,88 @@
    "p": 59,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#P98PPUR0U",
+   "ath": 18,
+   "d": "#82U9GGY8",
+   "dth": 18,
+   "dur": 103,
+   "o": 10,
+   "p": 59,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P98PPUR0U",
+   "ath": 18,
+   "d": "#LG2RRQQ2P",
+   "dth": 18,
+   "dur": 180,
+   "o": 11,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92L8JL88Y",
+   "ath": 16,
+   "d": "#2P9P9PGJP",
+   "dth": 16,
+   "dur": 152,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ0PVRCJC",
+   "ath": 19,
+   "d": "#2RJPGGRRV",
+   "dth": 19,
+   "dur": 151,
+   "o": 13,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#99GPRGPCJ",
+   "ath": 18,
+   "d": "#2QRR2Q2C9",
+   "dth": 18,
+   "dur": 106,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#99GPRGPCJ",
+   "ath": 18,
+   "d": "#P0VLGVVQ",
+   "dth": 18,
+   "dur": 96,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92L8JL88Y",
+   "ath": 16,
+   "d": "#2R22VV8U",
+   "dth": 17,
+   "dur": 180,
+   "o": 16,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 22.16,
+  "destruction": 25.32,
   "members": [
    {
     "name": "Benvan",
@@ -256,12 +333,12 @@
    }
   ],
   "name": "Clan 1",
-  "stars": 15,
+  "stars": 17,
   "tag": "#2YJRP2Q8C"
  },
  "end": "20261223T024716.000Z",
  "opponent": {
-  "destruction": 8.0,
+  "destruction": 29.76,
   "members": [
    {
     "name": "ayush",
@@ -415,7 +492,7 @@
    }
   ],
   "name": "WAR STRIKERS",
-  "stars": 6,
+  "stars": 19,
   "tag": "#2GCPJJCRL"
  },
  "start": "20261222T024716.000Z",

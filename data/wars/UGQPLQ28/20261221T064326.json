@@ -1,0 +1,409 @@
+{
+ "attacks": [
+  {
+   "a": "#GJL2UQR8Y",
+   "ath": 15,
+   "d": "#GQ2L9LQLJ",
+   "dth": 14,
+   "dur": 144,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VV2YUPQQ",
+   "ath": 18,
+   "d": "#9VJCYYG8",
+   "dth": 18,
+   "dur": 148,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJL2UQR8Y",
+   "ath": 15,
+   "d": "#GPQGGRPLU",
+   "dth": 15,
+   "dur": 123,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVP0R0JJ9",
+   "ath": 19,
+   "d": "#9Q9JUG0Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 93,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2VV2YUPQQ",
+   "ath": 18,
+   "d": "#YLQU8LP9",
+   "dth": 19,
+   "dur": 155,
+   "o": 5,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ2L9LQLJ",
+   "ath": 14,
+   "d": "#GC9Q2LUPP",
+   "dth": 13,
+   "dur": 97,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ2L9LQLJ",
+   "ath": 14,
+   "d": "#L2JUC8Q8Q",
+   "dth": 15,
+   "dur": 104,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98VQ0U2JQ",
+   "ath": 19,
+   "d": "#9Q9JUG0Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9VJCYYG8",
+   "ath": 18,
+   "d": "#2VV2YUPQQ",
+   "dth": 18,
+   "dur": 146,
+   "o": 9,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98VQ0U2JQ",
+   "ath": 19,
+   "d": "#QL8JLYVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#98UVCPYPJ",
+   "ath": 19,
+   "d": "#QL8JLYVJ",
+   "dth": 19,
+   "dur": 95,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL8JLYVJ",
+   "ath": 19,
+   "d": "#98VQ0U2JQ",
+   "dth": 19,
+   "dur": 92,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98UVCPYPJ",
+   "ath": 19,
+   "d": "#LUV9JC2R",
+   "dth": 18,
+   "dur": 107,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 29.0,
+  "members": [
+   {
+    "name": "Fr.аманов",
+    "pos": 3,
+    "tag": "#8GGJ82GYY",
+    "th": 19
+   },
+   {
+    "name": "Даниель 1",
+    "pos": 7,
+    "tag": "#98UVCPYPJ",
+    "th": 19
+   },
+   {
+    "name": "BMW777",
+    "pos": 6,
+    "tag": "#G2L8999CV",
+    "th": 19
+   },
+   {
+    "name": "Warrior of KG",
+    "pos": 8,
+    "tag": "#9VJCYYG8",
+    "th": 18
+   },
+   {
+    "name": "nina",
+    "pos": 17,
+    "tag": "#GUYYPPG9C",
+    "th": 15
+   },
+   {
+    "name": "001Lider",
+    "pos": 19,
+    "tag": "#L2JUC8Q8Q",
+    "th": 15
+   },
+   {
+    "name": "Rasulov Axror",
+    "pos": 5,
+    "tag": "#PR8UYG80R",
+    "th": 19
+   },
+   {
+    "name": "Fr.Ш.У.Т",
+    "pos": 2,
+    "tag": "#YLQU8LP9",
+    "th": 19
+   },
+   {
+    "name": "АЛИ",
+    "pos": 1,
+    "tag": "#9CUJG29QL",
+    "th": 19
+   },
+   {
+    "name": "Manas vvv",
+    "pos": 13,
+    "tag": "#YL8RGVR28",
+    "th": 17
+   },
+   {
+    "name": "Rasulov",
+    "pos": 20,
+    "tag": "#GC9Q2LUPP",
+    "th": 13
+   },
+   {
+    "name": "Graff",
+    "pos": 18,
+    "tag": "#GJL2UQR8Y",
+    "th": 15
+   },
+   {
+    "name": "Tynchtyk",
+    "pos": 14,
+    "tag": "#8JL889C9",
+    "th": 15
+   },
+   {
+    "name": "igrok",
+    "pos": 12,
+    "tag": "#GCQ8R9C2G",
+    "th": 17
+   },
+   {
+    "name": "kg_adi_01",
+    "pos": 15,
+    "tag": "#LC9Y8JLUU",
+    "th": 15
+   },
+   {
+    "name": "разрушитель",
+    "pos": 11,
+    "tag": "#Y22JCJ289",
+    "th": 18
+   },
+   {
+    "name": "demon black 555",
+    "pos": 4,
+    "tag": "#LVP0R0JJ9",
+    "th": 19
+   },
+   {
+    "name": "бектур",
+    "pos": 10,
+    "tag": "#9GUG9L20Q",
+    "th": 19
+   },
+   {
+    "name": "Hoce dro$",
+    "pos": 16,
+    "tag": "#G8G289JRQ",
+    "th": 15
+   },
+   {
+    "name": "Назарбек",
+    "pos": 9,
+    "tag": "#98VQ0U2JQ",
+    "th": 19
+   }
+  ],
+  "name": "КЫРГЫЗ КАГАН",
+  "stars": 16,
+  "tag": "#UGQPLQ28"
+ },
+ "end": "20261223T054326.000Z",
+ "opponent": {
+  "destruction": 23.65,
+  "members": [
+   {
+    "name": "_Spider-Man_05",
+    "pos": 10,
+    "tag": "#QYCV90JRU",
+    "th": 17
+   },
+   {
+    "name": "mocsBABY",
+    "pos": 14,
+    "tag": "#QUCGQ0CQQ",
+    "th": 19
+   },
+   {
+    "name": "Bigboss_B",
+    "pos": 20,
+    "tag": "#GR0QL0CJV",
+    "th": 9
+   },
+   {
+    "name": "♥ZAINAL-ABEDIN♥",
+    "pos": 8,
+    "tag": "#2VV2YUPQQ",
+    "th": 18
+   },
+   {
+    "name": "!_SHAM_!",
+    "pos": 3,
+    "tag": "#QGLQP8GU0",
+    "th": 19
+   },
+   {
+    "name": "_Batman_04",
+    "pos": 11,
+    "tag": "#QUQLCJYQ8",
+    "th": 17
+   },
+   {
+    "name": "Redzkull",
+    "pos": 6,
+    "tag": "#GP9Q20P82",
+    "th": 19
+   },
+   {
+    "name": "iAmGroot",
+    "pos": 2,
+    "tag": "#VR9Y2QLR",
+    "th": 19
+   },
+   {
+    "name": "- GAGATASAN -",
+    "pos": 13,
+    "tag": "#QCUQPGYUG",
+    "th": 19
+   },
+   {
+    "name": "_Asintado_",
+    "pos": 17,
+    "tag": "#GPQGGRPLU",
+    "th": 15
+   },
+   {
+    "name": "Bigboss_A",
+    "pos": 19,
+    "tag": "#GUVGJYGJP",
+    "th": 10
+   },
+   {
+    "name": "Jam-War-Freak",
+    "pos": 1,
+    "tag": "#UCJ8Y29L",
+    "th": 19
+   },
+   {
+    "name": "HELLREAPER",
+    "pos": 16,
+    "tag": "#2VV8R9CRC",
+    "th": 15
+   },
+   {
+    "name": "GrangerZone",
+    "pos": 15,
+    "tag": "#GLUYUVYP",
+    "th": 15
+   },
+   {
+    "name": "Messeger",
+    "pos": 18,
+    "tag": "#GQ2L9LQLJ",
+    "th": 14
+   },
+   {
+    "name": "CessZone20◆♡",
+    "pos": 7,
+    "tag": "#LUV9JC2R",
+    "th": 18
+   },
+   {
+    "name": "hamdan",
+    "pos": 9,
+    "tag": "#QL8JLYVJ",
+    "th": 19
+   },
+   {
+    "name": "HitMan Lanao LC",
+    "pos": 4,
+    "tag": "#9Q9JUG0Y",
+    "th": 19
+   },
+   {
+    "name": "Mulawin_06",
+    "pos": 12,
+    "tag": "#G9UYCUR9U",
+    "th": 16
+   },
+   {
+    "name": "DRAGON lady",
+    "pos": 5,
+    "tag": "#88CG9909U",
+    "th": 19
+   }
+  ],
+  "name": "Maranao DieHard",
+  "stars": 14,
+  "tag": "#9CPRCQUC"
+ },
+ "start": "20261222T054326.000Z",
+ "state": "inWar",
+ "teamSize": 20,
+ "type": "krieg"
+}

@@ -120,11 +120,22 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GV2GJLRVG",
+   "ath": 19,
+   "d": "#90PYU2GLL",
+   "dth": 14,
+   "dur": 102,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "WB Teewurst₃",
@@ -158,7 +169,7 @@
    }
   ],
   "name": "Würstchenbude",
-  "stars": 12,
+  "stars": 15,
   "tag": "#2JYURYLCL"
  },
  "end": "20261222T143704.000Z",
