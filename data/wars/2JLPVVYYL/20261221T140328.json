@@ -65,11 +65,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8CUJQ8JR",
+   "ath": 16,
+   "d": "#LLLYRYY9P",
+   "dth": 16,
+   "dur": 147,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PP22CQ0",
+   "ath": 15,
+   "d": "#9P9RL20G0",
+   "dth": 16,
+   "dur": 90,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPURV2L9V",
+   "ath": 16,
+   "d": "#90G02UPGR",
+   "dth": 16,
+   "dur": 129,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#20YL9J900",
+   "ath": 15,
+   "d": "#GR9RP8PPC",
+   "dth": 15,
+   "dur": 145,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGQLCYLV",
+   "ath": 15,
+   "d": "#Q0QC8U2PJ",
+   "dth": 15,
+   "dur": 176,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8R0UPJCC",
+   "ath": 15,
+   "d": "#QGVQUQJL0",
+   "dth": 15,
+   "dur": 140,
+   "o": 12,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 39.75,
   "members": [
    {
     "name": "Creative",
@@ -193,7 +259,7 @@
    }
   ],
   "name": "German Classic",
-  "stars": 6,
+  "stars": 22,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261223T130328.000Z",
