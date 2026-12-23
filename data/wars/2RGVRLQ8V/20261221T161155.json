@@ -109,6 +109,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GGV9QLL2Y",
+   "ath": 18,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 115,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPJRP00CJ",
+   "ath": 13,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 16,
+   "o": 12,
+   "p": 34,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2Y890GRY",
+   "ath": 13,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 15,
+   "o": 13,
+   "p": 24,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPJPC2GVR",
+   "ath": 13,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 18,
+   "o": 14,
+   "p": 24,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPQV299JL",
+   "ath": 13,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 21,
+   "o": 15,
+   "p": 23,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -182,7 +237,7 @@
  },
  "end": "20261223T151155.000Z",
  "opponent": {
-  "destruction": 96.1,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Chan",
@@ -246,7 +301,7 @@
    }
   ],
   "name": "Chan chan",
-  "stars": 29,
+  "stars": 30,
   "tag": "#2CJLJVLPP"
  },
  "start": "20261222T151155.000Z",

@@ -197,11 +197,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#90UYVGJRL",
+   "ath": 19,
+   "d": "#PY9CC00JC",
+   "dth": 14,
+   "dur": 86,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90UYVGJRL",
+   "ath": 19,
+   "d": "#20YVGYULL",
+   "dth": 14,
+   "dur": 69,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UQLV98UY",
+   "ath": 17,
+   "d": "#VU2CVL8V",
+   "dth": 17,
+   "dur": 98,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPRLQCC9",
+   "ath": 19,
+   "d": "#8V2JL8GV2",
+   "dth": 19,
+   "dur": 148,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPRLQCC9",
+   "ath": 19,
+   "d": "#GL28YRVLU",
+   "dth": 19,
+   "dur": 162,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LURUCPLPP",
+   "ath": 17,
+   "d": "#2PC82LVG0",
+   "dth": 17,
+   "dur": 159,
+   "o": 24,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LURUCPLPP",
+   "ath": 17,
+   "d": "#8CPLCG22J",
+   "dth": 17,
+   "dur": 180,
+   "o": 25,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VJ0VLRYU",
+   "ath": 18,
+   "d": "#G0GV0YLJ8",
+   "dth": 18,
+   "dur": 150,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VJ0VLRYU",
+   "ath": 18,
+   "d": "#QVLJCPLQ0",
+   "dth": 18,
+   "dur": 103,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 22.914286,
+  "destruction": 37.2,
   "members": [
    {
     "name": "Prince",
@@ -415,12 +514,12 @@
    }
   ],
   "name": "Fun Center",
-  "stars": 25,
+  "stars": 40,
   "tag": "#UPLV9P2L"
  },
  "end": "20261223T180604.000Z",
  "opponent": {
-  "destruction": 20.057142,
+  "destruction": 30.542856,
   "members": [
    {
     "name": "ÖĞRETMENBEY",
@@ -634,7 +733,7 @@
    }
   ],
   "name": "Delikanlılar",
-  "stars": 17,
+  "stars": 27,
   "tag": "#2GLYP89R2"
  },
  "start": "20261222T180604.000Z",

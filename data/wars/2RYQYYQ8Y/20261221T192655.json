@@ -54,11 +54,99 @@
    "p": 72,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QQLQ0L9GJ",
+   "ath": 18,
+   "d": "#GU89YRU",
+   "dth": 19,
+   "dur": 159,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQLQ0L9GJ",
+   "ath": 18,
+   "d": "#GRPGRL",
+   "dth": 19,
+   "dur": 136,
+   "o": 7,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2R0UY2Y2",
+   "ath": 19,
+   "d": "#9LRP89QVP",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2R0UY2Y2",
+   "ath": 19,
+   "d": "#L2YUV20JP",
+   "dth": 12,
+   "dur": 40,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRPCC2892",
+   "ath": 19,
+   "d": "#LJCRRC9CQ",
+   "dth": 18,
+   "dur": 136,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRPCC2892",
+   "ath": 19,
+   "d": "#P0C9QV2PG",
+   "dth": 18,
+   "dur": 144,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28LGQPYCY",
+   "ath": 17,
+   "d": "#L0G9G20LP",
+   "dth": 17,
+   "dur": 126,
+   "o": 12,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28LGQPYCY",
+   "ath": 17,
+   "d": "#YVP9GUQGU",
+   "dth": 19,
+   "dur": 123,
+   "o": 13,
+   "p": 84,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 72.7,
   "members": [
    {
     "name": "jabardast",
@@ -122,7 +210,7 @@
    }
   ],
   "name": "Warriors 2.0",
-  "stars": 0,
+  "stars": 19,
   "tag": "#2RYQYYQ8Y"
  },
  "end": "20261223T182655.000Z",
