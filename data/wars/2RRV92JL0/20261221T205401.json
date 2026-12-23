@@ -637,11 +637,132 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q9088VPRJ",
+   "ath": 17,
+   "d": "#90LJCU0UR",
+   "dth": 16,
+   "dur": 88,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RP0JL0L",
+   "ath": 17,
+   "d": "#Y900GCJCJ",
+   "dth": 14,
+   "dur": 126,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRU89J02",
+   "ath": 18,
+   "d": "#9CRYJVRPU",
+   "dth": 19,
+   "dur": 177,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PJPLG2L9",
+   "ath": 16,
+   "d": "#QVPVYJ88L",
+   "dth": 16,
+   "dur": 159,
+   "o": 62,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8GCUJQ9Q",
+   "ath": 16,
+   "d": "#2L0088QY0",
+   "dth": 15,
+   "dur": 86,
+   "o": 63,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PVCP28UVC",
+   "ath": 17,
+   "d": "#QRU89J02",
+   "dth": 18,
+   "dur": 166,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20LVGQCY0",
+   "ath": 17,
+   "d": "#9V8QPP9R",
+   "dth": 19,
+   "dur": 96,
+   "o": 65,
+   "p": 49,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVPVYJ88L",
+   "ath": 16,
+   "d": "#GQYLUJ2LG",
+   "dth": 13,
+   "dur": 87,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVPVYJ88L",
+   "ath": 16,
+   "d": "#QG0UQV8Q2",
+   "dth": 17,
+   "dur": 107,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRU89J02",
+   "ath": 18,
+   "d": "#Y900GCJCJ",
+   "dth": 14,
+   "dur": 122,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YG9RL2822",
+   "ath": 17,
+   "d": "#9CRYJVRPU",
+   "dth": 19,
+   "dur": 65,
+   "o": 69,
+   "p": 31,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.1,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Catler00",
@@ -765,7 +886,7 @@
    }
   ],
   "name": "DUNE",
-  "stars": 55,
+  "stars": 60,
   "tag": "#2RRV92JL0"
  },
  "end": "20261223T195401.000Z",

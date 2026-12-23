@@ -219,11 +219,121 @@
    "p": 88,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GQYU2JRU9",
+   "ath": 18,
+   "d": "#YVP9GUQGU",
+   "dth": 19,
+   "dur": 82,
+   "o": 21,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GQYU2JRU9",
+   "ath": 18,
+   "d": "#L0G9G20LP",
+   "dth": 17,
+   "dur": 130,
+   "o": 22,
+   "p": 62,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9LRP89QVP",
+   "ath": 19,
+   "d": "#QQLQ0L9GJ",
+   "dth": 18,
+   "dur": 159,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LRP89QVP",
+   "ath": 19,
+   "d": "#YCPPC9YCQ",
+   "dth": 19,
+   "dur": 160,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJCRRC9CQ",
+   "ath": 18,
+   "d": "#GL229202Q",
+   "dth": 18,
+   "dur": 98,
+   "o": 25,
+   "p": 49,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UVVLJ8CL",
+   "ath": 19,
+   "d": "#GL229202Q",
+   "dth": 18,
+   "dur": 120,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UVVLJ8CL",
+   "ath": 19,
+   "d": "#LJC8VG2P8",
+   "dth": 19,
+   "dur": 142,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ0G9PCY9",
+   "ath": 19,
+   "d": "#YVP9GUQGU",
+   "dth": 19,
+   "dur": 113,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ0G9PCY9",
+   "ath": 19,
+   "d": "#L0G9G20LP",
+   "dth": 17,
+   "dur": 107,
+   "o": 29,
+   "p": 59,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P0C9QV2PG",
+   "ath": 18,
+   "d": "#GQYU2JRU9",
+   "dth": 18,
+   "dur": 65,
+   "o": 30,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.7,
+  "destruction": 89.3,
   "members": [
    {
     "name": "jabardast",
@@ -287,12 +397,12 @@
    }
   ],
   "name": "Warriors 2.0",
-  "stars": 23,
+  "stars": 25,
   "tag": "#2RYQYYQ8Y"
  },
  "end": "20261223T182655.000Z",
  "opponent": {
-  "destruction": 63.2,
+  "destruction": 89.9,
   "members": [
    {
     "name": "Kings City",
@@ -356,11 +466,11 @@
    }
   ],
   "name": "MERHAMETSIZLER",
-  "stars": 17,
+  "stars": 27,
   "tag": "#2CU9CPRRP"
  },
  "start": "20261222T182655.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
