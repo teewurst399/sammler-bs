@@ -219,11 +219,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L8VRQGC2",
+   "ath": 19,
+   "d": "#GQV8VV92C",
+   "dth": 18,
+   "dur": 79,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CRC8GVL",
+   "ath": 18,
+   "d": "#GG8PURJYP",
+   "dth": 18,
+   "dur": 75,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CRC8GVL",
+   "ath": 18,
+   "d": "#GRGVCJGQY",
+   "dth": 19,
+   "dur": 77,
+   "o": 23,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UJRRU9YP",
+   "ath": 19,
+   "d": "#GLQURY82V",
+   "dth": 19,
+   "dur": 87,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9UJRRU9YP",
+   "ath": 19,
+   "d": "#QRLY8YRYP",
+   "dth": 19,
+   "dur": 121,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 88.3,
   "members": [
    {
     "name": "infierno",
@@ -287,7 +342,7 @@
    }
   ],
   "name": "Sanofi Aventis",
-  "stars": 12,
+  "stars": 26,
   "tag": "#2CYU9QQLP"
  },
  "end": "20261224T154441.000Z",

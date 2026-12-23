@@ -527,11 +527,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#L29YQQ2P0",
+   "ath": 19,
+   "d": "#YV8J8QVLP",
+   "dth": 19,
+   "dur": 118,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L29YQQ2P0",
+   "ath": 19,
+   "d": "#G90UQP0VQ",
+   "dth": 19,
+   "dur": 126,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PJC9QQQL",
+   "ath": 19,
+   "d": "#GPVLGV29Q",
+   "dth": 19,
+   "dur": 135,
+   "o": 51,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PJC9QQQL",
+   "ath": 19,
+   "d": "#8V8GLJUP",
+   "dth": 19,
+   "dur": 101,
+   "o": 52,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL8G89PGJ",
+   "ath": 19,
+   "d": "#9LVVRQ8C",
+   "dth": 19,
+   "dur": 156,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL8G89PGJ",
+   "ath": 19,
+   "d": "#2QUYGLJV2",
+   "dth": 19,
+   "dur": 165,
+   "o": 54,
+   "p": 76,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#L8V8QY9VQ",
+   "ath": 19,
+   "d": "#2QUYGLJV2",
+   "dth": 19,
+   "dur": 144,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8V8QY9VQ",
+   "ath": 19,
+   "d": "#JYYJ8U99",
+   "dth": 19,
+   "dur": 135,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YPQR8Q8G",
+   "ath": 19,
+   "d": "#G9JYVG92R",
+   "dth": 19,
+   "dur": 144,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#990V0UVJ",
+   "ath": 19,
+   "d": "#G0UUPRJG0",
+   "dth": 18,
+   "dur": 108,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 72.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Jason",
@@ -685,7 +795,7 @@
    }
   ],
   "name": "Sus Spaghetti",
-  "stars": 54,
+  "stars": 75,
   "tag": "#2GG299RP2"
  },
  "end": "20261224T095824.000Z",

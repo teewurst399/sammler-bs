@@ -670,11 +670,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2Y8VQGUY9",
+   "ath": 18,
+   "d": "#PG2G8YQVV",
+   "dth": 18,
+   "dur": 175,
+   "o": 62,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G28L0R0R",
+   "ath": 19,
+   "d": "#PG2G8YQVV",
+   "dth": 18,
+   "dur": 140,
+   "o": 63,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G28L0R0R",
+   "ath": 19,
+   "d": "#8R9Y2JUYQ",
+   "dth": 19,
+   "dur": 133,
+   "o": 64,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22JL99C9Q",
+   "ath": 19,
+   "d": "#PG2G8YQVV",
+   "dth": 18,
+   "dur": 138,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC02PVVPR",
+   "ath": 19,
+   "d": "#PJ9RC98U",
+   "dth": 18,
+   "dur": 118,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC02PVVPR",
+   "ath": 19,
+   "d": "#RL2CURP9",
+   "dth": 18,
+   "dur": 142,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22JL99C9Q",
+   "ath": 19,
+   "d": "#8R9Y2JUYQ",
+   "dth": 19,
+   "dur": 163,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YLU0RR8U",
+   "ath": 18,
+   "d": "#JVQPRG",
+   "dth": 18,
+   "dur": 114,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YLU0RR8U",
+   "ath": 18,
+   "d": "#PUL9R9G22",
+   "dth": 18,
+   "dur": 90,
+   "o": 70,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YV00VJUJV",
+   "ath": 15,
+   "d": "#22JL99C9Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 71,
+   "p": 65,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YV00VJUJV",
+   "ath": 15,
+   "d": "#G8VCJQGJ0",
+   "dth": 17,
+   "dur": 180,
+   "o": 72,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QU8R9QYCP",
+   "ath": 18,
+   "d": "#LC02PVVPR",
+   "dth": 19,
+   "dur": 118,
+   "o": 73,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J8YCGPCL",
+   "ath": 19,
+   "d": "#22JL99C9Q",
+   "dth": 19,
+   "dur": 139,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYYGQLPG8",
+   "ath": 17,
+   "d": "#G8LJVRQQ8",
+   "dth": 13,
+   "dur": 53,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.76,
+  "destruction": 98.72,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -828,12 +982,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 69,
+  "stars": 73,
   "tag": "#2CG8GPRC8"
  },
  "end": "20261224T024152.000Z",
  "opponent": {
-  "destruction": 99.68,
+  "destruction": 100.0,
   "members": [
    {
     "name": "lenik-leon",
@@ -987,7 +1141,7 @@
    }
   ],
   "name": "Bear VS ...",
-  "stars": 73,
+  "stars": 75,
   "tag": "#9GJ0R808"
  },
  "start": "20261223T024152.000Z",
