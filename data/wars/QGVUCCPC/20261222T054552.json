@@ -1,0 +1,152 @@
+{
+ "attacks": [
+  {
+   "a": "#R0LVCYP0C",
+   "ath": 19,
+   "d": "#Y8RLLRLPR",
+   "dth": 18,
+   "dur": 134,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0LVCYP0C",
+   "ath": 19,
+   "d": "#9R0L8R2PY",
+   "dth": 19,
+   "dur": 134,
+   "o": 2,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR09J9UPR",
+   "ath": 19,
+   "d": "#9R0L8R2PY",
+   "dth": 19,
+   "dur": 180,
+   "o": 3,
+   "p": 80,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR09J9UPR",
+   "ath": 19,
+   "d": "#LCGYJ0QYP",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVCJUG0RU",
+   "ath": 19,
+   "d": "#P0UR9YQ2R",
+   "dth": 19,
+   "dur": 120,
+   "o": 5,
+   "p": 61,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVCJUG0RU",
+   "ath": 19,
+   "d": "#LC8GC9PQL",
+   "dth": 19,
+   "dur": 148,
+   "o": 6,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "mazharul_islam",
+    "pos": 1,
+    "tag": "#P0UR9YQ2R",
+    "th": 19
+   },
+   {
+    "name": "mazharul_2",
+    "pos": 3,
+    "tag": "#LCGYJ0QYP",
+    "th": 19
+   },
+   {
+    "name": "MH ËMÕÑ",
+    "pos": 5,
+    "tag": "#Y8RLLRLPR",
+    "th": 18
+   },
+   {
+    "name": "mazharul_3",
+    "pos": 2,
+    "tag": "#LC8GC9PQL",
+    "th": 19
+   },
+   {
+    "name": "KING MIRZA",
+    "pos": 4,
+    "tag": "#9R0L8R2PY",
+    "th": 19
+   }
+  ],
+  "name": "BANGLADESH WC",
+  "stars": 0,
+  "tag": "#QGVUCCPC"
+ },
+ "end": "20261224T044552.000Z",
+ "opponent": {
+  "destruction": 81.6,
+  "members": [
+   {
+    "name": "Z4",
+    "pos": 3,
+    "tag": "#QVCJUG0RU",
+    "th": 19
+   },
+   {
+    "name": "Lery",
+    "pos": 1,
+    "tag": "#LL002LUCU",
+    "th": 19
+   },
+   {
+    "name": "master x",
+    "pos": 4,
+    "tag": "#R0LVCYP0C",
+    "th": 19
+   },
+   {
+    "name": "Pejabat Jogjaa",
+    "pos": 5,
+    "tag": "#QPJ9VU9GJ",
+    "th": 15
+   },
+   {
+    "name": "mas gopur",
+    "pos": 2,
+    "tag": "#GR09J9UPR",
+    "th": 19
+   }
+  ],
+  "name": "FURDAN",
+  "stars": 10,
+  "tag": "#2JG8CLPGP"
+ },
+ "start": "20261223T044552.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}
