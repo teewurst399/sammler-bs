@@ -1,0 +1,414 @@
+{
+ "attacks": [
+  {
+   "a": "#2LY9Q9YVR",
+   "ath": 18,
+   "d": "#22LPJ0LQU",
+   "dth": 18,
+   "dur": 127,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LY9Q9YVR",
+   "ath": 18,
+   "d": "#2QRR2Q2C9",
+   "dth": 18,
+   "dur": 121,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0RU889R0",
+   "ath": 18,
+   "d": "#28R88PYYP",
+   "dth": 19,
+   "dur": 103,
+   "o": 3,
+   "p": 79,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9LVR88RJQ",
+   "ath": 17,
+   "d": "#2R22VV8U",
+   "dth": 17,
+   "dur": 124,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LVR88RJQ",
+   "ath": 17,
+   "d": "#82YPYJQP8",
+   "dth": 18,
+   "dur": 164,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8LP9JUJR",
+   "ath": 18,
+   "d": "#LG2RRQQ2P",
+   "dth": 18,
+   "dur": 180,
+   "o": 6,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8LP9JUJR",
+   "ath": 18,
+   "d": "#YL2CUQLVC",
+   "dth": 17,
+   "dur": 180,
+   "o": 7,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UR90V8J8",
+   "ath": 18,
+   "d": "#LG2RRQQ2P",
+   "dth": 18,
+   "dur": 137,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 3.16,
+  "members": [
+   {
+    "name": "Benvan",
+    "pos": 23,
+    "tag": "#2P9P9PGJP",
+    "th": 16
+   },
+   {
+    "name": "ZENO ZOS",
+    "pos": 17,
+    "tag": "#YL2CUQLVC",
+    "th": 17
+   },
+   {
+    "name": "Nils",
+    "pos": 1,
+    "tag": "#PUP0ULYR",
+    "th": 19
+   },
+   {
+    "name": "hamood",
+    "pos": 24,
+    "tag": "#9RYPUUC0Y",
+    "th": 16
+   },
+   {
+    "name": "rak",
+    "pos": 12,
+    "tag": "#G8P22PVYV",
+    "th": 18
+   },
+   {
+    "name": "Andrew",
+    "pos": 9,
+    "tag": "#82U9GGY8",
+    "th": 18
+   },
+   {
+    "name": "FirstToTp",
+    "pos": 7,
+    "tag": "#2QRR2Q2C9",
+    "th": 18
+   },
+   {
+    "name": "cristine",
+    "pos": 13,
+    "tag": "#PJQJLJY9C",
+    "th": 19
+   },
+   {
+    "name": "Atharva",
+    "pos": 25,
+    "tag": "#R0RU889R0",
+    "th": 18
+   },
+   {
+    "name": "Gummm",
+    "pos": 18,
+    "tag": "#GQCURG8RC",
+    "th": 17
+   },
+   {
+    "name": "Michael",
+    "pos": 16,
+    "tag": "#2R22VV8U",
+    "th": 17
+   },
+   {
+    "name": "travis2!",
+    "pos": 2,
+    "tag": "#CLRCYR2C",
+    "th": 19
+   },
+   {
+    "name": "nanay",
+    "pos": 6,
+    "tag": "#22LPJ0LQU",
+    "th": 18
+   },
+   {
+    "name": "ANAS KHAN",
+    "pos": 21,
+    "tag": "#8LUJ9P0L8",
+    "th": 17
+   },
+   {
+    "name": "stk shakil blog",
+    "pos": 14,
+    "tag": "#LG2RRQQ2P",
+    "th": 18
+   },
+   {
+    "name": "InamiNoMask",
+    "pos": 4,
+    "tag": "#GJYGJL9UC",
+    "th": 19
+   },
+   {
+    "name": "Radovan",
+    "pos": 10,
+    "tag": "#9LRRQY9VQ",
+    "th": 18
+   },
+   {
+    "name": "RED",
+    "pos": 11,
+    "tag": "#Y92CYQGP",
+    "th": 18
+   },
+   {
+    "name": "The Mystic",
+    "pos": 8,
+    "tag": "#QVRRYC92C",
+    "th": 18
+   },
+   {
+    "name": "Rk",
+    "pos": 3,
+    "tag": "#9L2JG200J",
+    "th": 19
+   },
+   {
+    "name": "INFINITE",
+    "pos": 20,
+    "tag": "#LJ2GYLPLY",
+    "th": 18
+   },
+   {
+    "name": "dark",
+    "pos": 19,
+    "tag": "#LJR20RJ0R",
+    "th": 17
+   },
+   {
+    "name": "hap",
+    "pos": 5,
+    "tag": "#PQ0PVRCJC",
+    "th": 19
+   },
+   {
+    "name": "A A KAFE",
+    "pos": 22,
+    "tag": "#QGUP8J0RP",
+    "th": 18
+   },
+   {
+    "name": "Sakib",
+    "pos": 15,
+    "tag": "#82YPYJQP8",
+    "th": 18
+   }
+  ],
+  "name": "Clan 1",
+  "stars": 1,
+  "tag": "#2YJRP2Q8C"
+ },
+ "end": "20261225T042050.000Z",
+ "opponent": {
+  "destruction": 23.92,
+  "members": [
+   {
+    "name": "littlebighorn",
+    "pos": 1,
+    "tag": "#RPU2RGLP",
+    "th": 19
+   },
+   {
+    "name": "Jerson1",
+    "pos": 3,
+    "tag": "#22LV0C0VG",
+    "th": 19
+   },
+   {
+    "name": "Scorpion",
+    "pos": 18,
+    "tag": "#8CC2CVCGY",
+    "th": 17
+   },
+   {
+    "name": "nus11('')",
+    "pos": 7,
+    "tag": "#2LY9Q9YVR",
+    "th": 18
+   },
+   {
+    "name": "vinny",
+    "pos": 2,
+    "tag": "#PVRC8QG0",
+    "th": 19
+   },
+   {
+    "name": "ziddi bp",
+    "pos": 11,
+    "tag": "#GYCVRGYY9",
+    "th": 18
+   },
+   {
+    "name": "\"Legend\"",
+    "pos": 9,
+    "tag": "#YR2GG0J90",
+    "th": 18
+   },
+   {
+    "name": "Viruzgamer23",
+    "pos": 5,
+    "tag": "#YGYC0V280",
+    "th": 19
+   },
+   {
+    "name": "GJB",
+    "pos": 25,
+    "tag": "#28R88PYYP",
+    "th": 19
+   },
+   {
+    "name": "sam",
+    "pos": 13,
+    "tag": "#VY0QRUYY",
+    "th": 18
+   },
+   {
+    "name": "pecha",
+    "pos": 16,
+    "tag": "#P8LP9JUJR",
+    "th": 18
+   },
+   {
+    "name": "K305",
+    "pos": 17,
+    "tag": "#9LVR88RJQ",
+    "th": 17
+   },
+   {
+    "name": "Kings of Jarno",
+    "pos": 12,
+    "tag": "#QPQL8CP22",
+    "th": 18
+   },
+   {
+    "name": "Sharafat Kabir",
+    "pos": 20,
+    "tag": "#92RPYV2GU",
+    "th": 17
+   },
+   {
+    "name": "patidar king",
+    "pos": 21,
+    "tag": "#P9LJ902GP",
+    "th": 17
+   },
+   {
+    "name": "JAY 4626",
+    "pos": 10,
+    "tag": "#P2Y9V8Q9P",
+    "th": 18
+   },
+   {
+    "name": "AWM REAPER",
+    "pos": 8,
+    "tag": "#8RVG2GVUL",
+    "th": 19
+   },
+   {
+    "name": "ronfays41",
+    "pos": 14,
+    "tag": "#802JGR0PG",
+    "th": 18
+   },
+   {
+    "name": "dhairya",
+    "pos": 24,
+    "tag": "#9JV2QVU98",
+    "th": 17
+   },
+   {
+    "name": "MyLove",
+    "pos": 22,
+    "tag": "#PUVR9JL9Y",
+    "th": 17
+   },
+   {
+    "name": "Reper",
+    "pos": 19,
+    "tag": "#8UUCLLY8G",
+    "th": 17
+   },
+   {
+    "name": "flightguy",
+    "pos": 23,
+    "tag": "#LG8VRP29U",
+    "th": 17
+   },
+   {
+    "name": "pecha 2",
+    "pos": 15,
+    "tag": "#9UR90V8J8",
+    "th": 18
+   },
+   {
+    "name": "Pratu",
+    "pos": 6,
+    "tag": "#GR8QRYV2P",
+    "th": 19
+   },
+   {
+    "name": "inter",
+    "pos": 4,
+    "tag": "#9GUV2P2Y8",
+    "th": 19
+   }
+  ],
+  "name": "Vinny Legacy",
+  "stars": 17,
+  "tag": "#22Q8J9U28"
+ },
+ "start": "20261224T042050.000Z",
+ "state": "inWar",
+ "teamSize": 25,
+ "type": "krieg"
+}

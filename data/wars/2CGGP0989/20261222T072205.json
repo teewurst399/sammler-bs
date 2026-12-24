@@ -428,11 +428,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2VLY8J92R",
+   "ath": 16,
+   "d": "#Q2JLVJV0C",
+   "dth": 18,
+   "dur": 154,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q82290L9L",
+   "ath": 17,
+   "d": "#GQJ9CL0Q8",
+   "dth": 14,
+   "dur": 105,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q82290L9L",
+   "ath": 17,
+   "d": "#Q2JLVJV0C",
+   "dth": 18,
+   "dur": 144,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LVCRJQY0",
+   "ath": 14,
+   "d": "#Q2JLVJV0C",
+   "dth": 18,
+   "dur": 97,
+   "o": 43,
+   "p": 49,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L8UGU2L8",
+   "ath": 16,
+   "d": "#L2UVLYRC0",
+   "dth": 16,
+   "dur": 159,
+   "o": 44,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UJ2RVY8L",
+   "ath": 16,
+   "d": "#L2UVLYRC0",
+   "dth": 16,
+   "dur": 180,
+   "o": 45,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2UJ2RVY8L",
+   "ath": 16,
+   "d": "#2VLY8J92R",
+   "dth": 16,
+   "dur": 127,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LVCRJQY0",
+   "ath": 14,
+   "d": "#9L8UGU2L8",
+   "dth": 16,
+   "dur": 161,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L8UGU2L8",
+   "ath": 16,
+   "d": "#Y2UUG80LP",
+   "dth": 14,
+   "dur": 118,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 81.2,
+  "destruction": 96.933334,
   "members": [
    {
     "name": "DrEA",
@@ -526,12 +625,12 @@
    }
   ],
   "name": "FRIENDLY CLAN",
-  "stars": 34,
+  "stars": 41,
   "tag": "#2CGGP0989"
  },
  "end": "20261224T062205.000Z",
  "opponent": {
-  "destruction": 93.333336,
+  "destruction": 100.0,
   "members": [
    {
     "name": "LANCELOT™",
@@ -625,7 +724,7 @@
    }
   ],
   "name": "We Love Cats",
-  "stars": 42,
+  "stars": 45,
   "tag": "#22YQLPRYY"
  },
  "start": "20261223T062205.000Z",

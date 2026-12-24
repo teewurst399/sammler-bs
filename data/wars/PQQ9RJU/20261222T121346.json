@@ -351,11 +351,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GJ2G90URG",
+   "ath": 15,
+   "d": "#LQRG0LJLL",
+   "dth": 14,
+   "dur": 130,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8JRUJPV9",
+   "ath": 19,
+   "d": "#L90VJ8R9J",
+   "dth": 19,
+   "dur": 135,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8JRUJPV9",
+   "ath": 19,
+   "d": "#8YYQL9L8R",
+   "dth": 18,
+   "dur": 138,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92PR9LRC",
+   "ath": 19,
+   "d": "#9YRUYPYVU",
+   "dth": 19,
+   "dur": 113,
+   "o": 36,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GVGJVGV",
+   "ath": 18,
+   "d": "#QQ9UL8VRP",
+   "dth": 18,
+   "dur": 101,
+   "o": 37,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P0UCJQY2V",
+   "ath": 18,
+   "d": "#QQ9UL8VRP",
+   "dth": 18,
+   "dur": 102,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 87.6,
+  "destruction": 95.0,
   "members": [
    {
     "name": "Thunder",
@@ -479,12 +545,12 @@
    }
   ],
   "name": "Pappenheimer",
-  "stars": 52,
+  "stars": 57,
   "tag": "#PQQ9RJU"
  },
  "end": "20261224T111346.000Z",
  "opponent": {
-  "destruction": 52.0,
+  "destruction": 60.85,
   "members": [
    {
     "name": "哇酷哇酷",
@@ -608,7 +674,7 @@
    }
   ],
   "name": "友谊长存",
-  "stars": 29,
+  "stars": 34,
   "tag": "#2QVG9CRGV"
  },
  "start": "20261223T111346.000Z",

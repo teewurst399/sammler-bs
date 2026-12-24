@@ -109,11 +109,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8YQJUPVVQ",
+   "ath": 19,
+   "d": "#9P2VY2GV",
+   "dth": 19,
+   "dur": 131,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV090098",
+   "ath": 19,
+   "d": "#P9PRVVC2V",
+   "dth": 19,
+   "dur": 161,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV090098",
+   "ath": 19,
+   "d": "#89VQUV8JG",
+   "dth": 19,
+   "dur": 162,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U9QQCRJ",
+   "ath": 19,
+   "d": "#28PY9CLPY",
+   "dth": 19,
+   "dur": 140,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P2VY2GV",
+   "ath": 19,
+   "d": "#P0VRQQL82",
+   "dth": 19,
+   "dur": 142,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QV9Y8JLP",
+   "ath": 19,
+   "d": "#8UQC902Y",
+   "dth": 19,
+   "dur": 148,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YGQCVGG8",
+   "ath": 19,
+   "d": "#Q09QUUCJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QV9Y8JLP",
+   "ath": 19,
+   "d": "#8LVGUUQ0Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 18,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2R9GG20",
+   "ath": 19,
+   "d": "#2QV9Y8JLP",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GR9C2UJ8",
+   "ath": 19,
+   "d": "#YVR2JJR",
+   "dth": 19,
+   "dur": 160,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GR9C2UJ8",
+   "ath": 19,
+   "d": "#2L0LPCRQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 21,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9PGJ02Q",
+   "ath": 19,
+   "d": "#2JJCJYGUG",
+   "dth": 19,
+   "dur": 137,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PGJ02Q",
+   "ath": 19,
+   "d": "#P8CURQL2",
+   "dth": 19,
+   "dur": 147,
+   "o": 23,
+   "p": 90,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P08L9YUQ8",
+   "ath": 19,
+   "d": "#PLC00RCQ9",
+   "dth": 19,
+   "dur": 124,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P08L9YUQ8",
+   "ath": 19,
+   "d": "#YVCCVGJP",
+   "dth": 19,
+   "dur": 153,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 20.0,
+  "destruction": 59.4,
   "members": [
    {
     "name": "gray",
@@ -267,12 +432,12 @@
    }
   ],
   "name": "FIERY PHOENIX",
-  "stars": 15,
+  "stars": 41,
   "tag": "#88UUQ92P"
  },
  "end": "20261224T222348.000Z",
  "opponent": {
-  "destruction": 14.8,
+  "destruction": 31.56,
   "members": [
    {
     "name": "Lily_Rose",
@@ -426,7 +591,7 @@
    }
   ],
   "name": "ITALY LEGENDS",
-  "stars": 11,
+  "stars": 23,
   "tag": "#Q2VR89UL"
  },
  "start": "20261223T222348.000Z",

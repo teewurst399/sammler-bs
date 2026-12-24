@@ -1088,6 +1088,83 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2UL0CGYU",
+   "ath": 19,
+   "d": "#QRC2G8P0Q",
+   "dth": 17,
+   "dur": 157,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UL0CGYU",
+   "ath": 19,
+   "d": "#GUYUJV99J",
+   "dth": 19,
+   "dur": 139,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUVLGVQRU",
+   "ath": 18,
+   "d": "#GURCQ0Y2G",
+   "dth": 16,
+   "dur": 129,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUVLGVQRU",
+   "ath": 18,
+   "d": "#9V8JYGQ8C",
+   "dth": 19,
+   "dur": 132,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUYUJV99J",
+   "ath": 19,
+   "d": "#2UL0CGYU",
+   "dth": 19,
+   "dur": 137,
+   "o": 104,
+   "p": 92,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LGYJ0RQQG",
+   "ath": 18,
+   "d": "#QLQJUVC90",
+   "dth": 15,
+   "dur": 123,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGYJ0RQQG",
+   "ath": 18,
+   "d": "#GJQJ22CQQ",
+   "dth": 19,
+   "dur": 116,
+   "o": 106,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1341,7 +1418,7 @@
  },
  "end": "20261224T040928.000Z",
  "opponent": {
-  "destruction": 98.7,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Gà hấp hành",
@@ -1585,11 +1662,11 @@
    }
   ],
   "name": "VN•Simp",
-  "stars": 117,
+  "stars": 120,
   "tag": "#2QCL2R8CY"
  },
  "start": "20261223T040928.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

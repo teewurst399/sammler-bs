@@ -153,6 +153,116 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9UJJJGPG8",
+   "ath": 18,
+   "d": "#QRULCRUQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U08GYVJ8",
+   "ath": 19,
+   "d": "#J9PY8V2",
+   "dth": 19,
+   "dur": 145,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U08GYVJ8",
+   "ath": 19,
+   "d": "#8R2CLY28",
+   "dth": 19,
+   "dur": 156,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQLLPG9G",
+   "ath": 19,
+   "d": "#8UVQGL9CL",
+   "dth": 19,
+   "dur": 140,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VPJVG92U",
+   "ath": 19,
+   "d": "#QRULCRUQ",
+   "dth": 19,
+   "dur": 139,
+   "o": 19,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQLLPG9G",
+   "ath": 19,
+   "d": "#9LU8JGP0U",
+   "dth": 19,
+   "dur": 132,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VPJVG92U",
+   "ath": 19,
+   "d": "#YC0CVLCL0",
+   "dth": 19,
+   "dur": 148,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UJJJGPG8",
+   "ath": 18,
+   "d": "#L9C8VV9CU",
+   "dth": 18,
+   "dur": 176,
+   "o": 22,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VUVG980U",
+   "ath": 17,
+   "d": "#LGYVR2PL8",
+   "dth": 9,
+   "dur": 59,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VUVG980U",
+   "ath": 17,
+   "d": "#JUUGQLQ8",
+   "dth": 18,
+   "dur": 126,
+   "o": 24,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -346,7 +456,7 @@
  },
  "end": "20261224T205341.000Z",
  "opponent": {
-  "destruction": 39.366665,
+  "destruction": 67.4,
   "members": [
    {
     "name": "Parsnip",
@@ -530,7 +640,7 @@
    }
   ],
   "name": "WarHunters Mix",
-  "stars": 33,
+  "stars": 57,
   "tag": "#29RVR29C8"
  },
  "start": "20261223T205341.000Z",
