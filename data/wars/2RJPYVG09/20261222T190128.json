@@ -252,6 +252,50 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GYJ8QG2QG",
+   "ath": 18,
+   "d": "#QLGQJ2VJ",
+   "dth": 19,
+   "dur": 151,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CR8U0LQR",
+   "ath": 19,
+   "d": "#RU0LRUC0",
+   "dth": 13,
+   "dur": 59,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLGQJ2VJ",
+   "ath": 19,
+   "d": "#GQUUQ2JYC",
+   "dth": 16,
+   "dur": 85,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLGQJ2VJ",
+   "ath": 19,
+   "d": "#QRRVYGQRV",
+   "dth": 13,
+   "dur": 63,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -355,7 +399,7 @@
  },
  "end": "20261224T180128.000Z",
  "opponent": {
-  "destruction": 11.266666,
+  "destruction": 24.6,
   "members": [
    {
     "name": "이재온",
@@ -449,11 +493,11 @@
    }
   ],
   "name": "허파",
-  "stars": 5,
+  "stars": 11,
   "tag": "#8RVGVVUJ"
  },
  "start": "20261223T180128.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }

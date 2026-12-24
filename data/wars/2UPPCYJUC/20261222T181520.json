@@ -219,6 +219,94 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GC9C92RRR",
+   "ath": 15,
+   "d": "#QLPJGCQU8",
+   "dth": 15,
+   "dur": 156,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC9C92RRR",
+   "ath": 15,
+   "d": "#QJRLC8YVV",
+   "dth": 14,
+   "dur": 180,
+   "o": 22,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0809VR8U",
+   "ath": 14,
+   "d": "#QJRLC8YVV",
+   "dth": 14,
+   "dur": 104,
+   "o": 23,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0809VR8U",
+   "ath": 14,
+   "d": "#LG8YV88Q8",
+   "dth": 14,
+   "dur": 149,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8U92LRCYL",
+   "ath": 14,
+   "d": "#LQ2YL9Q8Y",
+   "dth": 14,
+   "dur": 150,
+   "o": 25,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P928CQ282",
+   "ath": 16,
+   "d": "#GGY2U9V8Q",
+   "dth": 14,
+   "dur": 112,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P928CQ282",
+   "ath": 16,
+   "d": "#LQ2YL9Q8Y",
+   "dth": 14,
+   "dur": 102,
+   "o": 27,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYRUPUV8G",
+   "ath": 14,
+   "d": "#2QPJ0LVJ2",
+   "dth": 14,
+   "dur": 167,
+   "o": 28,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -292,7 +380,7 @@
  },
  "end": "20261224T171520.000Z",
  "opponent": {
-  "destruction": 70.3,
+  "destruction": 95.8,
   "members": [
    {
     "name": "Surge",
@@ -356,11 +444,11 @@
    }
   ],
   "name": "ZEROBORDER",
-  "stars": 19,
+  "stars": 27,
   "tag": "#2RGY89V9V"
  },
  "start": "20261223T171520.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
