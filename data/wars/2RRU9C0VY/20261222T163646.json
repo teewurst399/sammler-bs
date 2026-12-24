@@ -417,11 +417,198 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G028YCR0U",
+   "ath": 19,
+   "d": "#9PVUGURQ9",
+   "dth": 19,
+   "dur": 144,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUUVQL8RJ",
+   "ath": 18,
+   "d": "#GJPQVJ28L",
+   "dth": 10,
+   "dur": 43,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY2ULQYCJ",
+   "ath": 19,
+   "d": "#9RR02RV0Q",
+   "dth": 19,
+   "dur": 150,
+   "o": 41,
+   "p": 61,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GUUVQL8RJ",
+   "ath": 18,
+   "d": "#2P0GC0GGG",
+   "dth": 18,
+   "dur": 176,
+   "o": 42,
+   "p": 94,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#90LRQ89RQ",
+   "ath": 19,
+   "d": "#9RR02RV0Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 43,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9RR02RV0Q",
+   "ath": 19,
+   "d": "#8PC2G2PQJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 44,
+   "p": 72,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0YVC0PV0",
+   "ath": 19,
+   "d": "#2QGPJ82PQ",
+   "dth": 19,
+   "dur": 151,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVVU90Y09",
+   "ath": 19,
+   "d": "#2GJ0YPRUR",
+   "dth": 19,
+   "dur": 151,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0YVC0PV0",
+   "ath": 19,
+   "d": "#G028YCR0U",
+   "dth": 19,
+   "dur": 143,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVVU90Y09",
+   "ath": 19,
+   "d": "#9RR02RV0Q",
+   "dth": 19,
+   "dur": 90,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJGVLQG8C",
+   "ath": 18,
+   "d": "#2P0GC0GGG",
+   "dth": 18,
+   "dur": 133,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJGVLQG8C",
+   "ath": 18,
+   "d": "#PRRYUYVCR",
+   "dth": 19,
+   "dur": 157,
+   "o": 50,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9RR02RV0Q",
+   "ath": 19,
+   "d": "#90LRQ89RQ",
+   "dth": 19,
+   "dur": 159,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QGPJ82PQ",
+   "ath": 19,
+   "d": "#8PC2G2PQJ",
+   "dth": 19,
+   "dur": 179,
+   "o": 52,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y2ULYYY0",
+   "ath": 19,
+   "d": "#GY2ULQYCJ",
+   "dth": 19,
+   "dur": 144,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QGPJ82PQ",
+   "ath": 19,
+   "d": "#J898L8P2",
+   "dth": 19,
+   "dur": 149,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY2ULQYCJ",
+   "ath": 19,
+   "d": "#PRRYUYVCR",
+   "dth": 19,
+   "dur": 168,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 79.25,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MeMoRy",
@@ -545,12 +732,12 @@
    }
   ],
   "name": "SRI LANKA",
-  "stars": 44,
+  "stars": 60,
   "tag": "#2RRU9C0VY"
  },
  "end": "20261224T153646.000Z",
  "opponent": {
-  "destruction": 75.7,
+  "destruction": 91.65,
   "members": [
    {
     "name": "rabindra",
@@ -674,7 +861,7 @@
    }
   ],
   "name": "Fear Reunited",
-  "stars": 44,
+  "stars": 54,
   "tag": "#2L80GQR89"
  },
  "start": "20261223T153646.000Z",

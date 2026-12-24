@@ -142,11 +142,88 @@
    "p": 78,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GGY2U9V8Q",
+   "ath": 14,
+   "d": "#2VGGG2RCY",
+   "dth": 14,
+   "dur": 149,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLPJGCQU8",
+   "ath": 15,
+   "d": "#GC9C92RRR",
+   "dth": 15,
+   "dur": 147,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLPJGCQU8",
+   "ath": 15,
+   "d": "#8U92LRCYL",
+   "dth": 14,
+   "dur": 128,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGGV822V",
+   "ath": 14,
+   "d": "#LQ2YL9Q8Y",
+   "dth": 14,
+   "dur": 140,
+   "o": 17,
+   "p": 81,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGGV822V",
+   "ath": 14,
+   "d": "#9QYL8CLP",
+   "dth": 14,
+   "dur": 125,
+   "o": 18,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGVJ82092",
+   "ath": 14,
+   "d": "#8RU8JCCY",
+   "dth": 14,
+   "dur": 107,
+   "o": 19,
+   "p": 66,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9QYL8CLP",
+   "ath": 14,
+   "d": "#GRP2L8CQR",
+   "dth": 13,
+   "dur": 85,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 52.5,
+  "destruction": 91.7,
   "members": [
    {
     "name": "Ghost Rider",
@@ -210,12 +287,12 @@
    }
   ],
   "name": "Die Visionäre",
-  "stars": 13,
+  "stars": 25,
   "tag": "#2UPPCYJUC"
  },
  "end": "20261224T171520.000Z",
  "opponent": {
-  "destruction": 54.8,
+  "destruction": 70.3,
   "members": [
    {
     "name": "Surge",
@@ -279,7 +356,7 @@
    }
   ],
   "name": "ZEROBORDER",
-  "stars": 16,
+  "stars": 19,
   "tag": "#2RGY89V9V"
  },
  "start": "20261223T171520.000Z",

@@ -263,11 +263,198 @@
    "p": 66,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QC9Q88VG8",
+   "ath": 19,
+   "d": "#QRULCRUQ",
+   "dth": 19,
+   "dur": 88,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC9Q88VG8",
+   "ath": 19,
+   "d": "#PRVLJVRLC",
+   "dth": 19,
+   "dur": 131,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29JPY8PVL",
+   "ath": 19,
+   "d": "#9PYQ08U89",
+   "dth": 19,
+   "dur": 110,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29JPY8PVL",
+   "ath": 19,
+   "d": "#20R8092PY",
+   "dth": 19,
+   "dur": 112,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9YV9PLGR",
+   "ath": 19,
+   "d": "#RGLQ9VUV",
+   "dth": 19,
+   "dur": 142,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9YV9PLGR",
+   "ath": 19,
+   "d": "#V2Y90GVG",
+   "dth": 19,
+   "dur": 134,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRVLJVRLC",
+   "ath": 19,
+   "d": "#8P0RVP9L",
+   "dth": 19,
+   "dur": 126,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRVLJVRLC",
+   "ath": 19,
+   "d": "#8PVR80CQ",
+   "dth": 19,
+   "dur": 94,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UGJLURJ",
+   "ath": 19,
+   "d": "#82YYCURUC",
+   "dth": 19,
+   "dur": 136,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UGJLURJ",
+   "ath": 19,
+   "d": "#8J0JJL92",
+   "dth": 19,
+   "dur": 127,
+   "o": 34,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGLQ9VUV",
+   "ath": 19,
+   "d": "#PC9LGVL99",
+   "dth": 19,
+   "dur": 130,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YC0CVLCL0",
+   "ath": 19,
+   "d": "#29JPY8PVL",
+   "dth": 19,
+   "dur": 150,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YC0CVLCL0",
+   "ath": 19,
+   "d": "#QCJQV8LP9",
+   "dth": 19,
+   "dur": 107,
+   "o": 37,
+   "p": 66,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPUVJQU2",
+   "ath": 19,
+   "d": "#2UGJLURJ",
+   "dth": 19,
+   "dur": 84,
+   "o": 38,
+   "p": 61,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPUVJQU2",
+   "ath": 19,
+   "d": "#9P9UUCP2V",
+   "dth": 19,
+   "dur": 82,
+   "o": 39,
+   "p": 54,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QRULCRUQ",
+   "ath": 19,
+   "d": "#QC9Q88VG8",
+   "dth": 19,
+   "dur": 130,
+   "o": 40,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RGLQ9VUV",
+   "ath": 19,
+   "d": "#8L0GVY90",
+   "dth": 19,
+   "dur": 111,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 6.6666665,
+  "destruction": 32.233334,
   "members": [
    {
     "name": "༺࿈Probl࿈༻",
@@ -451,12 +638,12 @@
    }
   ],
   "name": "99%OneStarFail",
-  "stars": 6,
+  "stars": 28,
   "tag": "#2L0Q89GV9"
  },
  "end": "20261224T205341.000Z",
  "opponent": {
-  "destruction": 67.4,
+  "destruction": 88.0,
   "members": [
    {
     "name": "Parsnip",
@@ -640,7 +827,7 @@
    }
   ],
   "name": "WarHunters Mix",
-  "stars": 57,
+  "stars": 77,
   "tag": "#29RVR29C8"
  },
  "start": "20261223T205341.000Z",

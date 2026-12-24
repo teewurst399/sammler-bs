@@ -274,11 +274,55 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#22RC9PURC",
+   "ath": 19,
+   "d": "#GYRC2ULU2",
+   "dth": 19,
+   "dur": 136,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22RC9PURC",
+   "ath": 19,
+   "d": "#GRGVCJGQY",
+   "dth": 19,
+   "dur": 88,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJV0R00LU",
+   "ath": 19,
+   "d": "#GRGVCJGQY",
+   "dth": 19,
+   "dur": 48,
+   "o": 28,
+   "p": 60,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GJV0R00LU",
+   "ath": 19,
+   "d": "#GRRYJ00GG",
+   "dth": 16,
+   "dur": 65,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.3,
+  "destruction": 100.0,
   "members": [
    {
     "name": "infierno",
@@ -342,7 +386,7 @@
    }
   ],
   "name": "Sanofi Aventis",
-  "stars": 26,
+  "stars": 30,
   "tag": "#2CYU9QQLP"
  },
  "end": "20261224T154441.000Z",

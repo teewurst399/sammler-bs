@@ -824,6 +824,17 @@
    "p": 84,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#R8U8YQ9UU",
+   "ath": 10,
+   "d": "#R9UYJJC2Q",
+   "dth": 9,
+   "dur": 54,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -987,7 +998,7 @@
  },
  "end": "20261224T095024.000Z",
  "opponent": {
-  "destruction": 81.32,
+  "destruction": 85.32,
   "members": [
    {
     "name": "Binsoy",
@@ -1141,11 +1152,11 @@
    }
   ],
   "name": "MALA VIVAMAXX",
-  "stars": 57,
+  "stars": 60,
   "tag": "#2CPUYPCRY"
  },
  "start": "20261223T095024.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
