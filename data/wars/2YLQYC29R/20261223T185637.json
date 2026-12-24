@@ -153,11 +153,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P9VLUQJUL",
+   "ath": 17,
+   "d": "#GVRQUJQ2L",
+   "dth": 15,
+   "dur": 113,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9VLUQJUL",
+   "ath": 17,
+   "d": "#LJCLP80G9",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G0Q0CGJQV",
+   "ath": 18,
+   "d": "#9CRYV0PY",
+   "dth": 19,
+   "dur": 135,
+   "o": 17,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0Q0CGJQV",
+   "ath": 18,
+   "d": "#L2VCL88JP",
+   "dth": 19,
+   "dur": 165,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLP2LU8CQ",
+   "ath": 9,
+   "d": "#G2UG9V2YL",
+   "dth": 7,
+   "dur": 16,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJPGU0RG9",
+   "ath": 19,
+   "d": "#PQ9YL90R",
+   "dth": 19,
+   "dur": 174,
+   "o": 20,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJPGU0RG9",
+   "ath": 19,
+   "d": "#8GJCYRYJ",
+   "dth": 19,
+   "dur": 172,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQYJ200R8",
+   "ath": 16,
+   "d": "#GJCPJRJ22",
+   "dth": 16,
+   "dur": 150,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VJGUJJJ9",
+   "ath": 19,
+   "d": "#908C0R9PV",
+   "dth": 18,
+   "dur": 96,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VJGUJJJ9",
+   "ath": 19,
+   "d": "#G980R22P0",
+   "dth": 19,
+   "dur": 82,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJCLP80G9",
+   "ath": 19,
+   "d": "#9R8Q9VUYY",
+   "dth": 19,
+   "dur": 89,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJCLP80G9",
+   "ath": 19,
+   "d": "#2P0YJPRY9",
+   "dth": 19,
+   "dur": 119,
+   "o": 26,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.0,
+  "destruction": 19.833334,
   "members": [
    {
     "name": "Lordina Emma",
@@ -341,12 +473,12 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 9,
+  "stars": 17,
   "tag": "#2YLQYC29R"
  },
  "end": "20261225T175637.000Z",
  "opponent": {
-  "destruction": 32.333332,
+  "destruction": 58.0,
   "members": [
    {
     "name": "⭐F.4⭐CAPITAN⭐",
@@ -530,7 +662,7 @@
    }
   ],
   "name": "SORENA",
-  "stars": 27,
+  "stars": 49,
   "tag": "#2PQLQGY2R"
  },
  "start": "20261224T175637.000Z",

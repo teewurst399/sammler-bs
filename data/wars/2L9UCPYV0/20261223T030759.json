@@ -582,6 +582,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2QVJ20GRY",
+   "ath": 18,
+   "d": "#2GVR8VUPU",
+   "dth": 10,
+   "dur": 58,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPJYCJYCR",
+   "ath": 16,
+   "d": "#9RJQ9Y2Q0",
+   "dth": 18,
+   "dur": 71,
+   "o": 55,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPJYCJYCR",
+   "ath": 16,
+   "d": "#2L2YYUL22",
+   "dth": 18,
+   "dur": 55,
+   "o": 56,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYVPUQU",
+   "ath": 18,
+   "d": "#JJVJU2YR",
+   "dth": 14,
+   "dur": 60,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYVPUQU",
+   "ath": 18,
+   "d": "#LLC20VYRY",
+   "dth": 14,
+   "dur": 64,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -715,7 +770,7 @@
  },
  "end": "20261225T020759.000Z",
  "opponent": {
-  "destruction": 95.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ㅠㅠ",
@@ -839,7 +894,7 @@
    }
   ],
   "name": "BlackLabel[KOR]",
-  "stars": 57,
+  "stars": 60,
   "tag": "#928RGYR2"
  },
  "start": "20261224T020759.000Z",
