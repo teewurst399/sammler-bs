@@ -1000,6 +1000,204 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8C2V0P09R",
+   "ath": 19,
+   "d": "#Q9G8YU28R",
+   "dth": 19,
+   "dur": 110,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C2V0P09R",
+   "ath": 19,
+   "d": "#QLR00JVCL",
+   "dth": 19,
+   "dur": 100,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU9L0UQ92",
+   "ath": 19,
+   "d": "#QUVPGGU02",
+   "dth": 19,
+   "dur": 8,
+   "o": 94,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YU9L0UQ92",
+   "ath": 19,
+   "d": "#P2CGLJ0RU",
+   "dth": 19,
+   "dur": 27,
+   "o": 95,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8J2JGVUP2",
+   "ath": 19,
+   "d": "#GPJCG0PGG",
+   "dth": 19,
+   "dur": 105,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J2JGVUP2",
+   "ath": 19,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 110,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8L2LCJCPJ",
+   "ath": 19,
+   "d": "#9VGCQP9YJ",
+   "dth": 19,
+   "dur": 120,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L2LCJCPJ",
+   "ath": 19,
+   "d": "#8C2V0P09R",
+   "dth": 19,
+   "dur": 88,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U8YU0VCP",
+   "ath": 19,
+   "d": "#C2QQURR8",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2U8YU0VCP",
+   "ath": 19,
+   "d": "#PPG2GGJP8",
+   "dth": 19,
+   "dur": 159,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRPP2CYQ2",
+   "ath": 19,
+   "d": "#G8J8GL29P",
+   "dth": 19,
+   "dur": 13,
+   "o": 102,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRPP2CYQ2",
+   "ath": 19,
+   "d": "#PJ2GGC2CR",
+   "dth": 19,
+   "dur": 6,
+   "o": 103,
+   "p": 31,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPJCG0PGG",
+   "ath": 19,
+   "d": "#9VGCQP9YJ",
+   "dth": 19,
+   "dur": 32,
+   "o": 104,
+   "p": 11,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GPJCG0PGG",
+   "ath": 19,
+   "d": "#C2QQURR8",
+   "dth": 19,
+   "dur": 17,
+   "o": 105,
+   "p": 9,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#99GQY2GLJ",
+   "ath": 19,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 14,
+   "o": 106,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#99GQY2GLJ",
+   "ath": 19,
+   "d": "#G8J8GL29P",
+   "dth": 19,
+   "dur": 9,
+   "o": 107,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQGY0RQYQ",
+   "ath": 18,
+   "d": "#GPJCG0PGG",
+   "dth": 19,
+   "dur": 104,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQGY0RQYQ",
+   "ath": 18,
+   "d": "#2C9L9QGYL",
+   "dth": 19,
+   "dur": 75,
+   "o": 109,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1223,7 +1421,7 @@
  },
  "end": "20261225T124205.000Z",
  "opponent": {
-  "destruction": 99.457146,
+  "destruction": 100.0,
   "members": [
    {
     "name": "GORA 2",
@@ -1437,7 +1635,7 @@
    }
   ],
   "name": "Jack's Gang!",
-  "stars": 102,
+  "stars": 105,
   "tag": "#2LYGLQQ0U"
  },
  "start": "20261224T124205.000Z",

@@ -362,11 +362,99 @@
    "p": 87,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#CVU9RVPP",
+   "ath": 17,
+   "d": "#99U9RJJCP",
+   "dth": 17,
+   "dur": 146,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCLRL8YRL",
+   "ath": 14,
+   "d": "#YUJCJY8LV",
+   "dth": 13,
+   "dur": 140,
+   "o": 35,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#C2L2LGCC",
+   "ath": 16,
+   "d": "#QPURV2L9V",
+   "dth": 16,
+   "dur": 180,
+   "o": 36,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2L2LGCC",
+   "ath": 16,
+   "d": "#G8R0UPJCC",
+   "dth": 15,
+   "dur": 150,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPURV2L9V",
+   "ath": 16,
+   "d": "#Y8LRGQ0L9",
+   "dth": 15,
+   "dur": 123,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28QP2JVJL",
+   "ath": 15,
+   "d": "#QU8G80990",
+   "dth": 15,
+   "dur": 178,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUCP9PJ9V",
+   "ath": 15,
+   "d": "#YUJCJY8LV",
+   "dth": 13,
+   "dur": 110,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGGRCU8QP",
+   "ath": 16,
+   "d": "#YUJCJY8LV",
+   "dth": 13,
+   "dur": 130,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 83.13333,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Creative",
@@ -460,12 +548,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 36,
+  "stars": 45,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261225T121133.000Z",
  "opponent": {
-  "destruction": 70.333336,
+  "destruction": 71.4,
   "members": [
    {
     "name": "Akshay",
@@ -559,7 +647,7 @@
    }
   ],
   "name": "AADSP",
-  "stars": 27,
+  "stars": 29,
   "tag": "#UYRRLQVG"
  },
  "start": "20261224T121133.000Z",
