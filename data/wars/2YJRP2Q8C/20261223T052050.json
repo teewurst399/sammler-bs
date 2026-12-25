@@ -846,11 +846,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9RYPUUC0Y",
+   "ath": 16,
+   "d": "#9JV2QVU98",
+   "dth": 17,
+   "dur": 130,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RYPUUC0Y",
+   "ath": 16,
+   "d": "#LG8VRP29U",
+   "dth": 17,
+   "dur": 141,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QRR2Q2C9",
+   "ath": 18,
+   "d": "#9LVR88RJQ",
+   "dth": 17,
+   "dur": 114,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QRR2Q2C9",
+   "ath": 18,
+   "d": "#92RPYV2GU",
+   "dth": 17,
+   "dur": 145,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2GYLPLY",
+   "ath": 18,
+   "d": "#PUVR9JL9Y",
+   "dth": 17,
+   "dur": 142,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ2GYLPLY",
+   "ath": 18,
+   "d": "#P9LJ902GP",
+   "dth": 17,
+   "dur": 153,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 94.16,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Benvan",
@@ -1004,7 +1070,7 @@
    }
   ],
   "name": "Clan 1",
-  "stars": 69,
+  "stars": 75,
   "tag": "#2YJRP2Q8C"
  },
  "end": "20261225T042050.000Z",
@@ -1167,7 +1233,7 @@
   "tag": "#22Q8J9U28"
  },
  "start": "20261224T042050.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

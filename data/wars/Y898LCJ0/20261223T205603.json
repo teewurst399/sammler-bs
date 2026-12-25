@@ -296,6 +296,204 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2CQ0VQR28",
+   "ath": 19,
+   "d": "#QPRGLUVU",
+   "dth": 19,
+   "dur": 129,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJPL89L",
+   "ath": 19,
+   "d": "#8QUPV9RQ0",
+   "dth": 14,
+   "dur": 76,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CQ0VQR28",
+   "ath": 19,
+   "d": "#2PPYL9YPU",
+   "dth": 19,
+   "dur": 140,
+   "o": 30,
+   "p": 78,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LG2QGRYY",
+   "ath": 19,
+   "d": "#98L8GJYR8",
+   "dth": 19,
+   "dur": 100,
+   "o": 31,
+   "p": 66,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJPL89L",
+   "ath": 19,
+   "d": "#98L8GJYR8",
+   "dth": 19,
+   "dur": 125,
+   "o": 32,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LG2QGRYY",
+   "ath": 19,
+   "d": "#Y8GCY8Q9",
+   "dth": 19,
+   "dur": 180,
+   "o": 33,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92J8VCJ2L",
+   "ath": 19,
+   "d": "#UJ0PGC9G",
+   "dth": 19,
+   "dur": 101,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92J8VCJ2L",
+   "ath": 19,
+   "d": "#2PPYL9YPU",
+   "dth": 19,
+   "dur": 118,
+   "o": 35,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2PYPL0J",
+   "ath": 19,
+   "d": "#QVC2PLL8",
+   "dth": 19,
+   "dur": 110,
+   "o": 36,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PY9UQVPRJ",
+   "ath": 19,
+   "d": "#2V00CYVQP",
+   "dth": 19,
+   "dur": 163,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PY9UQVPRJ",
+   "ath": 19,
+   "d": "#2PPYL9YPU",
+   "dth": 19,
+   "dur": 131,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGG8288U",
+   "ath": 19,
+   "d": "#Y9YG9JYPU",
+   "dth": 19,
+   "dur": 96,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPQY0P0C",
+   "ath": 19,
+   "d": "#98L8GJYR8",
+   "dth": 19,
+   "dur": 128,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VCY0Y8J0",
+   "ath": 19,
+   "d": "#9899820C",
+   "dth": 19,
+   "dur": 177,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RPQY0P0C",
+   "ath": 19,
+   "d": "#LP8R9LJJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 42,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VCY0Y8J0",
+   "ath": 19,
+   "d": "#8U82PRRLG",
+   "dth": 19,
+   "dur": 167,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#J89RJU0R",
+   "ath": 19,
+   "d": "#YCJGQRJVR",
+   "dth": 19,
+   "dur": 179,
+   "o": 44,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J89RJU0R",
+   "ath": 19,
+   "d": "#QLPP2LPQG",
+   "dth": 19,
+   "dur": 158,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -579,7 +777,7 @@
  },
  "end": "20261225T195603.000Z",
  "opponent": {
-  "destruction": 32.91111,
+  "destruction": 59.2,
   "members": [
    {
     "name": "enry_95",
@@ -853,7 +1051,7 @@
    }
   ],
   "name": "⭐️Warrior Clan⭐",
-  "stars": 40,
+  "stars": 75,
   "tag": "#2RGV8VLPR"
  },
  "start": "20261224T195603.000Z",
