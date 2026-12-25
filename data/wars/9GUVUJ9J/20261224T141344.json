@@ -593,6 +593,149 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2VRUYL0PQ",
+   "ath": 18,
+   "d": "#8PL98CV8Q",
+   "dth": 15,
+   "dur": 80,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VRUYL0PQ",
+   "ath": 18,
+   "d": "#8PPUCRVGQ",
+   "dth": 16,
+   "dur": 82,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPCQRQ9YL",
+   "ath": 19,
+   "d": "#P0RRRRJG0",
+   "dth": 19,
+   "dur": 151,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#2VCRC89J9",
+   "dth": 19,
+   "dur": 7,
+   "o": 58,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#RQQY28P0",
+   "dth": 19,
+   "dur": 19,
+   "o": 59,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R8JJVVJ9",
+   "ath": 19,
+   "d": "#2V8YUCQVU",
+   "dth": 19,
+   "dur": 149,
+   "o": 60,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8JJVVJ9",
+   "ath": 19,
+   "d": "#P888Y099Y",
+   "dth": 19,
+   "dur": 120,
+   "o": 61,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YV909QGRJ",
+   "ath": 18,
+   "d": "#YL2L2PQLR",
+   "dth": 18,
+   "dur": 180,
+   "o": 62,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#28QC2QLR",
+   "dth": 19,
+   "dur": 123,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#2L9UU22VC",
+   "dth": 19,
+   "dur": 111,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PU0LR9YQ0",
+   "ath": 18,
+   "d": "#Q2RVU99UQ",
+   "dth": 18,
+   "dur": 180,
+   "o": 65,
+   "p": 66,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQQYR9CY9",
+   "ath": 18,
+   "d": "#28QC2QLR",
+   "dth": 19,
+   "dur": 122,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQQYR9CY9",
+   "ath": 18,
+   "d": "#2L9UU22VC",
+   "dth": 19,
+   "dur": 120,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -846,7 +989,7 @@
  },
  "end": "20261226T131344.000Z",
  "opponent": {
-  "destruction": 12.75,
+  "destruction": 25.425,
   "members": [
    {
     "name": "GwardRUS",
@@ -1090,7 +1233,7 @@
    }
   ],
   "name": ")Цари(",
-  "stars": 16,
+  "stars": 30,
   "tag": "#8JP2L9RV"
  },
  "start": "20261225T131344.000Z",

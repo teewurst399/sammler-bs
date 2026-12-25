@@ -670,11 +670,132 @@
    "p": 60,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9RC2RPV",
+   "ath": 16,
+   "d": "#29JJUU000",
+   "dth": 19,
+   "dur": 51,
+   "o": 62,
+   "p": 22,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RC2RPV",
+   "ath": 16,
+   "d": "#C90800CQ",
+   "dth": 19,
+   "dur": 36,
+   "o": 63,
+   "p": 25,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q0UV2R2",
+   "ath": 15,
+   "d": "#2LLUCGQYL",
+   "dth": 15,
+   "dur": 43,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Q0UV2R2",
+   "ath": 15,
+   "d": "#222LQVU0V",
+   "dth": 19,
+   "dur": 31,
+   "o": 65,
+   "p": 40,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YUQVRJJJ9",
+   "ath": 14,
+   "d": "#VRUV8QYL",
+   "dth": 15,
+   "dur": 45,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUQVRJJJ9",
+   "ath": 14,
+   "d": "#222LQVU0V",
+   "dth": 19,
+   "dur": 20,
+   "o": 67,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PCRGPJLJ",
+   "ath": 18,
+   "d": "#222LQVU0V",
+   "dth": 19,
+   "dur": 31,
+   "o": 68,
+   "p": 44,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#909GLVPP",
+   "ath": 16,
+   "d": "#9C8JV82LR",
+   "dth": 19,
+   "dur": 30,
+   "o": 69,
+   "p": 53,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#909GLVPP",
+   "ath": 16,
+   "d": "#2YJ08L9G0",
+   "dth": 16,
+   "dur": 36,
+   "o": 70,
+   "p": 55,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20CV2PLQC",
+   "ath": 18,
+   "d": "#2PR8JYCQ8",
+   "dth": 16,
+   "dur": 66,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20CV2PLQC",
+   "ath": 18,
+   "d": "#LLGP88QC",
+   "dth": 17,
+   "dur": 39,
+   "o": 72,
+   "p": 51,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 52.56,
+  "destruction": 56.56,
   "members": [
    {
     "name": "Lem01",
@@ -978,12 +1099,12 @@
    }
   ],
   "name": "Farm X3",
-  "stars": 79,
+  "stars": 85,
   "tag": "#JPPC80RR"
  },
  "end": "20261226T080235.000Z",
  "opponent": {
-  "destruction": 34.34,
+  "destruction": 39.52,
   "members": [
    {
     "name": "Lucdei",
@@ -1287,7 +1408,7 @@
    }
   ],
   "name": "Farm BR",
-  "stars": 54,
+  "stars": 63,
   "tag": "#QUG2L2Y"
  },
  "start": "20261225T080235.000Z",
