@@ -120,11 +120,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R2L9RU2J2",
+   "ath": 13,
+   "d": "#LC8GC9PQL",
+   "dth": 19,
+   "dur": 154,
+   "o": 12,
+   "p": 36,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJYLQYCL2",
+   "ath": 19,
+   "d": "#LC8GC9PQL",
+   "dth": 19,
+   "dur": 90,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2L9RU2J2",
+   "ath": 13,
+   "d": "#R2JQRQ92Q",
+   "dth": 16,
+   "dur": 99,
+   "o": 14,
+   "p": 85,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ289V29U",
+   "ath": 19,
+   "d": "#L9P89LP9Q",
+   "dth": 19,
+   "dur": 134,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQ289V29U",
+   "ath": 19,
+   "d": "#P0UR9YQ2R",
+   "dth": 19,
+   "dur": 139,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJCVJQQ2C",
+   "ath": 15,
+   "d": "#20UPJGRJC",
+   "dth": 13,
+   "dur": 81,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJCVJQQ2C",
+   "ath": 15,
+   "d": "#R0L0V20PJ",
+   "dth": 16,
+   "dur": 83,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Mazha®ul",
@@ -188,12 +265,12 @@
    }
   ],
   "name": "BANGLADESH WC",
-  "stars": 0,
+  "stars": 6,
   "tag": "#QGVUCCPC"
  },
  "end": "20261226T052459.000Z",
  "opponent": {
-  "destruction": 97.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "samsul",
@@ -257,7 +334,7 @@
    }
   ],
   "name": "BKG CREW",
-  "stars": 29,
+  "stars": 30,
   "tag": "#2YYRCY2L8"
  },
  "start": "20261225T052459.000Z",

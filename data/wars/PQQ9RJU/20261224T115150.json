@@ -32,11 +32,198 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QJQVCJVLV",
+   "ath": 19,
+   "d": "#9VYVPYP0R",
+   "dth": 19,
+   "dur": 153,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQRG0LJLL",
+   "ath": 15,
+   "d": "#GPCQV2QL0",
+   "dth": 9,
+   "dur": 53,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GU90U29VU",
+   "ath": 19,
+   "d": "#9PULYVLG",
+   "dth": 19,
+   "dur": 149,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#228P9RJPV",
+   "ath": 18,
+   "d": "#8JY2VGCG",
+   "dth": 18,
+   "dur": 156,
+   "o": 7,
+   "p": 57,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9VYVPYP0R",
+   "ath": 19,
+   "d": "#QJQVCJVLV",
+   "dth": 19,
+   "dur": 133,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPJRC2UQ0",
+   "ath": 19,
+   "d": "#Q2LL0CRYR",
+   "dth": 18,
+   "dur": 180,
+   "o": 9,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJPQGJRCR",
+   "ath": 18,
+   "d": "#LJUUPPVVQ",
+   "dth": 18,
+   "dur": 157,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L98PCCQVQ",
+   "ath": 19,
+   "d": "#2P2YCJL02",
+   "dth": 19,
+   "dur": 107,
+   "o": 11,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8J9RQCLUU",
+   "ath": 17,
+   "d": "#2GVGJVGV",
+   "dth": 18,
+   "dur": 89,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8J9RQCLUU",
+   "ath": 17,
+   "d": "#LQRG0LJLL",
+   "dth": 15,
+   "dur": 103,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22G9RUQGJ",
+   "ath": 19,
+   "d": "#9YRUYPYVU",
+   "dth": 19,
+   "dur": 172,
+   "o": 14,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G98PCRC9U",
+   "ath": 17,
+   "d": "#LRL0J2CLC",
+   "dth": 18,
+   "dur": 180,
+   "o": 15,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8JY2VGCG",
+   "ath": 18,
+   "d": "#228P9RJPV",
+   "dth": 18,
+   "dur": 166,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJUUPPVVQ",
+   "ath": 18,
+   "d": "#QJPQGJRCR",
+   "dth": 18,
+   "dur": 143,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JY2VGCG",
+   "ath": 18,
+   "d": "#Q2LL0CRYR",
+   "dth": 18,
+   "dur": 159,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJUUPPVVQ",
+   "ath": 18,
+   "d": "#LRL0J2CLC",
+   "dth": 18,
+   "dur": 119,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VYVPYP0R",
+   "ath": 19,
+   "d": "#2P2YCJL02",
+   "dth": 19,
+   "dur": 127,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 6.6666665,
+  "destruction": 43.8,
   "members": [
    {
     "name": "Thunder",
@@ -130,12 +317,12 @@
    }
   ],
   "name": "Pappenheimer",
-  "stars": 3,
+  "stars": 20,
   "tag": "#PQQ9RJU"
  },
  "end": "20261226T105150.000Z",
  "opponent": {
-  "destruction": 12.733334,
+  "destruction": 65.26667,
   "members": [
    {
     "name": "Cubas",
@@ -229,7 +416,7 @@
    }
   ],
   "name": "...",
-  "stars": 5,
+  "stars": 28,
   "tag": "#2QQ8JUUVJ"
  },
  "start": "20261225T105150.000Z",

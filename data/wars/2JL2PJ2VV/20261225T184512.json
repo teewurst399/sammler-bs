@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#9VJCLQY8G",
+   "ath": 19,
+   "d": "#PYQLULQ89",
+   "dth": 19,
+   "dur": 129,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PYQLULQ89",
+   "ath": 19,
+   "d": "#20URUC0VR",
+   "dth": 19,
+   "dur": 87,
+   "o": 2,
+   "p": 61,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L22PUQY8C",
+   "ath": 19,
+   "d": "#9VGUPQR8Y",
+   "dth": 19,
+   "dur": 154,
+   "o": 3,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQQ8L9L2R",
+   "ath": 19,
+   "d": "#L22PUQY8C",
+   "dth": 19,
+   "dur": 144,
+   "o": 4,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P8CCC0JLU",
+   "ath": 19,
+   "d": "#YQQ8L9L2R",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JYCR9UPU",
+   "ath": 19,
+   "d": "#9VJCLQY8G",
+   "dth": 19,
+   "dur": 167,
+   "o": 6,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VGUPQR8Y",
+   "ath": 19,
+   "d": "#9JYCR9UPU",
+   "dth": 19,
+   "dur": 151,
+   "o": 7,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G8882UJGR",
+   "ath": 19,
+   "d": "#YVGLPQ90Y",
+   "dth": 19,
+   "dur": 151,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVGLPQ90Y",
+   "ath": 19,
+   "d": "#P8CCC0JLU",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 71.8,
+  "members": [
+   {
+    "name": "K2",
+    "pos": 1,
+    "tag": "#9VJCLQY8G",
+    "th": 19
+   },
+   {
+    "name": "Uzomaki ♛ ᴹᵃˣ",
+    "pos": 4,
+    "tag": "#YQQ8L9L2R",
+    "th": 19
+   },
+   {
+    "name": "༺FaTher༻ ♛ ᴹᵃˣ",
+    "pos": 2,
+    "tag": "#20URUC0VR",
+    "th": 19
+   },
+   {
+    "name": "JO ♛ ᴹᵃˣ",
+    "pos": 5,
+    "tag": "#9VGUPQR8Y",
+    "th": 19
+   },
+   {
+    "name": "LEVAI ♛ ᴹᵃˣ",
+    "pos": 3,
+    "tag": "#YVGLPQ90Y",
+    "th": 19
+   }
+  ],
+  "name": "ودية",
+  "stars": 9,
+  "tag": "#2JL2PJ2VV"
+ },
+ "end": "20261225T190512.000Z",
+ "opponent": {
+  "destruction": 86.6,
+  "members": [
+   {
+    "name": "『UNS』™๛ LORD➭",
+    "pos": 2,
+    "tag": "#L22PUQY8C",
+    "th": 19
+   },
+   {
+    "name": "『UNS』™One TRAYシ",
+    "pos": 1,
+    "tag": "#PYQLULQ89",
+    "th": 19
+   },
+   {
+    "name": "『UNS』™♧Yasser♧",
+    "pos": 5,
+    "tag": "#9JYCR9UPU",
+    "th": 19
+   },
+   {
+    "name": "UNS™KHALED",
+    "pos": 3,
+    "tag": "#G8882UJGR",
+    "th": 19
+   },
+   {
+    "name": "✭ Ｊ Ａ Ｇ Ｕ Ａ Ｒ ✭",
+    "pos": 4,
+    "tag": "#P8CCC0JLU",
+    "th": 19
+   }
+  ],
+  "name": "UNS TEAM",
+  "stars": 10,
+  "tag": "#2ULG0L2JU"
+ },
+ "start": "20261225T185012.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}
