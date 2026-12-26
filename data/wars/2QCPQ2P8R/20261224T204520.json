@@ -516,11 +516,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PV8GLY902",
+   "ath": 19,
+   "d": "#LJ0LLJP2",
+   "dth": 19,
+   "dur": 180,
+   "o": 48,
+   "p": 69,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P2LJRYU",
+   "ath": 19,
+   "d": "#QUY9VJG0V",
+   "dth": 19,
+   "dur": 119,
+   "o": 49,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CG88CCQ2",
+   "ath": 19,
+   "d": "#9U22QCQGC",
+   "dth": 19,
+   "dur": 111,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.4,
+  "destruction": 97.933334,
   "members": [
    {
     "name": "cooper",
@@ -614,7 +647,7 @@
    }
   ],
   "name": "Vilified",
-  "stars": 41,
+  "stars": 42,
   "tag": "#2QCPQ2P8R"
  },
  "end": "20261226T194520.000Z",
@@ -717,7 +750,7 @@
   "tag": "#CU2VCYQC"
  },
  "start": "20261225T194520.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }

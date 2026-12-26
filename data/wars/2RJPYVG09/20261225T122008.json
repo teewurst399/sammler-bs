@@ -153,11 +153,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9CR8U0LQR",
+   "ath": 19,
+   "d": "#9URPCCGUU",
+   "dth": 19,
+   "dur": 142,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLYVJGQUR",
+   "ath": 19,
+   "d": "#QPU09YU2G",
+   "dth": 19,
+   "dur": 124,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PVUV2R9L9",
+   "ath": 18,
+   "d": "#Q9CQCR99Q",
+   "dth": 18,
+   "dur": 110,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVUV2R9L9",
+   "ath": 18,
+   "d": "#GLYVJGQUR",
+   "dth": 19,
+   "dur": 116,
+   "o": 18,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQUUQ2JYC",
+   "ath": 16,
+   "d": "#QVGPYYYCQ",
+   "dth": 17,
+   "dur": 148,
+   "o": 19,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RPJ2PP20L",
+   "ath": 12,
+   "d": "#GYR82QQ2P",
+   "dth": 14,
+   "dur": 98,
+   "o": 20,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 52.533333,
+  "destruction": 76.86667,
   "members": [
    {
     "name": "SETG",
@@ -251,12 +317,12 @@
    }
   ],
   "name": "Nova Empire",
-  "stars": 22,
+  "stars": 32,
   "tag": "#2RJPYVG09"
  },
  "end": "20261227T112008.000Z",
  "opponent": {
-  "destruction": 33.333332,
+  "destruction": 45.266666,
   "members": [
    {
     "name": "venz",
@@ -350,7 +416,7 @@
    }
   ],
   "name": "Rajputs",
-  "stars": 15,
+  "stars": 20,
   "tag": "#2RJ0JR2QG"
  },
  "start": "20261226T112008.000Z",

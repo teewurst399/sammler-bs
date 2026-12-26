@@ -1,0 +1,223 @@
+{
+ "attacks": [
+  {
+   "a": "#GGY2U9V8Q",
+   "ath": 14,
+   "d": "#LQRU9Y8U2",
+   "dth": 14,
+   "dur": 165,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9PU2V9Q0",
+   "ath": 16,
+   "d": "#GLV9ULRGV",
+   "dth": 14,
+   "dur": 79,
+   "o": 2,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GLV9ULRGV",
+   "ath": 14,
+   "d": "#Q9PU2V9Q0",
+   "dth": 16,
+   "dur": 150,
+   "o": 3,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9R9J2Y0RL",
+   "ath": 14,
+   "d": "#90LCGV2RL",
+   "dth": 14,
+   "dur": 132,
+   "o": 4,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GGVJ82092",
+   "ath": 14,
+   "d": "#G8C2PYCYP",
+   "dth": 14,
+   "dur": 87,
+   "o": 5,
+   "p": 66,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GPC29VUUQ",
+   "ath": 14,
+   "d": "#LL0LRRUUU",
+   "dth": 14,
+   "dur": 74,
+   "o": 6,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPC29VUUQ",
+   "ath": 14,
+   "d": "#GGVJ82092",
+   "dth": 14,
+   "dur": 66,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 31.4,
+  "members": [
+   {
+    "name": "Ghost Rider",
+    "pos": 6,
+    "tag": "#GGVJ82092",
+    "th": 14
+   },
+   {
+    "name": "Don",
+    "pos": 5,
+    "tag": "#LG8YV88Q8",
+    "th": 14
+   },
+   {
+    "name": "Lol",
+    "pos": 7,
+    "tag": "#LJL0V2CC0",
+    "th": 13
+   },
+   {
+    "name": "Fxbse613",
+    "pos": 9,
+    "tag": "#Q9PU2V9Q0",
+    "th": 16
+   },
+   {
+    "name": "Rene",
+    "pos": 3,
+    "tag": "#GGY2U9V8Q",
+    "th": 14
+   },
+   {
+    "name": "Fqbi",
+    "pos": 8,
+    "tag": "#9R9J2Y0RL",
+    "th": 14
+   },
+   {
+    "name": "Kirito",
+    "pos": 4,
+    "tag": "#LL0LRRUUU",
+    "th": 14
+   },
+   {
+    "name": "drowningjunior",
+    "pos": 1,
+    "tag": "#9029C9UY8",
+    "th": 18
+   },
+   {
+    "name": "BEN",
+    "pos": 10,
+    "tag": "#LYGJ2YPP0",
+    "th": 14
+   },
+   {
+    "name": "immfish",
+    "pos": 2,
+    "tag": "#9QYL8CLP",
+    "th": 14
+   }
+  ],
+  "name": "Die Visionäre",
+  "stars": 7,
+  "tag": "#2UPPCYJUC"
+ },
+ "end": "20261227T175448.000Z",
+ "opponent": {
+  "destruction": 27.2,
+  "members": [
+   {
+    "name": "Guy",
+    "pos": 7,
+    "tag": "#P0QV0CCV",
+    "th": 14
+   },
+   {
+    "name": "RareH",
+    "pos": 4,
+    "tag": "#GPC29VUUQ",
+    "th": 14
+   },
+   {
+    "name": "G'day m8",
+    "pos": 1,
+    "tag": "#9JQLCY8P2",
+    "th": 15
+   },
+   {
+    "name": "turbolimac",
+    "pos": 10,
+    "tag": "#Y02GVGRQL",
+    "th": 13
+   },
+   {
+    "name": "manolis pro",
+    "pos": 2,
+    "tag": "#YV0V8UUL9",
+    "th": 14
+   },
+   {
+    "name": "Sinu",
+    "pos": 6,
+    "tag": "#G8C2PYCYP",
+    "th": 14
+   },
+   {
+    "name": "[VG] Right Sock",
+    "pos": 3,
+    "tag": "#LQRU9Y8U2",
+    "th": 14
+   },
+   {
+    "name": "gwmchar hzy",
+    "pos": 5,
+    "tag": "#Q9J0R0GJ0",
+    "th": 14
+   },
+   {
+    "name": "pasha",
+    "pos": 8,
+    "tag": "#90LCGV2RL",
+    "th": 14
+   },
+   {
+    "name": "stani",
+    "pos": 9,
+    "tag": "#GLV9ULRGV",
+    "th": 14
+   }
+  ],
+  "name": "REBELS",
+  "stars": 6,
+  "tag": "#2JG99C2CU"
+ },
+ "start": "20261226T175448.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

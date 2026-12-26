@@ -362,11 +362,176 @@
    "p": 95,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#PGJY9YPJQ",
+   "ath": 19,
+   "d": "#G8J8GL29P",
+   "dth": 19,
+   "dur": 112,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LP89PQ8U",
+   "ath": 19,
+   "d": "#QVY80JYVJ",
+   "dth": 19,
+   "dur": 130,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0JYGC2Y",
+   "ath": 19,
+   "d": "#YV89RRRC0",
+   "dth": 18,
+   "dur": 140,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0JYGC2Y",
+   "ath": 19,
+   "d": "#G02YPJ2Q0",
+   "dth": 19,
+   "dur": 143,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG82QY9U2",
+   "ath": 19,
+   "d": "#Q8U992L0L",
+   "dth": 17,
+   "dur": 71,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QG82QY9U2",
+   "ath": 19,
+   "d": "#GC8G8YVRG",
+   "dth": 17,
+   "dur": 63,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Y828GC0R",
+   "ath": 19,
+   "d": "#GPVPVJ0PV",
+   "dth": 16,
+   "dur": 83,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8Y828GC0R",
+   "ath": 19,
+   "d": "#GRQ88GYCQ",
+   "dth": 17,
+   "dur": 58,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9G8YU28R",
+   "ath": 19,
+   "d": "#8P2VRLULG",
+   "dth": 19,
+   "dur": 57,
+   "o": 42,
+   "p": 19,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9G8YU28R",
+   "ath": 19,
+   "d": "#2QVQVVJQG",
+   "dth": 19,
+   "dur": 33,
+   "o": 43,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9UVCP89Y",
+   "ath": 19,
+   "d": "#QLR00JVCL",
+   "dth": 19,
+   "dur": 136,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9UVCP89Y",
+   "ath": 19,
+   "d": "#Q9G8YU28R",
+   "dth": 19,
+   "dur": 104,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLQP2GP2J",
+   "ath": 16,
+   "d": "#9PYVVY8U9",
+   "dth": 15,
+   "dur": 84,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUR82RRP",
+   "ath": 15,
+   "d": "#YLQP2GP2J",
+   "dth": 16,
+   "dur": 180,
+   "o": 47,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YLQP2GP2J",
+   "ath": 16,
+   "d": "#PUR82RRP",
+   "dth": 15,
+   "dur": 94,
+   "o": 48,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.71429,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Shao Khan™",
@@ -580,12 +745,12 @@
    }
   ],
   "name": "DEUS PROVIDET",
-  "stars": 90,
+  "stars": 105,
   "tag": "#2RCYLY0G9"
  },
  "end": "20261227T115540.000Z",
  "opponent": {
-  "destruction": 8.428572,
+  "destruction": 27.742857,
   "members": [
    {
     "name": "T⁰W TIRTH 6",
@@ -799,7 +964,7 @@
    }
   ],
   "name": "TIRTH ONLY WAR",
-  "stars": 7,
+  "stars": 27,
   "tag": "#29UQYUYCL"
  },
  "start": "20261226T115540.000Z",

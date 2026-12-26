@@ -153,11 +153,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#RPQRRG2RU",
+   "ath": 15,
+   "d": "#QGQLCYLV",
+   "dth": 15,
+   "dur": 175,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8R0UPJCC",
+   "ath": 15,
+   "d": "#Q8PJ8YGJR",
+   "dth": 16,
+   "dur": 141,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82PPGLQ8V",
+   "ath": 16,
+   "d": "#8CUJQ8JR",
+   "dth": 16,
+   "dur": 118,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82PPGLQ8V",
+   "ath": 16,
+   "d": "#LLVPPCQ2G",
+   "dth": 16,
+   "dur": 102,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y2ULVCVU",
+   "ath": 15,
+   "d": "#R282Y09UR",
+   "dth": 15,
+   "dur": 123,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Y2ULVCVU",
+   "ath": 15,
+   "d": "#QGGRCU8QP",
+   "dth": 16,
+   "dur": 102,
+   "o": 20,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V2G8CGL0",
+   "ath": 13,
+   "d": "#QCLRL8YRL",
+   "dth": 14,
+   "dur": 146,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V2G8CGL0",
+   "ath": 13,
+   "d": "#20YL9J900",
+   "dth": 15,
+   "dur": 155,
+   "o": 22,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJY2YPC",
+   "ath": 15,
+   "d": "#8LJUL9L8U",
+   "dth": 15,
+   "dur": 148,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGQLCYLV",
+   "ath": 15,
+   "d": "#GG9VL9VRL",
+   "dth": 15,
+   "dur": 141,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V92CQLC",
+   "ath": 15,
+   "d": "#22R2L2Q2G",
+   "dth": 16,
+   "dur": 122,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V92CQLC",
+   "ath": 15,
+   "d": "#Y0VV9VQRR",
+   "dth": 14,
+   "dur": 141,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCLRL8YRL",
+   "ath": 14,
+   "d": "#9V2G8CGL0",
+   "dth": 13,
+   "dur": 139,
+   "o": 27,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CVU9RVPP",
+   "ath": 17,
+   "d": "#G9VVG9GQP",
+   "dth": 17,
+   "dur": 137,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RPQRRG2RU",
+   "ath": 15,
+   "d": "#28QP2JVJL",
+   "dth": 15,
+   "dur": 160,
+   "o": 29,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 37.733334,
+  "destruction": 79.8,
   "members": [
    {
     "name": "ultrauru",
@@ -251,12 +416,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 17,
+  "stars": 35,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261227T141809.000Z",
  "opponent": {
-  "destruction": 43.4,
+  "destruction": 82.4,
   "members": [
    {
     "name": "Olympus",
@@ -350,7 +515,7 @@
    }
   ],
   "name": "Dzulxrd",
-  "stars": 16,
+  "stars": 32,
   "tag": "#2J8YQ2YPC"
  },
  "start": "20261226T141809.000Z",

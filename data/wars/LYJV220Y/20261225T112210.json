@@ -472,11 +472,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G98P8VVQY",
+   "ath": 18,
+   "d": "#UG9YYJJ",
+   "dth": 19,
+   "dur": 115,
+   "o": 44,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G98P8VVQY",
+   "ath": 18,
+   "d": "#Q0RVQPJGP",
+   "dth": 19,
+   "dur": 108,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0C0CP0R",
+   "ath": 19,
+   "d": "#QGV2JUJL0",
+   "dth": 19,
+   "dur": 112,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0C0CP0R",
+   "ath": 19,
+   "d": "#8RPUUJ8V9",
+   "dth": 19,
+   "dur": 85,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CUGYPU9L",
+   "ath": 19,
+   "d": "#8Y9J09LQ8",
+   "dth": 19,
+   "dur": 117,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 45.0,
+  "destruction": 50.0,
   "members": [
    {
     "name": "Radey McCoy",
@@ -720,12 +775,12 @@
    }
   ],
   "name": "100% Turtle",
-  "stars": 54,
+  "stars": 60,
   "tag": "#LYJV220Y"
  },
  "end": "20261227T102210.000Z",
  "opponent": {
-  "destruction": 39.125,
+  "destruction": 46.2,
   "members": [
    {
     "name": "alpha_357",
@@ -969,7 +1024,7 @@
    }
   ],
   "name": "clane of homie",
-  "stars": 44,
+  "stars": 52,
   "tag": "#9PJYCULP"
  },
  "start": "20261226T102210.000Z",
