@@ -296,11 +296,55 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#Q0VGCGC9U",
+   "ath": 13,
+   "d": "#R0CLJ2CQJ",
+   "dth": 13,
+   "dur": 122,
+   "o": 28,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0VGCGC9U",
+   "ath": 13,
+   "d": "#GGJVQ9GQR",
+   "dth": 14,
+   "dur": 86,
+   "o": 29,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0CLJ2CQJ",
+   "ath": 13,
+   "d": "#Q0VGCGC9U",
+   "dth": 13,
+   "dur": 103,
+   "o": 30,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGJVQ9GQR",
+   "ath": 14,
+   "d": "#Q0VGCGC9U",
+   "dth": 13,
+   "dur": 88,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.6,
+  "destruction": 90.6,
   "members": [
    {
     "name": "DrEA",
@@ -364,7 +408,7 @@
    }
   ],
   "name": "FRIENDLY CLAN",
-  "stars": 19,
+  "stars": 22,
   "tag": "#2CGGP0989"
  },
  "end": "20261226T062320.000Z",
@@ -437,7 +481,7 @@
   "tag": "#2YC09QQRP"
  },
  "start": "20261225T062320.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

@@ -923,11 +923,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9P2LQYQV",
+   "ath": 18,
+   "d": "#YRPPGCL0",
+   "dth": 19,
+   "dur": 73,
+   "o": 85,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8PJGGVPVG",
+   "ath": 17,
+   "d": "#8Q89JVUGQ",
+   "dth": 18,
+   "dur": 97,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRPU88VR",
+   "ath": 18,
+   "d": "#GQ28G2LV9",
+   "dth": 18,
+   "dur": 49,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2V2C0P8Q0",
+   "ath": 19,
+   "d": "#LGJQ2LYY8",
+   "dth": 15,
+   "dur": 82,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9PU0QUP",
+   "ath": 18,
+   "d": "#9JGPR0JRV",
+   "dth": 19,
+   "dur": 100,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22CYP9CVR",
+   "ath": 19,
+   "d": "#89VQ9QR90",
+   "dth": 16,
+   "dur": 107,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.56,
+  "destruction": 79.94,
   "members": [
    {
     "name": "Lem01",
@@ -1231,7 +1297,7 @@
    }
   ],
   "name": "Farm X3",
-  "stars": 103,
+  "stars": 120,
   "tag": "#JPPC80RR"
  },
  "end": "20261226T080235.000Z",
@@ -1544,7 +1610,7 @@
   "tag": "#QUG2L2Y"
  },
  "start": "20261225T080235.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 50,
  "type": "krieg"
 }

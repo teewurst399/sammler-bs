@@ -428,11 +428,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GVGJVGV",
+   "ath": 18,
+   "d": "#PPJRC2UQ0",
+   "dth": 19,
+   "dur": 98,
+   "o": 40,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#228P9RJPV",
+   "ath": 18,
+   "d": "#PPJRC2UQ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 41,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28C8LPVQC",
+   "ath": 19,
+   "d": "#PPJRC2UQ0",
+   "dth": 19,
+   "dur": 125,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28C8LPVQC",
+   "ath": 19,
+   "d": "#8JY2VGCG",
+   "dth": 18,
+   "dur": 102,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPCQV2QL0",
+   "ath": 9,
+   "d": "#LQRG0LJLL",
+   "dth": 15,
+   "dur": 41,
+   "o": 44,
+   "p": 39,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCR89RG2",
+   "ath": 19,
+   "d": "#9VYVPYP0R",
+   "dth": 19,
+   "dur": 145,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPCQV2QL0",
+   "ath": 9,
+   "d": "#2GVGJVGV",
+   "dth": 18,
+   "dur": 19,
+   "o": 46,
+   "p": 14,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRL0J2CLC",
+   "ath": 18,
+   "d": "#P8JRUJPV9",
+   "dth": 19,
+   "dur": 26,
+   "o": 47,
+   "p": 20,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJPQGJRCR",
+   "ath": 18,
+   "d": "#9VYVPYP0R",
+   "dth": 19,
+   "dur": 179,
+   "o": 48,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.933334,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Thunder",
@@ -526,7 +625,7 @@
    }
   ],
   "name": "Pappenheimer",
-  "stars": 41,
+  "stars": 45,
   "tag": "#PQQ9RJU"
  },
  "end": "20261226T105150.000Z",

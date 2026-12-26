@@ -1,8 +1,174 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#R8UYCYUPV",
+   "ath": 12,
+   "d": "#G0GLRRUVJ",
+   "dth": 9,
+   "dur": 126,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8UYCYUPV",
+   "ath": 12,
+   "d": "#2GVR8VUPU",
+   "dth": 10,
+   "dur": 109,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2P2GGCVGR",
+   "ath": 17,
+   "d": "#GJ90PRPCQ",
+   "dth": 17,
+   "dur": 172,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P2GGCVGR",
+   "ath": 17,
+   "d": "#G92QL08R9",
+   "dth": 18,
+   "dur": 123,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQUVVG88L",
+   "ath": 16,
+   "d": "#8R9GJYJ0G",
+   "dth": 17,
+   "dur": 121,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYL0UJJU2",
+   "ath": 14,
+   "d": "#QVULPJV92",
+   "dth": 14,
+   "dur": 94,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JJVJU2YR",
+   "ath": 14,
+   "d": "#GQGVV92RY",
+   "dth": 15,
+   "dur": 71,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YYL0UJJU2",
+   "ath": 14,
+   "d": "#GRVRY2UYL",
+   "dth": 16,
+   "dur": 130,
+   "o": 8,
+   "p": 84,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JJVJU2YR",
+   "ath": 14,
+   "d": "#QQPCR9C0P",
+   "dth": 15,
+   "dur": 131,
+   "o": 9,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GQUVVG88L",
+   "ath": 16,
+   "d": "#8RRJQVCGV",
+   "dth": 17,
+   "dur": 138,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P9Q8C8UP",
+   "ath": 18,
+   "d": "#GY8PUYVYC",
+   "dth": 19,
+   "dur": 120,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P9Q8C8UP",
+   "ath": 18,
+   "d": "#LQRRQUGQY",
+   "dth": 18,
+   "dur": 85,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0YLCPU2R",
+   "ath": 11,
+   "d": "#R88CPUYPQ",
+   "dth": 12,
+   "dur": 81,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLC20VYRY",
+   "ath": 14,
+   "d": "#R8UYCYUPV",
+   "dth": 12,
+   "dur": 80,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLC20VYRY",
+   "ath": 14,
+   "d": "#R9R8Y02V0",
+   "dth": 11,
+   "dur": 63,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 63.05,
   "members": [
    {
     "name": "Vader",
@@ -126,12 +292,12 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 0,
+  "stars": 37,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261227T022802.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 10.0,
   "members": [
    {
     "name": "tusar",
@@ -255,7 +421,7 @@
    }
   ],
   "name": "Royal Vanguard",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2JYV2CPCQ"
  },
  "start": "20261226T022802.000Z",
