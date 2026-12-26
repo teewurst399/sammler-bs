@@ -1,0 +1,414 @@
+{
+ "attacks": [
+  {
+   "a": "#QUJQL0022",
+   "ath": 17,
+   "d": "#2C900UP2Y",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0PPJVUQJ",
+   "ath": 19,
+   "d": "#9209VYJ0J",
+   "dth": 19,
+   "dur": 141,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LU8LPYRJY",
+   "ath": 17,
+   "d": "#GL9UJCLVL",
+   "dth": 16,
+   "dur": 116,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU8LPYRJY",
+   "ath": 17,
+   "d": "#GVULUGYP2",
+   "dth": 12,
+   "dur": 66,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCULPLCGJ",
+   "ath": 18,
+   "d": "#YRL0VJJJG",
+   "dth": 17,
+   "dur": 128,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2C900UP2Y",
+   "ath": 19,
+   "d": "#8Y2RVGJYU",
+   "dth": 19,
+   "dur": 139,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2C900UP2Y",
+   "ath": 19,
+   "d": "#2JGURGPLC",
+   "dth": 19,
+   "dur": 118,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLVUPG9Q",
+   "ath": 18,
+   "d": "#Y0JQLPGL8",
+   "dth": 18,
+   "dur": 127,
+   "o": 8,
+   "p": 69,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 16.0,
+  "members": [
+   {
+    "name": "GLADIATOR",
+    "pos": 1,
+    "tag": "#2C900UP2Y",
+    "th": 19
+   },
+   {
+    "name": "THE_TERMINATOR",
+    "pos": 7,
+    "tag": "#80LY2PJRV",
+    "th": 19
+   },
+   {
+    "name": "Ruthless Navid",
+    "pos": 8,
+    "tag": "#2ULLGP8LR",
+    "th": 19
+   },
+   {
+    "name": "Niaz Hasan",
+    "pos": 5,
+    "tag": "#LPQCYRY0C",
+    "th": 19
+   },
+   {
+    "name": "Md Raziqul",
+    "pos": 18,
+    "tag": "#LU8LPYRJY",
+    "th": 17
+   },
+   {
+    "name": "DeshNeta",
+    "pos": 10,
+    "tag": "#8JY8GC889",
+    "th": 19
+   },
+   {
+    "name": "Jack Sparrow",
+    "pos": 2,
+    "tag": "#LGJ9L8CVQ",
+    "th": 19
+   },
+   {
+    "name": "MAHIM",
+    "pos": 22,
+    "tag": "#GGP20PRGY",
+    "th": 18
+   },
+   {
+    "name": "Big_Baguette.17",
+    "pos": 13,
+    "tag": "#89PJV8VCV",
+    "th": 18
+   },
+   {
+    "name": "Nasir",
+    "pos": 25,
+    "tag": "#GCPUQ82GG",
+    "th": 16
+   },
+   {
+    "name": "mango_people",
+    "pos": 24,
+    "tag": "#LV22YPJU0",
+    "th": 17
+   },
+   {
+    "name": "sumi khatun bd",
+    "pos": 19,
+    "tag": "#L8RVJCQC9",
+    "th": 18
+   },
+   {
+    "name": "koush!k",
+    "pos": 14,
+    "tag": "#88L98JPU2",
+    "th": 19
+   },
+   {
+    "name": "Rifat",
+    "pos": 15,
+    "tag": "#2RU0YVR8R",
+    "th": 18
+   },
+   {
+    "name": "Demented Demon",
+    "pos": 12,
+    "tag": "#2YRQUPL82",
+    "th": 19
+   },
+   {
+    "name": "Reju",
+    "pos": 9,
+    "tag": "#9209VYJ0J",
+    "th": 19
+   },
+   {
+    "name": "arun",
+    "pos": 17,
+    "tag": "#YRL0VJJJG",
+    "th": 17
+   },
+   {
+    "name": "MICROMIND",
+    "pos": 4,
+    "tag": "#2CCPCR928",
+    "th": 19
+   },
+   {
+    "name": "EVIL KING",
+    "pos": 20,
+    "tag": "#8PGUU9GVJ",
+    "th": 18
+   },
+   {
+    "name": "big boss",
+    "pos": 6,
+    "tag": "#YV8L9R92J",
+    "th": 19
+   },
+   {
+    "name": "GLADIATOR JR",
+    "pos": 3,
+    "tag": "#P2RLJQY8",
+    "th": 19
+   },
+   {
+    "name": "Tanzeem",
+    "pos": 16,
+    "tag": "#Y0JQLPGL8",
+    "th": 18
+   },
+   {
+    "name": "shahriar031",
+    "pos": 21,
+    "tag": "#G2UQQ0YG8",
+    "th": 17
+   },
+   {
+    "name": "Captain Levi",
+    "pos": 11,
+    "tag": "#GQ9UYY0UQ",
+    "th": 19
+   },
+   {
+    "name": "VIVEK",
+    "pos": 23,
+    "tag": "#LGG8V8YRJ",
+    "th": 16
+   }
+  ],
+  "name": "UNITED 17",
+  "stars": 12,
+  "tag": "#2PVR8P9C0"
+ },
+ "end": "20261227T150339.000Z",
+ "opponent": {
+  "destruction": 14.56,
+  "members": [
+   {
+    "name": "TUTUG ONCOM",
+    "pos": 22,
+    "tag": "#QJ22C8GCV",
+    "th": 19
+   },
+   {
+    "name": "ㅤㅤㅤ ㅤ ㅤㅤ",
+    "pos": 23,
+    "tag": "#8Y9RQYY22",
+    "th": 19
+   },
+   {
+    "name": "king wolf",
+    "pos": 20,
+    "tag": "#QUJQL0022",
+    "th": 17
+   },
+   {
+    "name": "balidra 2",
+    "pos": 9,
+    "tag": "#G0PPJVUQJ",
+    "th": 19
+   },
+   {
+    "name": "✴️BD❤️MUNNA❤️✴️",
+    "pos": 4,
+    "tag": "#QL0C0GURQ",
+    "th": 19
+   },
+   {
+    "name": "frengky***",
+    "pos": 12,
+    "tag": "#G2VVVQYYQ",
+    "th": 18
+   },
+   {
+    "name": "Lanang Sunda 4",
+    "pos": 24,
+    "tag": "#GL9UJCLVL",
+    "th": 16
+   },
+   {
+    "name": "Mr. President",
+    "pos": 5,
+    "tag": "#QQLPUQQ9",
+    "th": 19
+   },
+   {
+    "name": "~• kEnDOy •~",
+    "pos": 8,
+    "tag": "#2P9GJJUQ8",
+    "th": 19
+   },
+   {
+    "name": "apub",
+    "pos": 21,
+    "tag": "#CPVLP2PR",
+    "th": 19
+   },
+   {
+    "name": "Yusuf Joaquinz",
+    "pos": 1,
+    "tag": "#8Y2RVGJYU",
+    "th": 19
+   },
+   {
+    "name": "Yusuf Joaquinz",
+    "pos": 3,
+    "tag": "#29GYRVVGP",
+    "th": 19
+   },
+   {
+    "name": "Yusuf Joaquinz",
+    "pos": 11,
+    "tag": "#2QL0PGP8P",
+    "th": 19
+   },
+   {
+    "name": "hajar jahanam",
+    "pos": 17,
+    "tag": "#QCULPLCGJ",
+    "th": 18
+   },
+   {
+    "name": "Yusuf Joaquinz",
+    "pos": 7,
+    "tag": "#2LRY8UJ9Y",
+    "th": 19
+   },
+   {
+    "name": "Lanang sunda 2",
+    "pos": 2,
+    "tag": "#2JGURGPLC",
+    "th": 19
+   },
+   {
+    "name": "Lanang Sunda 3",
+    "pos": 10,
+    "tag": "#LCY9PVVLL",
+    "th": 19
+   },
+   {
+    "name": "pReMaN PeNsiUN",
+    "pos": 14,
+    "tag": "#8PJU0GU9",
+    "th": 18
+   },
+   {
+    "name": "frengky**",
+    "pos": 18,
+    "tag": "#YVJLQU9UR",
+    "th": 17
+   },
+   {
+    "name": "prime_bee",
+    "pos": 25,
+    "tag": "#GVULUGYP2",
+    "th": 12
+   },
+   {
+    "name": "Ignaaa♣️",
+    "pos": 16,
+    "tag": "#2QLVUPG9Q",
+    "th": 18
+   },
+   {
+    "name": "Rowinaldo",
+    "pos": 19,
+    "tag": "#89C0CV8R9",
+    "th": 17
+   },
+   {
+    "name": "Gund's",
+    "pos": 15,
+    "tag": "#PJQ08C808",
+    "th": 18
+   },
+   {
+    "name": "FRENGKY",
+    "pos": 6,
+    "tag": "#2RU0PGUCJ",
+    "th": 19
+   },
+   {
+    "name": "frengky****",
+    "pos": 13,
+    "tag": "#QGCJ8980C",
+    "th": 18
+   }
+  ],
+  "name": "SUNDA RANGER",
+  "stars": 8,
+  "tag": "#LGYPJYGC"
+ },
+ "start": "20261226T150339.000Z",
+ "state": "inWar",
+ "teamSize": 25,
+ "type": "krieg"
+}

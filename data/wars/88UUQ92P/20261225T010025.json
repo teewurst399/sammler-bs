@@ -692,11 +692,198 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8YUYL89YL",
+   "ath": 19,
+   "d": "#8PR28P8UG",
+   "dth": 19,
+   "dur": 154,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YUYL89YL",
+   "ath": 19,
+   "d": "#PV9LVGYLR",
+   "dth": 19,
+   "dur": 35,
+   "o": 65,
+   "p": 42,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2PCYCPCG",
+   "ath": 19,
+   "d": "#L929L2J90",
+   "dth": 19,
+   "dur": 176,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQRCCGV",
+   "ath": 19,
+   "d": "#PQYYRYLG",
+   "dth": 19,
+   "dur": 139,
+   "o": 67,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCYCPCG",
+   "ath": 19,
+   "d": "#9QCRPYLRG",
+   "dth": 19,
+   "dur": 173,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL8RP0Q",
+   "ath": 19,
+   "d": "#L929L2J90",
+   "dth": 19,
+   "dur": 130,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQRCCGV",
+   "ath": 19,
+   "d": "#CPG9G9GR",
+   "dth": 19,
+   "dur": 140,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL8RP0Q",
+   "ath": 19,
+   "d": "#9QCRPYLRG",
+   "dth": 19,
+   "dur": 141,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98RQQ820V",
+   "ath": 19,
+   "d": "#RGC8J9Q2",
+   "dth": 19,
+   "dur": 133,
+   "o": 72,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QRJQL2PV",
+   "ath": 19,
+   "d": "#8J8GVY9V",
+   "dth": 19,
+   "dur": 126,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QRJQL2PV",
+   "ath": 19,
+   "d": "#CPG9G9GR",
+   "dth": 19,
+   "dur": 180,
+   "o": 74,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RVCLC0QC",
+   "ath": 19,
+   "d": "#PV9LVGYLR",
+   "dth": 19,
+   "dur": 180,
+   "o": 75,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQYYRYLG",
+   "ath": 19,
+   "d": "#PV9LVGYLR",
+   "dth": 19,
+   "dur": 137,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RVCLC0QC",
+   "ath": 19,
+   "d": "#QQ2YLLU0",
+   "dth": 19,
+   "dur": 180,
+   "o": 77,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RGC8J9Q2",
+   "ath": 19,
+   "d": "#PV9LVGYLR",
+   "dth": 19,
+   "dur": 166,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RGC8J9Q2",
+   "ath": 19,
+   "d": "#QQ2YLLU0",
+   "dth": 19,
+   "dur": 145,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RGUPJQP0",
+   "ath": 19,
+   "d": "#L929L2J90",
+   "dth": 19,
+   "dur": 113,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.76,
+  "destruction": 100.0,
   "members": [
    {
     "name": "gray",
@@ -850,7 +1037,7 @@
    }
   ],
   "name": "FIERY PHOENIX",
-  "stars": 74,
+  "stars": 75,
   "tag": "#88UUQ92P"
  },
  "end": "20261227T000025.000Z",

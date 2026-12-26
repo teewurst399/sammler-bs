@@ -1,0 +1,196 @@
+{
+ "attacks": [
+  {
+   "a": "#80YQJ0RQQ",
+   "ath": 19,
+   "d": "#92PR0RYG8",
+   "dth": 19,
+   "dur": 144,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22LC2CVJP",
+   "ath": 19,
+   "d": "#LC82UG292",
+   "dth": 19,
+   "dur": 170,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98LG28G8C",
+   "ath": 19,
+   "d": "#80YQJ0RQQ",
+   "dth": 19,
+   "dur": 175,
+   "o": 3,
+   "p": 79,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LC82UG292",
+   "ath": 19,
+   "d": "#2LGV9G8P",
+   "dth": 19,
+   "dur": 180,
+   "o": 4,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9U8GL9CV",
+   "ath": 19,
+   "d": "#98LG28G8C",
+   "dth": 19,
+   "dur": 180,
+   "o": 5,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#92PR0RYG8",
+   "ath": 19,
+   "d": "#999GRCC89",
+   "dth": 19,
+   "dur": 156,
+   "o": 6,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#999GRCC89",
+   "ath": 19,
+   "d": "#YQ2VL0VJ9",
+   "dth": 19,
+   "dur": 150,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ2VL0VJ9",
+   "ath": 19,
+   "d": "#Q9U8GL9CV",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#J8G90C2J",
+   "ath": 19,
+   "d": "#22LC2CVJP",
+   "dth": 19,
+   "dur": 165,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LGV9G8P",
+   "ath": 19,
+   "d": "#J8G90C2J",
+   "dth": 19,
+   "dur": 141,
+   "o": 10,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 81.0,
+  "members": [
+   {
+    "name": "Ben",
+    "pos": 4,
+    "tag": "#YQ2VL0VJ9",
+    "th": 19
+   },
+   {
+    "name": "CNF Niclas",
+    "pos": 3,
+    "tag": "#22LC2CVJP",
+    "th": 19
+   },
+   {
+    "name": "G!B Tiff",
+    "pos": 1,
+    "tag": "#92PR0RYG8",
+    "th": 19
+   },
+   {
+    "name": "CNF zLSirchx",
+    "pos": 2,
+    "tag": "#2LGV9G8P",
+    "th": 19
+   },
+   {
+    "name": "Xandi",
+    "pos": 5,
+    "tag": "#98LG28G8C",
+    "th": 19
+   }
+  ],
+  "name": "CNF eSports",
+  "stars": 10,
+  "tag": "#2CU0U09C8"
+ },
+ "end": "20261226T190711.000Z",
+ "opponent": {
+  "destruction": 95.6,
+  "members": [
+   {
+    "name": "Youzi Pi",
+    "pos": 2,
+    "tag": "#Q9U8GL9CV",
+    "th": 19
+   },
+   {
+    "name": "S.A Lucky Wen",
+    "pos": 4,
+    "tag": "#J8G90C2J",
+    "th": 19
+   },
+   {
+    "name": "完美世界",
+    "pos": 3,
+    "tag": "#999GRCC89",
+    "th": 19
+   },
+   {
+    "name": "SuperHua",
+    "pos": 1,
+    "tag": "#80YQJ0RQQ",
+    "th": 19
+   },
+   {
+    "name": "江上✨奶龙",
+    "pos": 5,
+    "tag": "#LC82UG292",
+    "th": 19
+   }
+  ],
+  "name": "Sword Assassin",
+  "stars": 13,
+  "tag": "#UU0QGGVL"
+ },
+ "start": "20261226T150711.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

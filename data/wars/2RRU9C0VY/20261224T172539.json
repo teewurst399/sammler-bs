@@ -571,11 +571,165 @@
    "p": 92,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#90LRQ89RQ",
+   "ath": 19,
+   "d": "#2CY8YCLV",
+   "dth": 19,
+   "dur": 131,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CG2Y08V",
+   "ath": 19,
+   "d": "#GV8GPU2UG",
+   "dth": 19,
+   "dur": 86,
+   "o": 54,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CG2Y08V",
+   "ath": 19,
+   "d": "#9PVUGURQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 55,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J898L8P2",
+   "ath": 19,
+   "d": "#9P0YVG08G",
+   "dth": 19,
+   "dur": 148,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J898L8P2",
+   "ath": 19,
+   "d": "#8L0JJJ0CR",
+   "dth": 19,
+   "dur": 180,
+   "o": 57,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2R2CPRLQ9",
+   "ath": 19,
+   "d": "#8PP80R8LG",
+   "dth": 19,
+   "dur": 125,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R2CPRLQ9",
+   "ath": 19,
+   "d": "#Y9Y08V22C",
+   "dth": 19,
+   "dur": 126,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY88QYQ9Y",
+   "ath": 19,
+   "d": "#Y20VUYL9",
+   "dth": 19,
+   "dur": 117,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QY88QYQ9Y",
+   "ath": 19,
+   "d": "#LVP8GLU",
+   "dth": 19,
+   "dur": 126,
+   "o": 61,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9PVUGURQ9",
+   "ath": 19,
+   "d": "#QLULY8P09",
+   "dth": 19,
+   "dur": 103,
+   "o": 62,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y20VUYL9",
+   "ath": 19,
+   "d": "#8PP80R8LG",
+   "dth": 19,
+   "dur": 126,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y20VUYL9",
+   "ath": 19,
+   "d": "#Y9Y08V22C",
+   "dth": 19,
+   "dur": 94,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY2ULQYCJ",
+   "ath": 19,
+   "d": "#LVP8GLU",
+   "dth": 19,
+   "dur": 133,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GY2ULQYCJ",
+   "ath": 19,
+   "d": "#QLULY8P09",
+   "dth": 19,
+   "dur": 111,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.8,
+  "destruction": 89.3,
   "members": [
    {
     "name": "MeMoRy",
@@ -699,7 +853,7 @@
    }
   ],
   "name": "SRI LANKA",
-  "stars": 46,
+  "stars": 53,
   "tag": "#2RRU9C0VY"
  },
  "end": "20261226T162539.000Z",
@@ -832,7 +986,7 @@
   "tag": "#PL29VP9J"
  },
  "start": "20261225T162539.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

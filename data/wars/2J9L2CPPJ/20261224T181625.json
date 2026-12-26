@@ -560,11 +560,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PL08RJUJP",
+   "ath": 18,
+   "d": "#LGGLYJLUL",
+   "dth": 18,
+   "dur": 86,
+   "o": 52,
+   "p": 44,
+   "s": 0,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR9C8RGJY",
+   "ath": 19,
+   "d": "#LGGLYJLUL",
+   "dth": 18,
+   "dur": 99,
+   "o": 53,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR9C8RGJY",
+   "ath": 19,
+   "d": "#PVQCCVPY0",
+   "dth": 19,
+   "dur": 104,
+   "o": 54,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVCRG22Y",
+   "ath": 18,
+   "d": "#Y00YYUQUG",
+   "dth": 16,
+   "dur": 98,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVCRG22Y",
+   "ath": 18,
+   "d": "#9LGQRPVUL",
+   "dth": 19,
+   "dur": 103,
+   "o": 56,
+   "p": 48,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG9YRY8YP",
+   "ath": 18,
+   "d": "#GU8CR98U9",
+   "dth": 19,
+   "dur": 98,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QG9YRY8YP",
+   "ath": 18,
+   "d": "#9LGQRPVUL",
+   "dth": 19,
+   "dur": 95,
+   "o": 58,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UQ29CJU2",
+   "ath": 18,
+   "d": "#2PP922R0R",
+   "dth": 18,
+   "dur": 117,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UQ29CJU2",
+   "ath": 18,
+   "d": "#8GC8ULYCG",
+   "dth": 18,
+   "dur": 142,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YC0YJYCJ8",
+   "ath": 18,
+   "d": "#PRY8UR2RU",
+   "dth": 18,
+   "dur": 97,
+   "o": 61,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PL08RJUJP",
+   "ath": 18,
+   "d": "#PJV2QV0LY",
+   "dth": 18,
+   "dur": 84,
+   "o": 62,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGGLYJLUL",
+   "ath": 18,
+   "d": "#YYYRYJLYP",
+   "dth": 18,
+   "dur": 136,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGGLYJLUL",
+   "ath": 18,
+   "d": "#G2CJVQYGC",
+   "dth": 18,
+   "dur": 152,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y00YYUQUG",
+   "ath": 16,
+   "d": "#LL99G0CVP",
+   "dth": 19,
+   "dur": 114,
+   "o": 65,
+   "p": 45,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#Y00YYUQUG",
+   "ath": 16,
+   "d": "#2UQ8JRPRL",
+   "dth": 19,
+   "dur": 90,
+   "o": 66,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.96667,
+  "destruction": 99.53333,
   "members": [
    {
     "name": "SUPREME",
@@ -748,12 +913,12 @@
    }
   ],
   "name": "BATTLE KING'S",
-  "stars": 87,
+  "stars": 89,
   "tag": "#2J9L2CPPJ"
  },
  "end": "20261226T171625.000Z",
  "opponent": {
-  "destruction": 49.866665,
+  "destruction": 72.73333,
   "members": [
    {
     "name": "D€vìl's $l@¥€r",
@@ -937,7 +1102,7 @@
    }
   ],
   "name": "GOD's",
-  "stars": 37,
+  "stars": 58,
   "tag": "#2J9JRRUYL"
  },
  "start": "20261225T171625.000Z",

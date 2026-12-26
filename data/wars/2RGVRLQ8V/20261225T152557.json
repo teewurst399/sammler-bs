@@ -1,0 +1,212 @@
+{
+ "attacks": [
+  {
+   "a": "#98P2UV2Q9",
+   "ath": 19,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 121,
+   "o": 1,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#98P2UV2Q9",
+   "ath": 19,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 90,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLRLU2YJY",
+   "ath": 12,
+   "d": "#9P2RYPY9P",
+   "dth": 11,
+   "dur": 52,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLRLU2YJY",
+   "ath": 12,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 88,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0QC8LVYR",
+   "ath": 16,
+   "d": "#QLUGCV8U",
+   "dth": 12,
+   "dur": 66,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0QC8LVYR",
+   "ath": 16,
+   "d": "#928RJG8JQ",
+   "dth": 12,
+   "dur": 82,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "Alter\"RUSHER\" 1",
+    "pos": 3,
+    "tag": "#Q9VCUJQL0",
+    "th": 18
+   },
+   {
+    "name": "Verwalter Rh12",
+    "pos": 4,
+    "tag": "#QLUGCV8U",
+    "th": 12
+   },
+   {
+    "name": "v.engineered5",
+    "pos": 7,
+    "tag": "#L8VPUQL0P",
+    "th": 13
+   },
+   {
+    "name": "verw120",
+    "pos": 6,
+    "tag": "#P2L20G80C",
+    "th": 13
+   },
+   {
+    "name": "CwnoobVerwalter",
+    "pos": 1,
+    "tag": "#80G2RCQ",
+    "th": 19
+   },
+   {
+    "name": "v.engineered4",
+    "pos": 8,
+    "tag": "#LYL8VUP00",
+    "th": 13
+   },
+   {
+    "name": "v.engineered3",
+    "pos": 9,
+    "tag": "#GR88LQG02",
+    "th": 13
+   },
+   {
+    "name": "who needs walls",
+    "pos": 10,
+    "tag": "#9P2RYPY9P",
+    "th": 11
+   },
+   {
+    "name": "Alter Verwalter",
+    "pos": 2,
+    "tag": "#L0YPP8YG",
+    "th": 16
+   },
+   {
+    "name": "Verw559",
+    "pos": 5,
+    "tag": "#928RJG8JQ",
+    "th": 12
+   }
+  ],
+  "name": "Alter Verwalter",
+  "stars": 0,
+  "tag": "#2RGVRLQ8V"
+ },
+ "end": "20261227T142557.000Z",
+ "opponent": {
+  "destruction": 58.4,
+  "members": [
+   {
+    "name": "M_hp7",
+    "pos": 4,
+    "tag": "#GQCUCRYY2",
+    "th": 13
+   },
+   {
+    "name": "FArshad",
+    "pos": 3,
+    "tag": "#L0QC8LVYR",
+    "th": 16
+   },
+   {
+    "name": "farshad.hp55",
+    "pos": 8,
+    "tag": "#GVYPY90LC",
+    "th": 11
+   },
+   {
+    "name": "FARSHAD.HP5",
+    "pos": 5,
+    "tag": "#R00RYV9PU",
+    "th": 13
+   },
+   {
+    "name": "علا",
+    "pos": 9,
+    "tag": "#GVL8VJQ08",
+    "th": 9
+   },
+   {
+    "name": "FARSHAD",
+    "pos": 1,
+    "tag": "#98P2UV2Q9",
+    "th": 19
+   },
+   {
+    "name": "Peyman",
+    "pos": 6,
+    "tag": "#R8CCUYVJ8",
+    "th": 13
+   },
+   {
+    "name": "Amir.hp7",
+    "pos": 10,
+    "tag": "#R88QYJP2Q",
+    "th": 5
+   },
+   {
+    "name": "farshad.hp5",
+    "pos": 2,
+    "tag": "#GPGR898CC",
+    "th": 18
+   },
+   {
+    "name": "peyman",
+    "pos": 7,
+    "tag": "#GLRLU2YJY",
+    "th": 12
+   }
+  ],
+  "name": "گلادیاتور لر",
+  "stars": 17,
+  "tag": "#2JVPPYPJJ"
+ },
+ "start": "20261226T142557.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}
