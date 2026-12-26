@@ -1,0 +1,223 @@
+{
+ "attacks": [
+  {
+   "a": "#YR2V2J9UG",
+   "ath": 18,
+   "d": "#LYJRQLPJL",
+   "dth": 18,
+   "dur": 151,
+   "o": 1,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YR2V2J9UG",
+   "ath": 18,
+   "d": "#QL2LCRL22",
+   "dth": 18,
+   "dur": 104,
+   "o": 2,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCUGQPYJ",
+   "ath": 18,
+   "d": "#G9YYULYYV",
+   "dth": 18,
+   "dur": 93,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L90PGCY89",
+   "ath": 19,
+   "d": "#82QRUJ88",
+   "dth": 19,
+   "dur": 107,
+   "o": 4,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L90PGCY89",
+   "ath": 19,
+   "d": "#G209YJQ9C",
+   "dth": 19,
+   "dur": 97,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJRQLPJL",
+   "ath": 18,
+   "d": "#YR2V2J9UG",
+   "dth": 18,
+   "dur": 152,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYJRQLPJL",
+   "ath": 18,
+   "d": "#GY2R2G0VV",
+   "dth": 18,
+   "dur": 128,
+   "o": 7,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 25.7,
+  "members": [
+   {
+    "name": "JannasBanane27",
+    "pos": 6,
+    "tag": "#9UCUGQPYJ",
+    "th": 18
+   },
+   {
+    "name": "R‘o‘m‘l07",
+    "pos": 2,
+    "tag": "#G209YJQ9C",
+    "th": 19
+   },
+   {
+    "name": "...",
+    "pos": 9,
+    "tag": "#2QYV2Y988",
+    "th": 18
+   },
+   {
+    "name": "Michi2.0",
+    "pos": 4,
+    "tag": "#GY2R2G0VV",
+    "th": 18
+   },
+   {
+    "name": "atilla",
+    "pos": 7,
+    "tag": "#PQV8VRUYC",
+    "th": 18
+   },
+   {
+    "name": "Felix",
+    "pos": 8,
+    "tag": "#9R2PVV288",
+    "th": 18
+   },
+   {
+    "name": "JayCee",
+    "pos": 10,
+    "tag": "#L9R9QVP2J",
+    "th": 17
+   },
+   {
+    "name": "d e c a y",
+    "pos": 1,
+    "tag": "#82QRUJ88",
+    "th": 19
+   },
+   {
+    "name": "VØID",
+    "pos": 3,
+    "tag": "#YVL282PJP",
+    "th": 18
+   },
+   {
+    "name": "SSJgami",
+    "pos": 5,
+    "tag": "#YR2V2J9UG",
+    "th": 18
+   }
+  ],
+  "name": "Run Hut Run",
+  "stars": 7,
+  "tag": "#PYCCYV8P"
+ },
+ "end": "20261226T233714.000Z",
+ "opponent": {
+  "destruction": 36.2,
+  "members": [
+   {
+    "name": "KaiSkie",
+    "pos": 9,
+    "tag": "#Y9VUPLLJV",
+    "th": 18
+   },
+   {
+    "name": "cebol",
+    "pos": 10,
+    "tag": "#98YGGUL8J",
+    "th": 18
+   },
+   {
+    "name": "bang jalil",
+    "pos": 3,
+    "tag": "#P8RGY2J9C",
+    "th": 19
+   },
+   {
+    "name": "Wowon Bonkgoll",
+    "pos": 7,
+    "tag": "#2LUC9L2PC",
+    "th": 18
+   },
+   {
+    "name": "Rio \" ^_^ \"",
+    "pos": 8,
+    "tag": "#2YLYJPYRL",
+    "th": 18
+   },
+   {
+    "name": "Bajing Ijo",
+    "pos": 2,
+    "tag": "#80PRJJRCJ",
+    "th": 19
+   },
+   {
+    "name": "ando067",
+    "pos": 4,
+    "tag": "#LYJRQLPJL",
+    "th": 18
+   },
+   {
+    "name": "Haikel",
+    "pos": 5,
+    "tag": "#QL2LCRL22",
+    "th": 18
+   },
+   {
+    "name": "mongky d. Luffy",
+    "pos": 6,
+    "tag": "#G9YYULYYV",
+    "th": 18
+   },
+   {
+    "name": "AgOEng",
+    "pos": 1,
+    "tag": "#L90PGCY89",
+    "th": 19
+   }
+  ],
+  "name": "indo king",
+  "stars": 10,
+  "tag": "#229CYRPLU"
+ },
+ "start": "20261225T233714.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

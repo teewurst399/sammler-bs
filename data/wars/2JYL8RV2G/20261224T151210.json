@@ -472,11 +472,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YCUUYLRV2",
+   "ath": 18,
+   "d": "#QLURGU00Q",
+   "dth": 13,
+   "dur": 161,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YLRJCVUR",
+   "ath": 19,
+   "d": "#PJYLLUVV9",
+   "dth": 19,
+   "dur": 96,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UUPGCG89",
+   "ath": 19,
+   "d": "#2LUP8VLU2",
+   "dth": 19,
+   "dur": 24,
+   "o": 46,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2UUPGCG89",
+   "ath": 19,
+   "d": "#92Y8YVJPC",
+   "dth": 19,
+   "dur": 33,
+   "o": 47,
+   "p": 47,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#82PYY0YYJ",
+   "ath": 19,
+   "d": "#2UUPGCG89",
+   "dth": 19,
+   "dur": 142,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82PYY0YYJ",
+   "ath": 19,
+   "d": "#29U9JLG8Q",
+   "dth": 19,
+   "dur": 138,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Y9PYPYYU",
+   "ath": 18,
+   "d": "#LQRJ2P2C",
+   "dth": 12,
+   "dur": 74,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#920RJ0RQR",
+   "ath": 19,
+   "d": "#2PPRVPYCJ",
+   "dth": 11,
+   "dur": 118,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#920RJ0RQR",
+   "ath": 19,
+   "d": "#2LUP8VLU2",
+   "dth": 19,
+   "dur": 157,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 88.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "DiPeSh",
@@ -630,12 +729,12 @@
    }
   ],
   "name": "INDIAN ATTACKER",
-  "stars": 66,
+  "stars": 75,
   "tag": "#2JYL8RV2G"
  },
  "end": "20261226T141210.000Z",
  "opponent": {
-  "destruction": 54.56,
+  "destruction": 62.92,
   "members": [
    {
     "name": "tangerine",
@@ -789,7 +888,7 @@
    }
   ],
   "name": "san lukas.ph",
-  "stars": 38,
+  "stars": 45,
   "tag": "#8VLULUG9"
  },
  "start": "20261225T141210.000Z",

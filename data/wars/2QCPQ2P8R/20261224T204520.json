@@ -153,11 +153,33 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GR2LGQGLV",
+   "ath": 19,
+   "d": "#GPV8VVY28",
+   "dth": 19,
+   "dur": 148,
+   "o": 15,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QGCCGYQRL",
+   "ath": 19,
+   "d": "#GPV8VVY28",
+   "dth": 19,
+   "dur": 180,
+   "o": 16,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 26.4,
+  "destruction": 31.733334,
   "members": [
    {
     "name": "cooper",
@@ -251,7 +273,7 @@
    }
   ],
   "name": "Vilified",
-  "stars": 11,
+  "stars": 13,
   "tag": "#2QCPQ2P8R"
  },
  "end": "20261226T194520.000Z",
