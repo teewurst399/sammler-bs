@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#2GRP8JQQ",
+   "ath": 19,
+   "d": "#22UUU0VCR",
+   "dth": 19,
+   "dur": 145,
+   "o": 1,
+   "p": 83,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#22UUU0VCR",
+   "ath": 19,
+   "d": "#98QP2G2V",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#98QP2G2V",
+   "ath": 19,
+   "d": "#82UVUYP0J",
+   "dth": 19,
+   "dur": 167,
+   "o": 3,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q08QVYL9",
+   "ath": 19,
+   "d": "#LCG9GVLRY",
+   "dth": 19,
+   "dur": 157,
+   "o": 4,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8CRVJJVQC",
+   "ath": 19,
+   "d": "#2GYJVLCU",
+   "dth": 19,
+   "dur": 143,
+   "o": 5,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#2GRP8JQQ",
+   "dth": 19,
+   "dur": 153,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#992UCLP0U",
+   "ath": 19,
+   "d": "#Q08QVYL9",
+   "dth": 19,
+   "dur": 149,
+   "o": 7,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#82UVUYP0J",
+   "ath": 19,
+   "d": "#8CRVJJVQC",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LCG9GVLRY",
+   "ath": 19,
+   "d": "#8JU8YGJJY",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 70.6,
+  "members": [
+   {
+    "name": "LUX Paul",
+    "pos": 1,
+    "tag": "#8JU8YGJJY",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 5,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "LUX itzzzhenri",
+    "pos": 4,
+    "tag": "#Q08QVYL9",
+    "th": 19
+   },
+   {
+    "name": "LUX Elias",
+    "pos": 3,
+    "tag": "#82UVUYP0J",
+    "th": 19
+   },
+   {
+    "name": "LUX Phryski",
+    "pos": 2,
+    "tag": "#22UUU0VCR",
+    "th": 19
+   }
+  ],
+  "name": "LuxA Esports",
+  "stars": 9,
+  "tag": "#2QQ8P2QUR"
+ },
+ "end": "20261227T225250.000Z",
+ "opponent": {
+  "destruction": 86.0,
+  "members": [
+   {
+    "name": "VL⚡️Larko!",
+    "pos": 4,
+    "tag": "#LCG9GVLRY",
+    "th": 19
+   },
+   {
+    "name": "NH Ale",
+    "pos": 2,
+    "tag": "#2GRP8JQQ",
+    "th": 19
+   },
+   {
+    "name": "E-TOP ERICK_HN",
+    "pos": 3,
+    "tag": "#8CRVJJVQC",
+    "th": 19
+   },
+   {
+    "name": "Yoru✨",
+    "pos": 5,
+    "tag": "#98QP2G2V",
+    "th": 19
+   },
+   {
+    "name": "alexBRO",
+    "pos": 1,
+    "tag": "#992UCLP0U",
+    "th": 19
+   }
+  ],
+  "name": "Night Hunters",
+  "stars": 8,
+  "tag": "#28JYVLU99"
+ },
+ "start": "20261227T220750.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

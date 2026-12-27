@@ -307,6 +307,39 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2CJPY092J",
+   "ath": 19,
+   "d": "#RJLYCCQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 29,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QPQPL22Q",
+   "ath": 14,
+   "d": "#GVJCUQPJU",
+   "dth": 12,
+   "dur": 50,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QPQPL22Q",
+   "ath": 14,
+   "d": "#8YJ8C99YP",
+   "dth": 13,
+   "dur": 123,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -470,7 +503,7 @@
  },
  "end": "20261228T141906.000Z",
  "opponent": {
-  "destruction": 4.0,
+  "destruction": 15.68,
   "members": [
    {
     "name": "Kaji Sapi'i",
@@ -624,7 +657,7 @@
    }
   ],
   "name": "Kentang Kingdom",
-  "stars": 3,
+  "stars": 11,
   "tag": "#2JJU0G2C8"
  },
  "start": "20261227T141906.000Z",

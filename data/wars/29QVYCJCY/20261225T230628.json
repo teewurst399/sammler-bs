@@ -538,11 +538,88 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LPVRQCCLG",
+   "ath": 19,
+   "d": "#8L9R2200",
+   "dth": 19,
+   "dur": 117,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8L9VC2UC9",
+   "ath": 19,
+   "d": "#QVPYRYY9V",
+   "dth": 19,
+   "dur": 106,
+   "o": 51,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JL9PRRLY",
+   "ath": 19,
+   "d": "#2892L8CYP",
+   "dth": 19,
+   "dur": 166,
+   "o": 52,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PVCLLPRR",
+   "ath": 17,
+   "d": "#QPQ0GPG2P",
+   "dth": 18,
+   "dur": 176,
+   "o": 53,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLYJ202LQ",
+   "ath": 19,
+   "d": "#2JLLVYPG",
+   "dth": 19,
+   "dur": 120,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PRCRQQRG",
+   "ath": 19,
+   "d": "#L8GJUCQJV",
+   "dth": 19,
+   "dur": 180,
+   "o": 55,
+   "p": 87,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVCLLPRR",
+   "ath": 17,
+   "d": "#JL9PRRLY",
+   "dth": 19,
+   "dur": 152,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 79.55,
+  "destruction": 89.7,
   "members": [
    {
     "name": "Winni_lee_jone",
@@ -666,12 +743,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 46,
+  "stars": 52,
   "tag": "#29QVYCJCY"
  },
  "end": "20261227T220628.000Z",
  "opponent": {
-  "destruction": 91.0,
+  "destruction": 91.6,
   "members": [
    {
     "name": "دنیا",
@@ -795,11 +872,11 @@
    }
   ],
   "name": "Clankämpfer",
-  "stars": 50,
+  "stars": 51,
   "tag": "#80R0JV8Q"
  },
  "start": "20261226T220628.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }
