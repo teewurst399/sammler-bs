@@ -450,11 +450,99 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#2UCYL8JQR",
+   "ath": 19,
+   "d": "#Q8PGLY90",
+   "dth": 19,
+   "dur": 108,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGPUUL80U",
+   "ath": 19,
+   "d": "#92UGGVQQ8",
+   "dth": 19,
+   "dur": 132,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2UCYL8JQR",
+   "ath": 19,
+   "d": "#2U9C8CCLY",
+   "dth": 19,
+   "dur": 180,
+   "o": 44,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2U9R8V2P2",
+   "ath": 19,
+   "d": "#2U9C8CCLY",
+   "dth": 19,
+   "dur": 154,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2U9R8V2P2",
+   "ath": 19,
+   "d": "#8LRC288PP",
+   "dth": 19,
+   "dur": 122,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9Q8P8LJC2",
+   "ath": 19,
+   "d": "#P2UJQRLQG",
+   "dth": 19,
+   "dur": 128,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R9GYVQ92U",
+   "ath": 8,
+   "d": "#92UGGVQQ8",
+   "dth": 19,
+   "dur": 21,
+   "o": 48,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R9GYVQ92U",
+   "ath": 8,
+   "d": "#Q8PGLY90",
+   "dth": 19,
+   "dur": 64,
+   "o": 49,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 35.833332,
+  "destruction": 49.466667,
   "members": [
    {
     "name": "Prince",
@@ -638,7 +726,7 @@
    }
   ],
   "name": "Fun Center",
-  "stars": 31,
+  "stars": 44,
   "tag": "#UPLV9P2L"
  },
  "end": "20261227T171342.000Z",

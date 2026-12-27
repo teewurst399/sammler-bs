@@ -76,11 +76,44 @@
    "p": 92,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#28GPQCJC8",
+   "ath": 19,
+   "d": "#LLYJ202LQ",
+   "dth": 19,
+   "dur": 108,
+   "o": 8,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q8JVLGYL",
+   "ath": 19,
+   "d": "#9J2JU88GL",
+   "dth": 19,
+   "dur": 149,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q8JVLGYL",
+   "ath": 19,
+   "d": "#2JLLVYPG",
+   "dth": 19,
+   "dur": 180,
+   "o": 10,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 9.9,
   "members": [
    {
     "name": "Winni_lee_jone",
@@ -204,12 +237,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 0,
+  "stars": 5,
   "tag": "#29QVYCJCY"
  },
  "end": "20261227T220628.000Z",
  "opponent": {
-  "destruction": 30.8,
+  "destruction": 33.95,
   "members": [
    {
     "name": "دنیا",
@@ -333,7 +366,7 @@
    }
   ],
   "name": "Clankämpfer",
-  "stars": 16,
+  "stars": 18,
   "tag": "#80R0JV8Q"
  },
  "start": "20261226T220628.000Z",

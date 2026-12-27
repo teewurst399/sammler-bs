@@ -373,11 +373,66 @@
    "p": 92,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#2L9JGRPRQ",
+   "ath": 15,
+   "d": "#LYJY2YPC",
+   "dth": 15,
+   "dur": 138,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R282Y09UR",
+   "ath": 15,
+   "d": "#9Y2ULVCVU",
+   "dth": 15,
+   "dur": 172,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9VVG9GQP",
+   "ath": 17,
+   "d": "#2V92CQLC",
+   "dth": 15,
+   "dur": 96,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9VVG9GQP",
+   "ath": 17,
+   "d": "#QGGRCU8QP",
+   "dth": 16,
+   "dur": 65,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPQ8QQ8UG",
+   "ath": 15,
+   "d": "#20YL9J900",
+   "dth": 15,
+   "dur": 110,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.333336,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ultrauru",
@@ -471,12 +526,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 42,
+  "stars": 45,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261227T141809.000Z",
  "opponent": {
-  "destruction": 82.73333,
+  "destruction": 98.066666,
   "members": [
    {
     "name": "Olympus",
@@ -570,7 +625,7 @@
    }
   ],
   "name": "Dzulxrd",
-  "stars": 32,
+  "stars": 42,
   "tag": "#2J8YQ2YPC"
  },
  "start": "20261226T141809.000Z",

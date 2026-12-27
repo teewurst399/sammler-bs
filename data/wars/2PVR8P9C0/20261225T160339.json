@@ -296,11 +296,121 @@
    "p": 97,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PJQ08C808",
+   "ath": 18,
+   "d": "#2RU0YVR8R",
+   "dth": 18,
+   "dur": 131,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJQ08C808",
+   "ath": 18,
+   "d": "#Y0JQLPGL8",
+   "dth": 18,
+   "dur": 127,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9209VYJ0J",
+   "ath": 19,
+   "d": "#2QL0PGP8P",
+   "dth": 19,
+   "dur": 176,
+   "o": 30,
+   "p": 86,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9209VYJ0J",
+   "ath": 19,
+   "d": "#G2VVVQYYQ",
+   "dth": 18,
+   "dur": 180,
+   "o": 31,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#G2UQQ0YG8",
+   "ath": 17,
+   "d": "#8Y9RQYY22",
+   "dth": 19,
+   "dur": 159,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2UQQ0YG8",
+   "ath": 17,
+   "d": "#QJ22C8GCV",
+   "dth": 19,
+   "dur": 172,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PJU0GU9",
+   "ath": 18,
+   "d": "#88L98JPU2",
+   "dth": 19,
+   "dur": 126,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YRL0VJJJG",
+   "ath": 17,
+   "d": "#YVJLQU9UR",
+   "dth": 17,
+   "dur": 133,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRL0VJJJG",
+   "ath": 17,
+   "d": "#89C0CV8R9",
+   "dth": 17,
+   "dur": 96,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89C0CV8R9",
+   "ath": 17,
+   "d": "#L8RVJCQC9",
+   "dth": 18,
+   "dur": 141,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 43.72,
+  "destruction": 66.16,
   "members": [
    {
     "name": "GLADIATOR",
@@ -454,12 +564,12 @@
    }
   ],
   "name": "UNITED 17",
-  "stars": 32,
+  "stars": 47,
   "tag": "#2PVR8P9C0"
  },
  "end": "20261227T150339.000Z",
  "opponent": {
-  "destruction": 32.44,
+  "destruction": 45.68,
   "members": [
    {
     "name": "TUTUG ONCOM",
@@ -613,7 +723,7 @@
    }
   ],
   "name": "SUNDA RANGER",
-  "stars": 21,
+  "stars": 32,
   "tag": "#LGYPJYGC"
  },
  "start": "20261226T150339.000Z",

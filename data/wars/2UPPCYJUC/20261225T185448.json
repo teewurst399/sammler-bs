@@ -131,11 +131,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GGVJ82092",
+   "ath": 14,
+   "d": "#Y02GVGRQL",
+   "dth": 13,
+   "dur": 82,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9JQLCY8P2",
+   "ath": 15,
+   "d": "#9QYL8CLP",
+   "dth": 14,
+   "dur": 94,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JQLCY8P2",
+   "ath": 15,
+   "d": "#9029C9UY8",
+   "dth": 18,
+   "dur": 77,
+   "o": 15,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQRU9Y8U2",
+   "ath": 14,
+   "d": "#GGY2U9V8Q",
+   "dth": 14,
+   "dur": 180,
+   "o": 16,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQRU9Y8U2",
+   "ath": 14,
+   "d": "#LYGJ2YPP0",
+   "dth": 14,
+   "dur": 75,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0QV0CCV",
+   "ath": 14,
+   "d": "#LG8YV88Q8",
+   "dth": 14,
+   "dur": 156,
+   "o": 18,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8C2PYCYP",
+   "ath": 14,
+   "d": "#LL0LRRUUU",
+   "dth": 14,
+   "dur": 62,
+   "o": 19,
+   "p": 39,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8C2PYCYP",
+   "ath": 14,
+   "d": "#Q9PU2V9Q0",
+   "dth": 16,
+   "dur": 180,
+   "o": 20,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLV9ULRGV",
+   "ath": 14,
+   "d": "#LL0LRRUUU",
+   "dth": 14,
+   "dur": 83,
+   "o": 21,
+   "p": 50,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGY2U9V8Q",
+   "ath": 14,
+   "d": "#GPC29VUUQ",
+   "dth": 14,
+   "dur": 97,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 44.8,
+  "destruction": 64.8,
   "members": [
    {
     "name": "Ghost Rider",
@@ -199,12 +309,12 @@
    }
   ],
   "name": "Die Visionäre",
-  "stars": 11,
+  "stars": 17,
   "tag": "#2UPPCYJUC"
  },
  "end": "20261227T175448.000Z",
  "opponent": {
-  "destruction": 47.2,
+  "destruction": 84.9,
   "members": [
    {
     "name": "Guy",
@@ -268,7 +378,7 @@
    }
   ],
   "name": "REBELS",
-  "stars": 12,
+  "stars": 24,
   "tag": "#2JG99C2CU"
  },
  "start": "20261226T175448.000Z",
