@@ -109,11 +109,110 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GL0VJ9CC2",
+   "ath": 18,
+   "d": "#GV0Q9UC9Q",
+   "dth": 15,
+   "dur": 99,
+   "o": 11,
+   "p": 96,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GL0VJ9CC2",
+   "ath": 18,
+   "d": "#GQJ9CL0Q8",
+   "dth": 14,
+   "dur": 81,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGJVQ9GQR",
+   "ath": 14,
+   "d": "#GJ0JLPQCV",
+   "dth": 14,
+   "dur": 101,
+   "o": 13,
+   "p": 58,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R0QJQC2J8",
+   "ath": 14,
+   "d": "#GJ0JLPQCV",
+   "dth": 14,
+   "dur": 180,
+   "o": 14,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R2J8GYVLQ",
+   "ath": 13,
+   "d": "#R0Q299U9Q",
+   "dth": 13,
+   "dur": 172,
+   "o": 15,
+   "p": 87,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R2J8GYVLQ",
+   "ath": 13,
+   "d": "#GCJRY9229",
+   "dth": 13,
+   "dur": 83,
+   "o": 16,
+   "p": 19,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#L2QCUQ9R",
+   "ath": 19,
+   "d": "#GL0VJ9CC2",
+   "dth": 18,
+   "dur": 102,
+   "o": 17,
+   "p": 63,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R0CLJ2CQJ",
+   "ath": 13,
+   "d": "#R0Q299U9Q",
+   "dth": 13,
+   "dur": 87,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0CLJ2CQJ",
+   "ath": 13,
+   "d": "#GCJRY9229",
+   "dth": 13,
+   "dur": 99,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 19.8,
+  "destruction": 55.2,
   "members": [
    {
     "name": "DrEA",
@@ -177,12 +276,12 @@
    }
   ],
   "name": "FRIENDLY CLAN",
-  "stars": 5,
+  "stars": 14,
   "tag": "#2CGGP0989"
  },
  "end": "20261228T122253.000Z",
  "opponent": {
-  "destruction": 74.7,
+  "destruction": 86.5,
   "members": [
    {
     "name": "Murat",
@@ -246,7 +345,7 @@
    }
   ],
   "name": "<BOZ KURTLAR54>",
-  "stars": 21,
+  "stars": 24,
   "tag": "#2ULQ09P9L"
  },
  "start": "20261227T122253.000Z",

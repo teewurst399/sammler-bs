@@ -945,11 +945,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#QJG0JLCU2",
+   "ath": 17,
+   "d": "#9JP2UPULY",
+   "dth": 17,
+   "dur": 128,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJG0JLCU2",
+   "ath": 17,
+   "d": "#9VCV9YRVV",
+   "dth": 17,
+   "dur": 180,
+   "o": 88,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G20QYJ28U",
+   "ath": 19,
+   "d": "#YL0G2R0L",
+   "dth": 18,
+   "dur": 117,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G20QYJ28U",
+   "ath": 19,
+   "d": "#2UV8V8LLU",
+   "dth": 18,
+   "dur": 146,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLYQU8RJ0",
+   "ath": 16,
+   "d": "#8CG99Q8QR",
+   "dth": 16,
+   "dur": 179,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YL0G2R0L",
+   "ath": 18,
+   "d": "#V2LC0L08",
+   "dth": 18,
+   "dur": 108,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YL0G2R0L",
+   "ath": 18,
+   "d": "#L0VRPJYVG",
+   "dth": 16,
+   "dur": 97,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLYQU8RJ0",
+   "ath": 16,
+   "d": "#9JP2UPULY",
+   "dth": 17,
+   "dur": 122,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PR20JLYJR",
+   "ath": 19,
+   "d": "#JPUCGP99",
+   "dth": 19,
+   "dur": 9,
+   "o": 95,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#PR20JLYJR",
+   "ath": 19,
+   "d": "#GYQL80QPG",
+   "dth": 19,
+   "dur": 7,
+   "o": 96,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.6,
+  "destruction": 100.0,
   "members": [
    {
     "name": "MoKawa",
@@ -1133,7 +1243,7 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 87,
+  "stars": 90,
   "tag": "#G0YPR9V"
  },
  "end": "20261227T174922.000Z",
@@ -1326,7 +1436,7 @@
   "tag": "#2P0YQ2880"
  },
  "start": "20261226T174922.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

@@ -1,0 +1,196 @@
+{
+ "attacks": [
+  {
+   "a": "#90RJ0UUG8",
+   "ath": 13,
+   "d": "#8GUVQJCJU",
+   "dth": 13,
+   "dur": 144,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80900C2JR",
+   "ath": 15,
+   "d": "#PJ2YU9QQ",
+   "dth": 15,
+   "dur": 153,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8QVGC9J",
+   "ath": 17,
+   "d": "#QUJRV80V8",
+   "dth": 17,
+   "dur": 169,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GUVQJCJU",
+   "ath": 13,
+   "d": "#90RJ0UUG8",
+   "dth": 13,
+   "dur": 98,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYPV2QRPJ",
+   "ath": 11,
+   "d": "#Y08UG90P",
+   "dth": 11,
+   "dur": 180,
+   "o": 5,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28RC89JPV",
+   "ath": 19,
+   "d": "#8JU8YGJJY",
+   "dth": 19,
+   "dur": 170,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ2YU9QQ",
+   "ath": 15,
+   "d": "#80900C2JR",
+   "dth": 15,
+   "dur": 161,
+   "o": 7,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y08UG90P",
+   "ath": 11,
+   "d": "#GYPV2QRPJ",
+   "dth": 11,
+   "dur": 164,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JU8YGJJY",
+   "ath": 19,
+   "d": "#28RC89JPV",
+   "dth": 19,
+   "dur": 173,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QUJRV80V8",
+   "ath": 17,
+   "d": "#R8QVGC9J",
+   "dth": 17,
+   "dur": 148,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 95.0,
+  "members": [
+   {
+    "name": "Verwalter Rush",
+    "pos": 3,
+    "tag": "#PJ2YU9QQ",
+    "th": 15
+   },
+   {
+    "name": "LUX Paul",
+    "pos": 1,
+    "tag": "#8JU8YGJJY",
+    "th": 19
+   },
+   {
+    "name": "RogueSix",
+    "pos": 5,
+    "tag": "#GYPV2QRPJ",
+    "th": 11
+   },
+   {
+    "name": "Hio F2P",
+    "pos": 4,
+    "tag": "#90RJ0UUG8",
+    "th": 13
+   },
+   {
+    "name": "Bas08",
+    "pos": 2,
+    "tag": "#R8QVGC9J",
+    "th": 17
+   }
+  ],
+  "name": "G!B E Sports",
+  "stars": 13,
+  "tag": "#2U0YV2P2C"
+ },
+ "end": "20261227T182043.000Z",
+ "opponent": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "LYL•letzteTräne",
+    "pos": 3,
+    "tag": "#80900C2JR",
+    "th": 15
+   },
+   {
+    "name": "ToD 死神James",
+    "pos": 4,
+    "tag": "#8GUVQJCJU",
+    "th": 13
+   },
+   {
+    "name": "LYL*DayDream*",
+    "pos": 5,
+    "tag": "#Y08UG90P",
+    "th": 11
+   },
+   {
+    "name": "RGE Emir",
+    "pos": 1,
+    "tag": "#28RC89JPV",
+    "th": 19
+   },
+   {
+    "name": "Luffy",
+    "pos": 2,
+    "tag": "#QUJRV80V8",
+    "th": 17
+   }
+  ],
+  "name": "΅ ζογαζ ΅",
+  "stars": 15,
+  "tag": "#28CPYCQLQ"
+ },
+ "start": "20261227T173543.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}
