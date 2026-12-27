@@ -736,11 +736,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9L80CG09V",
+   "ath": 18,
+   "d": "#GY2CJU0RL",
+   "dth": 18,
+   "dur": 147,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L80CG09V",
+   "ath": 18,
+   "d": "#GGGUYC9YU",
+   "dth": 18,
+   "dur": 115,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L80GQU2PU",
+   "ath": 18,
+   "d": "#YU2VGYYJ0",
+   "dth": 17,
+   "dur": 99,
+   "o": 70,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8UU8GJ8L",
+   "ath": 17,
+   "d": "#9298VG898",
+   "dth": 15,
+   "dur": 162,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8UU8GJ8L",
+   "ath": 17,
+   "d": "#LGVC8U88C",
+   "dth": 18,
+   "dur": 152,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2LGYLVYQV",
+   "ath": 18,
+   "d": "#9YL9VULGP",
+   "dth": 18,
+   "dur": 95,
+   "o": 73,
+   "p": 58,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y82CV0G0",
+   "ath": 18,
+   "d": "#GRG208PQ0",
+   "dth": 19,
+   "dur": 154,
+   "o": 74,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LGYLVYQV",
+   "ath": 18,
+   "d": "#L9VP0Y0R2",
+   "dth": 18,
+   "dur": 119,
+   "o": 75,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9RR0RRP2",
+   "ath": 19,
+   "d": "#GRG208PQ0",
+   "dth": 19,
+   "dur": 174,
+   "o": 76,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RR0RRP2",
+   "ath": 19,
+   "d": "#GLGYLR8J2",
+   "dth": 18,
+   "dur": 180,
+   "o": 77,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22VY88RRL",
+   "ath": 17,
+   "d": "#QVCUCYYLR",
+   "dth": 18,
+   "dur": 101,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22VY88RRL",
+   "ath": 17,
+   "d": "#8L8LRU908",
+   "dth": 18,
+   "dur": 101,
+   "o": 79,
+   "p": 55,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.26667,
+  "destruction": 87.4,
   "members": [
    {
     "name": "PRO_GAMER™",
@@ -924,12 +1056,12 @@
    }
   ],
   "name": "KHANO",
-  "stars": 65,
+  "stars": 75,
   "tag": "#2RV9C0JR8"
  },
  "end": "20261227T121711.000Z",
  "opponent": {
-  "destruction": 93.13333,
+  "destruction": 96.6,
   "members": [
    {
     "name": "Yuda",
@@ -1113,11 +1245,11 @@
    }
   ],
   "name": "Bocah Edan",
-  "stars": 80,
+  "stars": 84,
   "tag": "#2PRG0U0LR"
  },
  "start": "20261226T121711.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

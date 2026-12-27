@@ -1,0 +1,130 @@
+{
+ "attacks": [
+  {
+   "a": "#G02RP2CUQ",
+   "ath": 16,
+   "d": "#YJCVJQQ2C",
+   "dth": 15,
+   "dur": 98,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G02RP2CUQ",
+   "ath": 16,
+   "d": "#Y8RLLRLPR",
+   "dth": 18,
+   "dur": 67,
+   "o": 2,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJCVJQQ2C",
+   "ath": 15,
+   "d": "#L8RCYGJJL",
+   "dth": 10,
+   "dur": 49,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJCVJQQ2C",
+   "ath": 15,
+   "d": "#G02RP2CUQ",
+   "dth": 16,
+   "dur": 94,
+   "o": 4,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 32.8,
+  "members": [
+   {
+    "name": "mazharul_islam",
+    "pos": 1,
+    "tag": "#P0UR9YQ2R",
+    "th": 19
+   },
+   {
+    "name": "MH ËMÕÑ",
+    "pos": 4,
+    "tag": "#Y8RLLRLPR",
+    "th": 18
+   },
+   {
+    "name": "THE DANGER BD",
+    "pos": 5,
+    "tag": "#YJCVJQQ2C",
+    "th": 15
+   },
+   {
+    "name": "mazharul_3",
+    "pos": 2,
+    "tag": "#LC8GC9PQL",
+    "th": 19
+   },
+   {
+    "name": "KING MIRZA",
+    "pos": 3,
+    "tag": "#9R0L8R2PY",
+    "th": 19
+   }
+  ],
+  "name": "BANGLADESH WC",
+  "stars": 5,
+  "tag": "#QGVUCCPC"
+ },
+ "end": "20261228T085114.000Z",
+ "opponent": {
+  "destruction": 32.0,
+  "members": [
+   {
+    "name": "ming",
+    "pos": 1,
+    "tag": "#L2UL9LGCQ",
+    "th": 19
+   },
+   {
+    "name": "守护媚仙儿",
+    "pos": 3,
+    "tag": "#2PL9GY9RU",
+    "th": 17
+   },
+   {
+    "name": "eric",
+    "pos": 5,
+    "tag": "#L8RCYGJJL",
+    "th": 10
+   },
+   {
+    "name": "蜜妮安",
+    "pos": 4,
+    "tag": "#G02RP2CUQ",
+    "th": 16
+   },
+   {
+    "name": "基隆",
+    "pos": 2,
+    "tag": "#GC2QJ2R92",
+    "th": 19
+   }
+  ],
+  "name": "台灣",
+  "stars": 5,
+  "tag": "#2RVQLGCVQ"
+ },
+ "start": "20261227T085114.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

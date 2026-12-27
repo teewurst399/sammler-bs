@@ -813,6 +813,193 @@
    "p": 83,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#CVQY0LQJ",
+   "ath": 18,
+   "d": "#PPRRLJPPR",
+   "dth": 19,
+   "dur": 149,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGLU89QQV",
+   "ath": 19,
+   "d": "#8UCG0PVVJ",
+   "dth": 19,
+   "dur": 97,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGLU89QQV",
+   "ath": 19,
+   "d": "#99JJ9QP8P",
+   "dth": 19,
+   "dur": 131,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9LP0UCJV",
+   "ath": 19,
+   "d": "#QJPRY2LVJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 78,
+   "p": 60,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2V2Q0CYG9",
+   "ath": 19,
+   "d": "#Q090C0Y0U",
+   "dth": 19,
+   "dur": 123,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2V2Q0CYG9",
+   "ath": 19,
+   "d": "#GJR9PL28",
+   "dth": 19,
+   "dur": 121,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VJVGQCG",
+   "ath": 19,
+   "d": "#PPRRLJPPR",
+   "dth": 19,
+   "dur": 168,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YRLUVLJ8",
+   "ath": 19,
+   "d": "#QJPRY2LVJ",
+   "dth": 19,
+   "dur": 160,
+   "o": 82,
+   "p": 97,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9VJVGQCG",
+   "ath": 19,
+   "d": "#2V2Q0CYG9",
+   "dth": 19,
+   "dur": 142,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VLG2QV9Y",
+   "ath": 19,
+   "d": "#P8GCGY0CL",
+   "dth": 19,
+   "dur": 171,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0QUJ8CL2",
+   "ath": 19,
+   "d": "#CVQY0LQJ",
+   "dth": 18,
+   "dur": 115,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VLG2QV9Y",
+   "ath": 19,
+   "d": "#VCCV8Y22",
+   "dth": 19,
+   "dur": 174,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0QUJ8CL2",
+   "ath": 19,
+   "d": "#G9LP0UCJV",
+   "dth": 19,
+   "dur": 121,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YG2CC2YJ",
+   "ath": 19,
+   "d": "#P299RCR8P",
+   "dth": 19,
+   "dur": 143,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CVQY0LQJ",
+   "ath": 18,
+   "d": "#2V2Q0CYG9",
+   "dth": 19,
+   "dur": 145,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLUC82YY",
+   "ath": 19,
+   "d": "#JGCPG0QL",
+   "dth": 19,
+   "dur": 123,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LLUC82YY",
+   "ath": 19,
+   "d": "#PPRRLJPPR",
+   "dth": 19,
+   "dur": 137,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1006,7 +1193,7 @@
  },
  "end": "20261227T191443.000Z",
  "opponent": {
-  "destruction": 92.76667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Topeltown",
@@ -1190,7 +1377,7 @@
    }
   ],
   "name": "Svartedauden",
-  "stars": 80,
+  "stars": 90,
   "tag": "#2G22QQRU9"
  },
  "start": "20261226T191443.000Z",

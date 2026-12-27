@@ -527,11 +527,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GUQ28LV0J",
+   "ath": 16,
+   "d": "#9VJCYYG8",
+   "dth": 18,
+   "dur": 140,
+   "o": 49,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUQ28LV0J",
+   "ath": 16,
+   "d": "#8JL889C9",
+   "dth": 16,
+   "dur": 92,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20JL29P2Y",
+   "ath": 19,
+   "d": "#9GUG9L20Q",
+   "dth": 19,
+   "dur": 74,
+   "o": 51,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#20JL29P2Y",
+   "ath": 19,
+   "d": "#9VJCYYG8",
+   "dth": 18,
+   "dur": 96,
+   "o": 52,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VJCYYG8",
+   "ath": 18,
+   "d": "#LRYCLR9JQ",
+   "dth": 19,
+   "dur": 152,
+   "o": 53,
+   "p": 92,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8JL889C9",
+   "ath": 16,
+   "d": "#GGUCCGJYQ",
+   "dth": 17,
+   "dur": 134,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8JL889C9",
+   "ath": 16,
+   "d": "#QRJRVGPCP",
+   "dth": 15,
+   "dur": 143,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YL8RGVR28",
+   "ath": 17,
+   "d": "#LRYCLR9JQ",
+   "dth": 19,
+   "dur": 146,
+   "o": 56,
+   "p": 68,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YL8RGVR28",
+   "ath": 17,
+   "d": "#PQRU82VYY",
+   "dth": 17,
+   "dur": 151,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#82UL0CRRC",
+   "ath": 19,
+   "d": "#G2L8999CV",
+   "dth": 19,
+   "dur": 165,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#82UL0CRRC",
+   "ath": 19,
+   "d": "#9VJCYYG8",
+   "dth": 18,
+   "dur": 180,
+   "o": 59,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUG9QYQP2",
+   "ath": 18,
+   "d": "#9GUG9L20Q",
+   "dth": 19,
+   "dur": 167,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VRGUP0VR",
+   "ath": 18,
+   "d": "#9VJCYYG8",
+   "dth": 18,
+   "dur": 138,
+   "o": 61,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.5,
+  "destruction": 99.6,
   "members": [
    {
     "name": "мммм",
@@ -655,12 +798,12 @@
    }
   ],
   "name": "КЫРГЫЗ КАГАН",
-  "stars": 57,
+  "stars": 59,
   "tag": "#UGQPLQ28"
  },
  "end": "20261227T140516.000Z",
  "opponent": {
-  "destruction": 92.5,
+  "destruction": 99.85,
   "members": [
    {
     "name": "Thắng",
@@ -784,11 +927,11 @@
    }
   ],
   "name": "ha trung vn",
-  "stars": 54,
+  "stars": 59,
   "tag": "#L2CLURQ2"
  },
  "start": "20261226T140516.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

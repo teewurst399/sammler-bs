@@ -65,11 +65,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GQCUCRYY2",
+   "ath": 13,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 56,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQCUCRYY2",
+   "ath": 13,
+   "d": "#P2L20G80C",
+   "dth": 13,
+   "dur": 92,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVYPY90LC",
+   "ath": 11,
+   "d": "#LYL8VUP00",
+   "dth": 13,
+   "dur": 50,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVYPY90LC",
+   "ath": 11,
+   "d": "#L8VPUQL0P",
+   "dth": 13,
+   "dur": 38,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8VPUQL0P",
+   "ath": 13,
+   "d": "#R8CCUYVJ8",
+   "dth": 13,
+   "dur": 64,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#GPGR898CC",
+   "dth": 18,
+   "dur": 115,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L0YPP8YG",
+   "ath": 16,
+   "d": "#L0QC8LVYR",
+   "dth": 16,
+   "dur": 63,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2L20G80C",
+   "ath": 13,
+   "d": "#GQCUCRYY2",
+   "dth": 13,
+   "dur": 62,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GR88LQG02",
+   "ath": 13,
+   "d": "#GLRLU2YJY",
+   "dth": 12,
+   "dur": 53,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYL8VUP00",
+   "ath": 13,
+   "d": "#GVYPY90LC",
+   "dth": 11,
+   "dur": 44,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8VPUQL0P",
+   "ath": 13,
+   "d": "#R88QYJP2Q",
+   "dth": 5,
+   "dur": 12,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYL8VUP00",
+   "ath": 13,
+   "d": "#GVL8VJQ08",
+   "dth": 9,
+   "dur": 42,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80G2RCQ",
+   "ath": 19,
+   "d": "#98P2UV2Q9",
+   "dth": 19,
+   "dur": 139,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 90.0,
   "members": [
    {
     "name": "Alter\"RUSHER\" 1",
@@ -133,12 +276,12 @@
    }
   ],
   "name": "Alter Verwalter",
-  "stars": 0,
+  "stars": 27,
   "tag": "#2RGVRLQ8V"
  },
  "end": "20261227T142557.000Z",
  "opponent": {
-  "destruction": 58.4,
+  "destruction": 98.4,
   "members": [
    {
     "name": "M_hp7",
@@ -202,7 +345,7 @@
    }
   ],
   "name": "گلادیاتور لر",
-  "stars": 17,
+  "stars": 29,
   "tag": "#2JVPPYPJJ"
  },
  "start": "20261226T142557.000Z",

@@ -560,6 +560,138 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R9YVCUJ98",
+   "ath": 13,
+   "d": "#GCPU208UC",
+   "dth": 12,
+   "dur": 70,
+   "o": 52,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R9YVCUJ98",
+   "ath": 13,
+   "d": "#YJLPU2PUU",
+   "dth": 11,
+   "dur": 84,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRCJ9892R",
+   "ath": 16,
+   "d": "#YRRC2V802",
+   "dth": 15,
+   "dur": 102,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRCJ9892R",
+   "ath": 16,
+   "d": "#R0QP089YV",
+   "dth": 16,
+   "dur": 73,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PJPGJUPY",
+   "ath": 19,
+   "d": "#28YRLQURQ",
+   "dth": 19,
+   "dur": 159,
+   "o": 56,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PJPGJUPY",
+   "ath": 19,
+   "d": "#P2UV2CYG",
+   "dth": 18,
+   "dur": 159,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU9YPU8V2",
+   "ath": 16,
+   "d": "#8PJPGJUPY",
+   "dth": 19,
+   "dur": 34,
+   "o": 58,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GU9YPU8V2",
+   "ath": 16,
+   "d": "#GUQGGR0RL",
+   "dth": 16,
+   "dur": 44,
+   "o": 59,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2QGVQ9UR2",
+   "ath": 15,
+   "d": "#CCPYVPJU",
+   "dth": 13,
+   "dur": 94,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QGVQ9UR2",
+   "ath": 15,
+   "d": "#PCQG8YJ8",
+   "dth": 13,
+   "dur": 93,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP8U0GYUV",
+   "ath": 19,
+   "d": "#28YRLQURQ",
+   "dth": 19,
+   "dur": 93,
+   "o": 62,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP8U0GYUV",
+   "ath": 19,
+   "d": "#CPL902YL",
+   "dth": 19,
+   "dur": 86,
+   "o": 63,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -693,7 +825,7 @@
  },
  "end": "20261227T165057.000Z",
  "opponent": {
-  "destruction": 78.05,
+  "destruction": 97.8,
   "members": [
    {
     "name": "ChopSuey",
@@ -817,7 +949,7 @@
    }
   ],
   "name": "КЛАН ДЛЯ ВСЕХ",
-  "stars": 42,
+  "stars": 57,
   "tag": "#U8CQP0VC"
  },
  "start": "20261226T165057.000Z",

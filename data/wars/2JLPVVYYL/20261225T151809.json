@@ -428,6 +428,94 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#28QP2JVJL",
+   "ath": 15,
+   "d": "#Q8PJ8YGJR",
+   "dth": 16,
+   "dur": 180,
+   "o": 40,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0VV9VQRR",
+   "ath": 14,
+   "d": "#QGLURVU22",
+   "dth": 15,
+   "dur": 144,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPURV2L9V",
+   "ath": 16,
+   "d": "#G9VVG9GQP",
+   "dth": 17,
+   "dur": 142,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPQ8QQ8UG",
+   "ath": 15,
+   "d": "#28QP2JVJL",
+   "dth": 15,
+   "dur": 120,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUCP9PJ9V",
+   "ath": 15,
+   "d": "#9V2G8CGL0",
+   "dth": 13,
+   "dur": 131,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CVU9RVPP",
+   "ath": 17,
+   "d": "#RPQRRG2RU",
+   "dth": 15,
+   "dur": 71,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGLURVU22",
+   "ath": 15,
+   "d": "#8LJUL9L8U",
+   "dth": 15,
+   "dur": 111,
+   "o": 46,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYJY2YPC",
+   "ath": 15,
+   "d": "#Q2G029YJC",
+   "dth": 15,
+   "dur": 108,
+   "o": 47,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -531,7 +619,7 @@
  },
  "end": "20261227T141809.000Z",
  "opponent": {
-  "destruction": 98.066666,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Olympus",
@@ -625,11 +713,11 @@
    }
   ],
   "name": "Dzulxrd",
-  "stars": 42,
+  "stars": 45,
   "tag": "#2J8YQ2YPC"
  },
  "start": "20261226T141809.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
