@@ -109,11 +109,165 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8G9R9QYR",
+   "ath": 19,
+   "d": "#L8LC9YP0G",
+   "dth": 19,
+   "dur": 148,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8G9R9QYR",
+   "ath": 19,
+   "d": "#L0UGCU2PY",
+   "dth": 19,
+   "dur": 144,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88G2YGU8U",
+   "ath": 19,
+   "d": "#J9LCJ8J",
+   "dth": 19,
+   "dur": 154,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#GC09CJRV",
+   "dth": 19,
+   "dur": 150,
+   "o": 14,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QJPRCPRVV",
+   "ath": 19,
+   "d": "#Q0P2808JP",
+   "dth": 19,
+   "dur": 180,
+   "o": 15,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YP0C090Y2",
+   "ath": 19,
+   "d": "#GC0L2VP20",
+   "dth": 19,
+   "dur": 159,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJPRCPRVV",
+   "ath": 19,
+   "d": "#GC09CJRV",
+   "dth": 19,
+   "dur": 154,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YP0C090Y2",
+   "ath": 19,
+   "d": "#2RL08CP08",
+   "dth": 19,
+   "dur": 119,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C8QU99UJ",
+   "ath": 19,
+   "d": "#2VC0LC820",
+   "dth": 19,
+   "dur": 115,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88G2YGU8U",
+   "ath": 19,
+   "d": "#PJU2UQ0P",
+   "dth": 19,
+   "dur": 170,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC0L2VP20",
+   "ath": 19,
+   "d": "#GRJJ92CP",
+   "dth": 19,
+   "dur": 118,
+   "o": 21,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GC0L2VP20",
+   "ath": 19,
+   "d": "#22VLRCGQQ",
+   "dth": 19,
+   "dur": 149,
+   "o": 22,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L2QUCJL2V",
+   "ath": 19,
+   "d": "#L90Q8RQUU",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L2QUCJL2V",
+   "ath": 19,
+   "d": "#LRQRJQRQG",
+   "dth": 19,
+   "dur": 169,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 7.4,
+  "destruction": 41.92,
   "members": [
    {
     "name": "JonyNation",
@@ -267,12 +421,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 4,
+  "stars": 27,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261227T191440.000Z",
  "opponent": {
-  "destruction": 28.6,
+  "destruction": 44.6,
   "members": [
    {
     "name": "UncrownedKing",
@@ -426,7 +580,7 @@
    }
   ],
   "name": "T.C TEAM",
-  "stars": 21,
+  "stars": 33,
   "tag": "#2Q08GL9V9"
  },
  "start": "20261226T191440.000Z",

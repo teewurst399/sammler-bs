@@ -219,11 +219,121 @@
    "p": 87,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GLYVJGQUR",
+   "ath": 19,
+   "d": "#GLU2CLJC0",
+   "dth": 18,
+   "dur": 142,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CR8U0LQR",
+   "ath": 19,
+   "d": "#PVUV2R9L9",
+   "dth": 18,
+   "dur": 126,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9VG8Q8JP",
+   "ath": 16,
+   "d": "#GQPGU0LGU",
+   "dth": 15,
+   "dur": 103,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G9VG8Q8JP",
+   "ath": 16,
+   "d": "#LUQ9C00G",
+   "dth": 16,
+   "dur": 162,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJRUYJP0R",
+   "ath": 13,
+   "d": "#LQ0VVV902",
+   "dth": 14,
+   "dur": 132,
+   "o": 25,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJRUYJP0R",
+   "ath": 13,
+   "d": "#LYP9V9V82",
+   "dth": 15,
+   "dur": 135,
+   "o": 26,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQ0VVV902",
+   "ath": 14,
+   "d": "#9LJ28LG9Y",
+   "dth": 14,
+   "dur": 91,
+   "o": 27,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ0VVV902",
+   "ath": 14,
+   "d": "#GYR82QQ2P",
+   "dth": 14,
+   "dur": 87,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L8Y8GQUQR",
+   "ath": 16,
+   "d": "#92892QU9V",
+   "dth": 16,
+   "dur": 112,
+   "o": 29,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L8Y8GQUQR",
+   "ath": 16,
+   "d": "#9LJ28LG9Y",
+   "dth": 14,
+   "dur": 113,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 76.86667,
+  "destruction": 90.46667,
   "members": [
    {
     "name": "SETG",
@@ -317,12 +427,12 @@
    }
   ],
   "name": "Nova Empire",
-  "stars": 32,
+  "stars": 40,
   "tag": "#2RJPYVG09"
  },
  "end": "20261227T112008.000Z",
  "opponent": {
-  "destruction": 45.266666,
+  "destruction": 67.53333,
   "members": [
    {
     "name": "venz",
@@ -416,7 +526,7 @@
    }
   ],
   "name": "Rajputs",
-  "stars": 20,
+  "stars": 30,
   "tag": "#2RJ0JR2QG"
  },
  "start": "20261226T112008.000Z",

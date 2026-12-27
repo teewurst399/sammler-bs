@@ -109,11 +109,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#UUQYLGYL",
+   "ath": 16,
+   "d": "#GLVP8QU8G",
+   "dth": 16,
+   "dur": 121,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28Q8PJR0",
+   "ath": 19,
+   "d": "#LYP0PC920",
+   "dth": 19,
+   "dur": 168,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28Q8PJR0",
+   "ath": 19,
+   "d": "#GRYPUCYG",
+   "dth": 19,
+   "dur": 120,
+   "o": 13,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L9Y2LGLUQ",
+   "ath": 19,
+   "d": "#GRYPUCYG",
+   "dth": 19,
+   "dur": 117,
+   "o": 14,
+   "p": 83,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L9Y2LGLUQ",
+   "ath": 19,
+   "d": "#8YJG0RL09",
+   "dth": 19,
+   "dur": 160,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 7.96,
+  "destruction": 19.52,
   "members": [
    {
     "name": "Mega |V",
@@ -267,12 +322,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 5,
+  "stars": 13,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261227T180630.000Z",
  "opponent": {
-  "destruction": 31.72,
+  "destruction": 35.72,
   "members": [
    {
     "name": "Ahmad. Zia",
@@ -426,7 +481,7 @@
    }
   ],
   "name": "KING",
-  "stars": 23,
+  "stars": 26,
   "tag": "#2GR82YL80"
  },
  "start": "20261226T180630.000Z",

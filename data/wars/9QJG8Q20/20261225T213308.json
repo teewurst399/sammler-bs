@@ -1,8 +1,75 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QRPCV8J8V",
+   "ath": 15,
+   "d": "#R8G9JRYU9",
+   "dth": 14,
+   "dur": 174,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P982G90",
+   "ath": 16,
+   "d": "#9RYCUQG0",
+   "dth": 16,
+   "dur": 101,
+   "o": 2,
+   "p": 47,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#RJPYYGRG",
+   "ath": 19,
+   "d": "#JVV8YJ8C",
+   "dth": 18,
+   "dur": 113,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJUJCU8CJ",
+   "ath": 18,
+   "d": "#2U9QQJ9RC",
+   "dth": 18,
+   "dur": 139,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JVV8YJ8C",
+   "ath": 18,
+   "d": "#9PQ82Q88U",
+   "dth": 17,
+   "dur": 134,
+   "o": 5,
+   "p": 72,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JVV8YJ8C",
+   "ath": 18,
+   "d": "#9RYCUQG0",
+   "dth": 16,
+   "dur": 96,
+   "o": 6,
+   "p": 49,
+   "s": 1,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 14.733334,
   "members": [
    {
     "name": "Marcel",
@@ -96,12 +163,12 @@
    }
   ],
   "name": "Silkroad",
-  "stars": 0,
+  "stars": 5,
   "tag": "#9QJG8Q20"
  },
  "end": "20261227T203308.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 13.333333,
   "members": [
    {
     "name": "Luk",
@@ -195,7 +262,7 @@
    }
   ],
   "name": "The Florists",
-  "stars": 0,
+  "stars": 6,
   "tag": "#P92PV8LL"
  },
  "start": "20261226T203308.000Z",

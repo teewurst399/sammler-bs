@@ -318,11 +318,66 @@
    "p": 87,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#QPURV2L9V",
+   "ath": 16,
+   "d": "#8Q2J0UVPY",
+   "dth": 18,
+   "dur": 132,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGQLCYLV",
+   "ath": 15,
+   "d": "#9V2G8CGL0",
+   "dth": 13,
+   "dur": 119,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUCP9PJ9V",
+   "ath": 15,
+   "d": "#LPQ8QQ8UG",
+   "dth": 15,
+   "dur": 180,
+   "o": 32,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8CUJQ8JR",
+   "ath": 16,
+   "d": "#LPQ8QQ8UG",
+   "dth": 15,
+   "dur": 112,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2L9JGRPRQ",
+   "ath": 15,
+   "d": "#28QP2JVJL",
+   "dth": 15,
+   "dur": 178,
+   "o": 34,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 79.8,
+  "destruction": 93.333336,
   "members": [
    {
     "name": "ultrauru",
@@ -416,12 +471,12 @@
    }
   ],
   "name": "German Classic",
-  "stars": 35,
+  "stars": 42,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261227T141809.000Z",
  "opponent": {
-  "destruction": 82.4,
+  "destruction": 82.73333,
   "members": [
    {
     "name": "Olympus",

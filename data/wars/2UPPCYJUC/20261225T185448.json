@@ -76,11 +76,66 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y02GVGRQL",
+   "ath": 13,
+   "d": "#9R9J2Y0RL",
+   "dth": 14,
+   "dur": 147,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QYL8CLP",
+   "ath": 14,
+   "d": "#YV0V8UUL9",
+   "dth": 14,
+   "dur": 68,
+   "o": 9,
+   "p": 65,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJL0V2CC0",
+   "ath": 13,
+   "d": "#P0QV0CCV",
+   "dth": 14,
+   "dur": 119,
+   "o": 10,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJL0V2CC0",
+   "ath": 13,
+   "d": "#GLV9ULRGV",
+   "dth": 14,
+   "dur": 150,
+   "o": 11,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P0QV0CCV",
+   "ath": 14,
+   "d": "#LJL0V2CC0",
+   "dth": 13,
+   "dur": 154,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 31.4,
+  "destruction": 44.8,
   "members": [
    {
     "name": "Ghost Rider",
@@ -144,12 +199,12 @@
    }
   ],
   "name": "Die Visionäre",
-  "stars": 7,
+  "stars": 11,
   "tag": "#2UPPCYJUC"
  },
  "end": "20261227T175448.000Z",
  "opponent": {
-  "destruction": 27.2,
+  "destruction": 47.2,
   "members": [
    {
     "name": "Guy",
@@ -213,7 +268,7 @@
    }
   ],
   "name": "REBELS",
-  "stars": 6,
+  "stars": 12,
   "tag": "#2JG99C2CU"
  },
  "start": "20261226T175448.000Z",

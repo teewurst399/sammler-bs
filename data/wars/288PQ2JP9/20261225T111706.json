@@ -934,11 +934,77 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#LP0R9LR0P",
+   "ath": 18,
+   "d": "#90Q2LY9YG",
+   "dth": 17,
+   "dur": 128,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LP0R9LR0P",
+   "ath": 18,
+   "d": "#L9YG0UY2L",
+   "dth": 18,
+   "dur": 129,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUR9VJLUL",
+   "ath": 19,
+   "d": "#GU0809P9Q",
+   "dth": 19,
+   "dur": 96,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUR9VJLUL",
+   "ath": 19,
+   "d": "#20RCYP0YL",
+   "dth": 18,
+   "dur": 104,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U9VUQVPJ",
+   "ath": 18,
+   "d": "#RY9GJV00",
+   "dth": 18,
+   "dur": 109,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LCY9PGVQ",
+   "ath": 19,
+   "d": "#L820UPYGC",
+   "dth": 18,
+   "dur": 137,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 62.77778,
+  "destruction": 70.244446,
   "members": [
    {
     "name": "ZzJmRzZ",
@@ -1212,12 +1278,12 @@
    }
   ],
   "name": "Rabfinger",
-  "stars": 79,
+  "stars": 89,
   "tag": "#288PQ2JP9"
  },
  "end": "20261227T101706.000Z",
  "opponent": {
-  "destruction": 88.71111,
+  "destruction": 91.111115,
   "members": [
    {
     "name": "L.Lawliet",
@@ -1491,7 +1557,7 @@
    }
   ],
   "name": "WorldGaming",
-  "stars": 119,
+  "stars": 123,
   "tag": "#2J9PRYJ8R"
  },
  "start": "20261226T101706.000Z",

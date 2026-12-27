@@ -318,11 +318,143 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GCGGUP8GL",
+   "ath": 14,
+   "d": "#GUV0P9PC9",
+   "dth": 13,
+   "dur": 144,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCGGUP8GL",
+   "ath": 14,
+   "d": "#PGPU8JLVQ",
+   "dth": 14,
+   "dur": 141,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92UGGVQQ8",
+   "ath": 19,
+   "d": "#2U9R8V2P2",
+   "dth": 19,
+   "dur": 155,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JL9P8Q2G",
+   "ath": 16,
+   "d": "#Q8P8Y28V0",
+   "dth": 16,
+   "dur": 114,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#92UGGVQQ8",
+   "ath": 19,
+   "d": "#2G20GU9C2",
+   "dth": 19,
+   "dur": 180,
+   "o": 34,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JL9P8Q2G",
+   "ath": 16,
+   "d": "#9UQ2UR2V",
+   "dth": 17,
+   "dur": 103,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QY2LYL88C",
+   "ath": 16,
+   "d": "#9C9UYUGQ8",
+   "dth": 18,
+   "dur": 141,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LV208YGRQ",
+   "ath": 18,
+   "d": "#2VJ0VLRYU",
+   "dth": 18,
+   "dur": 159,
+   "o": 37,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY2LYL88C",
+   "ath": 16,
+   "d": "#2VJ0VLRYU",
+   "dth": 18,
+   "dur": 168,
+   "o": 38,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LV208YGRQ",
+   "ath": 18,
+   "d": "#PGPUUL80U",
+   "dth": 19,
+   "dur": 122,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UQ2UR2V",
+   "ath": 17,
+   "d": "#PRJYU2P88",
+   "dth": 19,
+   "dur": 155,
+   "o": 40,
+   "p": 67,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9UQ2UR2V",
+   "ath": 17,
+   "d": "#8CPLCG22J",
+   "dth": 17,
+   "dur": 180,
+   "o": 41,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 22.5,
+  "destruction": 35.833332,
   "members": [
    {
     "name": "Prince",
@@ -506,12 +638,12 @@
    }
   ],
   "name": "Fun Center",
-  "stars": 19,
+  "stars": 31,
   "tag": "#UPLV9P2L"
  },
  "end": "20261227T171342.000Z",
  "opponent": {
-  "destruction": 58.233334,
+  "destruction": 74.3,
   "members": [
    {
     "name": "K7ALED",
@@ -695,7 +827,7 @@
    }
   ],
   "name": "ارض الهلاك",
-  "stars": 50,
+  "stars": 63,
   "tag": "#YVYVRGJ9"
  },
  "start": "20261226T171342.000Z",
