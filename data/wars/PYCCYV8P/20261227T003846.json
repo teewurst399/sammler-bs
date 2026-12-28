@@ -54,11 +54,99 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G209YJQ9C",
+   "ath": 19,
+   "d": "#RJU0Q0JG",
+   "dth": 19,
+   "dur": 104,
+   "o": 6,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RVG0UURY",
+   "ath": 18,
+   "d": "#9UCUGQPYJ",
+   "dth": 18,
+   "dur": 163,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR2V2J9UG",
+   "ath": 18,
+   "d": "#2CGYQ2G8Q",
+   "dth": 18,
+   "dur": 88,
+   "o": 8,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YR2V2J9UG",
+   "ath": 18,
+   "d": "#GRLQ0J9CP",
+   "dth": 19,
+   "dur": 78,
+   "o": 9,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCUGQPYJ",
+   "ath": 18,
+   "d": "#GQYLRV8Y",
+   "dth": 18,
+   "dur": 125,
+   "o": 10,
+   "p": 69,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9UCUGQPYJ",
+   "ath": 18,
+   "d": "#8YG9RCVGV",
+   "dth": 18,
+   "dur": 131,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QYV2Y988",
+   "ath": 18,
+   "d": "#YGVUJR0PL",
+   "dth": 18,
+   "dur": 112,
+   "o": 12,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8YG9RCVGV",
+   "ath": 18,
+   "d": "#9R2PVV288",
+   "dth": 18,
+   "dur": 153,
+   "o": 13,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 40.0,
+  "destruction": 84.8,
   "members": [
    {
     "name": "Rache.btw",
@@ -122,12 +210,12 @@
    }
   ],
   "name": "Run Hut Run",
-  "stars": 12,
+  "stars": 25,
   "tag": "#PYCCYV8P"
  },
  "end": "20261228T233846.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 28.8,
   "members": [
    {
     "name": "Körmet",
@@ -191,7 +279,7 @@
    }
   ],
   "name": "Kronos‘ Erben",
-  "stars": 3,
+  "stars": 8,
   "tag": "#2QJV80L2G"
  },
  "start": "20261227T233846.000Z",
