@@ -109,11 +109,110 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LPCPPJ2JJ",
+   "ath": 19,
+   "d": "#GQ9VPP28",
+   "dth": 19,
+   "dur": 167,
+   "o": 11,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YLL8Q89C",
+   "ath": 19,
+   "d": "#CU92VVUU",
+   "dth": 19,
+   "dur": 132,
+   "o": 12,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LV908V0L",
+   "ath": 19,
+   "d": "#LJ0LLJP2",
+   "dth": 19,
+   "dur": 97,
+   "o": 13,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLL8Q89C",
+   "ath": 19,
+   "d": "#YQYG8LCGC",
+   "dth": 19,
+   "dur": 76,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LV908V0L",
+   "ath": 19,
+   "d": "#QGCCGYQRL",
+   "dth": 19,
+   "dur": 112,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR2LGQGLV",
+   "ath": 19,
+   "d": "#2RCVVUQQ",
+   "dth": 19,
+   "dur": 118,
+   "o": 16,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RCL9Y8Y0",
+   "ath": 19,
+   "d": "#GR2LGQGLV",
+   "dth": 19,
+   "dur": 99,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR2LGQGLV",
+   "ath": 19,
+   "d": "#CU92VVUU",
+   "dth": 19,
+   "dur": 122,
+   "o": 18,
+   "p": 84,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ0LLJP2",
+   "ath": 19,
+   "d": "#LV908V0L",
+   "dth": 19,
+   "dur": 137,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 37.7,
+  "destruction": 64.1,
   "members": [
    {
     "name": "cooper",
@@ -177,12 +276,12 @@
    }
   ],
   "name": "Vilified",
-  "stars": 9,
+  "stars": 18,
   "tag": "#2QCPQ2P8R"
  },
  "end": "20261228T200055.000Z",
  "opponent": {
-  "destruction": 36.9,
+  "destruction": 65.1,
   "members": [
    {
     "name": "buho",
@@ -246,7 +345,7 @@
    }
   ],
   "name": "Pegaso Elite",
-  "stars": 10,
+  "stars": 18,
   "tag": "#99VJQR"
  },
  "start": "20261227T200055.000Z",

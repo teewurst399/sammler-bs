@@ -296,11 +296,99 @@
    "p": 99,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#9L9Y920YY",
+   "ath": 18,
+   "d": "#R229VQ00C",
+   "dth": 16,
+   "dur": 109,
+   "o": 28,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8RYQGCLYG",
+   "ath": 18,
+   "d": "#LJUUPPVVQ",
+   "dth": 18,
+   "dur": 180,
+   "o": 29,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VYVPYP0R",
+   "ath": 19,
+   "d": "#L9YV2Y80U",
+   "dth": 19,
+   "dur": 145,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQRG0LJLL",
+   "ath": 15,
+   "d": "#9YQPYUY8",
+   "dth": 15,
+   "dur": 158,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9VYVPYP0R",
+   "ath": 19,
+   "d": "#GL822C9JR",
+   "dth": 19,
+   "dur": 157,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQRG0LJLL",
+   "ath": 15,
+   "d": "#R229VQ00C",
+   "dth": 16,
+   "dur": 118,
+   "o": 33,
+   "p": 44,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#JRGRVQRU",
+   "ath": 17,
+   "d": "#LRGPGJPY",
+   "dth": 19,
+   "dur": 100,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LLQCCLJ9P",
+   "ath": 17,
+   "d": "#228P9RJPV",
+   "dth": 18,
+   "dur": 159,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.0,
+  "destruction": 73.65,
   "members": [
    {
     "name": "Thunder",
@@ -424,12 +512,12 @@
    }
   ],
   "name": "Pappenheimer",
-  "stars": 38,
+  "stars": 44,
   "tag": "#PQQ9RJU"
  },
  "end": "20261228T125834.000Z",
  "opponent": {
-  "destruction": 55.0,
+  "destruction": 69.85,
   "members": [
    {
     "name": "ZORN",
@@ -553,7 +641,7 @@
    }
   ],
   "name": "JMClan",
-  "stars": 33,
+  "stars": 41,
   "tag": "#R2982RU"
  },
  "start": "20261227T125834.000Z",

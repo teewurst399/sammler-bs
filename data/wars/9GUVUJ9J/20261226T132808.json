@@ -1000,6 +1000,204 @@
    "p": 3,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#QVRQ8L8QR",
+   "ath": 19,
+   "d": "#8UU8VP0VJ",
+   "dth": 19,
+   "dur": 90,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QVRQ8L8QR",
+   "ath": 19,
+   "d": "#80QPYYG02",
+   "dth": 18,
+   "dur": 137,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYYRLJ8YP",
+   "ath": 19,
+   "d": "#2U9V2QUUU",
+   "dth": 19,
+   "dur": 94,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QYYRLJ8YP",
+   "ath": 19,
+   "d": "#GCPJCVV08",
+   "dth": 19,
+   "dur": 89,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#28UVVCG00",
+   "dth": 19,
+   "dur": 107,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#2U02PPRGL",
+   "dth": 19,
+   "dur": 138,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQLYGVV9",
+   "ath": 19,
+   "d": "#28UVVCG00",
+   "dth": 19,
+   "dur": 63,
+   "o": 98,
+   "p": 46,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQLYGVV9",
+   "ath": 19,
+   "d": "#2U02PPRGL",
+   "dth": 19,
+   "dur": 34,
+   "o": 99,
+   "p": 30,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GRGVGCJY0",
+   "ath": 18,
+   "d": "#QJL0V2V22",
+   "dth": 18,
+   "dur": 180,
+   "o": 100,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PJCV08YVC",
+   "ath": 19,
+   "d": "#28UVVCG00",
+   "dth": 19,
+   "dur": 79,
+   "o": 101,
+   "p": 50,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PJCV08YVC",
+   "ath": 19,
+   "d": "#2U02PPRGL",
+   "dth": 19,
+   "dur": 33,
+   "o": 102,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GRGVGCJY0",
+   "ath": 18,
+   "d": "#28UVVCG00",
+   "dth": 19,
+   "dur": 159,
+   "o": 103,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LLQVGPUJY",
+   "ath": 19,
+   "d": "#28UVVCG00",
+   "dth": 19,
+   "dur": 89,
+   "o": 104,
+   "p": 50,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LLQVGPUJY",
+   "ath": 19,
+   "d": "#2U02PPRGL",
+   "dth": 19,
+   "dur": 30,
+   "o": 105,
+   "p": 21,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LG2P0U9L0",
+   "ath": 19,
+   "d": "#28UVVCG00",
+   "dth": 19,
+   "dur": 136,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q92RJ0QC",
+   "ath": 19,
+   "d": "#2U02PPRGL",
+   "dth": 19,
+   "dur": 85,
+   "o": 107,
+   "p": 51,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2Q92RJ0QC",
+   "ath": 19,
+   "d": "#28UVVCG00",
+   "dth": 19,
+   "dur": 150,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG2P0U9L0",
+   "ath": 19,
+   "d": "#2U02PPRGL",
+   "dth": 19,
+   "dur": 166,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1253,7 +1451,7 @@
  },
  "end": "20261228T122808.000Z",
  "opponent": {
-  "destruction": 71.5,
+  "destruction": 81.5,
   "members": [
    {
     "name": "mojtaba",
@@ -1497,7 +1695,7 @@
    }
   ],
   "name": "★هــخامنشیان★",
-  "stars": 82,
+  "stars": 94,
   "tag": "#2LGC8YV0L"
  },
  "start": "20261227T122808.000Z",

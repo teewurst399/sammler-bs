@@ -1088,6 +1088,17 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#20VQ0JRU0",
+   "ath": 16,
+   "d": "#PR0GJCJGQ",
+   "dth": 15,
+   "dur": 110,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1341,7 +1352,7 @@
  },
  "end": "20261228T073946.000Z",
  "opponent": {
-  "destruction": 99.975,
+  "destruction": 100.0,
   "members": [
    {
     "name": "<RUS>ClinkZ)",
@@ -1585,7 +1596,7 @@
    }
   ],
   "name": "<RUS>ＯＦＩＣＩＡＬ亗",
-  "stars": 119,
+  "stars": 120,
   "tag": "#2RP8C9LJL"
  },
  "start": "20261227T073946.000Z",

@@ -395,6 +395,28 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2R02JJR8Q",
+   "ath": 18,
+   "d": "#8CRJL2VVP",
+   "dth": 17,
+   "dur": 125,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2R02JJR8Q",
+   "ath": 18,
+   "d": "#8GC8ULYCG",
+   "dth": 18,
+   "dur": 152,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -648,7 +670,7 @@
  },
  "end": "20261228T163959.000Z",
  "opponent": {
-  "destruction": 48.25,
+  "destruction": 51.45,
   "members": [
    {
     "name": "فراز",
@@ -892,7 +914,7 @@
    }
   ],
   "name": "Persian",
-  "stars": 56,
+  "stars": 60,
   "tag": "#20RPL2VYP"
  },
  "start": "20261227T163959.000Z",

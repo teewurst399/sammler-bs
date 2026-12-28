@@ -1,0 +1,201 @@
+{
+ "attacks": [
+  {
+   "a": "#P2LCQVJ8P",
+   "ath": 18,
+   "d": "#G0LQCV2VV",
+   "dth": 18,
+   "dur": 117,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P2LCQVJ8P",
+   "ath": 18,
+   "d": "#RVG0UURY",
+   "dth": 18,
+   "dur": 135,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQYLRV8Y",
+   "ath": 18,
+   "d": "#PQV8VRUYC",
+   "dth": 18,
+   "dur": 120,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9R9QVP2J",
+   "ath": 17,
+   "d": "#GVPULU8UR",
+   "dth": 17,
+   "dur": 102,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L9R9QVP2J",
+   "ath": 17,
+   "d": "#QVUP9UP9G",
+   "dth": 18,
+   "dur": 113,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 40.0,
+  "members": [
+   {
+    "name": "Rache.btw",
+    "pos": 4,
+    "tag": "#LGGVGJJQY",
+    "th": 18
+   },
+   {
+    "name": "JannasBanane27",
+    "pos": 5,
+    "tag": "#9UCUGQPYJ",
+    "th": 18
+   },
+   {
+    "name": "Monsen",
+    "pos": 6,
+    "tag": "#P2LCQVJ8P",
+    "th": 18
+   },
+   {
+    "name": "R‘o‘m‘l07",
+    "pos": 2,
+    "tag": "#G209YJQ9C",
+    "th": 19
+   },
+   {
+    "name": "...",
+    "pos": 9,
+    "tag": "#2QYV2Y988",
+    "th": 18
+   },
+   {
+    "name": "atilla",
+    "pos": 7,
+    "tag": "#PQV8VRUYC",
+    "th": 18
+   },
+   {
+    "name": "Felix",
+    "pos": 8,
+    "tag": "#9R2PVV288",
+    "th": 18
+   },
+   {
+    "name": "JayCee",
+    "pos": 10,
+    "tag": "#L9R9QVP2J",
+    "th": 17
+   },
+   {
+    "name": "d e c a y",
+    "pos": 1,
+    "tag": "#82QRUJ88",
+    "th": 19
+   },
+   {
+    "name": "SSJgami",
+    "pos": 3,
+    "tag": "#YR2V2J9UG",
+    "th": 18
+   }
+  ],
+  "name": "Run Hut Run",
+  "stars": 12,
+  "tag": "#PYCCYV8P"
+ },
+ "end": "20261228T233846.000Z",
+ "opponent": {
+  "destruction": 10.0,
+  "members": [
+   {
+    "name": "Körmet",
+    "pos": 8,
+    "tag": "#8YG9RCVGV",
+    "th": 18
+   },
+   {
+    "name": "Justin™",
+    "pos": 7,
+    "tag": "#GQYLRV8Y",
+    "th": 18
+   },
+   {
+    "name": "Marinaclash",
+    "pos": 3,
+    "tag": "#QVUP9UP9G",
+    "th": 18
+   },
+   {
+    "name": "Rennwurst",
+    "pos": 5,
+    "tag": "#RVG0UURY",
+    "th": 18
+   },
+   {
+    "name": "winnipuh",
+    "pos": 9,
+    "tag": "#YGVUJR0PL",
+    "th": 18
+   },
+   {
+    "name": "Patrick",
+    "pos": 2,
+    "tag": "#RJU0Q0JG",
+    "th": 19
+   },
+   {
+    "name": "KK",
+    "pos": 6,
+    "tag": "#G0LQCV2VV",
+    "th": 18
+   },
+   {
+    "name": "Rankat",
+    "pos": 10,
+    "tag": "#GVPULU8UR",
+    "th": 17
+   },
+   {
+    "name": "Shobi",
+    "pos": 1,
+    "tag": "#GRLQ0J9CP",
+    "th": 19
+   },
+   {
+    "name": "Chrys",
+    "pos": 4,
+    "tag": "#2CGYQ2G8Q",
+    "th": 18
+   }
+  ],
+  "name": "Kronos‘ Erben",
+  "stars": 3,
+  "tag": "#2QJV80L2G"
+ },
+ "start": "20261227T233846.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

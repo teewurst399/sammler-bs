@@ -1022,6 +1022,127 @@
    "p": 79,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#2Y9YRGVV",
+   "ath": 19,
+   "d": "#2QVU82CGU",
+   "dth": 18,
+   "dur": 123,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RCCULPG",
+   "ath": 18,
+   "d": "#Q09J0QL0V",
+   "dth": 18,
+   "dur": 130,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28RCCULPG",
+   "ath": 18,
+   "d": "#G229GJCR",
+   "dth": 18,
+   "dur": 98,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q980UQ0P",
+   "ath": 19,
+   "d": "#PGR9LV998",
+   "dth": 18,
+   "dur": 180,
+   "o": 97,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q980UQ0P",
+   "ath": 19,
+   "d": "#LU9YJR9VV",
+   "dth": 18,
+   "dur": 108,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YQG2QJ0C",
+   "ath": 18,
+   "d": "#JUYRVJYG",
+   "dth": 18,
+   "dur": 180,
+   "o": 99,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUUUU8VQR",
+   "ath": 18,
+   "d": "#P88UQR090",
+   "dth": 18,
+   "dur": 102,
+   "o": 100,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QUUUU8VQR",
+   "ath": 18,
+   "d": "#Q0RVPJYPR",
+   "dth": 19,
+   "dur": 122,
+   "o": 101,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GGQ8Q22U",
+   "ath": 19,
+   "d": "#JUYRVJYG",
+   "dth": 18,
+   "dur": 92,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GGQ8Q22U",
+   "ath": 19,
+   "d": "#9PV9PV9J",
+   "dth": 18,
+   "dur": 92,
+   "o": 103,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#U2QPVCCQ",
+   "ath": 18,
+   "d": "#YUQCG9G2Y",
+   "dth": 18,
+   "dur": 119,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1245,7 +1366,7 @@
  },
  "end": "20261228T021515.000Z",
  "opponent": {
-  "destruction": 93.0,
+  "destruction": 97.28571,
   "members": [
    {
     "name": "48barry",
@@ -1459,11 +1580,11 @@
    }
   ],
   "name": "The Istari",
-  "stars": 92,
+  "stars": 98,
   "tag": "#J8JGG200"
  },
  "start": "20261227T021515.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }

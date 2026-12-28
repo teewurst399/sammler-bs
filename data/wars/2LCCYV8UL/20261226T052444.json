@@ -637,6 +637,160 @@
    "p": 75,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#QJCPU99J8",
+   "ath": 19,
+   "d": "#PQCGJG92G",
+   "dth": 19,
+   "dur": 153,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QJCPU99J8",
+   "ath": 19,
+   "d": "#Q8GQJ00YV",
+   "dth": 18,
+   "dur": 99,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUCC22R2G",
+   "ath": 18,
+   "d": "#9UJ099GY",
+   "dth": 17,
+   "dur": 88,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8CUUQJLY",
+   "ath": 19,
+   "d": "#GUU2GVGPU",
+   "dth": 19,
+   "dur": 91,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8CUUQJLY",
+   "ath": 19,
+   "d": "#Y9Q2PUQU0",
+   "dth": 18,
+   "dur": 97,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88VJULJJV",
+   "ath": 19,
+   "d": "#LCGP8U2JY",
+   "dth": 18,
+   "dur": 89,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#88VJULJJV",
+   "ath": 19,
+   "d": "#GQGCRY20L",
+   "dth": 18,
+   "dur": 82,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPLCJ2C9Y",
+   "ath": 18,
+   "d": "#GL29LC9VU",
+   "dth": 19,
+   "dur": 24,
+   "o": 66,
+   "p": 35,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPLCJ2C9Y",
+   "ath": 18,
+   "d": "#8J2G88LP",
+   "dth": 18,
+   "dur": 50,
+   "o": 67,
+   "p": 47,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVG000UJQ",
+   "ath": 18,
+   "d": "#9YLY2V8U",
+   "dth": 19,
+   "dur": 164,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVG000UJQ",
+   "ath": 18,
+   "d": "#9LY8LQ9CJ",
+   "dth": 19,
+   "dur": 180,
+   "o": 69,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YLY2V8U",
+   "ath": 19,
+   "d": "#QJCPU99J8",
+   "dth": 19,
+   "dur": 111,
+   "o": 70,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YP0RUGUR2",
+   "ath": 18,
+   "d": "#9LY8LQ9CJ",
+   "dth": 19,
+   "dur": 115,
+   "o": 71,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YP0RUGUR2",
+   "ath": 18,
+   "d": "#9YLY2V8U",
+   "dth": 19,
+   "dur": 165,
+   "o": 72,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -800,7 +954,7 @@
  },
  "end": "20261228T042444.000Z",
  "opponent": {
-  "destruction": 78.64,
+  "destruction": 100.0,
   "members": [
    {
     "name": "viên đá nhỏ",
@@ -954,7 +1108,7 @@
    }
   ],
   "name": "TÌNH ANH EM √",
-  "stars": 58,
+  "stars": 75,
   "tag": "#2RYRVJGPC"
  },
  "start": "20261227T042444.000Z",
