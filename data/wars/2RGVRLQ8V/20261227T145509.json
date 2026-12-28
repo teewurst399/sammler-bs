@@ -1,0 +1,157 @@
+{
+ "attacks": [
+  {
+   "a": "#GVCQU0R2R",
+   "ath": 11,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 84,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "Alter\"RUSHER\" 1",
+    "pos": 3,
+    "tag": "#Q9VCUJQL0",
+    "th": 18
+   },
+   {
+    "name": "Verwalter Rh12",
+    "pos": 4,
+    "tag": "#QLUGCV8U",
+    "th": 12
+   },
+   {
+    "name": "v.engineered5",
+    "pos": 7,
+    "tag": "#L8VPUQL0P",
+    "th": 13
+   },
+   {
+    "name": "verw120",
+    "pos": 6,
+    "tag": "#P2L20G80C",
+    "th": 13
+   },
+   {
+    "name": "CwnoobVerwalter",
+    "pos": 1,
+    "tag": "#80G2RCQ",
+    "th": 19
+   },
+   {
+    "name": "v.engineered4",
+    "pos": 8,
+    "tag": "#LYL8VUP00",
+    "th": 13
+   },
+   {
+    "name": "v.engineered3",
+    "pos": 9,
+    "tag": "#GR88LQG02",
+    "th": 13
+   },
+   {
+    "name": "who needs walls",
+    "pos": 10,
+    "tag": "#9P2RYPY9P",
+    "th": 11
+   },
+   {
+    "name": "Alter Verwalter",
+    "pos": 2,
+    "tag": "#L0YPP8YG",
+    "th": 16
+   },
+   {
+    "name": "Verw559",
+    "pos": 5,
+    "tag": "#928RJG8JQ",
+    "th": 12
+   }
+  ],
+  "name": "Alter Verwalter",
+  "stars": 0,
+  "tag": "#2RGVRLQ8V"
+ },
+ "end": "20261229T135509.000Z",
+ "opponent": {
+  "destruction": 10.0,
+  "members": [
+   {
+    "name": "Asheil",
+    "pos": 3,
+    "tag": "#QLPV0R2G9",
+    "th": 16
+   },
+   {
+    "name": "بنیامین",
+    "pos": 10,
+    "tag": "#GU9Q0UPRV",
+    "th": 10
+   },
+   {
+    "name": "king tahr",
+    "pos": 9,
+    "tag": "#GVCQU0R2R",
+    "th": 11
+   },
+   {
+    "name": "Aruo",
+    "pos": 8,
+    "tag": "#R2Q8V280U",
+    "th": 12
+   },
+   {
+    "name": "Killer",
+    "pos": 5,
+    "tag": "#G0VVQ08RR",
+    "th": 13
+   },
+   {
+    "name": "sorna",
+    "pos": 4,
+    "tag": "#GCYRYQ0PU",
+    "th": 14
+   },
+   {
+    "name": "LORD SALEH",
+    "pos": 2,
+    "tag": "#89URPPGCU",
+    "th": 16
+   },
+   {
+    "name": "حسین",
+    "pos": 1,
+    "tag": "#992J0VGLP",
+    "th": 19
+   },
+   {
+    "name": "AHMADREZA",
+    "pos": 6,
+    "tag": "#R00Q2GRR2",
+    "th": 12
+   },
+   {
+    "name": "boyrahmad",
+    "pos": 7,
+    "tag": "#GVY0G929P",
+    "th": 12
+   }
+  ],
+  "name": "sorna",
+  "stars": 3,
+  "tag": "#2J9VL2V9P"
+ },
+ "start": "20261228T135509.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

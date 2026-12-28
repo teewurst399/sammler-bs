@@ -1,0 +1,212 @@
+{
+ "attacks": [
+  {
+   "a": "#Y9CVU0Y",
+   "ath": 19,
+   "d": "#28Q8PJR0",
+   "dth": 19,
+   "dur": 108,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CJLGG88R",
+   "ath": 19,
+   "d": "#L9Y2LGLUQ",
+   "dth": 19,
+   "dur": 115,
+   "o": 2,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#CJLGG88R",
+   "ath": 19,
+   "d": "#8J982QVR8",
+   "dth": 19,
+   "dur": 116,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28Q8PJR0",
+   "ath": 19,
+   "d": "#CJLGG88R",
+   "dth": 19,
+   "dur": 110,
+   "o": 4,
+   "p": 77,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28Q8PJR0",
+   "ath": 19,
+   "d": "#Y9CVU0Y",
+   "dth": 19,
+   "dur": 139,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJLV9UU9",
+   "ath": 19,
+   "d": "#Y00VVUYP",
+   "dth": 19,
+   "dur": 123,
+   "o": 6,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 25.0,
+  "members": [
+   {
+    "name": "Mega |V",
+    "pos": 10,
+    "tag": "#LPJ2VC9C9",
+    "th": 14
+   },
+   {
+    "name": "Rammtank",
+    "pos": 2,
+    "tag": "#L9Y2LGLUQ",
+    "th": 19
+   },
+   {
+    "name": "Gorillapo",
+    "pos": 3,
+    "tag": "#8J982QVR8",
+    "th": 19
+   },
+   {
+    "name": "supersiedel",
+    "pos": 5,
+    "tag": "#YJLV9UU9",
+    "th": 19
+   },
+   {
+    "name": "ExCore",
+    "pos": 4,
+    "tag": "#2PLPQJQ80",
+    "th": 19
+   },
+   {
+    "name": ".Ikari.",
+    "pos": 6,
+    "tag": "#VLPPJ8CC",
+    "th": 17
+   },
+   {
+    "name": "Taubes Nüsschen",
+    "pos": 7,
+    "tag": "#8CPJ8GUU",
+    "th": 17
+   },
+   {
+    "name": "⚡HaSiNaToR⚡",
+    "pos": 1,
+    "tag": "#28Q8PJR0",
+    "th": 19
+   },
+   {
+    "name": "sajdi",
+    "pos": 9,
+    "tag": "#GU9GUJPJG",
+    "th": 14
+   },
+   {
+    "name": "Mega |||",
+    "pos": 8,
+    "tag": "#YPL2YPGUP",
+    "th": 15
+   }
+  ],
+  "name": "#Black Stone# 6",
+  "stars": 7,
+  "tag": "#2G8ULRP8R"
+ },
+ "end": "20261229T175130.000Z",
+ "opponent": {
+  "destruction": 27.4,
+  "members": [
+   {
+    "name": "Maliketh",
+    "pos": 7,
+    "tag": "#GLRQ8R2Y2",
+    "th": 17
+   },
+   {
+    "name": "InaneCat",
+    "pos": 8,
+    "tag": "#20G2L08C",
+    "th": 14
+   },
+   {
+    "name": "Zuncelimex",
+    "pos": 5,
+    "tag": "#29C8U9YYC",
+    "th": 19
+   },
+   {
+    "name": "Orion",
+    "pos": 3,
+    "tag": "#Q2YJJL88Q",
+    "th": 19
+   },
+   {
+    "name": "Zyrix",
+    "pos": 2,
+    "tag": "#Y9CVU0Y",
+    "th": 19
+   },
+   {
+    "name": "Ridin’ Dirty",
+    "pos": 6,
+    "tag": "#Y00VVUYP",
+    "th": 19
+   },
+   {
+    "name": "Shogun",
+    "pos": 9,
+    "tag": "#L0RYV9YV",
+    "th": 13
+   },
+   {
+    "name": "GreninjaZeNinja",
+    "pos": 1,
+    "tag": "#CJLGG88R",
+    "th": 19
+   },
+   {
+    "name": "武土Ronin",
+    "pos": 4,
+    "tag": "#G982CQ82G",
+    "th": 19
+   },
+   {
+    "name": "Koto",
+    "pos": 10,
+    "tag": "#PJYG8208J",
+    "th": 11
+   }
+  ],
+  "name": "Atownars",
+  "stars": 8,
+  "tag": "#22GJU0G9V"
+ },
+ "start": "20261228T175130.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

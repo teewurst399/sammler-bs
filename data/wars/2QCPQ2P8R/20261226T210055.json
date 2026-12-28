@@ -285,11 +285,143 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#QUY9VJG0V",
+   "ath": 19,
+   "d": "#CU92VVUU",
+   "dth": 19,
+   "dur": 155,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PURGR900",
+   "ath": 19,
+   "d": "#LJ0LLJP2",
+   "dth": 19,
+   "dur": 178,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PURGR900",
+   "ath": 19,
+   "d": "#YLL8Q89C",
+   "dth": 19,
+   "dur": 136,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQYG8LCGC",
+   "ath": 19,
+   "d": "#PC9JVPC0U",
+   "dth": 19,
+   "dur": 73,
+   "o": 30,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#89CV22GG",
+   "ath": 19,
+   "d": "#LYPCUUCY8",
+   "dth": 19,
+   "dur": 74,
+   "o": 31,
+   "p": 26,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#89CV22GG",
+   "ath": 19,
+   "d": "#LJ0LLJP2",
+   "dth": 19,
+   "dur": 27,
+   "o": 32,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYPCUUCY8",
+   "ath": 19,
+   "d": "#89CV22GG",
+   "dth": 19,
+   "dur": 124,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYPCUUCY8",
+   "ath": 19,
+   "d": "#GQ9VPP28",
+   "dth": 19,
+   "dur": 179,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ0LLJP2",
+   "ath": 19,
+   "d": "#89CV22GG",
+   "dth": 19,
+   "dur": 158,
+   "o": 35,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YQYG8LCGC",
+   "ath": 19,
+   "d": "#2CG88CCQ2",
+   "dth": 19,
+   "dur": 70,
+   "o": 36,
+   "p": 70,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CG88CCQ2",
+   "ath": 19,
+   "d": "#89CV22GG",
+   "dth": 19,
+   "dur": 180,
+   "o": 37,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CG88CCQ2",
+   "ath": 19,
+   "d": "#2UYGR0RQC",
+   "dth": 19,
+   "dur": 161,
+   "o": 38,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 86.7,
+  "destruction": 100.0,
   "members": [
    {
     "name": "cooper",
@@ -353,12 +485,12 @@
    }
   ],
   "name": "Vilified",
-  "stars": 25,
+  "stars": 30,
   "tag": "#2QCPQ2P8R"
  },
  "end": "20261228T200055.000Z",
  "opponent": {
-  "destruction": 96.5,
+  "destruction": 100.0,
   "members": [
    {
     "name": "buho",
@@ -422,11 +554,11 @@
    }
   ],
   "name": "Pegaso Elite",
-  "stars": 28,
+  "stars": 30,
   "tag": "#99VJQR"
  },
  "start": "20261227T200055.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
