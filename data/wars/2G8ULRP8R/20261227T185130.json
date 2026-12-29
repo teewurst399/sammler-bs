@@ -219,11 +219,44 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GLRQ8R2Y2",
+   "ath": 17,
+   "d": "#LPJ2VC9C9",
+   "dth": 14,
+   "dur": 79,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLRQ8R2Y2",
+   "ath": 17,
+   "d": "#28Q8PJR0",
+   "dth": 19,
+   "dur": 47,
+   "o": 22,
+   "p": 50,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CPJ8GUU",
+   "ath": 17,
+   "d": "#20G2L08C",
+   "dth": 14,
+   "dur": 128,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 67.3,
+  "destruction": 77.3,
   "members": [
    {
     "name": "Mega |V",
@@ -287,12 +320,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 20,
+  "stars": 23,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261229T175130.000Z",
  "opponent": {
-  "destruction": 90.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Maliketh",
@@ -356,7 +389,7 @@
    }
   ],
   "name": "Atownars",
-  "stars": 27,
+  "stars": 30,
   "tag": "#22GJU0G9V"
  },
  "start": "20261228T175130.000Z",

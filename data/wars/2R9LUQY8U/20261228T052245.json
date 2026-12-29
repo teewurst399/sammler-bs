@@ -1,0 +1,163 @@
+{
+ "attacks": [
+  {
+   "a": "#LJPPCR9YY",
+   "ath": 14,
+   "d": "#GVR2VGY89",
+   "dth": 14,
+   "dur": 126,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJPPCR9YY",
+   "ath": 14,
+   "d": "#GQJCC980Y",
+   "dth": 16,
+   "dur": 127,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJLPY0288",
+   "ath": 17,
+   "d": "#LUQ0PC2LJ",
+   "dth": 17,
+   "dur": 122,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QJLPY0288",
+   "ath": 17,
+   "d": "#Y2YP99VC8",
+   "dth": 17,
+   "dur": 92,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVR2VGY89",
+   "ath": 14,
+   "d": "#8L2JGQ0U8",
+   "dth": 13,
+   "dur": 88,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVR2VGY89",
+   "ath": 14,
+   "d": "#LJPPCR9YY",
+   "dth": 14,
+   "dur": 160,
+   "o": 6,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP2R0YG9P",
+   "ath": 17,
+   "d": "#LLGJP2YV0",
+   "dth": 17,
+   "dur": 120,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "onesi Tikhir",
+    "pos": 3,
+    "tag": "#GP2R0YG9P",
+    "th": 17
+   },
+   {
+    "name": "straw hat",
+    "pos": 2,
+    "tag": "#G0JCURVVY",
+    "th": 17
+   },
+   {
+    "name": "BASRAA",
+    "pos": 5,
+    "tag": "#8L2JGQ0U8",
+    "th": 13
+   },
+   {
+    "name": "C- Jack sparrow",
+    "pos": 1,
+    "tag": "#QJLPY0288",
+    "th": 17
+   },
+   {
+    "name": "Sam 3",
+    "pos": 4,
+    "tag": "#LJPPCR9YY",
+    "th": 14
+   }
+  ],
+  "name": "COC is love",
+  "stars": 15,
+  "tag": "#2R9LUQY8U"
+ },
+ "end": "20261230T042245.000Z",
+ "opponent": {
+  "destruction": 38.6,
+  "members": [
+   {
+    "name": "Akash",
+    "pos": 4,
+    "tag": "#GQJCC980Y",
+    "th": 16
+   },
+   {
+    "name": "RIAZ LDR OF JP",
+    "pos": 1,
+    "tag": "#LUQ0PC2LJ",
+    "th": 17
+   },
+   {
+    "name": "Ayat",
+    "pos": 5,
+    "tag": "#GVR2VGY89",
+    "th": 14
+   },
+   {
+    "name": "JS.Siyam",
+    "pos": 2,
+    "tag": "#Y2YP99VC8",
+    "th": 17
+   },
+   {
+    "name": "fm.feroz.khan..",
+    "pos": 3,
+    "tag": "#LLGJP2YV0",
+    "th": 17
+   }
+  ],
+  "name": "WE ARE JAGATPUR",
+  "stars": 4,
+  "tag": "#20C8JCU2P"
+ },
+ "start": "20261229T042245.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

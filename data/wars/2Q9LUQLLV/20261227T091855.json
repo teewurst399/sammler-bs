@@ -1110,6 +1110,204 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#R2229JRLJ",
+   "ath": 15,
+   "d": "#8CYLV8R0Q",
+   "dth": 16,
+   "dur": 74,
+   "o": 102,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2229JRLJ",
+   "ath": 15,
+   "d": "#QY2JJGPPR",
+   "dth": 16,
+   "dur": 80,
+   "o": 103,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C2YYPGJ",
+   "ath": 18,
+   "d": "#8P0G8VUQP",
+   "dth": 19,
+   "dur": 180,
+   "o": 104,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8C2YYPGJ",
+   "ath": 18,
+   "d": "#8Q2UC99U0",
+   "dth": 19,
+   "dur": 175,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPV2RCGLJ",
+   "ath": 15,
+   "d": "#QY2JJGPPR",
+   "dth": 16,
+   "dur": 105,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P202UG2UQ",
+   "ath": 17,
+   "d": "#QY0R890LG",
+   "dth": 17,
+   "dur": 124,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P202UG2UQ",
+   "ath": 17,
+   "d": "#GJJPVGCYL",
+   "dth": 19,
+   "dur": 103,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPV2RCGLJ",
+   "ath": 15,
+   "d": "#8CYLV8R0Q",
+   "dth": 16,
+   "dur": 159,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2VY9UPY",
+   "ath": 19,
+   "d": "#8P0G8VUQP",
+   "dth": 19,
+   "dur": 133,
+   "o": 110,
+   "p": 50,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2LGUGPVPJ",
+   "ath": 17,
+   "d": "#JYP0PUYL",
+   "dth": 17,
+   "dur": 111,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2VY9UPY",
+   "ath": 19,
+   "d": "#8Q2UC99U0",
+   "dth": 19,
+   "dur": 180,
+   "o": 112,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LJCGC0C9Y",
+   "ath": 18,
+   "d": "#GR9YG8JC",
+   "dth": 18,
+   "dur": 161,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJCGC0C9Y",
+   "ath": 18,
+   "d": "#2Q0UGCQJU",
+   "dth": 19,
+   "dur": 142,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80YRQUCU2",
+   "ath": 18,
+   "d": "#YJPVVJVU",
+   "dth": 19,
+   "dur": 33,
+   "o": 115,
+   "p": 10,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#80YRQUCU2",
+   "ath": 18,
+   "d": "#2Q0UGCQJU",
+   "dth": 19,
+   "dur": 61,
+   "o": 116,
+   "p": 15,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q2UC99U0",
+   "ath": 19,
+   "d": "#YJPVVJVU",
+   "dth": 19,
+   "dur": 28,
+   "o": 117,
+   "p": 20,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q2UC99U0",
+   "ath": 19,
+   "d": "#2Q0UGCQJU",
+   "dth": 19,
+   "dur": 26,
+   "o": 118,
+   "p": 14,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2LGUGPVPJ",
+   "ath": 17,
+   "d": "#2Q0UGCQJU",
+   "dth": 19,
+   "dur": 94,
+   "o": 119,
+   "p": 39,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1333,7 +1531,7 @@
  },
  "end": "20261229T081855.000Z",
  "opponent": {
-  "destruction": 89.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "yamahito",
@@ -1547,11 +1745,11 @@
    }
   ],
   "name": "INDO\"_\"PRIDE",
-  "stars": 92,
+  "stars": 105,
   "tag": "#2GUCG2P2J"
  },
  "start": "20261228T081855.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }

@@ -571,11 +571,88 @@
    "p": 21,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#PVRURVV9G",
+   "ath": 15,
+   "d": "#GRQ8GPJ9U",
+   "dth": 14,
+   "dur": 175,
+   "o": 53,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVRURVV9G",
+   "ath": 15,
+   "d": "#R0GJ0L08Y",
+   "dth": 15,
+   "dur": 151,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LPR20U2G",
+   "ath": 17,
+   "d": "#82RYVR290",
+   "dth": 16,
+   "dur": 160,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9LPR20U2G",
+   "ath": 17,
+   "d": "#LV9PGP2C",
+   "dth": 16,
+   "dur": 177,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q928C9CL0",
+   "ath": 9,
+   "d": "#GUU8UYP2R",
+   "dth": 8,
+   "dur": 63,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q928C9CL0",
+   "ath": 9,
+   "d": "#R8PCLP98J",
+   "dth": 7,
+   "dur": 43,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0CLCQPRP",
+   "ath": 16,
+   "d": "#8Y8L9J0VY",
+   "dth": 16,
+   "dur": 151,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 36.433334,
+  "destruction": 53.1,
   "members": [
    {
     "name": "Florian#2",
@@ -759,12 +836,12 @@
    }
   ],
   "name": "/frontline RISE",
-  "stars": 30,
+  "stars": 45,
   "tag": "#PLYCV080"
  },
  "end": "20261229T172429.000Z",
  "opponent": {
-  "destruction": 96.86667,
+  "destruction": 97.2,
   "members": [
    {
     "name": "ياعلي",
@@ -948,7 +1025,7 @@
    }
   ],
   "name": "الاصدقاء",
-  "stars": 81,
+  "stars": 83,
   "tag": "#2U80VY09V"
  },
  "start": "20261228T172429.000Z",

@@ -10,6 +10,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#GVCQU0R2R",
+   "ath": 11,
+   "d": "#LYL8VUP00",
+   "dth": 13,
+   "dur": 42,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#992J0VGLP",
+   "ath": 19,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 148,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#992J0VGLP",
+   "ath": 19,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 107,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLPV0R2G9",
+   "ath": 16,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 36,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLPV0R2G9",
+   "ath": 16,
+   "d": "#QLUGCV8U",
+   "dth": 12,
+   "dur": 139,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -83,7 +138,7 @@
  },
  "end": "20261229T135509.000Z",
  "opponent": {
-  "destruction": 10.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "Asheil",
@@ -147,7 +202,7 @@
    }
   ],
   "name": "sorna",
-  "stars": 3,
+  "stars": 18,
   "tag": "#2J9VL2V9P"
  },
  "start": "20261228T135509.000Z",
