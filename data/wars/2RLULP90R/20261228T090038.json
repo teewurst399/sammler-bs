@@ -494,6 +494,193 @@
    "p": 91,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#28JPG0PG9",
+   "ath": 19,
+   "d": "#PURCLCP2G",
+   "dth": 18,
+   "dur": 123,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#28JPG0PG9",
+   "ath": 19,
+   "d": "#9LJUVGQ2R",
+   "dth": 18,
+   "dur": 159,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2J8R00V",
+   "ath": 18,
+   "d": "#2PCQQ8YGL",
+   "dth": 18,
+   "dur": 160,
+   "o": 48,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C2J8R00V",
+   "ath": 18,
+   "d": "#9U9CRLLC",
+   "dth": 15,
+   "dur": 124,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LPQ0URGP",
+   "ath": 19,
+   "d": "#2PCQQ8YGL",
+   "dth": 18,
+   "dur": 180,
+   "o": 50,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LPQ0URGP",
+   "ath": 19,
+   "d": "#LQYLLRPL8",
+   "dth": 14,
+   "dur": 83,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JGGU92GP",
+   "ath": 19,
+   "d": "#LV8PY98L",
+   "dth": 19,
+   "dur": 166,
+   "o": 52,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JGGU92GP",
+   "ath": 19,
+   "d": "#9QUJYU28",
+   "dth": 19,
+   "dur": 152,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8QLC8YQRY",
+   "ath": 19,
+   "d": "#2PCQQ8YGL",
+   "dth": 18,
+   "dur": 84,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89C8GV09Q",
+   "ath": 18,
+   "d": "#9LJUVGQ2R",
+   "dth": 18,
+   "dur": 180,
+   "o": 55,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CJ092LV0",
+   "ath": 15,
+   "d": "#LQYLLRPL8",
+   "dth": 14,
+   "dur": 146,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CJ092LV0",
+   "ath": 15,
+   "d": "#GCRY9CJ99",
+   "dth": 19,
+   "dur": 139,
+   "o": 57,
+   "p": 66,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P08R9229J",
+   "ath": 18,
+   "d": "#2P9YCPRCR",
+   "dth": 19,
+   "dur": 14,
+   "o": 58,
+   "p": 28,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#P08R9229J",
+   "ath": 18,
+   "d": "#U02QVYCJ",
+   "dth": 19,
+   "dur": 72,
+   "o": 59,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LV8PY98L",
+   "ath": 19,
+   "d": "#U02QVYCJ",
+   "dth": 19,
+   "dur": 160,
+   "o": 60,
+   "p": 77,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LV8PY98L",
+   "ath": 19,
+   "d": "#JGGU92GP",
+   "dth": 19,
+   "dur": 180,
+   "o": 61,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#89C8GV09Q",
+   "ath": 18,
+   "d": "#2VPRGQPY2",
+   "dth": 18,
+   "dur": 180,
+   "o": 62,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -627,7 +814,7 @@
  },
  "end": "20261230T080038.000Z",
  "opponent": {
-  "destruction": 84.25,
+  "destruction": 100.0,
   "members": [
    {
     "name": "TìmeLord",
@@ -751,7 +938,7 @@
    }
   ],
   "name": "The Mercenaries",
-  "stars": 49,
+  "stars": 60,
   "tag": "#9LPR02QJ"
  },
  "start": "20261229T080038.000Z",

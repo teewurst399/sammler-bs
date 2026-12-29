@@ -1,0 +1,557 @@
+{
+ "attacks": [
+  {
+   "a": "#2P2VPUGRP",
+   "ath": 19,
+   "d": "#RG8PLC0L",
+   "dth": 19,
+   "dur": 164,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJRCJCL90",
+   "ath": 15,
+   "d": "#8CCCQL80R",
+   "dth": 15,
+   "dur": 124,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCP9PJVCY",
+   "ath": 16,
+   "d": "#GU2CQ22GY",
+   "dth": 16,
+   "dur": 113,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P2VPUGRP",
+   "ath": 19,
+   "d": "#LRYG9QJP",
+   "dth": 19,
+   "dur": 172,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GJRCJCL90",
+   "ath": 15,
+   "d": "#2UL2G9VPU",
+   "dth": 15,
+   "dur": 149,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YJ8C99YP",
+   "ath": 13,
+   "d": "#GGQRJ9CYR",
+   "dth": 16,
+   "dur": 147,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8YJ8C99YP",
+   "ath": 13,
+   "d": "#GLJV0CQP0",
+   "dth": 14,
+   "dur": 144,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22LY0RCVQ",
+   "ath": 18,
+   "d": "#PJ2J0UGPV",
+   "dth": 17,
+   "dur": 74,
+   "o": 8,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJ2J0UGPV",
+   "ath": 17,
+   "d": "#Q8CL2RPJV",
+   "dth": 19,
+   "dur": 88,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PJ2J0UGPV",
+   "ath": 17,
+   "d": "#C00R8RJ",
+   "dth": 19,
+   "dur": 135,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L20GV0VVR",
+   "ath": 18,
+   "d": "#88LUC0GLQ",
+   "dth": 18,
+   "dur": 106,
+   "o": 11,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L20GV0VVR",
+   "ath": 18,
+   "d": "#8JCQVJYJ9",
+   "dth": 18,
+   "dur": 83,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGGY9G8P2",
+   "ath": 17,
+   "d": "#Q2PPURLYG",
+   "dth": 18,
+   "dur": 113,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGGY9G8P2",
+   "ath": 17,
+   "d": "#LVVCPVLV8",
+   "dth": 18,
+   "dur": 80,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU2CQ22GY",
+   "ath": 16,
+   "d": "#YCJ0UULPP",
+   "dth": 16,
+   "dur": 136,
+   "o": 15,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU2CQ22GY",
+   "ath": 16,
+   "d": "#PVLC8J2LC",
+   "dth": 16,
+   "dur": 180,
+   "o": 16,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU9P0L200",
+   "ath": 16,
+   "d": "#GCP9PJVCY",
+   "dth": 16,
+   "dur": 99,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU9P0L200",
+   "ath": 16,
+   "d": "#LUQULRLU0",
+   "dth": 16,
+   "dur": 86,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C00R8RJ",
+   "ath": 19,
+   "d": "#RJLYCCQ9",
+   "dth": 19,
+   "dur": 111,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C00R8RJ",
+   "ath": 19,
+   "d": "#CQYJJQLQ",
+   "dth": 19,
+   "dur": 172,
+   "o": 20,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CCCQL80R",
+   "ath": 15,
+   "d": "#GJRCJCL90",
+   "dth": 15,
+   "dur": 95,
+   "o": 21,
+   "p": 68,
+   "s": 1,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 36.0,
+  "members": [
+   {
+    "name": "ᴀꜱʜᴡɪᴛ",
+    "pos": 12,
+    "tag": "#PJ2J0UGPV",
+    "th": 17
+   },
+   {
+    "name": "AVIJOT. SAINI",
+    "pos": 25,
+    "tag": "#GVJCUQPJU",
+    "th": 12
+   },
+   {
+    "name": "DEFAULTER JATT",
+    "pos": 17,
+    "tag": "#PVLC8J2LC",
+    "th": 16
+   },
+   {
+    "name": "ETERNUS ☬",
+    "pos": 3,
+    "tag": "#PVG0GR82R",
+    "th": 19
+   },
+   {
+    "name": "guru",
+    "pos": 7,
+    "tag": "#PRU0QCYQJ",
+    "th": 18
+   },
+   {
+    "name": "Ayam Beku",
+    "pos": 19,
+    "tag": "#22JQGCQ9U",
+    "th": 17
+   },
+   {
+    "name": "osman",
+    "pos": 14,
+    "tag": "#GJLLJY2LV",
+    "th": 17
+   },
+   {
+    "name": "IMMORTAL",
+    "pos": 10,
+    "tag": "#Q2PPURLYG",
+    "th": 18
+   },
+   {
+    "name": "Akshey",
+    "pos": 4,
+    "tag": "#2P2VPUGRP",
+    "th": 19
+   },
+   {
+    "name": "roop",
+    "pos": 20,
+    "tag": "#GCP9PJVCY",
+    "th": 16
+   },
+   {
+    "name": "ArsH Sahi",
+    "pos": 2,
+    "tag": "#CQYJJQLQ",
+    "th": 19
+   },
+   {
+    "name": "Rusheralert!",
+    "pos": 8,
+    "tag": "#2JCQGY2QU",
+    "th": 19
+   },
+   {
+    "name": "hunter jatt",
+    "pos": 22,
+    "tag": "#GJRCJCL90",
+    "th": 15
+   },
+   {
+    "name": "hs",
+    "pos": 5,
+    "tag": "#88LUC0GLQ",
+    "th": 18
+   },
+   {
+    "name": "★tillu★",
+    "pos": 24,
+    "tag": "#8YJ8C99YP",
+    "th": 13
+   },
+   {
+    "name": "Amandeep",
+    "pos": 16,
+    "tag": "#YCJ0UULPP",
+    "th": 16
+   },
+   {
+    "name": "sidhu",
+    "pos": 13,
+    "tag": "#L29V0CJ0Q",
+    "th": 17
+   },
+   {
+    "name": "harpreet saini",
+    "pos": 23,
+    "tag": "#LG2JYPY9J",
+    "th": 15
+   },
+   {
+    "name": "Rajvinder Sidhu",
+    "pos": 6,
+    "tag": "#8JCQVJYJ9",
+    "th": 18
+   },
+   {
+    "name": "SIDHU",
+    "pos": 9,
+    "tag": "#LVVCPVLV8",
+    "th": 18
+   },
+   {
+    "name": "UPKARAN SIDHU",
+    "pos": 1,
+    "tag": "#RJLYCCQ9",
+    "th": 19
+   },
+   {
+    "name": "meet",
+    "pos": 15,
+    "tag": "#GRGUPUPQ8",
+    "th": 17
+   },
+   {
+    "name": "Chhunlee",
+    "pos": 11,
+    "tag": "#QUURP0U0Y",
+    "th": 17
+   },
+   {
+    "name": "Sidhu",
+    "pos": 21,
+    "tag": "#LUQULRLU0",
+    "th": 16
+   },
+   {
+    "name": "Gurjot",
+    "pos": 18,
+    "tag": "#GJQYC0C80",
+    "th": 18
+   }
+  ],
+  "name": "Punjab",
+  "stars": 27,
+  "tag": "#2GVQRR9CG"
+ },
+ "end": "20261230T144013.000Z",
+ "opponent": {
+  "destruction": 44.08,
+  "members": [
+   {
+    "name": "jacky",
+    "pos": 12,
+    "tag": "#22LY0RCVQ",
+    "th": 18
+   },
+   {
+    "name": "WONG¥",
+    "pos": 8,
+    "tag": "#L20GV0VVR",
+    "th": 18
+   },
+   {
+    "name": "ゞ亿梦の星辰ฅ",
+    "pos": 5,
+    "tag": "#LYY8Y2UYL",
+    "th": 19
+   },
+   {
+    "name": "创世纪",
+    "pos": 11,
+    "tag": "#QGGY9G8P2",
+    "th": 17
+   },
+   {
+    "name": "苹果村庄",
+    "pos": 19,
+    "tag": "#GC98QPJ2C",
+    "th": 16
+   },
+   {
+    "name": "本成殿29",
+    "pos": 17,
+    "tag": "#GQUVPCJQ9",
+    "th": 17
+   },
+   {
+    "name": "Starboy",
+    "pos": 10,
+    "tag": "#GV22U089Q",
+    "th": 17
+   },
+   {
+    "name": "西源村",
+    "pos": 6,
+    "tag": "#PR0RPUJ9U",
+    "th": 18
+   },
+   {
+    "name": "kck",
+    "pos": 15,
+    "tag": "#PCY82LJP",
+    "th": 16
+   },
+   {
+    "name": "萱兒",
+    "pos": 25,
+    "tag": "#GGQRJ9CYR",
+    "th": 16
+   },
+   {
+    "name": "璐red",
+    "pos": 9,
+    "tag": "#9V9PQQLL2",
+    "th": 17
+   },
+   {
+    "name": "婗蓥",
+    "pos": 16,
+    "tag": "#QUPCPPQ2P",
+    "th": 16
+   },
+   {
+    "name": "子凌16527",
+    "pos": 22,
+    "tag": "#8CCCQL80R",
+    "th": 15
+   },
+   {
+    "name": "小月亮",
+    "pos": 3,
+    "tag": "#Q8CL2RPJV",
+    "th": 19
+   },
+   {
+    "name": "降龍",
+    "pos": 2,
+    "tag": "#LRYG9QJP",
+    "th": 19
+   },
+   {
+    "name": "射手庄",
+    "pos": 14,
+    "tag": "#GUJPQJPRC",
+    "th": 17
+   },
+   {
+    "name": "一天",
+    "pos": 13,
+    "tag": "#R2YUJQLV9",
+    "th": 17
+   },
+   {
+    "name": "qing",
+    "pos": 23,
+    "tag": "#R2UULUP9Y",
+    "th": 15
+   },
+   {
+    "name": "TT",
+    "pos": 21,
+    "tag": "#2UL2G9VPU",
+    "th": 15
+   },
+   {
+    "name": "张家村",
+    "pos": 18,
+    "tag": "#GU2CQ22GY",
+    "th": 16
+   },
+   {
+    "name": "BubbleK98",
+    "pos": 7,
+    "tag": "#PYLG9V8J",
+    "th": 18
+   },
+   {
+    "name": "sk",
+    "pos": 1,
+    "tag": "#RG8PLC0L",
+    "th": 19
+   },
+   {
+    "name": "光辉传奇战神联盟",
+    "pos": 4,
+    "tag": "#C00R8RJ",
+    "th": 19
+   },
+   {
+    "name": "饿狼",
+    "pos": 20,
+    "tag": "#GU9P0L200",
+    "th": 16
+   },
+   {
+    "name": "财神爷",
+    "pos": 24,
+    "tag": "#GLJV0CQP0",
+    "th": 14
+   }
+  ],
+  "name": "创世纪@国际部落",
+  "stars": 29,
+  "tag": "#QG9GVJRJ"
+ },
+ "start": "20261229T144013.000Z",
+ "state": "inWar",
+ "teamSize": 25,
+ "type": "krieg"
+}

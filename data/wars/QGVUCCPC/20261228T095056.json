@@ -10,11 +10,44 @@
    "p": 72,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#YJCVJQQ2C",
+   "ath": 16,
+   "d": "#2QCR08CYY",
+   "dth": 18,
+   "dur": 94,
+   "o": 2,
+   "p": 54,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YJCVJQQ2C",
+   "ath": 16,
+   "d": "#QGJ2RJCGJ",
+   "dth": 18,
+   "dur": 66,
+   "o": 3,
+   "p": 43,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#QGJ2RJCGJ",
+   "ath": 18,
+   "d": "#Y8RLLRLPR",
+   "dth": 18,
+   "dur": 135,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 19.4,
   "members": [
    {
     "name": "mazharul_islam",
@@ -48,12 +81,12 @@
    }
   ],
   "name": "BANGLADESH WC",
-  "stars": 0,
+  "stars": 2,
   "tag": "#QGVUCCPC"
  },
  "end": "20261230T085056.000Z",
  "opponent": {
-  "destruction": 14.4,
+  "destruction": 34.4,
   "members": [
    {
     "name": "oyo",
@@ -87,7 +120,7 @@
    }
   ],
   "name": "PINOY CLAN",
-  "stars": 2,
+  "stars": 5,
   "tag": "#2G88V89P8"
  },
  "start": "20261229T085056.000Z",

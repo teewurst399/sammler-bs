@@ -208,11 +208,187 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GJY28QQC",
+   "ath": 19,
+   "d": "#P2RL2U0YC",
+   "dth": 19,
+   "dur": 156,
+   "o": 20,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8QLQRYQJR",
+   "ath": 19,
+   "d": "#8VJ8JR00",
+   "dth": 19,
+   "dur": 142,
+   "o": 21,
+   "p": 79,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JQGRULVY",
+   "ath": 14,
+   "d": "#R89L2YPQ0",
+   "dth": 14,
+   "dur": 97,
+   "o": 22,
+   "p": 55,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLJY8JUUU",
+   "ath": 19,
+   "d": "#8R28290LG",
+   "dth": 18,
+   "dur": 125,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PP8V98VJ",
+   "ath": 19,
+   "d": "#Y8L90VU2",
+   "dth": 19,
+   "dur": 128,
+   "o": 24,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JQGRULVY",
+   "ath": 14,
+   "d": "#R8G9JRYU9",
+   "dth": 14,
+   "dur": 139,
+   "o": 25,
+   "p": 82,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y092QLGC2",
+   "ath": 12,
+   "d": "#YGV2JCGJ2",
+   "dth": 14,
+   "dur": 94,
+   "o": 26,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y092QLGC2",
+   "ath": 12,
+   "d": "#R8G9JRYU9",
+   "dth": 14,
+   "dur": 90,
+   "o": 27,
+   "p": 53,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8L90VU2",
+   "ath": 19,
+   "d": "#PQPVUULLC",
+   "dth": 19,
+   "dur": 118,
+   "o": 28,
+   "p": 83,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2P88LRGU",
+   "ath": 19,
+   "d": "#P2RL2U0YC",
+   "dth": 19,
+   "dur": 145,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2P88LRGU",
+   "ath": 19,
+   "d": "#PQPVUULLC",
+   "dth": 19,
+   "dur": 128,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8L90VU2",
+   "ath": 19,
+   "d": "#8JQGRULVY",
+   "dth": 14,
+   "dur": 61,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LGJGY2QQ",
+   "ath": 19,
+   "d": "#JVV8YJ8C",
+   "dth": 18,
+   "dur": 94,
+   "o": 32,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY28C0LL",
+   "ath": 19,
+   "d": "#28QQ80V90",
+   "dth": 19,
+   "dur": 103,
+   "o": 33,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P982G90",
+   "ath": 16,
+   "d": "#YYYRVLLU",
+   "dth": 15,
+   "dur": 101,
+   "o": 34,
+   "p": 60,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9P982G90",
+   "ath": 16,
+   "d": "#G8L9PYQ8",
+   "dth": 13,
+   "dur": 104,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 78.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Marcel",
@@ -306,12 +482,12 @@
    }
   ],
   "name": "Silkroad",
-  "stars": 35,
+  "stars": 45,
   "tag": "#9QJG8Q20"
  },
  "end": "20261229T224934.000Z",
  "opponent": {
-  "destruction": 38.6,
+  "destruction": 66.933334,
   "members": [
    {
     "name": "King P",
@@ -405,7 +581,7 @@
    }
   ],
   "name": "World Power 18+",
-  "stars": 15,
+  "stars": 24,
   "tag": "#28QRRGV9"
  },
  "start": "20261228T224934.000Z",

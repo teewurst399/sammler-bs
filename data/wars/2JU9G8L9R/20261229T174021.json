@@ -1,0 +1,196 @@
+{
+ "attacks": [
+  {
+   "a": "#P8QU0JPRY",
+   "ath": 19,
+   "d": "#JC0U8LC0",
+   "dth": 19,
+   "dur": 107,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8C9VC98LQ",
+   "ath": 19,
+   "d": "#GC8GUUGUV",
+   "dth": 19,
+   "dur": 76,
+   "o": 2,
+   "p": 66,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PQQY22Y22",
+   "ath": 19,
+   "d": "#LUC9P0PRP",
+   "dth": 19,
+   "dur": 124,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GULQ2VCVU",
+   "ath": 19,
+   "d": "#QU08PL2PR",
+   "dth": 19,
+   "dur": 172,
+   "o": 4,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#JC0U8LC0",
+   "ath": 19,
+   "d": "#P8QU0JPRY",
+   "dth": 19,
+   "dur": 161,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUC9P0PRP",
+   "ath": 19,
+   "d": "#PQQY22Y22",
+   "dth": 19,
+   "dur": 166,
+   "o": 6,
+   "p": 72,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#82P2LY0UQ",
+   "ath": 19,
+   "d": "#P0C8JUYVU",
+   "dth": 19,
+   "dur": 120,
+   "o": 7,
+   "p": 58,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P0C8JUYVU",
+   "ath": 19,
+   "d": "#8C9VC98LQ",
+   "dth": 19,
+   "dur": 175,
+   "o": 8,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GC8GUUGUV",
+   "ath": 19,
+   "d": "#GULQ2VCVU",
+   "dth": 19,
+   "dur": 154,
+   "o": 9,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QU08PL2PR",
+   "ath": 19,
+   "d": "#82P2LY0UQ",
+   "dth": 19,
+   "dur": 122,
+   "o": 10,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 78.0,
+  "members": [
+   {
+    "name": "IR✨VILLAIN♨️",
+    "pos": 1,
+    "tag": "#P8QU0JPRY",
+    "th": 19
+   },
+   {
+    "name": "❣️Gx多ZIDDI❣️",
+    "pos": 2,
+    "tag": "#82P2LY0UQ",
+    "th": 19
+   },
+   {
+    "name": "Lion☆Shahzaman",
+    "pos": 4,
+    "tag": "#LUC9P0PRP",
+    "th": 19
+   },
+   {
+    "name": "Mr Muqeem",
+    "pos": 5,
+    "tag": "#GULQ2VCVU",
+    "th": 19
+   },
+   {
+    "name": "King of coc",
+    "pos": 3,
+    "tag": "#8C9VC98LQ",
+    "th": 19
+   }
+  ],
+  "name": "fw team zombie",
+  "stars": 10,
+  "tag": "#2JU9G8L9R"
+ },
+ "end": "20261229T180021.000Z",
+ "opponent": {
+  "destruction": 88.0,
+  "members": [
+   {
+    "name": "SHARKᵀᵒᵖ⁵⁰",
+    "pos": 2,
+    "tag": "#JC0U8LC0",
+    "th": 19
+   },
+   {
+    "name": "Kroxigor",
+    "pos": 5,
+    "tag": "#GC8GUUGUV",
+    "th": 19
+   },
+   {
+    "name": "Brave",
+    "pos": 3,
+    "tag": "#PQQY22Y22",
+    "th": 19
+   },
+   {
+    "name": "RRK",
+    "pos": 4,
+    "tag": "#QU08PL2PR",
+    "th": 19
+   },
+   {
+    "name": "Bilal",
+    "pos": 1,
+    "tag": "#P0C8JUYVU",
+    "th": 19
+   }
+  ],
+  "name": "Esports Noobs",
+  "stars": 12,
+  "tag": "#2CCJVJ2YR"
+ },
+ "start": "20261229T174521.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}
