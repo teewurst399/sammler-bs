@@ -1011,6 +1011,138 @@
    "p": 66,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#90U2Q9PV9",
+   "ath": 19,
+   "d": "#PGRYGPP0C",
+   "dth": 19,
+   "dur": 20,
+   "o": 93,
+   "p": 14,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#90U2Q9PV9",
+   "ath": 19,
+   "d": "#G90PCV2L8",
+   "dth": 19,
+   "dur": 18,
+   "o": 94,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P9J0GCUJQ",
+   "ath": 19,
+   "d": "#2RCU0RV2C",
+   "dth": 19,
+   "dur": 137,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G90PCV2L8",
+   "ath": 19,
+   "d": "#LUQU9YR0",
+   "dth": 19,
+   "dur": 136,
+   "o": 96,
+   "p": 61,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2RG9JUL",
+   "ath": 19,
+   "d": "#LQY0PYG0",
+   "dth": 19,
+   "dur": 137,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G90PCV2L8",
+   "ath": 19,
+   "d": "#PU90PL8QJ",
+   "dth": 19,
+   "dur": 143,
+   "o": 98,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P2RG9JUL",
+   "ath": 19,
+   "d": "#LUQU9YR0",
+   "dth": 19,
+   "dur": 125,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR289PUC9",
+   "ath": 10,
+   "d": "#YCQUG8RRG",
+   "dth": 19,
+   "dur": 16,
+   "o": 100,
+   "p": 8,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR289PUC9",
+   "ath": 10,
+   "d": "#802YG9Y0L",
+   "dth": 19,
+   "dur": 9,
+   "o": 101,
+   "p": 4,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2980LYRLY",
+   "ath": 19,
+   "d": "#PU90PL8QJ",
+   "dth": 19,
+   "dur": 133,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G882G8CQ",
+   "ath": 19,
+   "d": "#PGRYGPP0C",
+   "dth": 19,
+   "dur": 16,
+   "o": 103,
+   "p": 8,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9G882G8CQ",
+   "ath": 19,
+   "d": "#G90PCV2L8",
+   "dth": 19,
+   "dur": 18,
+   "o": 104,
+   "p": 5,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1264,7 +1396,7 @@
  },
  "end": "20261229T145926.000Z",
  "opponent": {
-  "destruction": 83.2,
+  "destruction": 88.425,
   "members": [
    {
     "name": "seventwo8",
@@ -1508,7 +1640,7 @@
    }
   ],
   "name": "The Saviours",
-  "stars": 95,
+  "stars": 104,
   "tag": "#2RRLL208V"
  },
  "start": "20261228T145926.000Z",

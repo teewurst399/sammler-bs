@@ -252,6 +252,61 @@
    "p": 80,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#GVPULU8UR",
+   "ath": 17,
+   "d": "#L9R9QVP2J",
+   "dth": 17,
+   "dur": 97,
+   "o": 24,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVPULU8UR",
+   "ath": 17,
+   "d": "#P2LCQVJ8P",
+   "dth": 18,
+   "dur": 91,
+   "o": 25,
+   "p": 68,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0LQCV2VV",
+   "ath": 18,
+   "d": "#P2LCQVJ8P",
+   "dth": 18,
+   "dur": 180,
+   "o": 26,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0LQCV2VV",
+   "ath": 18,
+   "d": "#82QRUJ88",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YG9RCVGV",
+   "ath": 18,
+   "d": "#G209YJQ9C",
+   "dth": 19,
+   "dur": 92,
+   "o": 28,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -325,7 +380,7 @@
  },
  "end": "20261228T233846.000Z",
  "opponent": {
-  "destruction": 58.7,
+  "destruction": 89.6,
   "members": [
    {
     "name": "Körmet",
@@ -389,11 +444,11 @@
    }
   ],
   "name": "Kronos‘ Erben",
-  "stars": 16,
+  "stars": 24,
   "tag": "#2QJV80L2G"
  },
  "start": "20261227T233846.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

@@ -329,11 +329,121 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#28L22VRRY",
+   "ath": 18,
+   "d": "#GRR08G99P",
+   "dth": 19,
+   "dur": 119,
+   "o": 31,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CCPRLYUU",
+   "ath": 19,
+   "d": "#8JGY0YR99",
+   "dth": 19,
+   "dur": 118,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8R8L9PU9",
+   "ath": 19,
+   "d": "#9QRG2R00J",
+   "dth": 19,
+   "dur": 130,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#228VJVL8V",
+   "dth": 18,
+   "dur": 154,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRR08G99P",
+   "ath": 19,
+   "d": "#8ULRUVGVQ",
+   "dth": 18,
+   "dur": 176,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JUYU2P9G",
+   "ath": 19,
+   "d": "#22P90Y0Q9",
+   "dth": 19,
+   "dur": 155,
+   "o": 36,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#228VJVL8V",
+   "ath": 18,
+   "d": "#YL0G2R0L",
+   "dth": 18,
+   "dur": 168,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#228VJVL8V",
+   "ath": 18,
+   "d": "#2UV8V8LLU",
+   "dth": 18,
+   "dur": 180,
+   "o": 38,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGUJUJRQV",
+   "ath": 19,
+   "d": "#282YVVC2Y",
+   "dth": 19,
+   "dur": 117,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PGUJUJRQV",
+   "ath": 19,
+   "d": "#JUYU2P9G",
+   "dth": 19,
+   "dur": 103,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 32.6,
+  "destruction": 45.933334,
   "members": [
    {
     "name": "MoKawa",
@@ -517,12 +627,12 @@
    }
   ],
   "name": "CYRUS LAND",
-  "stars": 25,
+  "stars": 37,
   "tag": "#G0YPR9V"
  },
  "end": "20261229T180839.000Z",
  "opponent": {
-  "destruction": 52.733334,
+  "destruction": 68.3,
   "members": [
    {
     "name": "Sganghero",
@@ -706,7 +816,7 @@
    }
   ],
   "name": "Clash Veterani",
-  "stars": 47,
+  "stars": 60,
   "tag": "#2RUJ22P0P"
  },
  "start": "20261228T180839.000Z",

@@ -549,11 +549,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#U9L0QUV",
+   "ath": 19,
+   "d": "#QV9QYL0YR",
+   "dth": 19,
+   "dur": 120,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#U9L0QUV",
+   "ath": 19,
+   "d": "#9V82P82VQ",
+   "dth": 19,
+   "dur": 129,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPVLCJ9RJ",
+   "ath": 19,
+   "d": "#9LCC90RV",
+   "dth": 19,
+   "dur": 180,
+   "o": 53,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LUY2VQ2LC",
+   "ath": 19,
+   "d": "#20UP8JPLU",
+   "dth": 19,
+   "dur": 104,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPVLCJ9RJ",
+   "ath": 19,
+   "d": "#8GQ2JGVL",
+   "dth": 19,
+   "dur": 121,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUY2VQ2LC",
+   "ath": 19,
+   "d": "#282UCP8LC",
+   "dth": 19,
+   "dur": 121,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG8UURJGP",
+   "ath": 19,
+   "d": "#8CUULJQYL",
+   "dth": 19,
+   "dur": 141,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LG8UURJGP",
+   "ath": 19,
+   "d": "#9P0J8YCY9",
+   "dth": 19,
+   "dur": 121,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LYP2G8CCP",
+   "ath": 19,
+   "d": "#QG9R9V8UY",
+   "dth": 18,
+   "dur": 167,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYP2G8CCP",
+   "ath": 19,
+   "d": "#QPJ0UY2V2",
+   "dth": 19,
+   "dur": 154,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CUYCPVUP",
+   "ath": 19,
+   "d": "#LG8UURJGP",
+   "dth": 19,
+   "dur": 120,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CUYCPVUP",
+   "ath": 19,
+   "d": "#GJRR0VGR9",
+   "dth": 19,
+   "dur": 156,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QU2YU9JY",
+   "ath": 19,
+   "d": "#GRCR0RPG8",
+   "dth": 19,
+   "dur": 180,
+   "o": 63,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#V0GVVGGG",
+   "ath": 19,
+   "d": "#88J98LCP9",
+   "dth": 19,
+   "dur": 132,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QV9QYL0YR",
+   "ath": 19,
+   "d": "#2VYRU9QP2",
+   "dth": 19,
+   "dur": 148,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 39.444443,
+  "destruction": 59.155556,
   "members": [
    {
     "name": "⭐²⁰⁰⁰⭐",
@@ -827,12 +992,12 @@
    }
   ],
   "name": "UZBEKISTAN",
-  "stars": 52,
+  "stars": 77,
   "tag": "#2L8J0P8U9"
  },
  "end": "20261229T175411.000Z",
  "opponent": {
-  "destruction": 62.177776,
+  "destruction": 75.51111,
   "members": [
    {
     "name": "The Danger",
@@ -1106,7 +1271,7 @@
    }
   ],
   "name": "ESPORT HEROS",
-  "stars": 83,
+  "stars": 101,
   "tag": "#2CJ99280R"
  },
  "start": "20261228T175411.000Z",

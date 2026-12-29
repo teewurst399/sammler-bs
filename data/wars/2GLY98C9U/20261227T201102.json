@@ -164,11 +164,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LVQYPVCCY",
+   "ath": 18,
+   "d": "#Q8U8PR0VJ",
+   "dth": 16,
+   "dur": 102,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8U8PR0VJ",
+   "ath": 16,
+   "d": "#Q0QCQU9LY",
+   "dth": 16,
+   "dur": 147,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8U8PR0VJ",
+   "ath": 16,
+   "d": "#Q899UQ2YJ",
+   "dth": 15,
+   "dur": 158,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVQYPVCCY",
+   "ath": 18,
+   "d": "#GLGCYCGLL",
+   "dth": 15,
+   "dur": 90,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QY80YL99U",
+   "ath": 17,
+   "d": "#GG2U820QV",
+   "dth": 19,
+   "dur": 96,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLGCYCGLL",
+   "ath": 15,
+   "d": "#YGPQ020YP",
+   "dth": 18,
+   "dur": 143,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLGCYCGLL",
+   "ath": 15,
+   "d": "#LVQYPVCCY",
+   "dth": 18,
+   "dur": 139,
+   "o": 22,
+   "p": 80,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QY80YL99U",
+   "ath": 17,
+   "d": "#9009L2R9",
+   "dth": 19,
+   "dur": 106,
+   "o": 23,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VLP0RP0R",
+   "ath": 18,
+   "d": "#9009L2R9",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VLP0RP0R",
+   "ath": 18,
+   "d": "#LVQYPVCCY",
+   "dth": 18,
+   "dur": 138,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCCRUV8RY",
+   "ath": 15,
+   "d": "#2YJCV82J",
+   "dth": 15,
+   "dur": 163,
+   "o": 26,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GCCRUV8RY",
+   "ath": 15,
+   "d": "#GVLVP02U9",
+   "dth": 15,
+   "dur": 132,
+   "o": 27,
+   "p": 88,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L9VPLQ0RQ",
+   "ath": 15,
+   "d": "#QCUVVJVP2",
+   "dth": 15,
+   "dur": 106,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9VPLQ0RQ",
+   "ath": 15,
+   "d": "#GGQ08J9UG",
+   "dth": 10,
+   "dur": 72,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 35.066666,
+  "destruction": 76.933334,
   "members": [
    {
     "name": "QwestIX0_0",
@@ -262,12 +416,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 15,
+  "stars": 32,
   "tag": "#2GLY98C9U"
  },
  "end": "20261229T191102.000Z",
  "opponent": {
-  "destruction": 58.066666,
+  "destruction": 84.73333,
   "members": [
    {
     "name": "BALKAN",
@@ -361,7 +515,7 @@
    }
   ],
   "name": "--DOSTLAR--",
-  "stars": 26,
+  "stars": 38,
   "tag": "#2R8LYLGYC"
  },
  "start": "20261228T191102.000Z",
