@@ -109,11 +109,110 @@
    "p": 85,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#RQ9YYRQL",
+   "ath": 19,
+   "d": "#G80R2J8CL",
+   "dth": 19,
+   "dur": 143,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8YYP2QUVJ",
+   "ath": 19,
+   "d": "#LJCCRR8YR",
+   "dth": 19,
+   "dur": 149,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPQ8GR9Y",
+   "ath": 19,
+   "d": "#QQ90UGRQL",
+   "dth": 19,
+   "dur": 168,
+   "o": 13,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GY9QQJJLQ",
+   "ath": 19,
+   "d": "#L8GJUCQJV",
+   "dth": 19,
+   "dur": 180,
+   "o": 14,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8VU89V0",
+   "ath": 19,
+   "d": "#YJ9RP0U0C",
+   "dth": 19,
+   "dur": 89,
+   "o": 15,
+   "p": 56,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RPLRRUYL",
+   "ath": 19,
+   "d": "#88YCLJQQ0",
+   "dth": 19,
+   "dur": 121,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#29CJG9802",
+   "ath": 19,
+   "d": "#LPVRQCCLG",
+   "dth": 19,
+   "dur": 178,
+   "o": 17,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJVCCP9YQ",
+   "ath": 19,
+   "d": "#GGCQURGJ",
+   "dth": 19,
+   "dur": 63,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RU09VJGG",
+   "ath": 19,
+   "d": "#LUCLG0GP",
+   "dth": 19,
+   "dur": 136,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 11.333333,
+  "destruction": 15.066667,
   "members": [
    {
     "name": "fcb.162;6",
@@ -207,12 +306,12 @@
    }
   ],
   "name": "Schwarze Elite",
-  "stars": 4,
+  "stars": 6,
   "tag": "#29QVYCJCY"
  },
  "end": "20261230T214031.000Z",
  "opponent": {
-  "destruction": 39.0,
+  "destruction": 90.666664,
   "members": [
    {
     "name": "F3l1X",
@@ -306,7 +405,7 @@
    }
   ],
   "name": "KAYAMA WARRIOR",
-  "stars": 17,
+  "stars": 38,
   "tag": "#PLGGPP9Q"
  },
  "start": "20261229T214031.000Z",

@@ -692,11 +692,33 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YLQU8LP9",
+   "ath": 19,
+   "d": "#LJG290V9J",
+   "dth": 19,
+   "dur": 145,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#98UVCPYPJ",
+   "ath": 19,
+   "d": "#YU0898882",
+   "dth": 19,
+   "dur": 114,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 99.36,
+  "destruction": 100.0,
   "members": [
    {
     "name": "мммм",
@@ -850,7 +872,7 @@
    }
   ],
   "name": "КЫРГЫЗ КАГАН",
-  "stars": 74,
+  "stars": 75,
   "tag": "#UGQPLQ28"
  },
  "end": "20261230T044620.000Z",
@@ -1013,7 +1035,7 @@
   "tag": "#2J9R9UJP2"
  },
  "start": "20261229T044620.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }
