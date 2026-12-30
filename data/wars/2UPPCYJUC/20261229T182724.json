@@ -1,0 +1,344 @@
+{
+ "attacks": [
+  {
+   "a": "#GGY2U9V8Q",
+   "ath": 14,
+   "d": "#G0V2RGQYY",
+   "dth": 14,
+   "dur": 118,
+   "o": 1,
+   "p": 81,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQYRY99V",
+   "ath": 14,
+   "d": "#QP0PCRVR0",
+   "dth": 14,
+   "dur": 120,
+   "o": 2,
+   "p": 72,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9RVUJPRU2",
+   "ath": 15,
+   "d": "#9QYL8CLP",
+   "dth": 14,
+   "dur": 123,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LL0LRRUUU",
+   "ath": 14,
+   "d": "#8UQYQVJGJ",
+   "dth": 14,
+   "dur": 125,
+   "o": 4,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LQ2YL9Q8Y",
+   "ath": 14,
+   "d": "#YVUPVV8GR",
+   "dth": 14,
+   "dur": 170,
+   "o": 5,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0LRRUUU",
+   "ath": 14,
+   "d": "#QP0PCRVR0",
+   "dth": 14,
+   "dur": 162,
+   "o": 6,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8UQYQVJGJ",
+   "ath": 14,
+   "d": "#LL0LRRUUU",
+   "dth": 14,
+   "dur": 92,
+   "o": 7,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LJL0V2CC0",
+   "ath": 13,
+   "d": "#LRP09Y02Q",
+   "dth": 13,
+   "dur": 160,
+   "o": 8,
+   "p": 67,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YVUPVV8GR",
+   "ath": 14,
+   "d": "#LQ2YL9Q8Y",
+   "dth": 14,
+   "dur": 178,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVUPVV8GR",
+   "ath": 14,
+   "d": "#LL0LRRUUU",
+   "dth": 14,
+   "dur": 175,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QYL8CLP",
+   "ath": 14,
+   "d": "#9RVUJPRU2",
+   "dth": 15,
+   "dur": 117,
+   "o": 11,
+   "p": 58,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9QYL8CLP",
+   "ath": 14,
+   "d": "#G0V2RGQYY",
+   "dth": 14,
+   "dur": 97,
+   "o": 12,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9PU2V9Q0",
+   "ath": 16,
+   "d": "#QC8RQ9J02",
+   "dth": 14,
+   "dur": 111,
+   "o": 13,
+   "p": 89,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9R9J2Y0RL",
+   "ath": 15,
+   "d": "#LGQJJ929Y",
+   "dth": 13,
+   "dur": 109,
+   "o": 14,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQYRY99V",
+   "ath": 14,
+   "d": "#QC8RQ9J02",
+   "dth": 14,
+   "dur": 147,
+   "o": 15,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGY2U9V8Q",
+   "ath": 14,
+   "d": "#9RVUJPRU2",
+   "dth": 15,
+   "dur": 175,
+   "o": 16,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9R9J2Y0RL",
+   "ath": 15,
+   "d": "#QC8RQ9J02",
+   "dth": 14,
+   "dur": 97,
+   "o": 17,
+   "p": 69,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9PU2V9Q0",
+   "ath": 16,
+   "d": "#G0V2RGQYY",
+   "dth": 14,
+   "dur": 121,
+   "o": 18,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 68.9,
+  "members": [
+   {
+    "name": "Ghost Rider",
+    "pos": 8,
+    "tag": "#GGVJ82092",
+    "th": 14
+   },
+   {
+    "name": "Lol",
+    "pos": 10,
+    "tag": "#LJL0V2CC0",
+    "th": 13
+   },
+   {
+    "name": "Fxbse613",
+    "pos": 4,
+    "tag": "#Q9PU2V9Q0",
+    "th": 16
+   },
+   {
+    "name": "Rene",
+    "pos": 2,
+    "tag": "#GGY2U9V8Q",
+    "th": 14
+   },
+   {
+    "name": "Not David",
+    "pos": 3,
+    "tag": "#LQ2YL9Q8Y",
+    "th": 14
+   },
+   {
+    "name": "Fqbi",
+    "pos": 7,
+    "tag": "#9R9J2Y0RL",
+    "th": 15
+   },
+   {
+    "name": "Kirito",
+    "pos": 5,
+    "tag": "#LL0LRRUUU",
+    "th": 14
+   },
+   {
+    "name": "LittleGladi",
+    "pos": 9,
+    "tag": "#LPJRLQRRR",
+    "th": 13
+   },
+   {
+    "name": "immfish",
+    "pos": 1,
+    "tag": "#9QYL8CLP",
+    "th": 14
+   },
+   {
+    "name": "⚔️Drachenbraut",
+    "pos": 6,
+    "tag": "#2CQYRY99V",
+    "th": 14
+   }
+  ],
+  "name": "Die Visionäre",
+  "stars": 16,
+  "tag": "#2UPPCYJUC"
+ },
+ "end": "20261231T172724.000Z",
+ "opponent": {
+  "destruction": 30.0,
+  "members": [
+   {
+    "name": "paolo",
+    "pos": 5,
+    "tag": "#8UQYQVJGJ",
+    "th": 14
+   },
+   {
+    "name": "Francesca",
+    "pos": 2,
+    "tag": "#G0V2RGQYY",
+    "th": 14
+   },
+   {
+    "name": "Zzzatt",
+    "pos": 6,
+    "tag": "#QP0PCRVR0",
+    "th": 14
+   },
+   {
+    "name": "alessandro",
+    "pos": 9,
+    "tag": "#LPV9LQUCC",
+    "th": 13
+   },
+   {
+    "name": "The God Of War",
+    "pos": 4,
+    "tag": "#QC8RQ9J02",
+    "th": 14
+   },
+   {
+    "name": "L'ingegnere",
+    "pos": 3,
+    "tag": "#YVUPVV8GR",
+    "th": 14
+   },
+   {
+    "name": "eXiiM",
+    "pos": 7,
+    "tag": "#LGQJJ929Y",
+    "th": 13
+   },
+   {
+    "name": "samuh",
+    "pos": 1,
+    "tag": "#9RVUJPRU2",
+    "th": 15
+   },
+   {
+    "name": "ALB_GRECE_ITA",
+    "pos": 8,
+    "tag": "#GLU2CULJQ",
+    "th": 13
+   },
+   {
+    "name": "white dragon",
+    "pos": 10,
+    "tag": "#LRP09Y02Q",
+    "th": 13
+   }
+  ],
+  "name": "NO MERCY",
+  "stars": 9,
+  "tag": "#2YPGJCP0Y"
+ },
+ "start": "20261230T172724.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

@@ -1418,6 +1418,127 @@
    "p": 90,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#JVRYGJ8U",
+   "ath": 19,
+   "d": "#8RUYVJQ2Q",
+   "dth": 19,
+   "dur": 131,
+   "o": 130,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JVRYGJ8U",
+   "ath": 19,
+   "d": "#U9PVJ9UY",
+   "dth": 19,
+   "dur": 153,
+   "o": 131,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVQUJ22Q",
+   "ath": 19,
+   "d": "#QGRCQ8LU",
+   "dth": 19,
+   "dur": 121,
+   "o": 132,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVQUJ22Q",
+   "ath": 19,
+   "d": "#9JC0UQCJ",
+   "dth": 19,
+   "dur": 48,
+   "o": 133,
+   "p": 28,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#UUVQL9Y",
+   "ath": 19,
+   "d": "#9YQ0RQYGG",
+   "dth": 19,
+   "dur": 180,
+   "o": 134,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP9PQR2LJ",
+   "ath": 19,
+   "d": "#PVU2P92GG",
+   "dth": 19,
+   "dur": 142,
+   "o": 135,
+   "p": 52,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LCG9CPQJ",
+   "ath": 19,
+   "d": "#PLPL8VQ9",
+   "dth": 19,
+   "dur": 112,
+   "o": 136,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8LCG9CPQJ",
+   "ath": 19,
+   "d": "#L29YPQ2JL",
+   "dth": 19,
+   "dur": 128,
+   "o": 137,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JG82PRJ8",
+   "ath": 19,
+   "d": "#9YQ0RQYGG",
+   "dth": 19,
+   "dur": 180,
+   "o": 138,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UYQQ0YR",
+   "ath": 19,
+   "d": "#RL09L0UQ",
+   "dth": 19,
+   "dur": 127,
+   "o": 139,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#UYQQ0YR",
+   "ath": 19,
+   "d": "#2R9QQLJLU",
+   "dth": 19,
+   "dur": 136,
+   "o": 140,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1671,7 +1792,7 @@
  },
  "end": "20261230T185535.000Z",
  "opponent": {
-  "destruction": 97.6,
+  "destruction": 98.4,
   "members": [
    {
     "name": "LEGEND",
@@ -1915,11 +2036,11 @@
    }
   ],
   "name": "S İ N C E 1453",
-  "stars": 112,
+  "stars": 115,
   "tag": "#YYYLQ9P2"
  },
  "start": "20261229T185535.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

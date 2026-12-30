@@ -1,0 +1,2034 @@
+{
+ "attacks": [
+  {
+   "a": "#Y9YJV2Y9L",
+   "ath": 18,
+   "d": "#8Q0GLCVCP",
+   "dth": 19,
+   "dur": 150,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQPVV0Q0U",
+   "ath": 17,
+   "d": "#LL980V0PL",
+   "dth": 17,
+   "dur": 156,
+   "o": 2,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LUCQ9YPQL",
+   "ath": 15,
+   "d": "#9JRY0PUJU",
+   "dth": 15,
+   "dur": 108,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8P90U00J",
+   "ath": 19,
+   "d": "#GVQG9P8R",
+   "dth": 19,
+   "dur": 122,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPGGLPY2U",
+   "ath": 19,
+   "d": "#LYQ0GVV2P",
+   "dth": 19,
+   "dur": 132,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y9YJV2Y9L",
+   "ath": 18,
+   "d": "#PRGPQP9RC",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQPVV0Q0U",
+   "ath": 17,
+   "d": "#YLU88JLGV",
+   "dth": 19,
+   "dur": 169,
+   "o": 7,
+   "p": 90,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8P90U00J",
+   "ath": 19,
+   "d": "#8RGGGPLJY",
+   "dth": 19,
+   "dur": 130,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL980V0PL",
+   "ath": 17,
+   "d": "#YLUJRGYGG",
+   "dth": 17,
+   "dur": 95,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9G8V280J",
+   "ath": 19,
+   "d": "#QQU0VJY08",
+   "dth": 19,
+   "dur": 110,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPGGLPY2U",
+   "ath": 19,
+   "d": "#2RRUP0VV2",
+   "dth": 19,
+   "dur": 118,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LL980V0PL",
+   "ath": 17,
+   "d": "#JGJGLVJR",
+   "dth": 18,
+   "dur": 105,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GP0RCLYJV",
+   "ath": 15,
+   "d": "#RP098YLYY",
+   "dth": 16,
+   "dur": 88,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LUCQ9YPQL",
+   "ath": 15,
+   "d": "#98PVQVJPL",
+   "dth": 18,
+   "dur": 97,
+   "o": 14,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#R2VRUY0L",
+   "ath": 19,
+   "d": "#Y0UQ8QCCV",
+   "dth": 19,
+   "dur": 119,
+   "o": 15,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0JLQYC0G",
+   "ath": 19,
+   "d": "#2QVR8L9CU",
+   "dth": 19,
+   "dur": 133,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GP0RCLYJV",
+   "ath": 15,
+   "d": "#RP090L8VV",
+   "dth": 16,
+   "dur": 79,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0G00PLUL",
+   "ath": 18,
+   "d": "#R2VRUY0L",
+   "dth": 19,
+   "dur": 146,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2VRUY0L",
+   "ath": 19,
+   "d": "#80CQRVPPP",
+   "dth": 19,
+   "dur": 180,
+   "o": 19,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9CCPVJRGP",
+   "ath": 19,
+   "d": "#Y0UQ8QCCV",
+   "dth": 19,
+   "dur": 114,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9CP99U0C",
+   "ath": 18,
+   "d": "#RGPLRP8Q",
+   "dth": 19,
+   "dur": 118,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y0JLQYC0G",
+   "ath": 19,
+   "d": "#YVGGG0CUJ",
+   "dth": 19,
+   "dur": 122,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0G00PLUL",
+   "ath": 18,
+   "d": "#PVUL2YLLY",
+   "dth": 19,
+   "dur": 163,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PGUCJGUP",
+   "ath": 18,
+   "d": "#PUQQV8UUR",
+   "dth": 18,
+   "dur": 129,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGP8YCCVP",
+   "ath": 14,
+   "d": "#2U0R9JLQ0",
+   "dth": 18,
+   "dur": 174,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YLUJRGYGG",
+   "ath": 17,
+   "d": "#Q90JY8VLV",
+   "dth": 18,
+   "dur": 165,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVUL2YLLY",
+   "ath": 19,
+   "d": "#80CQRVPPP",
+   "dth": 19,
+   "dur": 153,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9CP99U0C",
+   "ath": 18,
+   "d": "#9U8ULYJJC",
+   "dth": 19,
+   "dur": 120,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ80P9L9P",
+   "ath": 19,
+   "d": "#98J2PL2J9",
+   "dth": 19,
+   "dur": 142,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PGUCJGUP",
+   "ath": 18,
+   "d": "#YJ2CLCRPU",
+   "dth": 17,
+   "dur": 163,
+   "o": 30,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLUJRGYGG",
+   "ath": 17,
+   "d": "#GQJVRU0CR",
+   "dth": 16,
+   "dur": 147,
+   "o": 31,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ80P9L9P",
+   "ath": 19,
+   "d": "#Y8P90U00J",
+   "dth": 19,
+   "dur": 156,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QGP8YCCVP",
+   "ath": 14,
+   "d": "#GQPVV0Q0U",
+   "dth": 17,
+   "dur": 132,
+   "o": 33,
+   "p": 64,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9C8LGGRVV",
+   "ath": 18,
+   "d": "#Y9YJV2Y9L",
+   "dth": 18,
+   "dur": 155,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9G8V280J",
+   "ath": 19,
+   "d": "#2U80R20Y2",
+   "dth": 19,
+   "dur": 121,
+   "o": 35,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QPR2Q8092",
+   "ath": 18,
+   "d": "#QPGGLPY2U",
+   "dth": 19,
+   "dur": 129,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRJ0R2PUU",
+   "ath": 19,
+   "d": "#8V2YJPYV0",
+   "dth": 19,
+   "dur": 102,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVQG9P8R",
+   "ath": 19,
+   "d": "#PP82JYGLR",
+   "dth": 19,
+   "dur": 95,
+   "o": 38,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9C8LGGRVV",
+   "ath": 18,
+   "d": "#LVCPRP8GC",
+   "dth": 18,
+   "dur": 150,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPR2Q8092",
+   "ath": 18,
+   "d": "#Q9CP99U0C",
+   "dth": 18,
+   "dur": 144,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVQG9P8R",
+   "ath": 19,
+   "d": "#PRGPQP9RC",
+   "dth": 19,
+   "dur": 160,
+   "o": 41,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LRJ0R2PUU",
+   "ath": 19,
+   "d": "#2U80R20Y2",
+   "dth": 19,
+   "dur": 96,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVCPRP8GC",
+   "ath": 18,
+   "d": "#2LGUCGLUQ",
+   "dth": 19,
+   "dur": 136,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8UR9JQG",
+   "ath": 19,
+   "d": "#PRGPQP9RC",
+   "dth": 19,
+   "dur": 130,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q0GLCVCP",
+   "ath": 19,
+   "d": "#2UL8PY8R0",
+   "dth": 19,
+   "dur": 96,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R2GPU0UPR",
+   "ath": 16,
+   "d": "#YPUG80JYQ",
+   "dth": 15,
+   "dur": 68,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Q0GLCVCP",
+   "ath": 19,
+   "d": "#R8UR9JQG",
+   "dth": 19,
+   "dur": 112,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R2GPU0UPR",
+   "ath": 16,
+   "d": "#8YJYJ2PLR",
+   "dth": 16,
+   "dur": 68,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R8UR9JQG",
+   "ath": 19,
+   "d": "#PP82JYGLR",
+   "dth": 19,
+   "dur": 179,
+   "o": 49,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPQCGRGVU",
+   "ath": 19,
+   "d": "#P29YY9JJ0",
+   "dth": 19,
+   "dur": 154,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVUL2YLLY",
+   "ath": 19,
+   "d": "#L9RRCCUV",
+   "dth": 19,
+   "dur": 162,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQCYYYUCC",
+   "ath": 16,
+   "d": "#QGP8YCCVP",
+   "dth": 14,
+   "dur": 83,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPQCGRGVU",
+   "ath": 19,
+   "d": "#P82QR0P0P",
+   "dth": 19,
+   "dur": 179,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U80R20Y2",
+   "ath": 19,
+   "d": "#PP82JYGLR",
+   "dth": 19,
+   "dur": 170,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQCYYYUCC",
+   "ath": 16,
+   "d": "#QR8G2UPGU",
+   "dth": 15,
+   "dur": 81,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLCUR92PV",
+   "ath": 19,
+   "d": "#2QQLQ20RY",
+   "dth": 19,
+   "dur": 99,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QQLQ20RY",
+   "ath": 19,
+   "d": "#QU8JCR9RJ",
+   "dth": 19,
+   "dur": 113,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U80R20Y2",
+   "ath": 19,
+   "d": "#8UGC2RR08",
+   "dth": 19,
+   "dur": 145,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JRY0PUJU",
+   "ath": 15,
+   "d": "#GP0RCLYJV",
+   "dth": 15,
+   "dur": 133,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QQLQ20RY",
+   "ath": 19,
+   "d": "#9CCPVJRGP",
+   "dth": 19,
+   "dur": 132,
+   "o": 60,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JRY0PUJU",
+   "ath": 15,
+   "d": "#G2PCRU9Q9",
+   "dth": 15,
+   "dur": 180,
+   "o": 61,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R29L92GRY",
+   "ath": 16,
+   "d": "#Q00Y0PGV",
+   "dth": 17,
+   "dur": 104,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R29L92GRY",
+   "ath": 16,
+   "d": "#G2PCRU9Q9",
+   "dth": 15,
+   "dur": 73,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PVYLRGV8",
+   "ath": 17,
+   "d": "#9G8V280J",
+   "dth": 19,
+   "dur": 146,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUR8GCVU9",
+   "ath": 16,
+   "d": "#GJVVYGL0U",
+   "dth": 16,
+   "dur": 72,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUQQV8UUR",
+   "ath": 18,
+   "d": "#9PGUCJGUP",
+   "dth": 18,
+   "dur": 133,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PVYLRGV8",
+   "ath": 17,
+   "d": "#92QG2VGYV",
+   "dth": 19,
+   "dur": 180,
+   "o": 67,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUR8GCVU9",
+   "ath": 16,
+   "d": "#GUVCLYJVL",
+   "dth": 18,
+   "dur": 75,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCRUGCPCL",
+   "ath": 16,
+   "d": "#P2RGGYVRJ",
+   "dth": 15,
+   "dur": 101,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQ20Y920C",
+   "ath": 19,
+   "d": "#Y0JLQYC0G",
+   "dth": 19,
+   "dur": 125,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCRUGCPCL",
+   "ath": 16,
+   "d": "#LUCQ9YPQL",
+   "dth": 15,
+   "dur": 102,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2URLQRJC",
+   "ath": 19,
+   "d": "#CQJJCY02",
+   "dth": 18,
+   "dur": 147,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQ20Y920C",
+   "ath": 19,
+   "d": "#GPLYVUQQC",
+   "dth": 19,
+   "dur": 146,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYJVPCPCL",
+   "ath": 15,
+   "d": "#GRGLJ90UP",
+   "dth": 15,
+   "dur": 88,
+   "o": 74,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y2URLQRJC",
+   "ath": 19,
+   "d": "#QPR2Q8092",
+   "dth": 18,
+   "dur": 131,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2YL98GQQY",
+   "ath": 15,
+   "d": "#GQJVRU0CR",
+   "dth": 16,
+   "dur": 78,
+   "o": 76,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYJVPCPCL",
+   "ath": 15,
+   "d": "#GQJVRU0CR",
+   "dth": 16,
+   "dur": 180,
+   "o": 77,
+   "p": 84,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YL98GQQY",
+   "ath": 15,
+   "d": "#GRGLJ90UP",
+   "dth": 15,
+   "dur": 119,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RP090L8VV",
+   "ath": 16,
+   "d": "#GQJVRU0CR",
+   "dth": 16,
+   "dur": 104,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RP090L8VV",
+   "ath": 16,
+   "d": "#YJ2CLCRPU",
+   "dth": 17,
+   "dur": 131,
+   "o": 80,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJL099UY2",
+   "ath": 17,
+   "d": "#YJ2CLCRPU",
+   "dth": 17,
+   "dur": 155,
+   "o": 81,
+   "p": 99,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJL099UY2",
+   "ath": 17,
+   "d": "#LL980V0PL",
+   "dth": 17,
+   "dur": 176,
+   "o": 82,
+   "p": 91,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PURCL98P",
+   "ath": 17,
+   "d": "#YJ2CLCRPU",
+   "dth": 17,
+   "dur": 128,
+   "o": 83,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC829V20P",
+   "ath": 19,
+   "d": "#9CCPVJRGP",
+   "dth": 19,
+   "dur": 131,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PURCL98P",
+   "ath": 17,
+   "d": "#LL980V0PL",
+   "dth": 17,
+   "dur": 143,
+   "o": 85,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9RRCCUV",
+   "ath": 19,
+   "d": "#P8VGQJYQP",
+   "dth": 18,
+   "dur": 96,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U0R9JLQ0",
+   "ath": 18,
+   "d": "#YJ2CLCRPU",
+   "dth": 17,
+   "dur": 104,
+   "o": 87,
+   "p": 92,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC829V20P",
+   "ath": 19,
+   "d": "#92QG2VGYV",
+   "dth": 19,
+   "dur": 124,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L9RRCCUV",
+   "ath": 19,
+   "d": "#G0RLPG9PU",
+   "dth": 18,
+   "dur": 107,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2U0R9JLQ0",
+   "ath": 18,
+   "d": "#LL980V0PL",
+   "dth": 17,
+   "dur": 110,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98PVQVJPL",
+   "ath": 18,
+   "d": "#YJ2CLCRPU",
+   "dth": 17,
+   "dur": 77,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#98PVQVJPL",
+   "ath": 18,
+   "d": "#L92P8P20L",
+   "dth": 17,
+   "dur": 91,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9U8ULYJJC",
+   "ath": 19,
+   "d": "#LRJ0R2PUU",
+   "dth": 19,
+   "dur": 159,
+   "o": 93,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9U8ULYJJC",
+   "ath": 19,
+   "d": "#8RPPGLJJ2",
+   "dth": 19,
+   "dur": 120,
+   "o": 94,
+   "p": 93,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QVR8L9CU",
+   "ath": 19,
+   "d": "#LRJ0R2PUU",
+   "dth": 19,
+   "dur": 143,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G9P008RR",
+   "ath": 19,
+   "d": "#QUGCQYVV8",
+   "dth": 18,
+   "dur": 85,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2QVR8L9CU",
+   "ath": 19,
+   "d": "#8RPPGLJJ2",
+   "dth": 19,
+   "dur": 131,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9G9P008RR",
+   "ath": 19,
+   "d": "#YLU88JLGV",
+   "dth": 19,
+   "dur": 113,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0UQ8QCCV",
+   "ath": 19,
+   "d": "#GLV92Y9L0",
+   "dth": 19,
+   "dur": 84,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0UQ8QCCV",
+   "ath": 19,
+   "d": "#QLCUR92PV",
+   "dth": 19,
+   "dur": 97,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGPLRP8Q",
+   "ath": 19,
+   "d": "#9QC2CVG0Q",
+   "dth": 19,
+   "dur": 149,
+   "o": 101,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#RGPLRP8Q",
+   "ath": 19,
+   "d": "#Y2URLQRJC",
+   "dth": 19,
+   "dur": 164,
+   "o": 102,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CCPVJRGP",
+   "ath": 19,
+   "d": "#GQ80P9L9P",
+   "dth": 19,
+   "dur": 111,
+   "o": 103,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RRUP0VV2",
+   "ath": 19,
+   "d": "#9QC2CVG0Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 104,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UL8PY8R0",
+   "ath": 19,
+   "d": "#9C8LGGRVV",
+   "dth": 18,
+   "dur": 102,
+   "o": 105,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LVUGY08U",
+   "ath": 18,
+   "d": "#9G9P008RR",
+   "dth": 19,
+   "dur": 116,
+   "o": 106,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#80CQRVPPP",
+   "ath": 19,
+   "d": "#8PQV0VVU8",
+   "dth": 18,
+   "dur": 84,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2UL8PY8R0",
+   "ath": 19,
+   "d": "#9QC2CVG0Q",
+   "dth": 19,
+   "dur": 180,
+   "o": 108,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#80CQRVPPP",
+   "ath": 19,
+   "d": "#9LVUGY08U",
+   "dth": 18,
+   "dur": 105,
+   "o": 109,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9LVUGY08U",
+   "ath": 18,
+   "d": "#YPQCGRGVU",
+   "dth": 19,
+   "dur": 172,
+   "o": 110,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RGGGPLJY",
+   "ath": 19,
+   "d": "#9QC2CVG0Q",
+   "dth": 19,
+   "dur": 141,
+   "o": 111,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPLYVUQQC",
+   "ath": 19,
+   "d": "#GQCYYYUCC",
+   "dth": 16,
+   "dur": 62,
+   "o": 112,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GPLYVUQQC",
+   "ath": 19,
+   "d": "#LC829V20P",
+   "dth": 19,
+   "dur": 112,
+   "o": 113,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLCUR92PV",
+   "ath": 19,
+   "d": "#GQ20Y920C",
+   "dth": 19,
+   "dur": 114,
+   "o": 114,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P82QR0P0P",
+   "ath": 19,
+   "d": "#G0G00PLUL",
+   "dth": 18,
+   "dur": 100,
+   "o": 115,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P82QR0P0P",
+   "ath": 19,
+   "d": "#LPG999R92",
+   "dth": 18,
+   "dur": 106,
+   "o": 116,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P29YY9JJ0",
+   "ath": 19,
+   "d": "#80QJYGPJ0",
+   "dth": 18,
+   "dur": 99,
+   "o": 117,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCL8PGC28",
+   "ath": 15,
+   "d": "#8YJYJ2PLR",
+   "dth": 16,
+   "dur": 101,
+   "o": 118,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P29YY9JJ0",
+   "ath": 19,
+   "d": "#GL08V8VL0",
+   "dth": 18,
+   "dur": 117,
+   "o": 119,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PP82JYGLR",
+   "ath": 19,
+   "d": "#2PVYLRGV8",
+   "dth": 17,
+   "dur": 109,
+   "o": 120,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCL8PGC28",
+   "ath": 15,
+   "d": "#YPUG80JYQ",
+   "dth": 15,
+   "dur": 69,
+   "o": 121,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PP82JYGLR",
+   "ath": 19,
+   "d": "#GQPVV0Q0U",
+   "dth": 17,
+   "dur": 114,
+   "o": 122,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CQJJCY02",
+   "ath": 18,
+   "d": "#8Q0GLCVCP",
+   "dth": 19,
+   "dur": 180,
+   "o": 123,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0RLPG9PU",
+   "ath": 18,
+   "d": "#98PVQVJPL",
+   "dth": 18,
+   "dur": 113,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G0RLPG9PU",
+   "ath": 18,
+   "d": "#PURCL98P",
+   "dth": 17,
+   "dur": 99,
+   "o": 125,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CQJJCY02",
+   "ath": 18,
+   "d": "#PRGPQP9RC",
+   "dth": 19,
+   "dur": 176,
+   "o": 126,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQJVRU0CR",
+   "ath": 16,
+   "d": "#GYJVPCPCL",
+   "dth": 15,
+   "dur": 117,
+   "o": 127,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQJVRU0CR",
+   "ath": 16,
+   "d": "#QCL8PGC28",
+   "dth": 15,
+   "dur": 101,
+   "o": 128,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 88.0,
+  "members": [
+   {
+    "name": "Asian hawks",
+    "pos": 30,
+    "tag": "#9LVUGY08U",
+    "th": 18
+   },
+   {
+    "name": "MR.NOOB™",
+    "pos": 36,
+    "tag": "#PUQQV8UUR",
+    "th": 18
+   },
+   {
+    "name": "MR WAVE",
+    "pos": 19,
+    "tag": "#QLCUR92PV",
+    "th": 19
+   },
+   {
+    "name": "MR PIXEL",
+    "pos": 44,
+    "tag": "#G2PCRU9Q9",
+    "th": 15
+   },
+   {
+    "name": "KING OF COC",
+    "pos": 12,
+    "tag": "#P82QR0P0P",
+    "th": 19
+   },
+   {
+    "name": "Sarat",
+    "pos": 17,
+    "tag": "#8RPPGLJJ2",
+    "th": 19
+   },
+   {
+    "name": "❣️YUMiE❣️",
+    "pos": 33,
+    "tag": "#L92P8P20L",
+    "th": 17
+   },
+   {
+    "name": "Sir jee",
+    "pos": 9,
+    "tag": "#LRJ0R2PUU",
+    "th": 19
+   },
+   {
+    "name": "KING",
+    "pos": 8,
+    "tag": "#8UGC2RR08",
+    "th": 19
+   },
+   {
+    "name": "THALA 07",
+    "pos": 27,
+    "tag": "#G0RLPG9PU",
+    "th": 18
+   },
+   {
+    "name": "Sir jee",
+    "pos": 5,
+    "tag": "#PP82JYGLR",
+    "th": 19
+   },
+   {
+    "name": "Femto",
+    "pos": 50,
+    "tag": "#YPUG80JYQ",
+    "th": 15
+   },
+   {
+    "name": "Pramod Singh",
+    "pos": 29,
+    "tag": "#8PQV0VVU8",
+    "th": 18
+   },
+   {
+    "name": "★Sᴀɢᴀʀ★࿐",
+    "pos": 34,
+    "tag": "#LL980V0PL",
+    "th": 17
+   },
+   {
+    "name": "warhawk",
+    "pos": 16,
+    "tag": "#9CCPVJRGP",
+    "th": 19
+   },
+   {
+    "name": "Tejash",
+    "pos": 22,
+    "tag": "#GPLYVUQQC",
+    "th": 19
+   },
+   {
+    "name": "MJ. MANGAN SING",
+    "pos": 26,
+    "tag": "#P8VGQJYQP",
+    "th": 18
+   },
+   {
+    "name": "ikii",
+    "pos": 14,
+    "tag": "#92QG2VGYV",
+    "th": 19
+   },
+   {
+    "name": "Godzilla",
+    "pos": 48,
+    "tag": "#QGP8YCCVP",
+    "th": 14
+   },
+   {
+    "name": "༄ᶦᶰᵈ᭄ঔৣ☬✞SAGAR✞",
+    "pos": 40,
+    "tag": "#LUCQ9YPQL",
+    "th": 15
+   },
+   {
+    "name": "Nafees Khan N.K",
+    "pos": 49,
+    "tag": "#8YJYJ2PLR",
+    "th": 16
+   },
+   {
+    "name": "king raj",
+    "pos": 2,
+    "tag": "#PRGPQP9RC",
+    "th": 19
+   },
+   {
+    "name": "vikram",
+    "pos": 31,
+    "tag": "#YLU88JLGV",
+    "th": 19
+   },
+   {
+    "name": "Cactus JムCK",
+    "pos": 28,
+    "tag": "#9C8LGGRVV",
+    "th": 18
+   },
+   {
+    "name": "suriboss99",
+    "pos": 18,
+    "tag": "#GLV92Y9L0",
+    "th": 19
+   },
+   {
+    "name": "WarHavoc",
+    "pos": 6,
+    "tag": "#R2VRUY0L",
+    "th": 19
+   },
+   {
+    "name": "Legend india",
+    "pos": 24,
+    "tag": "#QPGGLPY2U",
+    "th": 19
+   },
+   {
+    "name": "MR RANDOM",
+    "pos": 38,
+    "tag": "#GQJVRU0CR",
+    "th": 16
+   },
+   {
+    "name": "Sirjee",
+    "pos": 39,
+    "tag": "#GRGLJ90UP",
+    "th": 15
+   },
+   {
+    "name": "N.K نفیس خان",
+    "pos": 4,
+    "tag": "#2LGUCGLUQ",
+    "th": 19
+   },
+   {
+    "name": "❤❤Ayushi❤❤",
+    "pos": 21,
+    "tag": "#Y0JLQYC0G",
+    "th": 19
+   },
+   {
+    "name": "SHIVAM 2",
+    "pos": 47,
+    "tag": "#QR8G2UPGU",
+    "th": 15
+   },
+   {
+    "name": "꧁☆☬JÄŚHÃÑ☬☆꧂",
+    "pos": 15,
+    "tag": "#QU8JCR9RJ",
+    "th": 19
+   },
+   {
+    "name": "Legend Bharat",
+    "pos": 42,
+    "tag": "#GUVCLYJVL",
+    "th": 18
+   },
+   {
+    "name": "Crocodirex",
+    "pos": 7,
+    "tag": "#98J2PL2J9",
+    "th": 19
+   },
+   {
+    "name": "UDIT SK",
+    "pos": 23,
+    "tag": "#Y2URLQRJC",
+    "th": 19
+   },
+   {
+    "name": "【﻿ＶＩＯＬＥＮＣＥ】",
+    "pos": 10,
+    "tag": "#Y8P90U00J",
+    "th": 19
+   },
+   {
+    "name": "Dragon carrier",
+    "pos": 11,
+    "tag": "#P29YY9JJ0",
+    "th": 19
+   },
+   {
+    "name": "Chirayu✔️",
+    "pos": 46,
+    "tag": "#GP0RCLYJV",
+    "th": 15
+   },
+   {
+    "name": "⭐❣️YUMiE❣️⭐",
+    "pos": 20,
+    "tag": "#9QC2CVG0Q",
+    "th": 19
+   },
+   {
+    "name": "Bankai",
+    "pos": 35,
+    "tag": "#YJ2CLCRPU",
+    "th": 17
+   },
+   {
+    "name": "Vartika",
+    "pos": 25,
+    "tag": "#Q9CP99U0C",
+    "th": 18
+   },
+   {
+    "name": "TRIGGER-ØP",
+    "pos": 41,
+    "tag": "#P2RGGYVRJ",
+    "th": 15
+   },
+   {
+    "name": "Arnav Ayush 2",
+    "pos": 32,
+    "tag": "#QUGCQYVV8",
+    "th": 18
+   },
+   {
+    "name": "warrior",
+    "pos": 43,
+    "tag": "#GJVVYGL0U",
+    "th": 16
+   },
+   {
+    "name": "Legend india",
+    "pos": 37,
+    "tag": "#Q90JY8VLV",
+    "th": 18
+   },
+   {
+    "name": "Sir jee",
+    "pos": 3,
+    "tag": "#PVUL2YLLY",
+    "th": 19
+   },
+   {
+    "name": "SHERLOCK",
+    "pos": 13,
+    "tag": "#9G8V280J",
+    "th": 19
+   },
+   {
+    "name": "Deepak",
+    "pos": 1,
+    "tag": "#8Q0GLCVCP",
+    "th": 19
+   },
+   {
+    "name": "NAFEES™",
+    "pos": 45,
+    "tag": "#Q00Y0PGV",
+    "th": 17
+   }
+  ],
+  "name": "TEAM KGF",
+  "stars": 132,
+  "tag": "#2YRVRV0P2"
+ },
+ "end": "20261231T163835.000Z",
+ "opponent": {
+  "destruction": 100.0,
+  "members": [
+   {
+    "name": "Zain-Ali 1",
+    "pos": 8,
+    "tag": "#2QVR8L9CU",
+    "th": 19
+   },
+   {
+    "name": "SWT⭐✨HYDER⭐✨",
+    "pos": 47,
+    "tag": "#PUR8GCVU9",
+    "th": 16
+   },
+   {
+    "name": "SWT Help",
+    "pos": 27,
+    "tag": "#LPG999R92",
+    "th": 18
+   },
+   {
+    "name": "Jawad",
+    "pos": 22,
+    "tag": "#GQ20Y920C",
+    "th": 19
+   },
+   {
+    "name": "SWT ABU AKRAM",
+    "pos": 3,
+    "tag": "#8RGGGPLJY",
+    "th": 19
+   },
+   {
+    "name": "SWT MAZEN_Y",
+    "pos": 9,
+    "tag": "#RGPLRP8Q",
+    "th": 19
+   },
+   {
+    "name": "SWT✨⭐INEOS✨⭐",
+    "pos": 44,
+    "tag": "#R29L92GRY",
+    "th": 16
+   },
+   {
+    "name": "SWT Hadi",
+    "pos": 28,
+    "tag": "#Y9YJV2Y9L",
+    "th": 18
+   },
+   {
+    "name": "SWT⭐AMMAR.TENOO",
+    "pos": 35,
+    "tag": "#98PVQVJPL",
+    "th": 18
+   },
+   {
+    "name": "SWT TENOO",
+    "pos": 12,
+    "tag": "#2U80R20Y2",
+    "th": 19
+   },
+   {
+    "name": "Mohmmad Alaa",
+    "pos": 6,
+    "tag": "#80CQRVPPP",
+    "th": 19
+   },
+   {
+    "name": "SWT Abo Alfadl",
+    "pos": 34,
+    "tag": "#GQPVV0Q0U",
+    "th": 17
+   },
+   {
+    "name": "SWT✨AbuMayamin✨",
+    "pos": 31,
+    "tag": "#JGJGLVJR",
+    "th": 18
+   },
+   {
+    "name": "نويان٤",
+    "pos": 14,
+    "tag": "#2UL8PY8R0",
+    "th": 19
+   },
+   {
+    "name": "7450NY",
+    "pos": 7,
+    "tag": "#YVGGG0CUJ",
+    "th": 19
+   },
+   {
+    "name": "SWT SONIME",
+    "pos": 2,
+    "tag": "#LYQ0GVV2P",
+    "th": 19
+   },
+   {
+    "name": "Ali",
+    "pos": 25,
+    "tag": "#G0G00PLUL",
+    "th": 18
+   },
+   {
+    "name": "SWT Rmaad",
+    "pos": 10,
+    "tag": "#8V2YJPYV0",
+    "th": 19
+   },
+   {
+    "name": "SWT Hasan",
+    "pos": 16,
+    "tag": "#2QQLQ20RY",
+    "th": 19
+   },
+   {
+    "name": "نويان٦",
+    "pos": 4,
+    "tag": "#2RRUP0VV2",
+    "th": 19
+   },
+   {
+    "name": "✨The Knight✨",
+    "pos": 24,
+    "tag": "#QPR2Q8092",
+    "th": 18
+   },
+   {
+    "name": "نويان٢",
+    "pos": 29,
+    "tag": "#80QJYGPJ0",
+    "th": 18
+   },
+   {
+    "name": "S.W.A.T.غياث❤️",
+    "pos": 37,
+    "tag": "#9PGUCJGUP",
+    "th": 18
+   },
+   {
+    "name": "❄️ مُهـࢪهہ ❄️",
+    "pos": 18,
+    "tag": "#GQ80P9L9P",
+    "th": 19
+   },
+   {
+    "name": "ابـو مـحـمـد",
+    "pos": 21,
+    "tag": "#LC829V20P",
+    "th": 19
+   },
+   {
+    "name": "SWT⭐✨✨S.W.A.T⭐",
+    "pos": 45,
+    "tag": "#R2GPU0UPR",
+    "th": 16
+   },
+   {
+    "name": "It's PUP",
+    "pos": 26,
+    "tag": "#LVCPRP8GC",
+    "th": 18
+   },
+   {
+    "name": "SWT⭐SelintHill⭐",
+    "pos": 11,
+    "tag": "#9U8ULYJJC",
+    "th": 19
+   },
+   {
+    "name": "SWT AQ",
+    "pos": 40,
+    "tag": "#GYJVPCPCL",
+    "th": 15
+   },
+   {
+    "name": "SWT AHMED",
+    "pos": 17,
+    "tag": "#L9RRCCUV",
+    "th": 19
+   },
+   {
+    "name": "SWT⭐✨A.T✌️TNT⭐✨",
+    "pos": 36,
+    "tag": "#2U0R9JLQ0",
+    "th": 18
+   },
+   {
+    "name": "SWT Iraq",
+    "pos": 20,
+    "tag": "#YPQCGRGVU",
+    "th": 19
+   },
+   {
+    "name": "SWT✨❗S.W.A.T✨❗",
+    "pos": 49,
+    "tag": "#RP090L8VV",
+    "th": 16
+   },
+   {
+    "name": "SWT⭐✨⭐✨⭐✨",
+    "pos": 50,
+    "tag": "#RP098YLYY",
+    "th": 16
+   },
+   {
+    "name": "swt Savage",
+    "pos": 41,
+    "tag": "#QCL8PGC28",
+    "th": 15
+   },
+   {
+    "name": "SWT ✫star✫",
+    "pos": 1,
+    "tag": "#GVQG9P8R",
+    "th": 19
+   },
+   {
+    "name": "علي حيدر",
+    "pos": 42,
+    "tag": "#2YL98GQQY",
+    "th": 15
+   },
+   {
+    "name": "المدمر",
+    "pos": 39,
+    "tag": "#9JRY0PUJU",
+    "th": 15
+   },
+   {
+    "name": "آلـ℘ـسيـد SWT",
+    "pos": 30,
+    "tag": "#GL08V8VL0",
+    "th": 18
+   },
+   {
+    "name": "☠️فــخــامــة☠️",
+    "pos": 15,
+    "tag": "#R8UR9JQG",
+    "th": 19
+   },
+   {
+    "name": "SWT⭐✨S.W.A.T⭐✨1",
+    "pos": 38,
+    "tag": "#PURCL98P",
+    "th": 17
+   },
+   {
+    "name": "SWT⭐S.W.A.T",
+    "pos": 19,
+    "tag": "#9G9P008RR",
+    "th": 19
+   },
+   {
+    "name": "SWT Abu Zain",
+    "pos": 43,
+    "tag": "#GJL099UY2",
+    "th": 17
+   },
+   {
+    "name": "SWT PUP",
+    "pos": 32,
+    "tag": "#2PVYLRGV8",
+    "th": 17
+   },
+   {
+    "name": "SWT Reo",
+    "pos": 13,
+    "tag": "#QQU0VJY08",
+    "th": 19
+   },
+   {
+    "name": "SWT✨⭐S.W.A.T✨⭐❗",
+    "pos": 46,
+    "tag": "#GCRUGCPCL",
+    "th": 16
+   },
+   {
+    "name": "Zain - Ali 2",
+    "pos": 5,
+    "tag": "#Y0UQ8QCCV",
+    "th": 19
+   },
+   {
+    "name": "الصقر الجارح",
+    "pos": 33,
+    "tag": "#YLUJRGYGG",
+    "th": 17
+   },
+   {
+    "name": "SWT Mohammed",
+    "pos": 23,
+    "tag": "#CQJJCY02",
+    "th": 18
+   },
+   {
+    "name": "SWT⭐✨S.W.A.T⭐✨",
+    "pos": 48,
+    "tag": "#GQCYYYUCC",
+    "th": 16
+   }
+  ],
+  "name": "S.W.A.T",
+  "stars": 150,
+  "tag": "#2JVRRPRCU"
+ },
+ "start": "20261230T163835.000Z",
+ "state": "inWar",
+ "teamSize": 50,
+ "type": "krieg"
+}

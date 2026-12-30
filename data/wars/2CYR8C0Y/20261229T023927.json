@@ -582,11 +582,209 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Q99RJRCR",
+   "ath": 19,
+   "d": "#GY8GJUL9",
+   "dth": 19,
+   "dur": 151,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QY8LPJV2",
+   "ath": 19,
+   "d": "#QVR02QLG",
+   "dth": 19,
+   "dur": 105,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q99RJRCR",
+   "ath": 19,
+   "d": "#Y8YG8UU9",
+   "dth": 19,
+   "dur": 155,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8C9UC2GJ",
+   "ath": 19,
+   "d": "#8RQQ9VJGQ",
+   "dth": 19,
+   "dur": 105,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8C9UC2GJ",
+   "ath": 19,
+   "d": "#VQ08208Q",
+   "dth": 18,
+   "dur": 112,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9L0L0202C",
+   "ath": 17,
+   "d": "#LU00UPUQL",
+   "dth": 14,
+   "dur": 87,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9L0L0202C",
+   "ath": 17,
+   "d": "#80RYCV20",
+   "dth": 17,
+   "dur": 88,
+   "o": 60,
+   "p": 74,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YR8Y2UV0G",
+   "ath": 19,
+   "d": "#GGLPP9J00",
+   "dth": 19,
+   "dur": 154,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCPQ2J8V",
+   "ath": 19,
+   "d": "#8C9UC2GJ",
+   "dth": 19,
+   "dur": 127,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCPQ2J8V",
+   "ath": 19,
+   "d": "#2RCJVJQU2",
+   "dth": 19,
+   "dur": 137,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20JUVPUG",
+   "ath": 19,
+   "d": "#9L0L0202C",
+   "dth": 17,
+   "dur": 116,
+   "o": 64,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YR8Y2UV0G",
+   "ath": 19,
+   "d": "#L2G8CJ8CP",
+   "dth": 19,
+   "dur": 173,
+   "o": 65,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPGJGPLG9",
+   "ath": 19,
+   "d": "#GJL2YJG8J",
+   "dth": 19,
+   "dur": 24,
+   "o": 66,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GPGJGPLG9",
+   "ath": 19,
+   "d": "#LRQVLYQYL",
+   "dth": 19,
+   "dur": 42,
+   "o": 67,
+   "p": 58,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8YG8UU9",
+   "ath": 19,
+   "d": "#GJL2YJG8J",
+   "dth": 19,
+   "dur": 180,
+   "o": 68,
+   "p": 61,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#J8VRPL2U",
+   "ath": 15,
+   "d": "#9L0L0202C",
+   "dth": 17,
+   "dur": 75,
+   "o": 69,
+   "p": 33,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#J8VRPL2U",
+   "ath": 15,
+   "d": "#92U9G0VVL",
+   "dth": 16,
+   "dur": 129,
+   "o": 70,
+   "p": 59,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#28CPVJ20P",
+   "ath": 19,
+   "d": "#GJL2YJG8J",
+   "dth": 19,
+   "dur": 133,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.84,
+  "destruction": 100.0,
   "members": [
    {
     "name": "LMN",
@@ -740,12 +938,12 @@
    }
   ],
   "name": "Bulldog's Lair",
-  "stars": 68,
+  "stars": 75,
   "tag": "#2CYR8C0Y"
  },
  "end": "20261231T013927.000Z",
  "opponent": {
-  "destruction": 72.56,
+  "destruction": 97.64,
   "members": [
    {
     "name": "suhail",
@@ -899,7 +1097,7 @@
    }
   ],
   "name": "heroic thunder",
-  "stars": 51,
+  "stars": 71,
   "tag": "#8JU9VC98"
  },
  "start": "20261230T013927.000Z",

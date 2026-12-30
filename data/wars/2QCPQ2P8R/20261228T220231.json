@@ -439,11 +439,88 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#J8PGRYY2",
+   "ath": 19,
+   "d": "#809VPG2PV",
+   "dth": 18,
+   "dur": 120,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JCVR8CRV",
+   "ath": 19,
+   "d": "#LJ0LLJP2",
+   "dth": 19,
+   "dur": 107,
+   "o": 42,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JCVR8CRV",
+   "ath": 19,
+   "d": "#PC9JVPC0U",
+   "dth": 19,
+   "dur": 148,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2UGRYUYU",
+   "ath": 18,
+   "d": "#LJ0LLJP2",
+   "dth": 19,
+   "dur": 97,
+   "o": 44,
+   "p": 55,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2UGRYUYU",
+   "ath": 18,
+   "d": "#LYPCUUCY8",
+   "dth": 19,
+   "dur": 165,
+   "o": 45,
+   "p": 70,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYPCUUCY8",
+   "ath": 19,
+   "d": "#L2UGRYUYU",
+   "dth": 18,
+   "dur": 112,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2VLC8YJ20",
+   "ath": 18,
+   "d": "#LJ0LLJP2",
+   "dth": 19,
+   "dur": 175,
+   "o": 47,
+   "p": 65,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 93.333336,
+  "destruction": 100.0,
   "members": [
    {
     "name": "cooper",
@@ -537,12 +614,12 @@
    }
   ],
   "name": "Vilified",
-  "stars": 42,
+  "stars": 45,
   "tag": "#2QCPQ2P8R"
  },
  "end": "20261230T210231.000Z",
  "opponent": {
-  "destruction": 96.13333,
+  "destruction": 97.53333,
   "members": [
    {
     "name": "GORAN",
@@ -636,11 +713,11 @@
    }
   ],
   "name": "United",
-  "stars": 42,
+  "stars": 44,
   "tag": "#UYRJ8V82"
  },
  "start": "20261229T210231.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
