@@ -274,11 +274,198 @@
    "p": 95,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#Y92RR8QPY",
+   "ath": 19,
+   "d": "#2JRJYY8JL",
+   "dth": 19,
+   "dur": 93,
+   "o": 26,
+   "p": 71,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Y92RR8QPY",
+   "ath": 19,
+   "d": "#8QQ0RLP2L",
+   "dth": 19,
+   "dur": 118,
+   "o": 27,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#VL2RVJVG",
+   "ath": 19,
+   "d": "#R0LLUVGY0",
+   "dth": 19,
+   "dur": 150,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VL2RVJVG",
+   "ath": 19,
+   "d": "#P880VPUVG",
+   "dth": 19,
+   "dur": 128,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0QC8RP2L",
+   "ath": 14,
+   "d": "#LLC20VYRY",
+   "dth": 14,
+   "dur": 180,
+   "o": 30,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0QC8RP2L",
+   "ath": 14,
+   "d": "#R0YLCPU2R",
+   "dth": 11,
+   "dur": 97,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QQ0RLP2L",
+   "ath": 19,
+   "d": "#8PPGP0P9",
+   "dth": 19,
+   "dur": 85,
+   "o": 32,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8QQ0RLP2L",
+   "ath": 19,
+   "d": "#9P9Q8C8UP",
+   "dth": 18,
+   "dur": 117,
+   "o": 33,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0LLUVGY0",
+   "ath": 19,
+   "d": "#VL2RVJVG",
+   "dth": 19,
+   "dur": 115,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0LLUVGY0",
+   "ath": 19,
+   "d": "#Y2LG0VUJR",
+   "dth": 19,
+   "dur": 119,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU2CP2U9P",
+   "ath": 16,
+   "d": "#L0GPU0JPY",
+   "dth": 17,
+   "dur": 79,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0YLCPU2R",
+   "ath": 11,
+   "d": "#GU2PP2YCQ",
+   "dth": 13,
+   "dur": 107,
+   "o": 37,
+   "p": 42,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9GQ2QV9L9",
+   "ath": 16,
+   "d": "#P0VLP0J0",
+   "dth": 15,
+   "dur": 173,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P880VPUVG",
+   "ath": 19,
+   "d": "#GP0P99GY",
+   "dth": 19,
+   "dur": 135,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GU2PP2YCQ",
+   "ath": 13,
+   "d": "#G0GLRRUVJ",
+   "dth": 10,
+   "dur": 94,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0GLRRUVJ",
+   "ath": 10,
+   "d": "#9YLV0228C",
+   "dth": 13,
+   "dur": 69,
+   "o": 41,
+   "p": 30,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#GPVQLJP8R",
+   "ath": 17,
+   "d": "#2P2GGCVGR",
+   "dth": 17,
+   "dur": 165,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 53.75,
+  "destruction": 83.3,
   "members": [
    {
     "name": "Vader",
@@ -402,12 +589,12 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 30,
+  "stars": 46,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261231T030134.000Z",
  "opponent": {
-  "destruction": 48.5,
+  "destruction": 84.75,
   "members": [
    {
     "name": "buhawi",
@@ -531,7 +718,7 @@
    }
   ],
   "name": "Bikers",
-  "stars": 25,
+  "stars": 46,
   "tag": "#2QURQL9V9"
  },
  "start": "20261230T030134.000Z",

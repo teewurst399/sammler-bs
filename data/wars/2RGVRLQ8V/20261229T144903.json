@@ -1,0 +1,201 @@
+{
+ "attacks": [
+  {
+   "a": "#QJJ88Y2RC",
+   "ath": 16,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 88,
+   "o": 1,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PY9LPJRP",
+   "ath": 18,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 104,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PY9LPJRP",
+   "ath": 18,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 125,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPPC229QP",
+   "ath": 15,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 85,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GU8CUPQ88",
+   "ath": 12,
+   "d": "#P2L20G80C",
+   "dth": 13,
+   "dur": 86,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "Alter\"RUSHER\" 1",
+    "pos": 3,
+    "tag": "#Q9VCUJQL0",
+    "th": 18
+   },
+   {
+    "name": "Verwalter Rh12",
+    "pos": 4,
+    "tag": "#QLUGCV8U",
+    "th": 12
+   },
+   {
+    "name": "v.engineered5",
+    "pos": 7,
+    "tag": "#L8VPUQL0P",
+    "th": 13
+   },
+   {
+    "name": "verw120",
+    "pos": 6,
+    "tag": "#P2L20G80C",
+    "th": 13
+   },
+   {
+    "name": "CwnoobVerwalter",
+    "pos": 1,
+    "tag": "#80G2RCQ",
+    "th": 19
+   },
+   {
+    "name": "v.engineered4",
+    "pos": 8,
+    "tag": "#LYL8VUP00",
+    "th": 13
+   },
+   {
+    "name": "v.engineered3",
+    "pos": 9,
+    "tag": "#GR88LQG02",
+    "th": 13
+   },
+   {
+    "name": "who needs walls",
+    "pos": 10,
+    "tag": "#9P2RYPY9P",
+    "th": 11
+   },
+   {
+    "name": "Alter Verwalter",
+    "pos": 2,
+    "tag": "#L0YPP8YG",
+    "th": 16
+   },
+   {
+    "name": "Verw559",
+    "pos": 5,
+    "tag": "#928RJG8JQ",
+    "th": 12
+   }
+  ],
+  "name": "Alter Verwalter",
+  "stars": 0,
+  "tag": "#2RGVRLQ8V"
+ },
+ "end": "20261231T134903.000Z",
+ "opponent": {
+  "destruction": 40.0,
+  "members": [
+   {
+    "name": "HerculeS",
+    "pos": 5,
+    "tag": "#2R0YRYU9",
+    "th": 13
+   },
+   {
+    "name": "Renaisans",
+    "pos": 3,
+    "tag": "#YPPC229QP",
+    "th": 15
+   },
+   {
+    "name": "Lunnarel.o²",
+    "pos": 8,
+    "tag": "#YJP8L0Y8V",
+    "th": 12
+   },
+   {
+    "name": "Zfahani_",
+    "pos": 10,
+    "tag": "#LY90UUYUV",
+    "th": 10
+   },
+   {
+    "name": "jsjdjd",
+    "pos": 7,
+    "tag": "#Q0Q8Q902G",
+    "th": 13
+   },
+   {
+    "name": "DesaPenghancur",
+    "pos": 6,
+    "tag": "#GU8CUPQ88",
+    "th": 12
+   },
+   {
+    "name": "KALLSTRIA",
+    "pos": 2,
+    "tag": "#QJJ88Y2RC",
+    "th": 16
+   },
+   {
+    "name": "intel CORE™ i3",
+    "pos": 4,
+    "tag": "#UJUYCYP8",
+    "th": 13
+   },
+   {
+    "name": "NOXSTRIAツ",
+    "pos": 1,
+    "tag": "#9PY9LPJRP",
+    "th": 18
+   },
+   {
+    "name": "maderai",
+    "pos": 9,
+    "tag": "#G2UY92RUG",
+    "th": 11
+   }
+  ],
+  "name": "LECI",
+  "stars": 12,
+  "tag": "#2CU8JLV2P"
+ },
+ "start": "20261230T134903.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

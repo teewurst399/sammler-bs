@@ -1,0 +1,185 @@
+{
+ "attacks": [
+  {
+   "a": "#QQC8LVC8J",
+   "ath": 19,
+   "d": "#LL0UCLJ0C",
+   "dth": 19,
+   "dur": 141,
+   "o": 1,
+   "p": 88,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YVQ9LVUU",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 147,
+   "o": 2,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#J9PY8V2",
+   "ath": 19,
+   "d": "#QQC8LVC8J",
+   "dth": 19,
+   "dur": 170,
+   "o": 3,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9PQGL2YLG",
+   "ath": 19,
+   "d": "#J9PY8V2",
+   "dth": 19,
+   "dur": 151,
+   "o": 4,
+   "p": 71,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RC2U09P",
+   "ath": 19,
+   "d": "#28JPJCYUV",
+   "dth": 19,
+   "dur": 161,
+   "o": 5,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28JPJCYUV",
+   "ath": 19,
+   "d": "#9PQGL2YLG",
+   "dth": 19,
+   "dur": 142,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GYJVLCU",
+   "ath": 19,
+   "d": "#YVQ9LVUU",
+   "dth": 19,
+   "dur": 180,
+   "o": 7,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LL0UCLJ0C",
+   "ath": 19,
+   "d": "#2RC2U09P",
+   "dth": 19,
+   "dur": 180,
+   "o": 8,
+   "p": 78,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8GR08QLPL",
+   "ath": 19,
+   "d": "#VRV8GR8R",
+   "dth": 19,
+   "dur": 180,
+   "o": 9,
+   "p": 81,
+   "s": 2,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 1,
+ "clan": {
+  "destruction": 82.4,
+  "members": [
+   {
+    "name": "Warlord",
+    "pos": 5,
+    "tag": "#28JPJCYUV",
+    "th": 19
+   },
+   {
+    "name": "2L4S T,",
+    "pos": 3,
+    "tag": "#2GYJVLCU",
+    "th": 19
+   },
+   {
+    "name": "HZN N0AH",
+    "pos": 4,
+    "tag": "#LL0UCLJ0C",
+    "th": 19
+   },
+   {
+    "name": "99% ツ Marvin",
+    "pos": 1,
+    "tag": "#J9PY8V2",
+    "th": 19
+   },
+   {
+    "name": "NeVeRz",
+    "pos": 2,
+    "tag": "#8GR08QLPL",
+    "th": 19
+   }
+  ],
+  "name": "Horizon Esports",
+  "stars": 11,
+  "tag": "#2GY90QU9J"
+ },
+ "end": "20261227T175315.000Z",
+ "opponent": {
+  "destruction": 68.0,
+  "members": [
+   {
+    "name": "Chel1388",
+    "pos": 1,
+    "tag": "#YVQ9LVUU",
+    "th": 19
+   },
+   {
+    "name": "П.Е.К.К.А",
+    "pos": 3,
+    "tag": "#9PQGL2YLG",
+    "th": 19
+   },
+   {
+    "name": "ᴛʜᴀɴᴏꜱ",
+    "pos": 4,
+    "tag": "#VRV8GR8R",
+    "th": 19
+   },
+   {
+    "name": "GracefulSeeker",
+    "pos": 2,
+    "tag": "#2RC2U09P",
+    "th": 19
+   },
+   {
+    "name": "sayley",
+    "pos": 5,
+    "tag": "#QQC8LVC8J",
+    "th": 19
+   }
+  ],
+  "name": "Boot camp",
+  "stars": 8,
+  "tag": "#89LY2YGU"
+ },
+ "start": "20261227T170815.000Z",
+ "state": "warEnded",
+ "teamSize": 5,
+ "type": "krieg"
+}

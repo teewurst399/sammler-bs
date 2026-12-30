@@ -1352,6 +1352,39 @@
    "p": 59,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#8J2JGGLJ",
+   "ath": 18,
+   "d": "#PJLJUJRPU",
+   "dth": 18,
+   "dur": 156,
+   "o": 124,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#PV2RCC28U",
+   "dth": 19,
+   "dur": 19,
+   "o": 125,
+   "p": 3,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8UU8VP0VJ",
+   "ath": 19,
+   "d": "#9R2V88Q22",
+   "dth": 19,
+   "dur": 6,
+   "o": 126,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1605,7 +1638,7 @@
  },
  "end": "20261230T114843.000Z",
  "opponent": {
-  "destruction": 99.45,
+  "destruction": 99.875,
   "members": [
    {
     "name": "RIO 405",
@@ -1849,11 +1882,11 @@
    }
   ],
   "name": "INDO WAR",
-  "stars": 118,
+  "stars": 119,
   "tag": "#20Q2YLY9G"
  },
  "start": "20261229T114843.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }
