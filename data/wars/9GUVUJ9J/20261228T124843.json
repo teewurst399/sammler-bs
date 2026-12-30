@@ -901,6 +901,160 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#Y0GGGP20U",
+   "ath": 17,
+   "d": "#LYVYGCJ8V",
+   "dth": 18,
+   "dur": 86,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y0GGGP20U",
+   "ath": 17,
+   "d": "#2GJUPV2UL",
+   "dth": 17,
+   "dur": 101,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YC8UPCVC9",
+   "ath": 17,
+   "d": "#GLPGPLJ00",
+   "dth": 18,
+   "dur": 100,
+   "o": 85,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2PCCUJ0J",
+   "ath": 17,
+   "d": "#GLPGPLJ00",
+   "dth": 18,
+   "dur": 94,
+   "o": 86,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQ2R0G8L0",
+   "ath": 18,
+   "d": "#GLPGPLJ00",
+   "dth": 18,
+   "dur": 155,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#229GUGVG9",
+   "ath": 18,
+   "d": "#PV2RCC28U",
+   "dth": 19,
+   "dur": 22,
+   "o": 88,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#229GUGVG9",
+   "ath": 18,
+   "d": "#9R2V88Q22",
+   "dth": 19,
+   "dur": 8,
+   "o": 89,
+   "p": 2,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#PV2RCC28U",
+   "dth": 19,
+   "dur": 103,
+   "o": 90,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2QLLVJR0J",
+   "ath": 19,
+   "d": "#9R2V88Q22",
+   "dth": 19,
+   "dur": 158,
+   "o": 91,
+   "p": 86,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#80RPY0CRQ",
+   "ath": 19,
+   "d": "#LG2P0U9L0",
+   "dth": 19,
+   "dur": 115,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80RPY0CRQ",
+   "ath": 19,
+   "d": "#GCPJCVV08",
+   "dth": 19,
+   "dur": 114,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q0VCUVU0C",
+   "ath": 19,
+   "d": "#2QGJVGQ2U",
+   "dth": 19,
+   "dur": 140,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2URCRVLVV",
+   "ath": 18,
+   "d": "#PJ9J8J0GQ",
+   "dth": 18,
+   "dur": 165,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2URCRVLVV",
+   "ath": 18,
+   "d": "#GQY2Y2RJV",
+   "dth": 18,
+   "dur": 180,
+   "o": 96,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1154,7 +1308,7 @@
  },
  "end": "20261230T114843.000Z",
  "opponent": {
-  "destruction": 69.45,
+  "destruction": 86.525,
   "members": [
    {
     "name": "RIO 405",
@@ -1398,7 +1552,7 @@
    }
   ],
   "name": "INDO WAR",
-  "stars": 82,
+  "stars": 103,
   "tag": "#20Q2YLY9G"
  },
  "start": "20261229T114843.000Z",
