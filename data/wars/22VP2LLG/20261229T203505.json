@@ -175,6 +175,72 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#YVU82VL2V",
+   "ath": 18,
+   "d": "#JVRGJU2L",
+   "dth": 18,
+   "dur": 109,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VR2CJVU0",
+   "ath": 17,
+   "d": "#2J9RUPR9U",
+   "dth": 18,
+   "dur": 180,
+   "o": 18,
+   "p": 64,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPGL2P28Q",
+   "ath": 17,
+   "d": "#G09LU29G2",
+   "dth": 17,
+   "dur": 166,
+   "o": 19,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYRJRYPGR",
+   "ath": 19,
+   "d": "#CVPU0LC2",
+   "dth": 19,
+   "dur": 180,
+   "o": 20,
+   "p": 81,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8JRJJ0UR8",
+   "ath": 19,
+   "d": "#CVPU0LC2",
+   "dth": 19,
+   "dur": 148,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2J9RUPR9U",
+   "ath": 18,
+   "d": "#GP0P09RJ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 22,
+   "p": 54,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -248,7 +314,7 @@
  },
  "end": "20261231T193505.000Z",
  "opponent": {
-  "destruction": 20.0,
+  "destruction": 55.8,
   "members": [
    {
     "name": "Aurelsam",
@@ -312,7 +378,7 @@
    }
   ],
   "name": "pazarlux",
-  "stars": 6,
+  "stars": 15,
   "tag": "#2YC9VCC9U"
  },
  "start": "20261230T193505.000Z",

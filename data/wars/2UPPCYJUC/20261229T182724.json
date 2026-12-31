@@ -219,11 +219,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LPJRLQRRR",
+   "ath": 13,
+   "d": "#LPV9LQUCC",
+   "dth": 13,
+   "dur": 134,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPJRLQRRR",
+   "ath": 13,
+   "d": "#GLU2CULJQ",
+   "dth": 13,
+   "dur": 101,
+   "o": 22,
+   "p": 70,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGVJ82092",
+   "ath": 14,
+   "d": "#LGQJJ929Y",
+   "dth": 13,
+   "dur": 79,
+   "o": 23,
+   "p": 71,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QC8RQ9J02",
+   "ath": 14,
+   "d": "#Q9PU2V9Q0",
+   "dth": 16,
+   "dur": 114,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 68.9,
+  "destruction": 85.9,
   "members": [
    {
     "name": "Ghost Rider",
@@ -287,12 +331,12 @@
    }
   ],
   "name": "Die Visionäre",
-  "stars": 16,
+  "stars": 21,
   "tag": "#2UPPCYJUC"
  },
  "end": "20261231T172724.000Z",
  "opponent": {
-  "destruction": 48.7,
+  "destruction": 58.7,
   "members": [
    {
     "name": "paolo",
@@ -356,7 +400,7 @@
    }
   ],
   "name": "NO MERCY",
-  "stars": 13,
+  "stars": 16,
   "tag": "#2YPGJCP0Y"
  },
  "start": "20261230T172724.000Z",

@@ -934,11 +934,187 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#9PJQR28JL",
+   "ath": 18,
+   "d": "#RY9GJV00",
+   "dth": 18,
+   "dur": 103,
+   "o": 86,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9PJQR28JL",
+   "ath": 18,
+   "d": "#QCVLVCPC",
+   "dth": 18,
+   "dur": 112,
+   "o": 87,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GP2JGJ99C",
+   "ath": 19,
+   "d": "#GUR9VJLUL",
+   "dth": 19,
+   "dur": 101,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL8L88JLL",
+   "ath": 17,
+   "d": "#LCJPQUVVY",
+   "dth": 18,
+   "dur": 149,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QL8L88JLL",
+   "ath": 17,
+   "d": "#2ULCRU9QJ",
+   "dth": 18,
+   "dur": 180,
+   "o": 90,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJ8VVC0VJ",
+   "ath": 16,
+   "d": "#R8UUQ8CQG",
+   "dth": 13,
+   "dur": 109,
+   "o": 91,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YJ8VVC0VJ",
+   "ath": 16,
+   "d": "#GCVCUGG2C",
+   "dth": 13,
+   "dur": 101,
+   "o": 92,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L820UPYGC",
+   "ath": 18,
+   "d": "#GLR9JLG8Y",
+   "dth": 17,
+   "dur": 112,
+   "o": 93,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#L820UPYGC",
+   "ath": 18,
+   "d": "#QC29QLJLC",
+   "dth": 18,
+   "dur": 94,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUPR0LLJ9",
+   "ath": 18,
+   "d": "#GLRYL8289",
+   "dth": 16,
+   "dur": 88,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YUPR0LLJ9",
+   "ath": 18,
+   "d": "#2RPQVPPVC",
+   "dth": 17,
+   "dur": 100,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2ULCRU9QJ",
+   "ath": 18,
+   "d": "#GCVCUGG2C",
+   "dth": 13,
+   "dur": 70,
+   "o": 97,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2ULCRU9QJ",
+   "ath": 18,
+   "d": "#R8UUQ8CQG",
+   "dth": 13,
+   "dur": 77,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U0RGGCR9",
+   "ath": 19,
+   "d": "#PPRUY2YV0",
+   "dth": 19,
+   "dur": 180,
+   "o": 99,
+   "p": 94,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#U0RGGCR9",
+   "ath": 19,
+   "d": "#GY9RCLUVU",
+   "dth": 19,
+   "dur": 180,
+   "o": 100,
+   "p": 79,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8Q2L9U8UJ",
+   "ath": 18,
+   "d": "#LP0R9LR0P",
+   "dth": 18,
+   "dur": 166,
+   "o": 101,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 89.675,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ZzJmRzZ",
@@ -1182,12 +1358,12 @@
    }
   ],
   "name": "Rabfinger",
-  "stars": 106,
+  "stars": 120,
   "tag": "#288PQ2JP9"
  },
  "end": "20261231T094952.000Z",
  "opponent": {
-  "destruction": 84.375,
+  "destruction": 94.0,
   "members": [
    {
     "name": "ayush_J",
@@ -1431,11 +1607,11 @@
    }
   ],
   "name": "Wanu-Kuni",
-  "stars": 93,
+  "stars": 104,
   "tag": "#2LC2J0LGP"
  },
  "start": "20261230T094952.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 40,
  "type": "krieg"
 }

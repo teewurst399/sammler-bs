@@ -1,8 +1,163 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#QCV8LCPL9",
+   "ath": 17,
+   "d": "#9QLGCQVV",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 73,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QLGCQVV",
+   "ath": 19,
+   "d": "#LGJCRRCUC",
+   "dth": 17,
+   "dur": 107,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PPG9LQ8VJ",
+   "ath": 18,
+   "d": "#LCJU0Q229",
+   "dth": 18,
+   "dur": 156,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PP922R0R",
+   "ath": 18,
+   "d": "#9L0VQ00RY",
+   "dth": 18,
+   "dur": 93,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8GGC2QGLU",
+   "ath": 17,
+   "d": "#PRY8UR2RU",
+   "dth": 18,
+   "dur": 122,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PJV2QV0LY",
+   "ath": 18,
+   "d": "#QCV8LCPL9",
+   "dth": 17,
+   "dur": 139,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8CRJL2VVP",
+   "ath": 17,
+   "d": "#8QG8YJG9P",
+   "dth": 17,
+   "dur": 117,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YJ90RY2V",
+   "ath": 17,
+   "d": "#GPY90GCY9",
+   "dth": 19,
+   "dur": 150,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GC8ULYCG",
+   "ath": 18,
+   "d": "#9LGQRPVUL",
+   "dth": 19,
+   "dur": 176,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29GYCGCR8",
+   "ath": 19,
+   "d": "#9URRLRU2V",
+   "dth": 17,
+   "dur": 65,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCJU0Q229",
+   "ath": 18,
+   "d": "#29GYCGCR8",
+   "dth": 19,
+   "dur": 71,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PVQCCVPY0",
+   "ath": 19,
+   "d": "#9YJ90RY2V",
+   "dth": 17,
+   "dur": 140,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QRJCYYQ8G",
+   "ath": 16,
+   "d": "#LGJ0VGV0G",
+   "dth": 18,
+   "dur": 95,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPY90GCY9",
+   "ath": 19,
+   "d": "#RYUQR8CP",
+   "dth": 17,
+   "dur": 27,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 60.0,
   "members": [
    {
     "name": "SUPREME",
@@ -96,12 +251,12 @@
    }
   ],
   "name": "BATTLE KING'S",
-  "stars": 0,
+  "stars": 27,
   "tag": "#2J9L2CPPJ"
  },
  "end": "20261231T210253.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 31.533333,
   "members": [
    {
     "name": "BotGaming77",
@@ -195,7 +350,7 @@
    }
   ],
   "name": "FIGHTING ARENA",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2JPULPYVQ"
  },
  "start": "20261231T010253.000Z",

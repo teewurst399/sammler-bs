@@ -120,6 +120,94 @@
    "p": 95,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GLU2V8YYG",
+   "ath": 19,
+   "d": "#GG9GYC09U",
+   "dth": 18,
+   "dur": 164,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLU2V8YYG",
+   "ath": 19,
+   "d": "#9PPL29LPG",
+   "dth": 18,
+   "dur": 155,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPV0PC9QR",
+   "ath": 19,
+   "d": "#2UC2JV0G2",
+   "dth": 18,
+   "dur": 139,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GPV0PC9QR",
+   "ath": 19,
+   "d": "#9Q2PCLCGC",
+   "dth": 18,
+   "dur": 151,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV99JGCLQ",
+   "ath": 18,
+   "d": "#9R92UPJCG",
+   "dth": 18,
+   "dur": 117,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QV99JGCLQ",
+   "ath": 18,
+   "d": "#R2LCUY8JP",
+   "dth": 18,
+   "dur": 121,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLCVP99QG",
+   "ath": 18,
+   "d": "#GLQ9YRR89",
+   "dth": 12,
+   "dur": 121,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLCVP99QG",
+   "ath": 18,
+   "d": "#98YC0G80R",
+   "dth": 18,
+   "dur": 61,
+   "o": 19,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -193,7 +281,7 @@
  },
  "end": "20261231T101642.000Z",
  "opponent": {
-  "destruction": 38.2,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Habib❤️Rim 3",
@@ -257,11 +345,11 @@
    }
   ],
   "name": "+999 AU-RA",
-  "stars": 11,
+  "stars": 30,
   "tag": "#2J2898QP8"
  },
  "start": "20261230T101642.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }
