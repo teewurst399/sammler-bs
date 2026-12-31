@@ -450,6 +450,116 @@
    "p": 78,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#8PGP0R080",
+   "ath": 18,
+   "d": "#GLYVJGQUR",
+   "dth": 19,
+   "dur": 97,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLP2JJYC0",
+   "ath": 18,
+   "d": "#GQUUQ2JYC",
+   "dth": 16,
+   "dur": 146,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YLP2JJYC0",
+   "ath": 18,
+   "d": "#Q9CQCR99Q",
+   "dth": 18,
+   "dur": 180,
+   "o": 44,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ89CY8V2",
+   "ath": 16,
+   "d": "#QQY8VCQVR",
+   "dth": 16,
+   "dur": 107,
+   "o": 45,
+   "p": 91,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YQ89CY8V2",
+   "ath": 16,
+   "d": "#9PCQQGLG",
+   "dth": 16,
+   "dur": 125,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L9P0LQLY",
+   "ath": 18,
+   "d": "#L08VPLUQL",
+   "dth": 15,
+   "dur": 127,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2L9P0LQLY",
+   "ath": 18,
+   "d": "#QQY8VCQVR",
+   "dth": 16,
+   "dur": 156,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GQUUQ2JYC",
+   "ath": 16,
+   "d": "#QGPJ9J9VQ",
+   "dth": 16,
+   "dur": 141,
+   "o": 49,
+   "p": 82,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#LYVC9QPCC",
+   "ath": 14,
+   "d": "#QRRVYGQRV",
+   "dth": 13,
+   "dur": 99,
+   "o": 50,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYVC9QPCC",
+   "ath": 14,
+   "d": "#LQ0VVV902",
+   "dth": 14,
+   "dur": 167,
+   "o": 51,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -553,7 +663,7 @@
  },
  "end": "20261231T121858.000Z",
  "opponent": {
-  "destruction": 75.8,
+  "destruction": 98.53333,
   "members": [
    {
     "name": "ṂÖṝṪḖẓẨ",
@@ -647,11 +757,11 @@
    }
   ],
   "name": "☆Parsian Golf☆",
-  "stars": 33,
+  "stars": 44,
   "tag": "#22PL8JPPY"
  },
  "start": "20261230T121858.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }

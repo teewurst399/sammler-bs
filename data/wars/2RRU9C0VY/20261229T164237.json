@@ -703,11 +703,66 @@
    "p": 29,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#90LRQ89RQ",
+   "ath": 19,
+   "d": "#LJ0CUJPQR",
+   "dth": 19,
+   "dur": 148,
+   "o": 65,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#90LRQ89RQ",
+   "ath": 19,
+   "d": "#PQCQYCRJV",
+   "dth": 19,
+   "dur": 115,
+   "o": 66,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LJ0CUJPQR",
+   "ath": 19,
+   "d": "#Y9Y08V22C",
+   "dth": 19,
+   "dur": 127,
+   "o": 67,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9QRYRG20V",
+   "ath": 19,
+   "d": "#QRCJVQ8UC",
+   "dth": 19,
+   "dur": 149,
+   "o": 68,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9QRYRG20V",
+   "ath": 19,
+   "d": "#YU2P8P0LY",
+   "dth": 19,
+   "dur": 154,
+   "o": 69,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 96.8,
+  "destruction": 99.0,
   "members": [
    {
     "name": "MeMoRy",
@@ -831,7 +886,7 @@
    }
   ],
   "name": "SRI LANKA",
-  "stars": 53,
+  "stars": 57,
   "tag": "#2RRU9C0VY"
  },
  "end": "20261231T154237.000Z",
@@ -964,7 +1019,7 @@
   "tag": "#2R8Q0C90G"
  },
  "start": "20261230T154237.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }

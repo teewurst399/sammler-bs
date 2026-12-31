@@ -109,11 +109,187 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#2PLPQJQ80",
+   "ath": 19,
+   "d": "#LYLYGV9RL",
+   "dth": 19,
+   "dur": 110,
+   "o": 11,
+   "p": 85,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PLPQJQ80",
+   "ath": 19,
+   "d": "#28QPU0R99",
+   "dth": 18,
+   "dur": 120,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8RRU88VQC",
+   "ath": 19,
+   "d": "#GC8UPRJ9Q",
+   "dth": 13,
+   "dur": 72,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8RRU88VQC",
+   "ath": 19,
+   "d": "#LPJ2VC9C9",
+   "dth": 14,
+   "dur": 82,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#JGGQYRLC",
+   "ath": 19,
+   "d": "#QUV9URJLY",
+   "dth": 19,
+   "dur": 97,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2Y0LGQLP2",
+   "ath": 19,
+   "d": "#GU9GUJPJG",
+   "dth": 14,
+   "dur": 74,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y0LGQLP2",
+   "ath": 19,
+   "d": "#YPL2YPGUP",
+   "dth": 15,
+   "dur": 82,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#290J9V99R",
+   "ath": 17,
+   "d": "#GQ2Q9UJUJ",
+   "dth": 17,
+   "dur": 108,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#290J9V99R",
+   "ath": 17,
+   "d": "#RQ8PRJCC",
+   "dth": 17,
+   "dur": 124,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YJLV9UU9",
+   "ath": 19,
+   "d": "#8RRU88VQC",
+   "dth": 19,
+   "dur": 177,
+   "o": 20,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#L9Y2LGLUQ",
+   "ath": 19,
+   "d": "#28QVUYJ0L",
+   "dth": 17,
+   "dur": 84,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JGGQYRLC",
+   "ath": 19,
+   "d": "#8RRU88VQC",
+   "dth": 19,
+   "dur": 91,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPJ2VC9C9",
+   "ath": 14,
+   "d": "#YYP9L9C2Y",
+   "dth": 14,
+   "dur": 131,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPJ2VC9C9",
+   "ath": 14,
+   "d": "#88P09LR",
+   "dth": 19,
+   "dur": 4,
+   "o": 24,
+   "p": 7,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#89J8JLVJ8",
+   "ath": 17,
+   "d": "#8CPJ8GUU",
+   "dth": 17,
+   "dur": 151,
+   "o": 25,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#YPL2YPGUP",
+   "ath": 15,
+   "d": "#290J9V99R",
+   "dth": 17,
+   "dur": 158,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 49.8,
+  "destruction": 90.0,
   "members": [
    {
     "name": "Mega |V",
@@ -207,12 +383,12 @@
    }
   ],
   "name": "#Black Stone# 6",
-  "stars": 22,
+  "stars": 40,
   "tag": "#2G8ULRP8R"
  },
  "end": "20261231T183510.000Z",
  "opponent": {
-  "destruction": 6.2,
+  "destruction": 52.333332,
   "members": [
    {
     "name": "Bibichelle",
@@ -306,7 +482,7 @@
    }
   ],
   "name": "GoodVibes UBS",
-  "stars": 2,
+  "stars": 22,
   "tag": "#2QGUCLLG2"
  },
  "start": "20261230T183510.000Z",

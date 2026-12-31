@@ -1,0 +1,119 @@
+{
+ "attacks": [
+  {
+   "a": "#CYJ0P0VY",
+   "ath": 17,
+   "d": "#YJCVJQQ2C",
+   "dth": 16,
+   "dur": 122,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80L8P2UUC",
+   "ath": 19,
+   "d": "#Y8RLLRLPR",
+   "dth": 18,
+   "dur": 122,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80L8P2UUC",
+   "ath": 19,
+   "d": "#P0UR9YQ2R",
+   "dth": 19,
+   "dur": 146,
+   "o": 3,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "mazharul smh",
+    "pos": 4,
+    "tag": "#R2JQRQ92Q",
+    "th": 16
+   },
+   {
+    "name": "mazharul_islam",
+    "pos": 1,
+    "tag": "#P0UR9YQ2R",
+    "th": 19
+   },
+   {
+    "name": "Joshim islam",
+    "pos": 5,
+    "tag": "#GG8R8UYP0",
+    "th": 13
+   },
+   {
+    "name": "MH ËMÕÑ",
+    "pos": 2,
+    "tag": "#Y8RLLRLPR",
+    "th": 18
+   },
+   {
+    "name": "THE DANGER BD",
+    "pos": 3,
+    "tag": "#YJCVJQQ2C",
+    "th": 16
+   }
+  ],
+  "name": "BANGLADESH WC",
+  "stars": 0,
+  "tag": "#QGVUCCPC"
+ },
+ "end": "20270101T103817.000Z",
+ "opponent": {
+  "destruction": 55.6,
+  "members": [
+   {
+    "name": "Gryf",
+    "pos": 2,
+    "tag": "#CYJ0P0VY",
+    "th": 17
+   },
+   {
+    "name": "whitekruk",
+    "pos": 1,
+    "tag": "#80L8P2UUC",
+    "th": 19
+   },
+   {
+    "name": "TEK-14",
+    "pos": 4,
+    "tag": "#P0VGYCYR",
+    "th": 13
+   },
+   {
+    "name": "esixaldo",
+    "pos": 3,
+    "tag": "#LGCPPGY8J",
+    "th": 15
+   },
+   {
+    "name": "gingeralefrog",
+    "pos": 5,
+    "tag": "#G9UJVQLJJ",
+    "th": 10
+   }
+  ],
+  "name": "Gdynia",
+  "stars": 8,
+  "tag": "#9CGPJ2UC"
+ },
+ "start": "20261231T103817.000Z",
+ "state": "inWar",
+ "teamSize": 5,
+ "type": "krieg"
+}

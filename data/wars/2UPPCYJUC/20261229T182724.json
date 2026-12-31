@@ -263,11 +263,88 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#LQ2YL9Q8Y",
+   "ath": 14,
+   "d": "#LGQJJ929Y",
+   "dth": 13,
+   "dur": 114,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RVUJPRU2",
+   "ath": 15,
+   "d": "#GGY2U9V8Q",
+   "dth": 14,
+   "dur": 99,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QC8RQ9J02",
+   "ath": 14,
+   "d": "#2CQYRY99V",
+   "dth": 14,
+   "dur": 118,
+   "o": 27,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UQYQVJGJ",
+   "ath": 14,
+   "d": "#2CQYRY99V",
+   "dth": 14,
+   "dur": 76,
+   "o": 28,
+   "p": 75,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GLU2CULJQ",
+   "ath": 13,
+   "d": "#LJL0V2CC0",
+   "dth": 13,
+   "dur": 109,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGVJ82092",
+   "ath": 14,
+   "d": "#LRP09Y02Q",
+   "dth": 13,
+   "dur": 87,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LRP09Y02Q",
+   "ath": 13,
+   "d": "#GGVJ82092",
+   "dth": 14,
+   "dur": 135,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.9,
+  "destruction": 89.6,
   "members": [
    {
     "name": "Ghost Rider",
@@ -331,12 +408,12 @@
    }
   ],
   "name": "Die Visionäre",
-  "stars": 21,
+  "stars": 23,
   "tag": "#2UPPCYJUC"
  },
  "end": "20261231T172724.000Z",
  "opponent": {
-  "destruction": 58.7,
+  "destruction": 87.7,
   "members": [
    {
     "name": "paolo",
@@ -400,11 +477,11 @@
    }
   ],
   "name": "NO MERCY",
-  "stars": 16,
+  "stars": 26,
   "tag": "#2YPGJCP0Y"
  },
  "start": "20261230T172724.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

@@ -340,11 +340,154 @@
    "p": 83,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#9CG2U92YC",
+   "ath": 18,
+   "d": "#9RQG298YU",
+   "dth": 15,
+   "dur": 83,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9CG2U92YC",
+   "ath": 18,
+   "d": "#VQR2Q9L",
+   "dth": 15,
+   "dur": 95,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CJY99LVJ",
+   "ath": 15,
+   "d": "#9GYQJJRPL",
+   "dth": 14,
+   "dur": 83,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9GYQJJRPL",
+   "ath": 14,
+   "d": "#LJL0UGLRC",
+   "dth": 15,
+   "dur": 180,
+   "o": 35,
+   "p": 87,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9GYQJJRPL",
+   "ath": 14,
+   "d": "#G8U0UUGUQ",
+   "dth": 16,
+   "dur": 176,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QL99GL9VL",
+   "ath": 15,
+   "d": "#2PG9C2P0Q",
+   "dth": 16,
+   "dur": 133,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CJY99LVJ",
+   "ath": 15,
+   "d": "#QCUVVJVP2",
+   "dth": 15,
+   "dur": 111,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCCRUV8RY",
+   "ath": 15,
+   "d": "#LJL0UGLRC",
+   "dth": 15,
+   "dur": 138,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCCRUV8RY",
+   "ath": 15,
+   "d": "#V99PCV2C",
+   "dth": 15,
+   "dur": 155,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8U0UUGUQ",
+   "ath": 16,
+   "d": "#GGQ08J9UG",
+   "dth": 10,
+   "dur": 56,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8U0UUGUQ",
+   "ath": 16,
+   "d": "#29JC90YRP",
+   "dth": 19,
+   "dur": 14,
+   "o": 42,
+   "p": 16,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9RQG298YU",
+   "ath": 15,
+   "d": "#2CJY99LVJ",
+   "dth": 15,
+   "dur": 136,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9RQG298YU",
+   "ath": 15,
+   "d": "#QL99GL9VL",
+   "dth": 15,
+   "dur": 117,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 71.13333,
+  "destruction": 98.0,
   "members": [
    {
     "name": "QwestIX0_0",
@@ -438,12 +581,12 @@
    }
   ],
   "name": "#Black Stone# 5",
-  "stars": 30,
+  "stars": 43,
   "tag": "#2GLY98C9U"
  },
  "end": "20261231T183610.000Z",
  "opponent": {
-  "destruction": 66.666664,
+  "destruction": 100.0,
   "members": [
    {
     "name": "GOGOTÂ",
@@ -537,7 +680,7 @@
    }
   ],
   "name": "La mafia",
-  "stars": 30,
+  "stars": 45,
   "tag": "#2JPQ2QJ8U"
  },
  "start": "20261230T183610.000Z",

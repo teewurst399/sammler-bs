@@ -109,11 +109,198 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LR8UGJLRQ",
+   "ath": 19,
+   "d": "#QYJ82VR20",
+   "dth": 19,
+   "dur": 83,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRYV8UUYY",
+   "ath": 19,
+   "d": "#2998C0GLG",
+   "dth": 19,
+   "dur": 119,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRYV8UUYY",
+   "ath": 19,
+   "d": "#9URV8RLRJ",
+   "dth": 18,
+   "dur": 119,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVQYJCCUU",
+   "ath": 19,
+   "d": "#PP9JVLJ09",
+   "dth": 19,
+   "dur": 70,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JGGU92GP",
+   "ath": 19,
+   "d": "#PRJV2G9CL",
+   "dth": 19,
+   "dur": 74,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JGGU92GP",
+   "ath": 19,
+   "d": "#9RU99LJ29",
+   "dth": 16,
+   "dur": 114,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9U9CRLLC",
+   "ath": 15,
+   "d": "#LG2UUC280",
+   "dth": 15,
+   "dur": 169,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU2Q29Q2P",
+   "ath": 19,
+   "d": "#JULULGV0",
+   "dth": 19,
+   "dur": 46,
+   "o": 18,
+   "p": 55,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LU2Q29Q2P",
+   "ath": 19,
+   "d": "#9P0YQ0VJU",
+   "dth": 19,
+   "dur": 44,
+   "o": 19,
+   "p": 52,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9RU99LJ29",
+   "ath": 16,
+   "d": "#GCRY9CJ99",
+   "dth": 19,
+   "dur": 156,
+   "o": 20,
+   "p": 87,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PCQQ8YGL",
+   "ath": 18,
+   "d": "#JULULGV0",
+   "dth": 19,
+   "dur": 146,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PQGLGG02",
+   "ath": 15,
+   "d": "#PRJV2G9CL",
+   "dth": 19,
+   "dur": 133,
+   "o": 22,
+   "p": 75,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PQGLGG02",
+   "ath": 15,
+   "d": "#9RU99LJ29",
+   "dth": 16,
+   "dur": 162,
+   "o": 23,
+   "p": 89,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9U9CRLLC",
+   "ath": 15,
+   "d": "#2GCY8PY8",
+   "dth": 19,
+   "dur": 36,
+   "o": 24,
+   "p": 39,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LQYLLRPL8",
+   "ath": 14,
+   "d": "#2GCY8PY8",
+   "dth": 19,
+   "dur": 29,
+   "o": 25,
+   "p": 35,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LQYLLRPL8",
+   "ath": 14,
+   "d": "#G0LLQVC2",
+   "dth": 19,
+   "dur": 52,
+   "o": 26,
+   "p": 48,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#LG2UUC280",
+   "ath": 15,
+   "d": "#LQYLLRPL8",
+   "dth": 14,
+   "dur": 88,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 53.333332,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Dragon Slayer",
@@ -207,12 +394,12 @@
    }
   ],
   "name": "FLYHIGH ANDREWE",
-  "stars": 24,
+  "stars": 45,
   "tag": "#2RLULP90R"
  },
  "end": "20270101T085032.000Z",
  "opponent": {
-  "destruction": 11.533334,
+  "destruction": 24.0,
   "members": [
    {
     "name": "Mr.Aakash",
@@ -306,7 +493,7 @@
    }
   ],
   "name": "#GABBAR IS BACK",
-  "stars": 5,
+  "stars": 10,
   "tag": "#Q8U2VJVL"
  },
  "start": "20261231T085032.000Z",

@@ -549,11 +549,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GUCP9PJ9V",
+   "ath": 15,
+   "d": "#G8J2GR8QQ",
+   "dth": 15,
+   "dur": 171,
+   "o": 51,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#CVU9RVPP",
+   "ath": 17,
+   "d": "#8UCRGPCCR",
+   "dth": 15,
+   "dur": 116,
+   "o": 52,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGQLCYLV",
+   "ath": 15,
+   "d": "#GGURVY289",
+   "dth": 16,
+   "dur": 134,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLY9QU8JU",
+   "ath": 14,
+   "d": "#Q2PURV92U",
+   "dth": 15,
+   "dur": 138,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGLURVU22",
+   "ath": 15,
+   "d": "#G8J2GR8QQ",
+   "dth": 15,
+   "dur": 115,
+   "o": 55,
+   "p": 68,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8P0YJQLUL",
+   "ath": 13,
+   "d": "#R0QG02L80",
+   "dth": 14,
+   "dur": 180,
+   "o": 56,
+   "p": 97,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8P0YJQLUL",
+   "ath": 13,
+   "d": "#QU2228ULJ",
+   "dth": 14,
+   "dur": 157,
+   "o": 57,
+   "p": 93,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QGQLCYLV",
+   "ath": 15,
+   "d": "#G8J2GR8QQ",
+   "dth": 15,
+   "dur": 131,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QGURYCLRR",
+   "ath": 13,
+   "d": "#R0QG02L80",
+   "dth": 14,
+   "dur": 129,
+   "o": 59,
+   "p": 78,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QGURYCLRR",
+   "ath": 13,
+   "d": "#QU2228ULJ",
+   "dth": 14,
+   "dur": 166,
+   "o": 60,
+   "p": 84,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QLY9QU8JU",
+   "ath": 14,
+   "d": "#QU2228ULJ",
+   "dth": 14,
+   "dur": 147,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCLRL8YRL",
+   "ath": 14,
+   "d": "#R0QG02L80",
+   "dth": 14,
+   "dur": 138,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R282Y09UR",
+   "ath": 15,
+   "d": "#R2GUQ8VQ9",
+   "dth": 15,
+   "dur": 138,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PL0GV9JR",
+   "ath": 15,
+   "d": "#CVU9RVPP",
+   "dth": 17,
+   "dur": 143,
+   "o": 64,
+   "p": 76,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#8PL0GV9JR",
+   "ath": 15,
+   "d": "#QPURV2L9V",
+   "dth": 17,
+   "dur": 104,
+   "o": 65,
+   "p": 67,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 78.05,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Noway",
@@ -677,7 +842,7 @@
    }
   ],
   "name": "German Classic",
-  "stars": 47,
+  "stars": 60,
   "tag": "#2JLPVVYYL"
  },
  "end": "20261231T140356.000Z",
@@ -810,7 +975,7 @@
   "tag": "#2JQ2LP2JY"
  },
  "start": "20261230T140356.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 20,
  "type": "krieg"
 }
