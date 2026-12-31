@@ -32,11 +32,154 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GY99C2URC",
+   "ath": 12,
+   "d": "#QLVVQJL90",
+   "dth": 12,
+   "dur": 114,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCVQJ2CRR",
+   "ath": 12,
+   "d": "#G2VLLC8YQ",
+   "dth": 12,
+   "dur": 109,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LQUUCVP8L",
+   "ath": 12,
+   "d": "#GY99C2URC",
+   "dth": 12,
+   "dur": 100,
+   "o": 6,
+   "p": 93,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQUUCVP8L",
+   "ath": 12,
+   "d": "#GUCVLV2J2",
+   "dth": 12,
+   "dur": 162,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCVQJ2CRR",
+   "ath": 12,
+   "d": "#LQUUCVP8L",
+   "dth": 12,
+   "dur": 105,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q902QYQQU",
+   "ath": 13,
+   "d": "#22VRU2QU8",
+   "dth": 13,
+   "dur": 107,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q902QYQQU",
+   "ath": 13,
+   "d": "#2P0VVGJQU",
+   "dth": 12,
+   "dur": 108,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RGRRQ2Q",
+   "ath": 15,
+   "d": "#YL9JJJR0L",
+   "dth": 15,
+   "dur": 154,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGGPYJLG9",
+   "ath": 17,
+   "d": "#P9G0YVY2Y",
+   "dth": 17,
+   "dur": 94,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2RGRRQ2Q",
+   "ath": 15,
+   "d": "#Q902QYQQU",
+   "dth": 13,
+   "dur": 126,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LGGPYJLG9",
+   "ath": 17,
+   "d": "#YC2VVYCLP",
+   "dth": 13,
+   "dur": 72,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9G0YVY2Y",
+   "ath": 17,
+   "d": "#2RGRRQ2Q",
+   "dth": 15,
+   "dur": 117,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P9G0YVY2Y",
+   "ath": 17,
+   "d": "#LGGPYJLG9",
+   "dth": 17,
+   "dur": 178,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 10.533334,
+  "destruction": 57.2,
   "members": [
    {
     "name": "suntokan?",
@@ -130,12 +273,12 @@
    }
   ],
   "name": "MALAKAS",
-  "stars": 4,
+  "stars": 25,
   "tag": "#2RLVCJRP2"
  },
  "end": "20270101T152807.000Z",
  "opponent": {
-  "destruction": 6.6666665,
+  "destruction": 46.2,
   "members": [
    {
     "name": "Cameroon",
@@ -229,7 +372,7 @@
    }
   ],
   "name": "DoggoStyle",
-  "stars": 3,
+  "stars": 19,
   "tag": "#2JJ00UQVU"
  },
  "start": "20261231T152807.000Z",

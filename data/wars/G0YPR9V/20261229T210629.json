@@ -758,6 +758,182 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#292J0P0V2",
+   "ath": 16,
+   "d": "#C0Y0JP0C",
+   "dth": 13,
+   "dur": 67,
+   "o": 70,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G20VCLRY0",
+   "ath": 19,
+   "d": "#YL0G2R0L",
+   "dth": 18,
+   "dur": 146,
+   "o": 71,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#C8JRLCP9",
+   "ath": 18,
+   "d": "#8CG99Q8QR",
+   "dth": 16,
+   "dur": 129,
+   "o": 72,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G20VCLRY0",
+   "ath": 19,
+   "d": "#908RL829Y",
+   "dth": 18,
+   "dur": 180,
+   "o": 73,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#C8JRLCP9",
+   "ath": 18,
+   "d": "#YRGJLV9VC",
+   "dth": 16,
+   "dur": 130,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2CGCR9C0P",
+   "ath": 19,
+   "d": "#908RL829Y",
+   "dth": 18,
+   "dur": 125,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UY8LG8Q",
+   "ath": 19,
+   "d": "#LRUR8CLL2",
+   "dth": 14,
+   "dur": 104,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9VYQQYJC",
+   "ath": 19,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 143,
+   "o": 77,
+   "p": 92,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y9VYQQYJC",
+   "ath": 19,
+   "d": "#LQCUYYGV",
+   "dth": 19,
+   "dur": 130,
+   "o": 78,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#UY8LG8Q",
+   "ath": 19,
+   "d": "#8J9QVV2PQ",
+   "dth": 19,
+   "dur": 145,
+   "o": 79,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#22P90Y0Q9",
+   "ath": 19,
+   "d": "#YUVCPCGP",
+   "dth": 19,
+   "dur": 11,
+   "o": 80,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#22P90Y0Q9",
+   "ath": 19,
+   "d": "#Y9VYQQYJC",
+   "dth": 19,
+   "dur": 8,
+   "o": 81,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8CG99Q8QR",
+   "ath": 16,
+   "d": "#YUVCPCGP",
+   "dth": 19,
+   "dur": 24,
+   "o": 82,
+   "p": 16,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#8CG99Q8QR",
+   "ath": 16,
+   "d": "#Y9VYQQYJC",
+   "dth": 19,
+   "dur": 20,
+   "o": 83,
+   "p": 10,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#R2GLCYLC",
+   "ath": 19,
+   "d": "#LQCUYYGV",
+   "dth": 19,
+   "dur": 6,
+   "o": 84,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2GLCYLC",
+   "ath": 19,
+   "d": "#8JGY0YR99",
+   "dth": 19,
+   "dur": 7,
+   "o": 85,
+   "p": 9,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -951,7 +1127,7 @@
  },
  "end": "20261231T200629.000Z",
  "opponent": {
-  "destruction": 82.86667,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Diobrando",
@@ -1135,11 +1311,11 @@
    }
   ],
   "name": "La Hache Rouge",
-  "stars": 74,
+  "stars": 90,
   "tag": "#2PJ2QJJLR"
  },
  "start": "20261230T200629.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

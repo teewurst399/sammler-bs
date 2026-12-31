@@ -1,0 +1,168 @@
+{
+ "attacks": [
+  {
+   "a": "#VJUUPP2Y",
+   "ath": 19,
+   "d": "#28QQ80V90",
+   "dth": 19,
+   "dur": 172,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VJUUPP2Y",
+   "ath": 19,
+   "d": "#Y8L90VU2",
+   "dth": 19,
+   "dur": 146,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "Marcel",
+    "pos": 4,
+    "tag": "#Y8L90VU2",
+    "th": 19
+   },
+   {
+    "name": "andy",
+    "pos": 2,
+    "tag": "#2P88LRGU",
+    "th": 19
+   },
+   {
+    "name": "A6549",
+    "pos": 10,
+    "tag": "#R89L2YPQ0",
+    "th": 14
+   },
+   {
+    "name": "tokugawa",
+    "pos": 5,
+    "tag": "#28QQ80V90",
+    "th": 19
+   },
+   {
+    "name": "Tobi",
+    "pos": 3,
+    "tag": "#28RJGRG2U",
+    "th": 19
+   },
+   {
+    "name": "King Andy",
+    "pos": 1,
+    "tag": "#8VJ8JR00",
+    "th": 19
+   },
+   {
+    "name": "COW KingLouisz",
+    "pos": 8,
+    "tag": "#R2LVLC0JP",
+    "th": 15
+   },
+   {
+    "name": "King Andy II",
+    "pos": 6,
+    "tag": "#GJUJCU8CJ",
+    "th": 18
+   },
+   {
+    "name": "EBILINE",
+    "pos": 7,
+    "tag": "#9P982G90",
+    "th": 16
+   },
+   {
+    "name": "Matscho",
+    "pos": 9,
+    "tag": "#YGV2JCGJ2",
+    "th": 14
+   }
+  ],
+  "name": "Silkroad",
+  "stars": 0,
+  "tag": "#9QJG8Q20"
+ },
+ "end": "20270101T215150.000Z",
+ "opponent": {
+  "destruction": 20.0,
+  "members": [
+   {
+    "name": "johhny",
+    "pos": 2,
+    "tag": "#GJYGYCCL",
+    "th": 19
+   },
+   {
+    "name": "MANJUR SABRI",
+    "pos": 6,
+    "tag": "#90R889L8J",
+    "th": 18
+   },
+   {
+    "name": "Persa",
+    "pos": 8,
+    "tag": "#9CY89U0",
+    "th": 16
+   },
+   {
+    "name": "john",
+    "pos": 5,
+    "tag": "#9YUR92LY",
+    "th": 18
+   },
+   {
+    "name": "Foul Dude II",
+    "pos": 1,
+    "tag": "#LYUU09UVV",
+    "th": 19
+   },
+   {
+    "name": "monkey",
+    "pos": 4,
+    "tag": "#8VQ0GV0R",
+    "th": 19
+   },
+   {
+    "name": "commandorspanky",
+    "pos": 7,
+    "tag": "#89LLUV9Q",
+    "th": 18
+   },
+   {
+    "name": "jacob",
+    "pos": 10,
+    "tag": "#L0C9LLR9Q",
+    "th": 14
+   },
+   {
+    "name": "dj",
+    "pos": 9,
+    "tag": "#L80PY2QPR",
+    "th": 14
+   },
+   {
+    "name": "anthony",
+    "pos": 3,
+    "tag": "#VJUUPP2Y",
+    "th": 19
+   }
+  ],
+  "name": "blood guard",
+  "stars": 6,
+  "tag": "#808J88UQ"
+ },
+ "start": "20261231T215150.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

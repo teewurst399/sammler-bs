@@ -1033,6 +1033,160 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#28RYQGU02",
+   "ath": 19,
+   "d": "#PJL2V290P",
+   "dth": 19,
+   "dur": 180,
+   "o": 95,
+   "p": 94,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRQJQ0UU9",
+   "ath": 18,
+   "d": "#GYPJPGR00",
+   "dth": 19,
+   "dur": 124,
+   "o": 96,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRQJQ0UU9",
+   "ath": 18,
+   "d": "#YRRCCQLR8",
+   "dth": 19,
+   "dur": 98,
+   "o": 97,
+   "p": 65,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YU2QR9GV",
+   "ath": 19,
+   "d": "#YVGYUUYV",
+   "dth": 19,
+   "dur": 138,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGQ0JGJR0",
+   "ath": 19,
+   "d": "#22VL22U80",
+   "dth": 19,
+   "dur": 177,
+   "o": 99,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GGQ0JGJR0",
+   "ath": 19,
+   "d": "#PJL2V290P",
+   "dth": 19,
+   "dur": 138,
+   "o": 100,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P880J2P",
+   "ath": 19,
+   "d": "#YVGYUUYV",
+   "dth": 19,
+   "dur": 147,
+   "o": 101,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29GYGCQQ8",
+   "ath": 19,
+   "d": "#20YVJUG0J",
+   "dth": 19,
+   "dur": 178,
+   "o": 102,
+   "p": 97,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9P880J2P",
+   "ath": 19,
+   "d": "#20VGVUPJU",
+   "dth": 19,
+   "dur": 180,
+   "o": 103,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#29GYGCQQ8",
+   "ath": 19,
+   "d": "#YVUUVCVG8",
+   "dth": 19,
+   "dur": 142,
+   "o": 104,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VJ0GJ0LP",
+   "ath": 18,
+   "d": "#Q9G2JL0U",
+   "dth": 19,
+   "dur": 169,
+   "o": 105,
+   "p": 84,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9VJ0GJ0LP",
+   "ath": 18,
+   "d": "#9YQCPL0UC",
+   "dth": 19,
+   "dur": 131,
+   "o": 106,
+   "p": 46,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#9YU2QR9GV",
+   "ath": 19,
+   "d": "#20VGVUPJU",
+   "dth": 19,
+   "dur": 156,
+   "o": 107,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YRLLP8YY8",
+   "ath": 19,
+   "d": "#9YQCPL0UC",
+   "dth": 19,
+   "dur": 110,
+   "o": 108,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -1256,7 +1410,7 @@
  },
  "end": "20261231T195345.000Z",
  "opponent": {
-  "destruction": 90.11429,
+  "destruction": 98.942856,
   "members": [
    {
     "name": "ETOPASHA",
@@ -1470,11 +1624,11 @@
    }
   ],
   "name": "Afyon Haşhaş",
-  "stars": 90,
+  "stars": 100,
   "tag": "#2R2YRYY0R"
  },
  "start": "20261230T195345.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 35,
  "type": "krieg"
 }

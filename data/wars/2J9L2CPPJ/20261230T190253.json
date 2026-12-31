@@ -208,11 +208,22 @@
    "p": 39,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#L8VCGYPY2",
+   "ath": 18,
+   "d": "#G0JJVUYGU",
+   "dth": 17,
+   "dur": 98,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 60.0,
+  "destruction": 66.666664,
   "members": [
    {
     "name": "SUPREME",
@@ -306,7 +317,7 @@
    }
   ],
   "name": "BATTLE KING'S",
-  "stars": 27,
+  "stars": 30,
   "tag": "#2J9L2CPPJ"
  },
  "end": "20261231T210253.000Z",
@@ -409,7 +420,7 @@
   "tag": "#2JPULPYVQ"
  },
  "start": "20261231T010253.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }

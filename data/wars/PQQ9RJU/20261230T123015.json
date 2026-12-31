@@ -307,11 +307,77 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#8YQQ8YV8U",
+   "ath": 18,
+   "d": "#9L9Y920YY",
+   "dth": 18,
+   "dur": 154,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P0UCJQY2V",
+   "ath": 18,
+   "d": "#Q9VLJ90G0",
+   "dth": 18,
+   "dur": 103,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P8JRUJPV9",
+   "ath": 19,
+   "d": "#280PYQVGJ",
+   "dth": 19,
+   "dur": 140,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2LL0CRYR",
+   "ath": 18,
+   "d": "#P8UUJYRRR",
+   "dth": 18,
+   "dur": 125,
+   "o": 32,
+   "p": 93,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2LL0CRYR",
+   "ath": 18,
+   "d": "#2LGYRGPRV",
+   "dth": 18,
+   "dur": 144,
+   "o": 33,
+   "p": 82,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#9VYVPYP0R",
+   "ath": 19,
+   "d": "#22UPPLJ2R",
+   "dth": 19,
+   "dur": 139,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 65.8,
+  "destruction": 91.666664,
   "members": [
    {
     "name": "TxTW",
@@ -405,12 +471,12 @@
    }
   ],
   "name": "Pappenheimer",
-  "stars": 29,
+  "stars": 38,
   "tag": "#PQQ9RJU"
  },
  "end": "20270101T113015.000Z",
  "opponent": {
-  "destruction": 93.333336,
+  "destruction": 100.0,
   "members": [
    {
     "name": "KK100",
@@ -504,7 +570,7 @@
    }
   ],
   "name": "兄弟幫",
-  "stars": 42,
+  "stars": 45,
   "tag": "#RRRQJ9JG"
  },
  "start": "20261231T113015.000Z",

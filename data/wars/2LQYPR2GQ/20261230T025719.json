@@ -450,11 +450,44 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#PLUUYLU0Q",
+   "ath": 19,
+   "d": "#88GJJQL0",
+   "dth": 19,
+   "dur": 149,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q222JG28",
+   "ath": 17,
+   "d": "#YPL298Q02",
+   "dth": 16,
+   "dur": 158,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#J9LCJ8J",
+   "ath": 19,
+   "d": "#9UGPYU9YU",
+   "dth": 17,
+   "dur": 125,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 79.76,
+  "destruction": 87.76,
   "members": [
    {
     "name": "JonyNation",
@@ -608,12 +641,12 @@
    }
   ],
   "name": "#Black Stone# 3",
-  "stars": 58,
+  "stars": 64,
   "tag": "#2LQYPR2GQ"
  },
  "end": "20261231T225719.000Z",
  "opponent": {
-  "destruction": 74.6,
+  "destruction": 78.6,
   "members": [
    {
     "name": "Spenkxlp_CoC",
@@ -767,11 +800,11 @@
    }
   ],
   "name": "#Black Stone# 4",
-  "stars": 50,
+  "stars": 53,
   "tag": "#2YLQYC29R"
  },
  "start": "20261230T225719.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

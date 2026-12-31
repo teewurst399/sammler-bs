@@ -472,11 +472,77 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PGPJUCQR8",
+   "ath": 19,
+   "d": "#LCY9VGY9",
+   "dth": 19,
+   "dur": 130,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CV9LC02",
+   "ath": 19,
+   "d": "#89CCLQLLG",
+   "dth": 19,
+   "dur": 180,
+   "o": 45,
+   "p": 95,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JUGQQ8PV",
+   "ath": 19,
+   "d": "#PCYLUQJQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 46,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RGU82RQG",
+   "ath": 19,
+   "d": "#9JUGQQ8PV",
+   "dth": 19,
+   "dur": 121,
+   "o": 47,
+   "p": 86,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2PPYL9YPU",
+   "ath": 19,
+   "d": "#GY28YLCVP",
+   "dth": 19,
+   "dur": 180,
+   "o": 48,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#PGRLLPQ09",
+   "ath": 19,
+   "d": "#9899820C",
+   "dth": 19,
+   "dur": 145,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 1,
  "clan": {
-  "destruction": 75.86667,
+  "destruction": 83.1,
   "members": [
    {
     "name": "Sinan |",
@@ -660,12 +726,12 @@
    }
   ],
   "name": "#Black Stone#",
-  "stars": 61,
+  "stars": 67,
   "tag": "#Y898LCJ0"
  },
  "end": "20261231T230217.000Z",
  "opponent": {
-  "destruction": 57.733334,
+  "destruction": 67.1,
   "members": [
    {
     "name": "Yung Gud",
@@ -849,11 +915,11 @@
    }
   ],
   "name": "#Black Stone# 2",
-  "stars": 46,
+  "stars": 53,
   "tag": "#282PGVRRJ"
  },
  "start": "20261230T230217.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }
