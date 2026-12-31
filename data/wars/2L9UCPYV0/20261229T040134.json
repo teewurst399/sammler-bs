@@ -582,11 +582,121 @@
    "p": 71,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#GQUVVG88L",
+   "ath": 16,
+   "d": "#8VUYRCPJ",
+   "dth": 15,
+   "dur": 119,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GQUVVG88L",
+   "ath": 16,
+   "d": "#RVLGPCPJ",
+   "dth": 14,
+   "dur": 125,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JJVJU2YR",
+   "ath": 14,
+   "d": "#9YLV0228C",
+   "dth": 13,
+   "dur": 116,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#JJVJU2YR",
+   "ath": 14,
+   "d": "#GU2PP2YCQ",
+   "dth": 13,
+   "dur": 180,
+   "o": 57,
+   "p": 91,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#YU2GYQQ0",
+   "ath": 19,
+   "d": "#LLC20VYRY",
+   "dth": 14,
+   "dur": 72,
+   "o": 58,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU2GYQQ0",
+   "ath": 19,
+   "d": "#L8GCC9L22",
+   "dth": 15,
+   "dur": 82,
+   "o": 59,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8J8PCG0",
+   "ath": 19,
+   "d": "#GU2PP2YCQ",
+   "dth": 13,
+   "dur": 79,
+   "o": 60,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LU2CP2U9P",
+   "ath": 16,
+   "d": "#9GQ2QV9L9",
+   "dth": 16,
+   "dur": 82,
+   "o": 61,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GG8J8PCG0",
+   "ath": 19,
+   "d": "#VL2RVJVG",
+   "dth": 19,
+   "dur": 121,
+   "o": 62,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GP0P99GY",
+   "ath": 19,
+   "d": "#8PPGP0P9",
+   "dth": 19,
+   "dur": 119,
+   "o": 63,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 95.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Vader",
@@ -710,12 +820,12 @@
    }
   ],
   "name": "Silent Empire",
-  "stars": 55,
+  "stars": 60,
   "tag": "#2L9UCPYV0"
  },
  "end": "20261231T030134.000Z",
  "opponent": {
-  "destruction": 95.0,
+  "destruction": 98.6,
   "members": [
    {
     "name": "buhawi",
@@ -839,7 +949,7 @@
    }
   ],
   "name": "Bikers",
-  "stars": 53,
+  "stars": 57,
   "tag": "#2QURQL9V9"
  },
  "start": "20261230T030134.000Z",

@@ -54,6 +54,50 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G2UY92RUG",
+   "ath": 11,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 89,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2UY92RUG",
+   "ath": 11,
+   "d": "#P2L20G80C",
+   "dth": 13,
+   "dur": 95,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LY90UUYUV",
+   "ath": 10,
+   "d": "#9P2RYPY9P",
+   "dth": 11,
+   "dur": 88,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LY90UUYUV",
+   "ath": 10,
+   "d": "#LYL8VUP00",
+   "dth": 13,
+   "dur": 55,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -127,7 +171,7 @@
  },
  "end": "20261231T134903.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 70.0,
   "members": [
    {
     "name": "HerculeS",
@@ -191,7 +235,7 @@
    }
   ],
   "name": "LECI",
-  "stars": 12,
+  "stars": 21,
   "tag": "#2CU8JLV2P"
  },
  "start": "20261230T134903.000Z",

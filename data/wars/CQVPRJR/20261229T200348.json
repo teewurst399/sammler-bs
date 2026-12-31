@@ -131,11 +131,176 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#GCGUVCGL2",
+   "ath": 17,
+   "d": "#P8YCL9QYQ",
+   "dth": 18,
+   "dur": 114,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RR8U80YC",
+   "ath": 19,
+   "d": "#CG8R02J9",
+   "dth": 19,
+   "dur": 129,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G00LGLY9U",
+   "ath": 19,
+   "d": "#YUCY2QGU",
+   "dth": 19,
+   "dur": 159,
+   "o": 15,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#QPRGLUVU",
+   "ath": 19,
+   "d": "#QCCRCLCUP",
+   "dth": 19,
+   "dur": 155,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QPRGLUVU",
+   "ath": 19,
+   "d": "#99CVPVGU",
+   "dth": 19,
+   "dur": 144,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVC2PLL8",
+   "ath": 19,
+   "d": "#PUG89R2Q",
+   "dth": 19,
+   "dur": 122,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QVC2PLL8",
+   "ath": 19,
+   "d": "#8JLUVVPP",
+   "dth": 19,
+   "dur": 151,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCCRCLCUP",
+   "ath": 19,
+   "d": "#8GR08QLPL",
+   "dth": 19,
+   "dur": 125,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC8L8LPG8",
+   "ath": 19,
+   "d": "#2V00CYVQP",
+   "dth": 19,
+   "dur": 133,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCCRCLCUP",
+   "ath": 19,
+   "d": "#RQJ2P2LV",
+   "dth": 19,
+   "dur": 96,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PC8L8LPG8",
+   "ath": 19,
+   "d": "#P0QRCQQ2",
+   "dth": 19,
+   "dur": 146,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPJPU92V",
+   "ath": 18,
+   "d": "#LRRCJQ8G0",
+   "dth": 18,
+   "dur": 172,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPJPU92V",
+   "ath": 18,
+   "d": "#Q2Q98YVP",
+   "dth": 19,
+   "dur": 150,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RQJ2P2LV",
+   "ath": 19,
+   "d": "#PC8L8LPG8",
+   "dth": 19,
+   "dur": 153,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RQJ2P2LV",
+   "ath": 19,
+   "d": "#PVUVRQC8",
+   "dth": 19,
+   "dur": 180,
+   "o": 27,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 5.0,
+  "destruction": 44.7,
   "members": [
    {
     "name": "Sinan |",
@@ -259,12 +424,12 @@
    }
   ],
   "name": "\"Der Weltclan\"",
-  "stars": 3,
+  "stars": 26,
   "tag": "#CQVPRJR"
  },
  "end": "20261231T190348.000Z",
  "opponent": {
-  "destruction": 50.55,
+  "destruction": 68.05,
   "members": [
    {
     "name": "sman",
@@ -388,7 +553,7 @@
    }
   ],
   "name": "FriendsOf Bogra",
-  "stars": 27,
+  "stars": 40,
   "tag": "#LPVU20QP"
  },
  "start": "20261230T190348.000Z",

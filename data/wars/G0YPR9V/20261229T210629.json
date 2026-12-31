@@ -76,6 +76,94 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#VYCR9Y0",
+   "ath": 19,
+   "d": "#8JGY0YR99",
+   "dth": 19,
+   "dur": 144,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#VYCR9Y0",
+   "ath": 19,
+   "d": "#989LRL0YY",
+   "dth": 19,
+   "dur": 140,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20LRYUPVQ",
+   "ath": 19,
+   "d": "#PGUJUJRQV",
+   "dth": 19,
+   "dur": 140,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#20LRYUPVQ",
+   "ath": 19,
+   "d": "#PJGCRV80Y",
+   "dth": 19,
+   "dur": 122,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0YPY8208",
+   "ath": 17,
+   "d": "#LRCPR09Q9",
+   "dth": 17,
+   "dur": 150,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L0YPY8208",
+   "ath": 17,
+   "d": "#9VCV9YRVV",
+   "dth": 17,
+   "dur": 136,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V88C2QU9",
+   "ath": 19,
+   "d": "#YJPJ2JC0",
+   "dth": 19,
+   "dur": 113,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#V88C2QU9",
+   "ath": 19,
+   "d": "#9QRG2R00J",
+   "dth": 19,
+   "dur": 115,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -269,7 +357,7 @@
  },
  "end": "20261231T200629.000Z",
  "opponent": {
-  "destruction": 6.6666665,
+  "destruction": 33.333332,
   "members": [
    {
     "name": "Diobrando",
@@ -453,7 +541,7 @@
    }
   ],
   "name": "La Hache Rouge",
-  "stars": 6,
+  "stars": 30,
   "tag": "#2PJ2QJJLR"
  },
  "start": "20261230T200629.000Z",

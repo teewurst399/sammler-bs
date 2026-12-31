@@ -945,6 +945,28 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#PJC9PRG",
+   "ath": 19,
+   "d": "#Q9Q9RJLG",
+   "dth": 19,
+   "dur": 148,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#90PR0GYJ0",
+   "ath": 19,
+   "d": "#U09YCLUY",
+   "dth": 19,
+   "dur": 122,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -1108,7 +1130,7 @@
  },
  "end": "20261231T011137.000Z",
  "opponent": {
-  "destruction": 94.44,
+  "destruction": 95.2,
   "members": [
    {
     "name": "이동",
@@ -1262,11 +1284,11 @@
    }
   ],
   "name": "굿피플 인천 부천 7080",
-  "stars": 64,
+  "stars": 65,
   "tag": "#2PVQJGU9Q"
  },
  "start": "20261230T011137.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

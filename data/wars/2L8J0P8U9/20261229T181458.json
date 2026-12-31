@@ -912,11 +912,176 @@
    "p": 42,
    "s": 1,
    "side": "gegner"
+  },
+  {
+   "a": "#Y8VYLY99L",
+   "ath": 19,
+   "d": "#8YUJULRC",
+   "dth": 19,
+   "dur": 109,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Y8VYLY99L",
+   "ath": 19,
+   "d": "#9PJ292JQY",
+   "dth": 19,
+   "dur": 115,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#8PVLQ8VUY",
+   "ath": 19,
+   "d": "#U80VQ9UQ",
+   "dth": 19,
+   "dur": 180,
+   "o": 86,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#8PVLQ8VUY",
+   "ath": 19,
+   "d": "#829CGLPC",
+   "dth": 19,
+   "dur": 153,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G09UP2GVP",
+   "ath": 19,
+   "d": "#U80VQ9UQ",
+   "dth": 19,
+   "dur": 113,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G09UP2GVP",
+   "ath": 19,
+   "d": "#C0UJ2CQ0",
+   "dth": 19,
+   "dur": 124,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQPJ8JC8J",
+   "ath": 19,
+   "d": "#22V9U9PV8",
+   "dth": 19,
+   "dur": 16,
+   "o": 90,
+   "p": 13,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QQPJ8JC8J",
+   "ath": 19,
+   "d": "#J892VPC8",
+   "dth": 19,
+   "dur": 19,
+   "o": 91,
+   "p": 15,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QC9URQLLY",
+   "ath": 19,
+   "d": "#22V9U9PV8",
+   "dth": 19,
+   "dur": 26,
+   "o": 92,
+   "p": 18,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#QC9URQLLY",
+   "ath": 19,
+   "d": "#J892VPC8",
+   "dth": 19,
+   "dur": 37,
+   "o": 93,
+   "p": 37,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LCCGGYCL2",
+   "ath": 19,
+   "d": "#C0UJ2CQ0",
+   "dth": 19,
+   "dur": 122,
+   "o": 94,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCCGGYCL2",
+   "ath": 19,
+   "d": "#J892VPC8",
+   "dth": 19,
+   "dur": 104,
+   "o": 95,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVLRUPUJG",
+   "ath": 19,
+   "d": "#22V9U9PV8",
+   "dth": 19,
+   "dur": 39,
+   "o": 96,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GVLRUPUJG",
+   "ath": 19,
+   "d": "#J892VPC8",
+   "dth": 19,
+   "dur": 32,
+   "o": 97,
+   "p": 26,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#LVVL9Y900",
+   "ath": 19,
+   "d": "#C0UJ2CQ0",
+   "dth": 19,
+   "dur": 155,
+   "o": 98,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.111115,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Nozimjon 2",
@@ -1190,7 +1355,7 @@
    }
   ],
   "name": "UZBEKISTAN",
-  "stars": 123,
+  "stars": 135,
   "tag": "#2L8J0P8U9"
  },
  "end": "20261231T171458.000Z",

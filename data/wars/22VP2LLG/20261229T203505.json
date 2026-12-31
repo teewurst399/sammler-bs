@@ -120,11 +120,66 @@
    "p": 89,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#9CPRVPY9",
+   "ath": 19,
+   "d": "#GP0P09RJ0",
+   "dth": 19,
+   "dur": 180,
+   "o": 12,
+   "p": 96,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9CPRVPY9",
+   "ath": 19,
+   "d": "#GYRJRYPGR",
+   "dth": 19,
+   "dur": 98,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#CJPU08PQ",
+   "ath": 18,
+   "d": "#9VR2CJVU0",
+   "dth": 17,
+   "dur": 94,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QQQPCCP9",
+   "ath": 19,
+   "d": "#QLY0CUJQ",
+   "dth": 19,
+   "dur": 128,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QQQPCCP9",
+   "ath": 19,
+   "d": "#9CPRVPY9",
+   "dth": 19,
+   "dur": 134,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 85.9,
+  "destruction": 99.6,
   "members": [
    {
     "name": "michi1337",
@@ -188,12 +243,12 @@
    }
   ],
   "name": "Nightmares",
-  "stars": 25,
+  "stars": 29,
   "tag": "#22VP2LLG"
  },
  "end": "20261231T193505.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Aurelsam",
@@ -257,7 +312,7 @@
    }
   ],
   "name": "pazarlux",
-  "stars": 0,
+  "stars": 6,
   "tag": "#2YC9VCC9U"
  },
  "start": "20261230T193505.000Z",
