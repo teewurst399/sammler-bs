@@ -373,11 +373,176 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#G8G289JRQ",
+   "ath": 15,
+   "d": "#LGG0VQYLJ",
+   "dth": 15,
+   "dur": 142,
+   "o": 35,
+   "p": 85,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GJP9PU80L",
+   "ath": 18,
+   "d": "#98UVCPYPJ",
+   "dth": 19,
+   "dur": 100,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJP9PU80L",
+   "ath": 18,
+   "d": "#9VJCYYG8",
+   "dth": 18,
+   "dur": 96,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q929VJPJC",
+   "ath": 15,
+   "d": "#GYVG20G9U",
+   "dth": 16,
+   "dur": 180,
+   "o": 38,
+   "p": 91,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9CUJG29QL",
+   "ath": 19,
+   "d": "#GLCQ9QP8Q",
+   "dth": 19,
+   "dur": 55,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9CUJG29QL",
+   "ath": 19,
+   "d": "#GV2R9YUVL",
+   "dth": 19,
+   "dur": 84,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9GUG9L20Q",
+   "ath": 19,
+   "d": "#GYVG20G9U",
+   "dth": 16,
+   "dur": 168,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QCQQ9PJ98",
+   "ath": 18,
+   "d": "#9GUG9L20Q",
+   "dth": 19,
+   "dur": 155,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QCQQ9PJ98",
+   "ath": 18,
+   "d": "#8LQJCUVPY",
+   "dth": 16,
+   "dur": 110,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QRC0RGPUG",
+   "ath": 17,
+   "d": "#G2L8999CV",
+   "dth": 19,
+   "dur": 108,
+   "o": 44,
+   "p": 74,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9RJGQQVG",
+   "ath": 18,
+   "d": "#PJR9CUU2",
+   "dth": 17,
+   "dur": 180,
+   "o": 45,
+   "p": 94,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QRC0RGPUG",
+   "ath": 17,
+   "d": "#YLQU8LP9",
+   "dth": 19,
+   "dur": 90,
+   "o": 46,
+   "p": 68,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9RJGQQVG",
+   "ath": 18,
+   "d": "#GQR8P9P89",
+   "dth": 16,
+   "dur": 137,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVP0R0JJ9",
+   "ath": 19,
+   "d": "#PJR9CUU2",
+   "dth": 17,
+   "dur": 113,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LVP0R0JJ9",
+   "ath": 19,
+   "d": "#LGG0VQYLJ",
+   "dth": 15,
+   "dur": 119,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 84.7,
+  "destruction": 100.0,
   "members": [
    {
     "name": "мммм",
@@ -501,12 +666,12 @@
    }
   ],
   "name": "КЫРГЫЗ КАГАН",
-  "stars": 50,
+  "stars": 60,
   "tag": "#UGQPLQ28"
  },
  "end": "20270102T032719.000Z",
  "opponent": {
-  "destruction": 65.0,
+  "destruction": 92.1,
   "members": [
    {
     "name": "TSG极盛",
@@ -630,7 +795,7 @@
    }
   ],
   "name": "新起点",
-  "stars": 39,
+  "stars": 54,
   "tag": "#2GCYG2UCC"
  },
  "start": "20270101T032719.000Z",

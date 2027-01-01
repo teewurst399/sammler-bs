@@ -186,11 +186,165 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9YLY2V8U",
+   "ath": 19,
+   "d": "#LLY8U0VY",
+   "dth": 19,
+   "dur": 99,
+   "o": 18,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#QR8L2PJR9",
+   "ath": 18,
+   "d": "#CYQLVPR",
+   "dth": 17,
+   "dur": 100,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QR8L2PJR9",
+   "ath": 18,
+   "d": "#29PCG9Q2R",
+   "dth": 17,
+   "dur": 84,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2G9JGPCV0",
+   "ath": 18,
+   "d": "#Q8GQJ00YV",
+   "dth": 18,
+   "dur": 83,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LCGP8U2JY",
+   "ath": 18,
+   "d": "#2G9JGPCV0",
+   "dth": 18,
+   "dur": 139,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRYQ8U9Y8",
+   "ath": 17,
+   "d": "#GJYJPPV2C",
+   "dth": 17,
+   "dur": 121,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PRYQ8U9Y8",
+   "ath": 17,
+   "d": "#PPGJ0899",
+   "dth": 19,
+   "dur": 180,
+   "o": 24,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GGYGYCGR2",
+   "ath": 17,
+   "d": "#QR8L2PJR9",
+   "dth": 18,
+   "dur": 126,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LCGP8U2JY",
+   "ath": 18,
+   "d": "#2V889PVQG",
+   "dth": 18,
+   "dur": 136,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGYGYCGR2",
+   "ath": 17,
+   "d": "#GRUUJYJR",
+   "dth": 18,
+   "dur": 153,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GUU2GVGPU",
+   "ath": 19,
+   "d": "#QC9R92JRY",
+   "dth": 18,
+   "dur": 180,
+   "o": 28,
+   "p": 97,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GLGYV9QQP",
+   "ath": 18,
+   "d": "#89JU0JG0",
+   "dth": 18,
+   "dur": 171,
+   "o": 29,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GLGYV9QQP",
+   "ath": 18,
+   "d": "#QJPQVQ9VU",
+   "dth": 19,
+   "dur": 159,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YLY2V8U",
+   "ath": 19,
+   "d": "#Q9RY0RYUR",
+   "dth": 19,
+   "dur": 108,
+   "o": 31,
+   "p": 76,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 33.24,
+  "destruction": 74.6,
   "members": [
    {
     "name": "Devil Lord",
@@ -344,12 +498,12 @@
    }
   ],
   "name": "mahadev",
-  "stars": 23,
+  "stars": 52,
   "tag": "#2LCCYV8UL"
  },
  "end": "20270102T115238.000Z",
  "opponent": {
-  "destruction": 30.72,
+  "destruction": 39.84,
   "members": [
    {
     "name": "Brendz",
@@ -503,7 +657,7 @@
    }
   ],
   "name": "Black Clover",
-  "stars": 21,
+  "stars": 29,
   "tag": "#2YPV2QJQV"
  },
  "start": "20270101T115238.000Z",

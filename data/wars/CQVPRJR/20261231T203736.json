@@ -1,0 +1,212 @@
+{
+ "attacks": [
+  {
+   "a": "#YGCGQJPCG",
+   "ath": 19,
+   "d": "#RQJ2P2LV",
+   "dth": 19,
+   "dur": 166,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YGCGQJPCG",
+   "ath": 19,
+   "d": "#GJQYYUR8V",
+   "dth": 19,
+   "dur": 131,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GYJ2VQ9",
+   "ath": 19,
+   "d": "#20VV2VR2V",
+   "dth": 19,
+   "dur": 118,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8GYJ2VQ9",
+   "ath": 19,
+   "d": "#RR8U80YC",
+   "dth": 19,
+   "dur": 158,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2V08QLVQ",
+   "ath": 19,
+   "d": "#L2J29LLP2",
+   "dth": 19,
+   "dur": 120,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#L2V08QLVQ",
+   "ath": 19,
+   "d": "#LRJU9YJY9",
+   "dth": 19,
+   "dur": 180,
+   "o": 6,
+   "p": 96,
+   "s": 2,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "Eliwood",
+    "pos": 4,
+    "tag": "#RR8U80YC",
+    "th": 19
+   },
+   {
+    "name": "DerDani",
+    "pos": 5,
+    "tag": "#20VV2VR2V",
+    "th": 19
+   },
+   {
+    "name": "⭐️cani⭐️",
+    "pos": 1,
+    "tag": "#29QR02VPR",
+    "th": 19
+   },
+   {
+    "name": "Mailo",
+    "pos": 2,
+    "tag": "#RQJ2P2LV",
+    "th": 19
+   },
+   {
+    "name": "[HaFa] ☀️matt☀️",
+    "pos": 6,
+    "tag": "#LCG8UUQC",
+    "th": 19
+   },
+   {
+    "name": "Exitus",
+    "pos": 3,
+    "tag": "#GJQYYUR8V",
+    "th": 19
+   },
+   {
+    "name": "Eliwood.V2",
+    "pos": 10,
+    "tag": "#GCGUVCGL2",
+    "th": 17
+   },
+   {
+    "name": "[HaFa] ⭐️matt⭐️",
+    "pos": 8,
+    "tag": "#L2J29LLP2",
+    "th": 19
+   },
+   {
+    "name": "Moonlanding11",
+    "pos": 9,
+    "tag": "#LRJU9YJY9",
+    "th": 19
+   },
+   {
+    "name": "grrrr",
+    "pos": 7,
+    "tag": "#L2QUCJL2V",
+    "th": 19
+   }
+  ],
+  "name": "\"Der Weltclan\"",
+  "stars": 0,
+  "tag": "#CQVPRJR"
+ },
+ "end": "20270102T193736.000Z",
+ "opponent": {
+  "destruction": 59.6,
+  "members": [
+   {
+    "name": "BeTheHero_99",
+    "pos": 10,
+    "tag": "#QLL2RQ9VL",
+    "th": 17
+   },
+   {
+    "name": "Jamesb0ng",
+    "pos": 3,
+    "tag": "#CYJY22",
+    "th": 19
+   },
+   {
+    "name": "SOLE",
+    "pos": 4,
+    "tag": "#YVJ98PJVR",
+    "th": 19
+   },
+   {
+    "name": "russel crow",
+    "pos": 8,
+    "tag": "#8GYJ2VQ9",
+    "th": 19
+   },
+   {
+    "name": "Paltri",
+    "pos": 1,
+    "tag": "#YGCGQJPCG",
+    "th": 19
+   },
+   {
+    "name": "VeryCrazy",
+    "pos": 6,
+    "tag": "#LJJ988JVJ",
+    "th": 19
+   },
+   {
+    "name": "alex",
+    "pos": 9,
+    "tag": "#220RR900Y",
+    "th": 18
+   },
+   {
+    "name": "toor",
+    "pos": 7,
+    "tag": "#L2V08QLVQ",
+    "th": 19
+   },
+   {
+    "name": "OSSERVATORE",
+    "pos": 5,
+    "tag": "#LRPJCQJUG",
+    "th": 19
+   },
+   {
+    "name": "Zio Moriti",
+    "pos": 2,
+    "tag": "#YQ2J9U9V8",
+    "th": 19
+   }
+  ],
+  "name": "Full Tyson",
+  "stars": 17,
+  "tag": "#22GC0J0VJ"
+ },
+ "start": "20270101T193736.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

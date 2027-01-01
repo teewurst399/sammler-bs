@@ -1,0 +1,190 @@
+{
+ "attacks": [
+  {
+   "a": "#9Q2PCLCGC",
+   "ath": 18,
+   "d": "#GP9J0QJ99",
+   "dth": 18,
+   "dur": 139,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#YCUQ9VQRV",
+   "ath": 18,
+   "d": "#RJYGJLLP",
+   "dth": 18,
+   "dur": 122,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YCUQ9VQRV",
+   "ath": 18,
+   "d": "#98YC0G80R",
+   "dth": 18,
+   "dur": 167,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9Q2PCLCGC",
+   "ath": 18,
+   "d": "#PVR9VGU9G",
+   "dth": 18,
+   "dur": 125,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 20.0,
+  "members": [
+   {
+    "name": "patrick",
+    "pos": 3,
+    "tag": "#RJYGJLLP",
+    "th": 18
+   },
+   {
+    "name": "Thomas",
+    "pos": 7,
+    "tag": "#QR9V89YL2",
+    "th": 18
+   },
+   {
+    "name": "Big Boss",
+    "pos": 9,
+    "tag": "#G9GVLPV0C",
+    "th": 18
+   },
+   {
+    "name": "nobuds101",
+    "pos": 8,
+    "tag": "#9Q2PCLCGC",
+    "th": 18
+   },
+   {
+    "name": "Alfaruq Omar}₩☆",
+    "pos": 10,
+    "tag": "#GLQ9YRR89",
+    "th": 12
+   },
+   {
+    "name": "sadboi",
+    "pos": 5,
+    "tag": "#GG9GYC09U",
+    "th": 18
+   },
+   {
+    "name": "Bero",
+    "pos": 1,
+    "tag": "#98YC0G80R",
+    "th": 18
+   },
+   {
+    "name": "SUHAIL ASHIQ",
+    "pos": 4,
+    "tag": "#Q9RYQL90J",
+    "th": 18
+   },
+   {
+    "name": "Fani",
+    "pos": 6,
+    "tag": "#9PPL29LPG",
+    "th": 18
+   },
+   {
+    "name": "CLAN KING",
+    "pos": 2,
+    "tag": "#8PYV229CU",
+    "th": 18
+   }
+  ],
+  "name": "THE KING",
+  "stars": 6,
+  "tag": "#2CVQG2CRC"
+ },
+ "end": "20270102T172815.000Z",
+ "opponent": {
+  "destruction": 20.0,
+  "members": [
+   {
+    "name": "『ACTOR』",
+    "pos": 4,
+    "tag": "#YPYQG0V9P",
+    "th": 18
+   },
+   {
+    "name": "بیللی جاورګر",
+    "pos": 10,
+    "tag": "#PJ8L08UCC",
+    "th": 18
+   },
+   {
+    "name": "S KING 007",
+    "pos": 1,
+    "tag": "#PCPY2CG28",
+    "th": 19
+   },
+   {
+    "name": "⚽CR7⚽",
+    "pos": 5,
+    "tag": "#YCUQ9VQRV",
+    "th": 18
+   },
+   {
+    "name": "LOVELY ARCHER",
+    "pos": 8,
+    "tag": "#LLU29Y99Y",
+    "th": 18
+   },
+   {
+    "name": "BOSS",
+    "pos": 3,
+    "tag": "#YUPGLG8GV",
+    "th": 18
+   },
+   {
+    "name": "BIG BOSS",
+    "pos": 6,
+    "tag": "#YCV2PUVV9",
+    "th": 18
+   },
+   {
+    "name": "S Sulaiman Z",
+    "pos": 7,
+    "tag": "#PVR9VGU9G",
+    "th": 18
+   },
+   {
+    "name": "khamar King",
+    "pos": 2,
+    "tag": "#YRVVPYU9Q",
+    "th": 18
+   },
+   {
+    "name": "king",
+    "pos": 9,
+    "tag": "#GP9J0QJ99",
+    "th": 18
+   }
+  ],
+  "name": "شاهین",
+  "stars": 6,
+  "tag": "#22YCQL8QC"
+ },
+ "start": "20270101T172815.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

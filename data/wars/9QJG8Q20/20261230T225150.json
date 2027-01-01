@@ -230,11 +230,143 @@
    "p": 59,
    "s": 2,
    "side": "clan"
+  },
+  {
+   "a": "#28QQ80V90",
+   "ath": 19,
+   "d": "#90R889L8J",
+   "dth": 18,
+   "dur": 144,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#89LLUV9Q",
+   "ath": 18,
+   "d": "#YGV2JCGJ2",
+   "dth": 14,
+   "dur": 120,
+   "o": 23,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYUU09UVV",
+   "ath": 19,
+   "d": "#GJUJCU8CJ",
+   "dth": 18,
+   "dur": 92,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#89LLUV9Q",
+   "ath": 18,
+   "d": "#28RJGRG2U",
+   "dth": 19,
+   "dur": 131,
+   "o": 25,
+   "p": 64,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJUJCU8CJ",
+   "ath": 18,
+   "d": "#9CY89U0",
+   "dth": 16,
+   "dur": 75,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P982G90",
+   "ath": 16,
+   "d": "#89LLUV9Q",
+   "dth": 18,
+   "dur": 106,
+   "o": 27,
+   "p": 49,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#2P88LRGU",
+   "ath": 19,
+   "d": "#GJYGYCCL",
+   "dth": 19,
+   "dur": 104,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9P982G90",
+   "ath": 16,
+   "d": "#9CY89U0",
+   "dth": 16,
+   "dur": 180,
+   "o": 29,
+   "p": 99,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#GJYGYCCL",
+   "ath": 19,
+   "d": "#R89L2YPQ0",
+   "dth": 14,
+   "dur": 61,
+   "o": 30,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJYGYCCL",
+   "ath": 19,
+   "d": "#2P88LRGU",
+   "dth": 19,
+   "dur": 93,
+   "o": 31,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#28QQ80V90",
+   "ath": 19,
+   "d": "#LYUU09UVV",
+   "dth": 19,
+   "dur": 114,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YUR92LY",
+   "ath": 18,
+   "d": "#28RJGRG2U",
+   "dth": 19,
+   "dur": 101,
+   "o": 33,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 97.4,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Marcel",
@@ -298,12 +430,12 @@
    }
   ],
   "name": "Silkroad",
-  "stars": 28,
+  "stars": 30,
   "tag": "#9QJG8Q20"
  },
  "end": "20270101T215150.000Z",
  "opponent": {
-  "destruction": 62.9,
+  "destruction": 89.2,
   "members": [
    {
     "name": "johhny",
@@ -367,11 +499,11 @@
    }
   ],
   "name": "blood guard",
-  "stars": 14,
+  "stars": 25,
   "tag": "#808J88UQ"
  },
  "start": "20261231T215150.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 10,
  "type": "krieg"
 }

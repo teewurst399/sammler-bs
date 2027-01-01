@@ -1,0 +1,179 @@
+{
+ "attacks": [
+  {
+   "a": "#GCJY89GPJ",
+   "ath": 12,
+   "d": "#9P2RYPY9P",
+   "dth": 11,
+   "dur": 95,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVC2P0URY",
+   "ath": 13,
+   "d": "#P2L20G80C",
+   "dth": 13,
+   "dur": 82,
+   "o": 2,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8CRJCU98U",
+   "ath": 12,
+   "d": "#GR88LQG02",
+   "dth": 13,
+   "dur": 68,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  }
+ ],
+ "attacksPerMember": 2,
+ "clan": {
+  "destruction": 0.0,
+  "members": [
+   {
+    "name": "Alter\"RUSHER\" 1",
+    "pos": 3,
+    "tag": "#Q9VCUJQL0",
+    "th": 18
+   },
+   {
+    "name": "Verwalter Rh12",
+    "pos": 4,
+    "tag": "#QLUGCV8U",
+    "th": 12
+   },
+   {
+    "name": "v.engineered5",
+    "pos": 7,
+    "tag": "#L8VPUQL0P",
+    "th": 13
+   },
+   {
+    "name": "verw120",
+    "pos": 6,
+    "tag": "#P2L20G80C",
+    "th": 13
+   },
+   {
+    "name": "CwnoobVerwalter",
+    "pos": 1,
+    "tag": "#80G2RCQ",
+    "th": 19
+   },
+   {
+    "name": "v.engineered4",
+    "pos": 8,
+    "tag": "#LYL8VUP00",
+    "th": 13
+   },
+   {
+    "name": "v.engineered3",
+    "pos": 9,
+    "tag": "#GR88LQG02",
+    "th": 13
+   },
+   {
+    "name": "who needs walls",
+    "pos": 10,
+    "tag": "#9P2RYPY9P",
+    "th": 11
+   },
+   {
+    "name": "Alter Verwalter",
+    "pos": 2,
+    "tag": "#L0YPP8YG",
+    "th": 16
+   },
+   {
+    "name": "Verw559",
+    "pos": 5,
+    "tag": "#928RJG8JQ",
+    "th": 12
+   }
+  ],
+  "name": "Alter Verwalter",
+  "stars": 0,
+  "tag": "#2RGVRLQ8V"
+ },
+ "end": "20270102T143104.000Z",
+ "opponent": {
+  "destruction": 30.0,
+  "members": [
+   {
+    "name": "faqih",
+    "pos": 8,
+    "tag": "#GGQY9U02J",
+    "th": 12
+   },
+   {
+    "name": "Andi W9",
+    "pos": 10,
+    "tag": "#GCJY89GPJ",
+    "th": 12
+   },
+   {
+    "name": "azfily",
+    "pos": 7,
+    "tag": "#R2L9JQ8PP",
+    "th": 13
+   },
+   {
+    "name": "Kyrielights",
+    "pos": 6,
+    "tag": "#GVC2P0URY",
+    "th": 13
+   },
+   {
+    "name": "Enno S",
+    "pos": 2,
+    "tag": "#LQVUVJ9JR",
+    "th": 16
+   },
+   {
+    "name": "M 3 R",
+    "pos": 3,
+    "tag": "#R2RP9980C",
+    "th": 14
+   },
+   {
+    "name": "bimbimmm",
+    "pos": 4,
+    "tag": "#G0P8VY00G",
+    "th": 13
+   },
+   {
+    "name": "TOPPAY",
+    "pos": 9,
+    "tag": "#8CRJCU98U",
+    "th": 12
+   },
+   {
+    "name": "prababi4",
+    "pos": 5,
+    "tag": "#RP0P0J0JU",
+    "th": 13
+   },
+   {
+    "name": "imperial guard",
+    "pos": 1,
+    "tag": "#P2G2UU9P",
+    "th": 19
+   }
+  ],
+  "name": "Team bodrek",
+  "stars": 9,
+  "tag": "#2JVQV0JQV"
+ },
+ "start": "20270101T143104.000Z",
+ "state": "inWar",
+ "teamSize": 10,
+ "type": "krieg"
+}

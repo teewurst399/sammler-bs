@@ -285,11 +285,176 @@
    "p": 89,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#G8JYY8L00",
+   "ath": 19,
+   "d": "#G0LG0RQP",
+   "dth": 18,
+   "dur": 180,
+   "o": 27,
+   "p": 97,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#G0V9J920",
+   "ath": 19,
+   "d": "#PC9JVPC0U",
+   "dth": 19,
+   "dur": 180,
+   "o": 28,
+   "p": 83,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR2LGQGLV",
+   "ath": 19,
+   "d": "#YJCJVP2",
+   "dth": 19,
+   "dur": 129,
+   "o": 29,
+   "p": 74,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2URV09CL",
+   "ath": 19,
+   "d": "#QUY9VJG0V",
+   "dth": 19,
+   "dur": 168,
+   "o": 30,
+   "p": 97,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8UCYQP8V",
+   "ath": 19,
+   "d": "#GR2LGQGLV",
+   "dth": 19,
+   "dur": 112,
+   "o": 31,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2VURVUVP",
+   "ath": 19,
+   "d": "#LJVP9VJQ0",
+   "dth": 19,
+   "dur": 145,
+   "o": 32,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2YV0CLPYP",
+   "ath": 19,
+   "d": "#G8JYY8L00",
+   "dth": 19,
+   "dur": 122,
+   "o": 33,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#809VPG2PV",
+   "ath": 18,
+   "d": "#G0LG0RQP",
+   "dth": 18,
+   "dur": 129,
+   "o": 34,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#809VPG2PV",
+   "ath": 18,
+   "d": "#GQP2CLVUU",
+   "dth": 13,
+   "dur": 102,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPCPPJ2JJ",
+   "ath": 19,
+   "d": "#2URV09CL",
+   "dth": 19,
+   "dur": 118,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8JYY8L00",
+   "ath": 19,
+   "d": "#YQC2CCC0V",
+   "dth": 19,
+   "dur": 153,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#VQ89R2C2",
+   "ath": 19,
+   "d": "#G9YYQ0C8P",
+   "dth": 18,
+   "dur": 80,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#92L0CRPQ",
+   "ath": 18,
+   "d": "#LUJLGGR9P",
+   "dth": 18,
+   "dur": 180,
+   "o": 39,
+   "p": 89,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYPCUUCY8",
+   "ath": 19,
+   "d": "#YJCJVP2",
+   "dth": 19,
+   "dur": 96,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88JVU98L",
+   "ath": 19,
+   "d": "#PC9JVPC0U",
+   "dth": 19,
+   "dur": 114,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 77.8,
+  "destruction": 100.0,
   "members": [
    {
     "name": "cooper",
@@ -383,12 +548,12 @@
    }
   ],
   "name": "Vilified",
-  "stars": 34,
+  "stars": 45,
   "tag": "#2QCPQ2P8R"
  },
  "end": "20270101T214846.000Z",
  "opponent": {
-  "destruction": 65.333336,
+  "destruction": 90.53333,
   "members": [
    {
     "name": "Thomsen",
@@ -482,11 +647,11 @@
    }
   ],
   "name": "BLACKLIONS",
-  "stars": 27,
+  "stars": 39,
   "tag": "#9Q2RPVV0"
  },
  "start": "20261231T214846.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }
