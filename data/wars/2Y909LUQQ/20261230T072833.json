@@ -890,11 +890,55 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#9PV9PV9J",
+   "ath": 18,
+   "d": "#20LRQ0JJC",
+   "dth": 18,
+   "dur": 137,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9PV9PV9J",
+   "ath": 18,
+   "d": "#QUUPYJRG",
+   "dth": 18,
+   "dur": 175,
+   "o": 83,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2CQCQR0P",
+   "ath": 18,
+   "d": "#GQR9YGY0J",
+   "dth": 18,
+   "dur": 124,
+   "o": 84,
+   "p": 63,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#P2CQCY2VJ",
+   "ath": 18,
+   "d": "#QUUPYJRG",
+   "dth": 18,
+   "dur": 110,
+   "o": 85,
+   "p": 95,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.13333,
+  "destruction": 90.333336,
   "members": [
    {
     "name": "painn",
@@ -1078,7 +1122,7 @@
    }
   ],
   "name": "FRIEND WARS.",
-  "stars": 75,
+  "stars": 76,
   "tag": "#2Y909LUQQ"
  },
  "end": "20270101T062833.000Z",
@@ -1271,7 +1315,7 @@
   "tag": "#2JQV8C9C0"
  },
  "start": "20261231T062833.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

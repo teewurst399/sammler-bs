@@ -571,6 +571,138 @@
    "p": 78,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#PPRYJVRV2",
+   "ath": 16,
+   "d": "#22JQGCQ9U",
+   "dth": 17,
+   "dur": 120,
+   "o": 53,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PPRYJVRV2",
+   "ath": 16,
+   "d": "#YCJ0UULPP",
+   "dth": 16,
+   "dur": 123,
+   "o": 54,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLJLU8JGY",
+   "ath": 18,
+   "d": "#PRU0QCYQJ",
+   "dth": 18,
+   "dur": 143,
+   "o": 55,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8JU2LGV8",
+   "ath": 18,
+   "d": "#PJ2J0UGPV",
+   "dth": 17,
+   "dur": 98,
+   "o": 56,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8JU2LGV8",
+   "ath": 18,
+   "d": "#GRGUPUPQ8",
+   "dth": 17,
+   "dur": 90,
+   "o": 57,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#22JQGCQ9U",
+   "ath": 17,
+   "d": "#9VRCUU0YJ",
+   "dth": 19,
+   "dur": 94,
+   "o": 58,
+   "p": 57,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#22JQGCQ9U",
+   "ath": 17,
+   "d": "#9V0CGGY08",
+   "dth": 19,
+   "dur": 94,
+   "o": 59,
+   "p": 73,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9CQJCJGL2",
+   "ath": 19,
+   "d": "#RJLYCCQ9",
+   "dth": 19,
+   "dur": 180,
+   "o": 60,
+   "p": 12,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGVYL09VL",
+   "ath": 19,
+   "d": "#RJLYCCQ9",
+   "dth": 19,
+   "dur": 68,
+   "o": 61,
+   "p": 59,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGVYL09VL",
+   "ath": 19,
+   "d": "#PRU0QCYQJ",
+   "dth": 18,
+   "dur": 97,
+   "o": 62,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#GJQYC0C80",
+   "ath": 18,
+   "d": "#9VRCUU0YJ",
+   "dth": 19,
+   "dur": 21,
+   "o": 63,
+   "p": 23,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#GJQYC0C80",
+   "ath": 18,
+   "d": "#9V0CGGY08",
+   "dth": 19,
+   "dur": 61,
+   "o": 64,
+   "p": 41,
+   "s": 1,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
@@ -734,7 +866,7 @@
  },
  "end": "20270101T140530.000Z",
  "opponent": {
-  "destruction": 93.2,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Grand Wizard",
@@ -888,11 +1020,11 @@
    }
   ],
   "name": "RAJSHAHI.BD",
-  "stars": 67,
+  "stars": 75,
   "tag": "#2J8PPR0JG"
  },
  "start": "20261231T140530.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 25,
  "type": "krieg"
 }

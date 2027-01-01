@@ -87,11 +87,209 @@
    "p": 55,
    "s": 1,
    "side": "clan"
+  },
+  {
+   "a": "#9VGCU2L98",
+   "ath": 17,
+   "d": "#QV2PVLUJR",
+   "dth": 17,
+   "dur": 113,
+   "o": 9,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2GY0QJRJ",
+   "ath": 18,
+   "d": "#R8GR2LYR",
+   "dth": 15,
+   "dur": 85,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2GY0QJRJ",
+   "ath": 18,
+   "d": "#9VGCU2L98",
+   "dth": 17,
+   "dur": 133,
+   "o": 11,
+   "p": 90,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#9VGCU2L98",
+   "ath": 17,
+   "d": "#Q9VCG8Y8Q",
+   "dth": 17,
+   "dur": 87,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80VGRPRUU",
+   "ath": 18,
+   "d": "#G9RGCLPYL",
+   "dth": 18,
+   "dur": 98,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#80VGRPRUU",
+   "ath": 18,
+   "d": "#2LU8CVU9G",
+   "dth": 18,
+   "dur": 94,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU9VUP0YG",
+   "ath": 19,
+   "d": "#2GY0QJRJ",
+   "dth": 18,
+   "dur": 111,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PU9VUP0YG",
+   "ath": 19,
+   "d": "#QV2PVLUJR",
+   "dth": 17,
+   "dur": 69,
+   "o": 16,
+   "p": 60,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGJ98LYU",
+   "ath": 19,
+   "d": "#8U8LPLGJR",
+   "dth": 18,
+   "dur": 75,
+   "o": 17,
+   "p": 77,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PGJ98LYU",
+   "ath": 19,
+   "d": "#YYQ0RULYY",
+   "dth": 18,
+   "dur": 79,
+   "o": 18,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JVPGVYV8",
+   "ath": 18,
+   "d": "#PVGCYRG0U",
+   "dth": 17,
+   "dur": 105,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JVPGVYV8",
+   "ath": 18,
+   "d": "#QV2PVLUJR",
+   "dth": 17,
+   "dur": 68,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU80PGCP0",
+   "ath": 18,
+   "d": "#8LU0J9RJ",
+   "dth": 19,
+   "dur": 124,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YU80PGCP0",
+   "ath": 18,
+   "d": "#R9L2JG8G",
+   "dth": 19,
+   "dur": 68,
+   "o": 22,
+   "p": 72,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JJUGJ99V",
+   "ath": 19,
+   "d": "#QGGQL2J8C",
+   "dth": 19,
+   "dur": 110,
+   "o": 23,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JJUGJ99V",
+   "ath": 19,
+   "d": "#GUPG2JUC",
+   "dth": 19,
+   "dur": 56,
+   "o": 24,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8LGVYG8P",
+   "ath": 19,
+   "d": "#LPJ92PJYJ",
+   "dth": 19,
+   "dur": 54,
+   "o": 25,
+   "p": 62,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Y8LGVYG8P",
+   "ath": 19,
+   "d": "#L9VUYR2GU",
+   "dth": 19,
+   "dur": 84,
+   "o": 26,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 30.4,
+  "destruction": 43.066666,
   "members": [
    {
     "name": "Leo",
@@ -185,12 +383,12 @@
    }
   ],
   "name": "Intim im Team",
-  "stars": 12,
+  "stars": 17,
   "tag": "#2LPPGPVGJ"
  },
  "end": "20270101T105855.000Z",
  "opponent": {
-  "destruction": 10.333333,
+  "destruction": 88.066666,
   "members": [
    {
     "name": "maryam2",
@@ -284,11 +482,11 @@
    }
   ],
   "name": "وارکده اصفهان 2",
-  "stars": 5,
+  "stars": 38,
   "tag": "#2CYG0J2JQ"
  },
  "start": "20261231T105855.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "krieg"
 }

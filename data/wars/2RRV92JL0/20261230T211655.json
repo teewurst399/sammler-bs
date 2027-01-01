@@ -76,11 +76,209 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#YYQ8QVYGQ",
+   "ath": 17,
+   "d": "#Y08LRV0JC",
+   "dth": 17,
+   "dur": 139,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#YYQ8QVYGQ",
+   "ath": 17,
+   "d": "#Q9088VPRJ",
+   "dth": 17,
+   "dur": 168,
+   "o": 9,
+   "p": 69,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#9V8QPP9R",
+   "ath": 19,
+   "d": "#LQC2C2C82",
+   "dth": 18,
+   "dur": 84,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8L0GGQ2J",
+   "ath": 18,
+   "d": "#G8UUJL9JY",
+   "dth": 16,
+   "dur": 109,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G8L0GGQ2J",
+   "ath": 18,
+   "d": "#R0JRCPPPV",
+   "dth": 16,
+   "dur": 126,
+   "o": 12,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P89JLQP29",
+   "ath": 17,
+   "d": "#2CJYY2LU",
+   "dth": 17,
+   "dur": 98,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P89JLQP29",
+   "ath": 17,
+   "d": "#RYJVGCJG",
+   "dth": 17,
+   "dur": 110,
+   "o": 14,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR8RG8PPJ",
+   "ath": 16,
+   "d": "#2RP0JL0L",
+   "dth": 17,
+   "dur": 146,
+   "o": 15,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GR8RG8PPJ",
+   "ath": 16,
+   "d": "#9QRUGYY8P",
+   "dth": 17,
+   "dur": 145,
+   "o": 16,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0JRCPPPV",
+   "ath": 16,
+   "d": "#QGRJLQL2U",
+   "dth": 16,
+   "dur": 162,
+   "o": 17,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2CJYY2LU",
+   "ath": 17,
+   "d": "#G8L0GGQ2J",
+   "dth": 18,
+   "dur": 118,
+   "o": 18,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RP0JL0L",
+   "ath": 17,
+   "d": "#GR8RG8PPJ",
+   "dth": 16,
+   "dur": 162,
+   "o": 19,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2RP0JL0L",
+   "ath": 17,
+   "d": "#PJL292YP2",
+   "dth": 16,
+   "dur": 156,
+   "o": 20,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#2PJPLG2L9",
+   "ath": 16,
+   "d": "#GVVPV0YLY",
+   "dth": 15,
+   "dur": 109,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8UUJL9JY",
+   "ath": 16,
+   "d": "#LC0YGUV8U",
+   "dth": 17,
+   "dur": 154,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G8UUJL9JY",
+   "ath": 16,
+   "d": "#GJPLQ28Q",
+   "dth": 18,
+   "dur": 100,
+   "o": 23,
+   "p": 62,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2PJ8C29P2",
+   "ath": 18,
+   "d": "#P89JLQP29",
+   "dth": 17,
+   "dur": 104,
+   "o": 24,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RYJVGCJG",
+   "ath": 17,
+   "d": "#Y02RV0LV8",
+   "dth": 17,
+   "dur": 129,
+   "o": 25,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 45.6,
+  "destruction": 97.46667,
   "members": [
    {
     "name": "Lisan al-Gaib",
@@ -174,12 +372,12 @@
    }
   ],
   "name": "DUNE",
-  "stars": 18,
+  "stars": 44,
   "tag": "#2RRV92JL0"
  },
  "end": "20270101T201655.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 51.266666,
   "members": [
    {
     "name": "##PATHUM##",
@@ -273,7 +471,7 @@
    }
   ],
   "name": "SL FIRE LION",
-  "stars": 0,
+  "stars": 23,
   "tag": "#QCRVY829"
  },
  "start": "20261231T201655.000Z",
