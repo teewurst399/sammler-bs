@@ -219,11 +219,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2LPQVQVQQ",
+   "ath": 19,
+   "d": "#2JPJRVUR2",
+   "dth": 18,
+   "dur": 115,
+   "o": 21,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G2VVG8YC",
+   "ath": 19,
+   "d": "#20URUC0VR",
+   "dth": 19,
+   "dur": 161,
+   "o": 22,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GYLV8G8G",
+   "ath": 19,
+   "d": "#2U89YYVPU",
+   "dth": 19,
+   "dur": 180,
+   "o": 23,
+   "p": 95,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#PUPLG0LU",
+   "ath": 19,
+   "d": "#YQQ8L9L2R",
+   "dth": 19,
+   "dur": 118,
+   "o": 24,
+   "p": 76,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#PQQ2GU8P",
+   "ath": 19,
+   "d": "#2LPQVQVQQ",
+   "dth": 19,
+   "dur": 136,
+   "o": 25,
+   "p": 63,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#LVLQGUJ2J",
+   "ath": 19,
+   "d": "#YCQUG8RRG",
+   "dth": 19,
+   "dur": 159,
+   "o": 26,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Q9YVGUVC",
+   "ath": 18,
+   "d": "#GRQ2L9VJ9",
+   "dth": 19,
+   "dur": 144,
+   "o": 27,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2JPJRVUR2",
+   "ath": 18,
+   "d": "#LQY0PYG0",
+   "dth": 19,
+   "dur": 174,
+   "o": 28,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 90.46666666666667,
+  "destruction": 97.13333333333334,
   "members": [
    {
     "name": "Bakry ♛ ᴹᵃˣ",
@@ -317,12 +405,12 @@
    }
   ],
   "name": "Max",
-  "stars": 38,
+  "stars": 41,
   "tag": "#2C2PRJYPR"
  },
  "end": "20261208T221221.000Z",
  "opponent": {
-  "destruction": 40.0,
+  "destruction": 82.26666666666667,
   "members": [
    {
     "name": "joel__b",
@@ -416,13 +504,13 @@
    }
   ],
   "name": "TEAM ONYX 2",
-  "stars": 18,
+  "stars": 34,
   "tag": "#2JYUPL9CJ"
  },
  "round": 5,
  "season": "2026-12-02",
  "start": "20261207T214001.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RLPQ2GQ9"

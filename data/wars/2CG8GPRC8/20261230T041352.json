@@ -868,11 +868,121 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#G9QGQG0JL",
+   "ath": 19,
+   "d": "#2JPJ220GJ",
+   "dth": 18,
+   "dur": 160,
+   "o": 80,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGGY8JVLC",
+   "ath": 15,
+   "d": "#QU98YJQUR",
+   "dth": 15,
+   "dur": 114,
+   "o": 81,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GGGY8JVLC",
+   "ath": 15,
+   "d": "#LGU00LUUL",
+   "dth": 17,
+   "dur": 105,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#G9QGQG0JL",
+   "ath": 19,
+   "d": "#JJYRGV00",
+   "dth": 19,
+   "dur": 16,
+   "o": 83,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P9LRJCUJ2",
+   "ath": 18,
+   "d": "#L90QJUG2",
+   "dth": 18,
+   "dur": 140,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P9LRJCUJ2",
+   "ath": 18,
+   "d": "#2VLP08Y",
+   "dth": 19,
+   "dur": 163,
+   "o": 85,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CQCQQUJ8",
+   "ath": 19,
+   "d": "#LYRGQV80C",
+   "dth": 18,
+   "dur": 153,
+   "o": 86,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#CQCQQUJ8",
+   "ath": 19,
+   "d": "#RCGCUGRG",
+   "dth": 18,
+   "dur": 162,
+   "o": 87,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LC02PVVPR",
+   "ath": 19,
+   "d": "#LQUJLLPC",
+   "dth": 19,
+   "dur": 97,
+   "o": 88,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LC02PVVPR",
+   "ath": 19,
+   "d": "#28QL2CCVU",
+   "dth": 19,
+   "dur": 107,
+   "o": 89,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 98.3,
+  "destruction": 100.0,
   "members": [
    {
     "name": "KP-Plumbing",
@@ -1056,12 +1166,12 @@
    }
   ],
   "name": "Ashen",
-  "stars": 88,
+  "stars": 90,
   "tag": "#2CG8GPRC8"
  },
  "end": "20270101T031352.000Z",
  "opponent": {
-  "destruction": 98.0,
+  "destruction": 99.6,
   "members": [
    {
     "name": "YSK",
@@ -1245,11 +1355,11 @@
    }
   ],
   "name": "陽光の立ち人",
-  "stars": 83,
+  "stars": 88,
   "tag": "#2JLUJGJ89"
  },
  "start": "20261231T031352.000Z",
- "state": "inWar",
+ "state": "warEnded",
  "teamSize": 30,
  "type": "krieg"
 }

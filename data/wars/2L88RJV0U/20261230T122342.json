@@ -791,11 +791,165 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#RRUQYCGQ",
+   "ath": 18,
+   "d": "#2G08LQJ9R",
+   "dth": 19,
+   "dur": 125,
+   "o": 73,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LPL9LCY09",
+   "ath": 19,
+   "d": "#Q9LQC2R8",
+   "dth": 17,
+   "dur": 171,
+   "o": 74,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LULYGUCVC",
+   "ath": 19,
+   "d": "#YPYQPPJ0Y",
+   "dth": 18,
+   "dur": 123,
+   "o": 75,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8LG22RY82",
+   "ath": 19,
+   "d": "#LQRYGLU09",
+   "dth": 9,
+   "dur": 62,
+   "o": 76,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#P8Y8LYYYP",
+   "ath": 17,
+   "d": "#GLJL9Q0P8",
+   "dth": 7,
+   "dur": 43,
+   "o": 77,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#G2CPQ9Y8L",
+   "ath": 19,
+   "d": "#22PQ8PUQU",
+   "dth": 19,
+   "dur": 47,
+   "o": 78,
+   "p": 16,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9JRGG8CQ",
+   "ath": 19,
+   "d": "#22PQ8PUQU",
+   "dth": 19,
+   "dur": 120,
+   "o": 79,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GUPP8U2L2",
+   "ath": 10,
+   "d": "#LC22PULPY",
+   "dth": 16,
+   "dur": 38,
+   "o": 80,
+   "p": 35,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#GUPP8U2L2",
+   "ath": 10,
+   "d": "#2C22988R",
+   "dth": 19,
+   "dur": 6,
+   "o": 81,
+   "p": 6,
+   "s": 0,
+   "side": "clan"
+  },
+  {
+   "a": "#U9Q92PPU",
+   "ath": 17,
+   "d": "#LC22PULPY",
+   "dth": 16,
+   "dur": 175,
+   "o": 82,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#U9Q92PPU",
+   "ath": 17,
+   "d": "#QP9J892CU",
+   "dth": 17,
+   "dur": 141,
+   "o": 83,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#22PQ8PUQU",
+   "ath": 19,
+   "d": "#Q908YC0VQ",
+   "dth": 17,
+   "dur": 127,
+   "o": 84,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#LPL9LCY09",
+   "ath": 19,
+   "d": "#LLY9L9L2C",
+   "dth": 19,
+   "dur": 180,
+   "o": 85,
+   "p": 80,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#RGUGR8RR",
+   "ath": 18,
+   "d": "#22PQ8PUQU",
+   "dth": 19,
+   "dur": 26,
+   "o": 86,
+   "p": 7,
+   "s": 1,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 90.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "Count Dooku",
@@ -1009,12 +1163,12 @@
    }
   ],
   "name": "Phoenix Legends",
-  "stars": 95,
+  "stars": 105,
   "tag": "#2L88RJV0U"
  },
  "end": "20270101T112342.000Z",
  "opponent": {
-  "destruction": 91.11429,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ابو حرب",
@@ -1228,7 +1382,7 @@
    }
   ],
   "name": "landscape clan",
-  "stars": 95,
+  "stars": 105,
   "tag": "#2902PJ0R8"
  },
  "start": "20261231T112342.000Z",

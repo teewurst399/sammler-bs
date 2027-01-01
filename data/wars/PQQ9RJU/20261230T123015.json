@@ -373,11 +373,66 @@
    "p": 100,
    "s": 3,
    "side": "clan"
+  },
+  {
+   "a": "#LJUUPPVVQ",
+   "ath": 19,
+   "d": "#8QJLV99U9",
+   "dth": 19,
+   "dur": 108,
+   "o": 35,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#9YRUYPYVU",
+   "ath": 19,
+   "d": "#P8UUJYRRR",
+   "dth": 18,
+   "dur": 127,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#P0UCJQY2V",
+   "ath": 18,
+   "d": "#2LGYRGPRV",
+   "dth": 18,
+   "dur": 108,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q9VLJ90G0",
+   "ath": 18,
+   "d": "#LJUUPPVVQ",
+   "dth": 19,
+   "dur": 108,
+   "o": 38,
+   "p": 52,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9VLJ90G0",
+   "ath": 18,
+   "d": "#Q2LL0CRYR",
+   "dth": 18,
+   "dur": 122,
+   "o": 39,
+   "p": 73,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 91.666664,
+  "destruction": 100.0,
   "members": [
    {
     "name": "TxTW",
@@ -471,7 +526,7 @@
    }
   ],
   "name": "Pappenheimer",
-  "stars": 38,
+  "stars": 45,
   "tag": "#PQQ9RJU"
  },
  "end": "20270101T113015.000Z",

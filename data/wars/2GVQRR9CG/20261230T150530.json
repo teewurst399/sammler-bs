@@ -483,11 +483,99 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#88LUC0GLQ",
+   "ath": 18,
+   "d": "#QL2YPGURG",
+   "dth": 18,
+   "dur": 89,
+   "o": 45,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#88LUC0GLQ",
+   "ath": 18,
+   "d": "#QLJLU8JGY",
+   "dth": 18,
+   "dur": 96,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRGUPUPQ8",
+   "ath": 17,
+   "d": "#GGRL8098U",
+   "dth": 15,
+   "dur": 75,
+   "o": 47,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GRGUPUPQ8",
+   "ath": 17,
+   "d": "#2UJ8GYR02",
+   "dth": 15,
+   "dur": 82,
+   "o": 48,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2PPURLYG",
+   "ath": 18,
+   "d": "#8Q0JG0YJP",
+   "dth": 15,
+   "dur": 80,
+   "o": 49,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q2PPURLYG",
+   "ath": 18,
+   "d": "#9VRCUU0YJ",
+   "dth": 19,
+   "dur": 51,
+   "o": 50,
+   "p": 56,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#VRURVVP9",
+   "ath": 17,
+   "d": "#PRU0QCYQJ",
+   "dth": 18,
+   "dur": 160,
+   "o": 51,
+   "p": 82,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#VRURVVP9",
+   "ath": 17,
+   "d": "#PJ2J0UGPV",
+   "dth": 17,
+   "dur": 147,
+   "o": 52,
+   "p": 78,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 80.0,
+  "destruction": 100.0,
   "members": [
    {
     "name": "ᴀꜱʜᴡɪᴛ",
@@ -641,12 +729,12 @@
    }
   ],
   "name": "Punjab",
-  "stars": 60,
+  "stars": 75,
   "tag": "#2GVQRR9CG"
  },
  "end": "20270101T140530.000Z",
  "opponent": {
-  "destruction": 89.36,
+  "destruction": 93.2,
   "members": [
    {
     "name": "Grand Wizard",
@@ -800,7 +888,7 @@
    }
   ],
   "name": "RAJSHAHI.BD",
-  "stars": 65,
+  "stars": 67,
   "tag": "#2J8PPR0JG"
  },
  "start": "20261231T140530.000Z",
