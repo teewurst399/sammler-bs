@@ -65,11 +65,44 @@
    "p": 96,
    "s": 2,
    "side": "gegner"
+  },
+  {
+   "a": "#QLL2RQ9VL",
+   "ath": 17,
+   "d": "#GCGUVCGL2",
+   "dth": 17,
+   "dur": 116,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#RR8U80YC",
+   "ath": 19,
+   "d": "#YGCGQJPCG",
+   "dth": 19,
+   "dur": 106,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#RR8U80YC",
+   "ath": 19,
+   "d": "#YQ2J9U9V8",
+   "dth": 19,
+   "dur": 132,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 20.0,
   "members": [
    {
     "name": "Eliwood",
@@ -133,12 +166,12 @@
    }
   ],
   "name": "\"Der Weltclan\"",
-  "stars": 0,
+  "stars": 6,
   "tag": "#CQVPRJR"
  },
  "end": "20270102T193736.000Z",
  "opponent": {
-  "destruction": 59.6,
+  "destruction": 69.6,
   "members": [
    {
     "name": "BeTheHero_99",
@@ -202,7 +235,7 @@
    }
   ],
   "name": "Full Tyson",
-  "stars": 17,
+  "stars": 20,
   "tag": "#22GC0J0VJ"
  },
  "start": "20270101T193736.000Z",

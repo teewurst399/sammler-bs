@@ -32,6 +32,61 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#P2G2UU9P",
+   "ath": 19,
+   "d": "#80G2RCQ",
+   "dth": 19,
+   "dur": 134,
+   "o": 4,
+   "p": 63,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2L9JQ8PP",
+   "ath": 13,
+   "d": "#L8VPUQL0P",
+   "dth": 13,
+   "dur": 42,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2L9JQ8PP",
+   "ath": 13,
+   "d": "#QLUGCV8U",
+   "dth": 12,
+   "dur": 87,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R2RP9980C",
+   "ath": 14,
+   "d": "#Q9VCUJQL0",
+   "dth": 18,
+   "dur": 51,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LQVUVJ9JR",
+   "ath": 16,
+   "d": "#L0YPP8YG",
+   "dth": 16,
+   "dur": 161,
+   "o": 8,
+   "p": 98,
+   "s": 2,
+   "side": "gegner"
   }
  ],
  "attacksPerMember": 2,
@@ -105,7 +160,7 @@
  },
  "end": "20270102T143104.000Z",
  "opponent": {
-  "destruction": 30.0,
+  "destruction": 76.1,
   "members": [
    {
     "name": "faqih",
@@ -169,7 +224,7 @@
    }
   ],
   "name": "Team bodrek",
-  "stars": 9,
+  "stars": 22,
   "tag": "#2JVQV0JQV"
  },
  "start": "20270101T143104.000Z",

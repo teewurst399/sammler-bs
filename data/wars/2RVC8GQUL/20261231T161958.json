@@ -373,11 +373,154 @@
    "p": 100,
    "s": 3,
    "side": "gegner"
+  },
+  {
+   "a": "#2GJ8G2QY8",
+   "ath": 16,
+   "d": "#PV088U082",
+   "dth": 16,
+   "dur": 129,
+   "o": 35,
+   "p": 95,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#2GJ8G2QY8",
+   "ath": 16,
+   "d": "#8VYR8GYU",
+   "dth": 16,
+   "dur": 105,
+   "o": 36,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GVV02YCQ8",
+   "ath": 16,
+   "d": "#P92VUQRQJ",
+   "dth": 17,
+   "dur": 83,
+   "o": 37,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GVV02YCQ8",
+   "ath": 16,
+   "d": "#QL8GL0GLY",
+   "dth": 15,
+   "dur": 113,
+   "o": 38,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0Y0P29C0",
+   "ath": 15,
+   "d": "#PUCQC8V2L",
+   "dth": 16,
+   "dur": 95,
+   "o": 39,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0Y0P29C0",
+   "ath": 15,
+   "d": "#GYPJR9VG0",
+   "dth": 15,
+   "dur": 79,
+   "o": 40,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#QLVVPJJGP",
+   "ath": 17,
+   "d": "#YVQY0UPV0",
+   "dth": 17,
+   "dur": 103,
+   "o": 41,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#QLVVPJJGP",
+   "ath": 17,
+   "d": "#QPLLUGLLR",
+   "dth": 17,
+   "dur": 87,
+   "o": 42,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#GCJ0JV8U8",
+   "ath": 16,
+   "d": "#R0R2R9Q08",
+   "dth": 15,
+   "dur": 111,
+   "o": 43,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#GCJ0JV8U8",
+   "ath": 16,
+   "d": "#LJJ9RRY9G",
+   "dth": 15,
+   "dur": 107,
+   "o": 44,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#8VYR8GYU",
+   "ath": 16,
+   "d": "#QVVRLLLYR",
+   "dth": 16,
+   "dur": 141,
+   "o": 45,
+   "p": 80,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#R0JC08PJ2",
+   "ath": 16,
+   "d": "#R8JL0GJ08",
+   "dth": 16,
+   "dur": 145,
+   "o": 46,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0JC08PJ2",
+   "ath": 16,
+   "d": "#Q0QQRUP89",
+   "dth": 15,
+   "dur": 148,
+   "o": 47,
+   "p": 64,
+   "s": 2,
+   "side": "clan"
   }
  ],
  "attacksPerMember": 2,
  "clan": {
-  "destruction": 22.833334,
+  "destruction": 41.466667,
   "members": [
    {
     "name": "sayan",
@@ -561,12 +704,12 @@
    }
   ],
   "name": "Coc Mahayoddha",
-  "stars": 17,
+  "stars": 33,
   "tag": "#2RVC8GQUL"
  },
  "end": "20270102T151958.000Z",
  "opponent": {
-  "destruction": 83.2,
+  "destruction": 99.96667,
   "members": [
    {
     "name": "RoCkStAr KiLlEr",
@@ -750,7 +893,7 @@
    }
   ],
   "name": "Clash World",
-  "stars": 73,
+  "stars": 89,
   "tag": "#2J0GQ0PRP"
  },
  "start": "20270101T151958.000Z",
