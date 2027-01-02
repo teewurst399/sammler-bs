@@ -1,8 +1,86 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#2P2VQGQ2C",
+   "ath": 16,
+   "d": "#Q8Y9UJVY0",
+   "dth": 17,
+   "dur": 123,
+   "o": 1,
+   "p": 85,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#998PCC2PG",
+   "ath": 19,
+   "d": "#QURCVY9JP",
+   "dth": 19,
+   "dur": 165,
+   "o": 2,
+   "p": 75,
+   "s": 1,
+   "side": "clan"
+  },
+  {
+   "a": "#P82Y00RRY",
+   "ath": 17,
+   "d": "#G2LU9GVCG",
+   "dth": 16,
+   "dur": 136,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q8Y9UJVY0",
+   "ath": 17,
+   "d": "#QPR2C9CVG",
+   "dth": 16,
+   "dur": 116,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#PY98U0UPQ",
+   "ath": 18,
+   "d": "#L0VLVCJG",
+   "dth": 19,
+   "dur": 139,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#9JPURVJ80",
+   "ath": 19,
+   "d": "#PY98U0UPQ",
+   "dth": 18,
+   "dur": 124,
+   "o": 6,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#R0JLG0JLC",
+   "ath": 18,
+   "d": "#8QRG9LLY2",
+   "dth": 14,
+   "dur": 106,
+   "o": 7,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 15.833333333333334,
   "members": [
    {
     "name": "HYPER~Harshal",
@@ -56,7 +134,7 @@
     "name": "Raz",
     "pos": 14,
     "tag": "#998PCC2PG",
-    "th": 18
+    "th": 19
    },
    {
     "name": "vibhavgamer007",
@@ -186,12 +264,12 @@
    }
   ],
   "name": "indian avengers",
-  "stars": 0,
+  "stars": 13,
   "tag": "#2Y9098RJG"
  },
  "end": "20270103T081122.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 6.166666666666667,
   "members": [
    {
     "name": "SIEGFRIED",
@@ -311,7 +389,7 @@
     "name": "Viruz Beto JR.",
     "pos": 23,
     "tag": "#CJUVQUU8",
-    "th": 18
+    "th": 19
    },
    {
     "name": "⚽Elías⚽",
@@ -375,13 +453,13 @@
    }
   ],
   "name": "INSURGENTE",
-  "stars": 0,
+  "stars": 5,
   "tag": "#GJPP2908"
  },
  "round": 1,
  "season": "2027-01-01",
  "start": "20270102T081122.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8L2L8C998"

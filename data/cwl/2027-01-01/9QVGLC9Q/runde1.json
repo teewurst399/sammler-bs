@@ -1,8 +1,152 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#98CLGU9L",
+   "ath": 19,
+   "d": "#29LQRJVP2",
+   "dth": 19,
+   "dur": 180,
+   "o": 1,
+   "p": 98,
+   "s": 2,
+   "side": "clan"
+  },
+  {
+   "a": "#YQ8QJJG0V",
+   "ath": 17,
+   "d": "#2LJJQ88U",
+   "dth": 19,
+   "dur": 180,
+   "o": 2,
+   "p": 99,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q8P0QPRQ",
+   "ath": 19,
+   "d": "#L8L0UJQGU",
+   "dth": 19,
+   "dur": 135,
+   "o": 3,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#PRJR9U0G0",
+   "ath": 19,
+   "d": "#G0L0QYPCY",
+   "dth": 19,
+   "dur": 141,
+   "o": 4,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#28JUCUJL8",
+   "ath": 19,
+   "d": "#2Y9GJ0R",
+   "dth": 19,
+   "dur": 170,
+   "o": 5,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#Q020VP2QP",
+   "ath": 18,
+   "d": "#VUVJ0GQY",
+   "dth": 18,
+   "dur": 101,
+   "o": 6,
+   "p": 90,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#G0L0QYPCY",
+   "ath": 19,
+   "d": "#PRJR9U0G0",
+   "dth": 19,
+   "dur": 102,
+   "o": 7,
+   "p": 57,
+   "s": 2,
+   "side": "gegner"
+  },
+  {
+   "a": "#8Y00RRPV8",
+   "ath": 19,
+   "d": "#YVU89C22",
+   "dth": 19,
+   "dur": 116,
+   "o": 8,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  },
+  {
+   "a": "#29LQRJVP2",
+   "ath": 19,
+   "d": "#8Y00RRPV8",
+   "dth": 19,
+   "dur": 123,
+   "o": 9,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#2Y9GJ0R",
+   "ath": 19,
+   "d": "#98CLGU9L",
+   "dth": 19,
+   "dur": 139,
+   "o": 10,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#LYQ8QJQYY",
+   "ath": 19,
+   "d": "#QGGPPL0V",
+   "dth": 19,
+   "dur": 93,
+   "o": 11,
+   "p": 100,
+   "s": 3,
+   "side": "gegner"
+  },
+  {
+   "a": "#Q9J2CGY2C",
+   "ath": 19,
+   "d": "#28JUCUJL8",
+   "dth": 19,
+   "dur": 86,
+   "o": 12,
+   "p": 86,
+   "s": 1,
+   "side": "gegner"
+  },
+  {
+   "a": "#L8L0UJQGU",
+   "ath": 19,
+   "d": "#29Q22GPPP",
+   "dth": 18,
+   "dur": 59,
+   "o": 13,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 33.2,
   "members": [
    {
     "name": "OBGPremiumShiny",
@@ -96,12 +240,12 @@
    }
   ],
   "name": "DiamondHomicide",
-  "stars": 0,
+  "stars": 14,
   "tag": "#9QVGLC9Q"
  },
  "end": "20270103T080415.000Z",
  "opponent": {
-  "destruction": 0.0,
+  "destruction": 48.8,
   "members": [
    {
     "name": "有bear而来”",
@@ -195,13 +339,13 @@
    }
   ],
   "name": "相遇",
-  "stars": 0,
+  "stars": 19,
   "tag": "#2LV09Q0V8"
  },
  "round": 1,
  "season": "2027-01-01",
  "start": "20270102T080415.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 15,
  "type": "cwl",
  "warTag": "#8RVVGV90Q"

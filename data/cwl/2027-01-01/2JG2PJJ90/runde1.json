@@ -1,9 +1,27 @@
 {
- "attacks": [],
+ "attacks": [
+  {
+   "a": "#GR9Y9PPG9",
+   "ath": 19,
+   "d": "#G2UVYYC8U",
+   "dth": 16,
+   "dur": 90,
+   "o": 1,
+   "p": 100,
+   "s": 3,
+   "side": "clan"
+  }
+ ],
  "attacksPerMember": null,
  "clan": {
-  "destruction": 0.0,
+  "destruction": 3.3333333333333335,
   "members": [
+   {
+    "name": "nene2",
+    "pos": 17,
+    "tag": "#V2QJPRVG",
+    "th": 18
+   },
    {
     "name": "natanael",
     "pos": 31,
@@ -29,16 +47,16 @@
     "th": 18
    },
    {
+    "name": "sebas",
+    "pos": 9,
+    "tag": "#220RUULUV",
+    "th": 18
+   },
+   {
     "name": "⚡天上人间⚡",
     "pos": 1,
     "tag": "#9P92VPPUU",
     "th": 19
-   },
-   {
-    "name": "™✓FRITZY✓™",
-    "pos": 35,
-    "tag": "#QVYPL2GCP",
-    "th": 17
    },
    {
     "name": "Easy",
@@ -71,6 +89,12 @@
     "th": 18
    },
    {
+    "name": "peace",
+    "pos": 10,
+    "tag": "#UY8UPUYR",
+    "th": 18
+   },
+   {
     "name": "duong co ny",
     "pos": 12,
     "tag": "#QVJRULCVV",
@@ -83,21 +107,9 @@
     "th": 19
    },
    {
-    "name": "alex",
-    "pos": 37,
-    "tag": "#GCRLURCR9",
-    "th": 18
-   },
-   {
     "name": "(SATIQ alwaile)",
     "pos": 23,
     "tag": "#PULQV9VC0",
-    "th": 18
-   },
-   {
-    "name": "Jon Jon",
-    "pos": 26,
-    "tag": "#GY290GLG0",
     "th": 18
    },
    {
@@ -105,6 +117,12 @@
     "pos": 6,
     "tag": "#YGPPQ9JJ",
     "th": 19
+   },
+   {
+    "name": "XxAleixoxX",
+    "pos": 18,
+    "tag": "#92PRG8UU8",
+    "th": 18
    },
    {
     "name": "mohh mohh",
@@ -125,6 +143,18 @@
     "th": 18
    },
    {
+    "name": "Riachuelo city",
+    "pos": 32,
+    "tag": "#GJLPRQPRQ",
+    "th": 18
+   },
+   {
+    "name": "denis",
+    "pos": 22,
+    "tag": "#J8PUP09",
+    "th": 19
+   },
+   {
     "name": "風里予伱",
     "pos": 20,
     "tag": "#GR9Y9PPG9",
@@ -141,12 +171,6 @@
     "pos": 21,
     "tag": "#GQC09URYR",
     "th": 18
-   },
-   {
-    "name": "mtnnnn",
-    "pos": 36,
-    "tag": "#8CYGUPR08",
-    "th": 19
    },
    {
     "name": "Hugo",
@@ -167,18 +191,6 @@
     "th": 17
    },
    {
-    "name": "#$A-R-J-U-N#npl",
-    "pos": 19,
-    "tag": "#YCUVLCJR2",
-    "th": 18
-   },
-   {
-    "name": "yous7",
-    "pos": 41,
-    "tag": "#Q92JVGP9R",
-    "th": 17
-   },
-   {
     "name": "ahmed",
     "pos": 4,
     "tag": "#V2CPQQL0",
@@ -186,7 +198,7 @@
    }
   ],
   "name": "清风伴明月",
-  "stars": 0,
+  "stars": 3,
   "tag": "#2JG2PJJ90"
  },
  "end": "20270103T092825.000Z",
@@ -215,7 +227,7 @@
     "name": "JU4YOU",
     "pos": 30,
     "tag": "#GQRJP0PP2",
-    "th": 16
+    "th": 17
    },
    {
     "name": "ajur tenan",
@@ -239,7 +251,7 @@
     "name": "Bejo jooss",
     "pos": 6,
     "tag": "#LLLLYJLPR",
-    "th": 18
+    "th": 19
    },
    {
     "name": "gondol",
@@ -341,7 +353,7 @@
     "name": "gendeng",
     "pos": 8,
     "tag": "#QP2JJ2LLG",
-    "th": 18
+    "th": 19
    },
    {
     "name": "asem 23",
@@ -381,7 +393,7 @@
  "round": 1,
  "season": "2027-01-01",
  "start": "20270102T092825.000Z",
- "state": "preparation",
+ "state": "inWar",
  "teamSize": 30,
  "type": "cwl",
  "warTag": "#8RRYRRQUP"
